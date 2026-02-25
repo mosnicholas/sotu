@@ -1,8 +1,9 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import {
   loadSpeechMetadata,
-  loadThemeTaxonomy,
   loadSpeechThemeMatrix,
+  deriveThemesFromScores,
 } from '@/lib/data-loader';
 import type {
   SpeechMetadata,
@@ -25,6 +26,10 @@ interface RiverData {
 // ---- Page Component ---------------------------------------------------------
 
 function RiverPage() {
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const highlightedThemeId = searchParams.get('theme');
+
   const [data, setData] = useState<RiverData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -47,26 +52,28 @@ function RiverPage() {
 
     async function load() {
       try {
-        const [metadata, taxonomy, matrix] = await Promise.all([
+        const [metadata, matrix] = await Promise.all([
           loadSpeechMetadata(),
-          loadThemeTaxonomy(),
           loadSpeechThemeMatrix(),
         ]);
 
         if (cancelled) return;
 
-        // Sort speeches by year
-        const sorted = [...metadata].sort((a, b) => a.year - b.year);
+        // Only include speeches that have scores in the matrix
+        const scoredIds = new Set(Object.keys(matrix));
+        const scored = metadata
+          .filter((s) => scoredIds.has(s.id))
+          .sort((a, b) => a.year - b.year);
 
-        // Use only top-level themes
-        const topLevelThemes = taxonomy.themes;
+        // Derive themes from score keys (taxonomy IDs may not match)
+        const topLevelThemes = deriveThemesFromScores(matrix);
 
         setData({
-          speeches: sorted,
+          speeches: scored,
           themes: topLevelThemes,
           matrix,
         });
-        setPlayheadYear(sorted[0]?.year ?? 1790);
+        setPlayheadYear(scored[0]?.year ?? 1790);
       } catch (err) {
         if (cancelled) return;
         const message = err instanceof Error ? err.message : String(err);
@@ -143,10 +150,26 @@ function RiverPage() {
     setSpeed(newSpeed);
   }, []);
 
-  const handleBandClick = useCallback((speechId: string, themeId: string) => {
-    console.log('[River] Band clicked:', { speechId, themeId });
-    // Cross-view linking will be added later
-  }, []);
+  const handleBandClick = useCallback((speechId: string, _themeId: string) => {
+    navigate(`/speech/${speechId}`);
+  }, [navigate]);
+
+  // ---- Current speech at playhead --------------------------------------------
+
+  const currentSpeech = useMemo(() => {
+    if (!data || playheadYear === null) return null;
+    // Find the speech closest to the current playhead year
+    let best: SpeechMetadata | null = null;
+    let bestDist = Infinity;
+    for (const s of data.speeches) {
+      const dist = Math.abs(s.year - playheadYear);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = s;
+      }
+    }
+    return best;
+  }, [data, playheadYear]);
 
   // ---- Render ---------------------------------------------------------------
 
@@ -202,9 +225,31 @@ function RiverPage() {
         />
       </div>
 
+      {/* Current speech bar */}
+      {currentSpeech && (
+        <div className="river-speech-bar">
+          <Link
+            to={`/speech/${currentSpeech.id}`}
+            className="river-speech-link"
+          >
+            {currentSpeech.president} ({currentSpeech.year}) &mdash; View speech &rarr;
+          </Link>
+        </div>
+      )}
+
+      {/* Highlighted theme indicator */}
+      {highlightedThemeId && (
+        <div className="river-highlight-badge">
+          Highlighting: {data.themes.find((t) => t.id === highlightedThemeId)?.name ?? highlightedThemeId}
+        </div>
+      )}
+
       <div className="river-legend">
         {data.themes.map((theme, i) => (
-          <div key={theme.id} className="river-legend-item">
+          <div
+            key={theme.id}
+            className={`river-legend-item ${highlightedThemeId === theme.id ? 'river-legend-item--active' : ''}`}
+          >
             <span
               className="river-legend-dot"
               style={{ backgroundColor: THEME_COLORS[i % THEME_COLORS.length] }}

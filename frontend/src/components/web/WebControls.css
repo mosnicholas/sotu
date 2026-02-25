@@ -61,7 +61,7 @@
 
 .web-controls-search-input:focus {
   border-color: var(--color-accent-muted);
-  box-shadow: 0 0 0 2px rgba(212, 168, 75, 0.15);
+  box-shadow: 0 0 0 2px var(--color-accent-muted);
 }
 
 .web-controls-search-icon {
@@ -179,7 +179,7 @@
 .web-controls-time-preset--active {
   color: var(--color-accent);
   border-color: var(--color-accent-muted);
-  background: rgba(212, 168, 75, 0.08);
+  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
 }
 
 /* ----------------------------------------------------------

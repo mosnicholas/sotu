@@ -56,7 +56,7 @@
   font-size: var(--text-md);
   font-weight: var(--font-weight-bold);
   color: var(--color-accent);
-  background: rgba(212, 168, 75, 0.1);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
   padding: var(--space-1) var(--space-2);
   border-radius: var(--radius-sm);
 }
@@ -101,7 +101,7 @@
 .map-page-empty-overlay p {
   font-size: var(--text-sm);
   color: var(--color-text-tertiary);
-  background: rgba(10, 10, 15, 0.8);
+  background: color-mix(in srgb, var(--color-bg-primary) 80%, transparent);
   padding: var(--space-2) var(--space-4);
   border-radius: var(--radius-md);
 }
@@ -262,5 +262,21 @@
 
   .map-page-title {
     font-size: var(--text-lg);
+  }
+
+  .map-page-year-badge {
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .map-page-detail {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .map-page-title-row {
+    flex-wrap: wrap;
   }
 }

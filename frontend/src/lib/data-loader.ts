@@ -243,4 +243,56 @@ export function evictFromCache(path: string): void {
   cache.delete(path);
 }
 
+// ---- Theme derivation from scores -----------------------------------------
+
+/**
+ * Formats a kebab-case theme ID into a readable title.
+ * e.g. "constitutional-governance" → "Constitutional Governance"
+ */
+function formatThemeId(id: string): string {
+  const raw = id
+    .split('-')
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join(' ');
+  // Clean up common verbose patterns
+  return raw
+    .replace(/\bAnd\b/g, '&')
+    .replace(/Public Health$/, '& Health')
+    .replace(/Civil Rights$/, '& Civil Rights');
+}
+
+/**
+ * Derives top-level theme definitions from the score matrix.
+ *
+ * Use this instead of taxonomy.themes when the score matrix theme IDs
+ * don't match the taxonomy (e.g. after taxonomy regeneration).
+ * Returns ThemeNode-compatible objects keyed by the actual score IDs.
+ */
+export function deriveThemesFromScores(
+  matrix: SpeechThemeMatrix,
+): import('@/types/data').ThemeNode[] {
+  const firstScores = Object.values(matrix)[0];
+  if (!firstScores) return [];
+
+  // Collect top-level keys (no slash) that have non-zero scores in at least one speech
+  const topLevelIds = new Set<string>();
+  for (const key of Object.keys(firstScores)) {
+    if (!key.includes('/')) {
+      topLevelIds.add(key);
+    }
+  }
+
+  // Filter to themes that are actually used (non-zero somewhere)
+  const activeIds = [...topLevelIds].filter((id) =>
+    Object.values(matrix).some((scores) => (scores[id] ?? 0) > 0),
+  );
+
+  return activeIds.map((id) => ({
+    id,
+    name: formatThemeId(id),
+    description: '',
+    children: [],
+  }));
+}
+
 export { DataLoadError };

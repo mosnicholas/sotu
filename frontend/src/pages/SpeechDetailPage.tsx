@@ -1,5 +1,5 @@
-import { useParams } from 'react-router';
-import { useState, useEffect, useMemo } from 'react';
+import { useParams, useNavigate } from 'react-router';
+import { useState, useEffect, useMemo, useCallback } from 'react';
 import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
 import { SpeechHeader } from '@/components/speech/SpeechHeader';
 import { SpeechText } from '@/components/speech/SpeechText';
@@ -30,6 +30,7 @@ interface SpeechData {
 
 function SpeechDetailPage() {
   const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
   const [data, setData] = useState<SpeechData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -107,6 +108,26 @@ function SpeechDetailPage() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [id]);
 
+  // Cross-view navigation handlers
+  const handleEntityClick = useCallback(
+    (entityName: string) => {
+      // Normalize entity name to an ID for the web graph
+      const entityId = entityName
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '');
+      navigate(`/web?highlight=${encodeURIComponent(entityId)}`);
+    },
+    [navigate],
+  );
+
+  const handleThemeClick = useCallback(
+    (themeId: string) => {
+      navigate(`/river?theme=${encodeURIComponent(themeId)}`);
+    },
+    [navigate],
+  );
+
   if (loading) {
     return (
       <div className="speech-detail speech-detail--loading">
@@ -142,26 +163,43 @@ function SpeechDetailPage() {
           <p className="speech-summary-text">{extraction.summary}</p>
           {extraction.topics.length > 0 && (
             <div className="speech-summary-topics">
-              {extraction.topics.slice(0, 6).map((topic, i) => (
-                <span
-                  key={topic.name}
-                  className="theme-tag"
-                  style={{
-                    backgroundColor: `var(--color-theme-${(i % 20) + 1}-dim)`,
-                    borderColor: `var(--color-theme-${(i % 20) + 1})`,
-                  }}
-                >
+              {extraction.topics.slice(0, 6).map((topic, i) => {
+                // Try to match to a taxonomy theme for navigation
+                const matchedTheme = taxonomy?.themes.find((t) =>
+                  topic.name.toLowerCase().includes(t.name.toLowerCase().split(' ')[0].toLowerCase()),
+                );
+                return (
                   <span
-                    className="theme-tag-dot"
-                    style={{ backgroundColor: `var(--color-theme-${(i % 20) + 1})` }}
-                    aria-hidden="true"
-                  />
-                  <span className="theme-tag-name">{topic.name}</span>
-                  <span className="theme-tag-score">
-                    {Math.round(topic.relevance * 100)}%
+                    key={topic.name}
+                    className="theme-tag theme-tag--clickable"
+                    style={{
+                      backgroundColor: `var(--color-theme-${(i % 20) + 1}-dim)`,
+                      borderColor: `var(--color-theme-${(i % 20) + 1})`,
+                      cursor: matchedTheme ? 'pointer' : undefined,
+                    }}
+                    role={matchedTheme ? 'button' : undefined}
+                    tabIndex={matchedTheme ? 0 : undefined}
+                    onClick={matchedTheme ? () => handleThemeClick(matchedTheme.id) : undefined}
+                    onKeyDown={matchedTheme ? (e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        handleThemeClick(matchedTheme.id);
+                      }
+                    } : undefined}
+                    title={matchedTheme ? `View "${matchedTheme.name}" in The River` : undefined}
+                  >
+                    <span
+                      className="theme-tag-dot"
+                      style={{ backgroundColor: `var(--color-theme-${(i % 20) + 1})` }}
+                      aria-hidden="true"
+                    />
+                    <span className="theme-tag-name">{topic.name}</span>
+                    <span className="theme-tag-score">
+                      {Math.round(topic.relevance * 100)}%
+                    </span>
                   </span>
-                </span>
-              ))}
+                );
+              })}
             </div>
           )}
         </section>
@@ -185,6 +223,7 @@ function SpeechDetailPage() {
           rawText={rawText}
           extraction={extraction}
           taxonomy={taxonomy}
+          onEntityClick={handleEntityClick}
         />
       )}
 
@@ -194,6 +233,8 @@ function SpeechDetailPage() {
         taxonomy={taxonomy}
         themeMatrix={themeMatrix}
         speechId={id ?? ''}
+        onEntityClick={handleEntityClick}
+        onThemeClick={handleThemeClick}
       />
     </div>
   );

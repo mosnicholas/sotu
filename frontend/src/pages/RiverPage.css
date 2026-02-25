@@ -76,3 +76,67 @@
   color: var(--color-text-secondary);
   white-space: nowrap;
 }
+
+.river-legend-item--active {
+  background: var(--color-bg-tertiary);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+}
+
+.river-legend-item--active .river-legend-label {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ---- Speech Link Bar ---- */
+
+.river-speech-bar {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-2) var(--space-4);
+}
+
+.river-speech-link {
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+.river-speech-link:hover {
+  color: var(--color-accent);
+}
+
+/* ---- Highlighted Theme Badge ---- */
+
+.river-highlight-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-accent-muted);
+  border: 1px solid var(--color-accent);
+  border-radius: 100px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-accent);
+  align-self: flex-start;
+}
+
+/* ----------------------------------------------------------
+   Responsive
+   ---------------------------------------------------------- */
+
+@media (max-width: 640px) {
+  .page--river {
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+
+  .river-header h1 {
+    font-size: var(--text-xl);
+  }
+
+  .river-legend {
+    gap: var(--space-1) var(--space-3);
+  }
+}

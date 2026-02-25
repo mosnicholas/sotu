@@ -10,6 +10,8 @@ interface SpeechSidebarProps {
   taxonomy: ThemeTaxonomy | null;
   themeMatrix: SpeechThemeMatrix | null;
   speechId: string;
+  onEntityClick?: (entityName: string) => void;
+  onThemeClick?: (themeId: string) => void;
 }
 
 /** Entity type to color mapping. */
@@ -172,7 +174,11 @@ export function SpeechSidebar({
   taxonomy,
   themeMatrix,
   speechId,
+  onEntityClick,
+  onThemeClick,
 }: SpeechSidebarProps) {
+  // Suppress unused variable warning -- onThemeClick reserved for future theme label click
+  void onThemeClick;
   // Build spider graph data from theme matrix or extraction topics
   const spiderData = useMemo((): SpiderDataPoint[] => {
     // Try theme matrix first
@@ -264,7 +270,20 @@ export function SpeechSidebar({
           <h3 className="speech-sidebar-title">Key Entities</h3>
           <div className="speech-sidebar-entities">
             {topEntities.map((entity) => (
-              <div key={entity.name} className="speech-sidebar-entity">
+              <div
+                key={entity.name}
+                className={`speech-sidebar-entity ${onEntityClick ? 'speech-sidebar-entity--clickable' : ''}`}
+                role={onEntityClick ? 'button' : undefined}
+                tabIndex={onEntityClick ? 0 : undefined}
+                onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}
+                onKeyDown={onEntityClick ? (e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onEntityClick(entity.name);
+                  }
+                } : undefined}
+                title={onEntityClick ? `View "${entity.name}" in The Web` : undefined}
+              >
                 <span className="speech-sidebar-entity-name">
                   <span
                     className="speech-sidebar-entity-type"

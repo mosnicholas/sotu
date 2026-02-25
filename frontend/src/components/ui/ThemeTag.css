@@ -20,6 +20,17 @@
   opacity: 0.85;
 }
 
+.theme-tag--clickable {
+  cursor: pointer;
+  transition:
+    opacity var(--duration-fast) var(--ease-default),
+    transform var(--duration-fast) var(--ease-default);
+}
+
+.theme-tag--clickable:hover {
+  transform: translateY(-1px);
+}
+
 .theme-tag-dot {
   flex-shrink: 0;
   width: 8px;

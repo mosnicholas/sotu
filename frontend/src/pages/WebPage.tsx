@@ -7,7 +7,8 @@
 // selection with connection highlighting.
 // ---------------------------------------------------------------------------
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useEffect } from 'react';
+import { useSearchParams } from 'react-router';
 import { useGraphData } from '@/components/web/useGraphData';
 import { ForceGraph } from '@/components/web/ForceGraph';
 import { WebControls } from '@/components/web/WebControls';
@@ -16,6 +17,7 @@ import './WebPage.css';
 
 function WebPage() {
   const { data, loading, error } = useGraphData();
+  const [searchParams] = useSearchParams();
 
   // Time filter state
   const [yearFrom, setYearFrom] = useState(1790);
@@ -25,6 +27,20 @@ function WebPage() {
   const [highlightedNodeId, setHighlightedNodeId] = useState<string | null>(
     null,
   );
+
+  // Read highlight param from URL (e.g., /web?highlight=congress)
+  useEffect(() => {
+    const highlightParam = searchParams.get('highlight');
+    if (highlightParam && data) {
+      // Find a matching node by ID
+      const match = data.graph.nodes.find(
+        (n) => n.id === highlightParam,
+      );
+      if (match) {
+        setHighlightedNodeId(match.id);
+      }
+    }
+  }, [searchParams, data]);
 
   // Compute active speech IDs based on year filter
   const activeSpeechIds = useMemo(() => {

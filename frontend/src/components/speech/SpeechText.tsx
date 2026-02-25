@@ -6,6 +6,7 @@ interface SpeechTextProps {
   rawText: string;
   extraction: SpeechExtraction | null;
   taxonomy: ThemeTaxonomy | null;
+  onEntityClick?: (entityName: string) => void;
 }
 
 type LayerKey = 'themes' | 'entities' | 'keyPassages';
@@ -71,6 +72,7 @@ function findKeyPassageOverlap(
 function highlightEntities(
   text: string,
   extraction: SpeechExtraction | null,
+  onEntityClick?: (entityName: string) => void,
 ): ReactNode {
   if (!extraction?.entities.length) return text;
 
@@ -102,7 +104,20 @@ function highlightEntities(
         <span
           key={i}
           className={`speech-entity speech-entity--${entity.type}`}
-          title={`${entity.name} (${entity.type}, ${entity.mentions} mentions)`}
+          title={
+            onEntityClick
+              ? `${entity.name} (${entity.type}) — Click to view in The Web`
+              : `${entity.name} (${entity.type}, ${entity.mentions} mentions)`
+          }
+          role={onEntityClick ? 'button' : undefined}
+          tabIndex={onEntityClick ? 0 : undefined}
+          onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}
+          onKeyDown={onEntityClick ? (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onEntityClick(entity.name);
+            }
+          } : undefined}
         >
           {part}
         </span>
@@ -112,7 +127,7 @@ function highlightEntities(
   });
 }
 
-export function SpeechText({ rawText, extraction, taxonomy }: SpeechTextProps) {
+export function SpeechText({ rawText, extraction, taxonomy, onEntityClick }: SpeechTextProps) {
   const [activeLayers, setActiveLayers] = useState<Set<LayerKey>>(new Set());
   const [tooltipState, setTooltipState] = useState<{
     visible: boolean;
@@ -210,7 +225,7 @@ export function SpeechText({ rawText, extraction, taxonomy }: SpeechTextProps) {
           const themeDim = `var(--color-theme-${themeIndex}-dim)`;
 
           const content = showEntities
-            ? highlightEntities(paragraph, extraction)
+            ? highlightEntities(paragraph, extraction, onEntityClick)
             : paragraph;
 
           const inner = passage ? (

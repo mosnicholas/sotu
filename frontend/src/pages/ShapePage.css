@@ -81,3 +81,26 @@
   opacity: 0.4;
   margin-top: var(--space-4);
 }
+
+/* ----------------------------------------------------------
+   Speech Detail Link Bar
+   ---------------------------------------------------------- */
+
+.shape-speech-bar {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-2) var(--space-6);
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.shape-speech-link {
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+.shape-speech-link:hover {
+  color: var(--color-accent);
+}

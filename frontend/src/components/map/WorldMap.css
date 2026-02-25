@@ -27,7 +27,7 @@
 }
 
 .map-country:hover {
-  fill: #1a1a25;
+  fill: var(--color-bg-tertiary);
 }
 
 /* ----------------------------------------------------------

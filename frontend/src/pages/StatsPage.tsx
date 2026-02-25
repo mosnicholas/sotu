@@ -10,12 +10,14 @@ import {
   loadThemeTaxonomy,
   loadSpeechThemeMatrix,
   loadSpeechExtractions,
+  deriveThemesFromScores,
 } from '@/lib/data-loader';
 import {
   TimeSeriesChart,
   type DataPoint,
   type Series,
 } from '@/components/stats/TimeSeriesChart';
+import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
 import '@/components/stats/StatsPage.css';
 
 // ---------------------------------------------------------------------------
@@ -128,9 +130,9 @@ function StatsPage() {
       const meta = metaMap.get(speechId);
       if (!meta) continue;
 
-      // Count top-level themes above threshold
-      const topLevelThemes = data.taxonomy.themes.map((t) => t.id);
-      const activeCount = topLevelThemes.filter(
+      // Count top-level themes above threshold (use score keys, not taxonomy)
+      const topLevelKeys = Object.keys(scores).filter((k) => !k.includes('/'));
+      const activeCount = topLevelKeys.filter(
         (themeId) => (scores[themeId] ?? 0) > threshold,
       ).length;
 
@@ -229,7 +231,7 @@ function StatsPage() {
     if (!data) return null;
 
     const totalSpeeches = data.metadata.length;
-    const yearRange = `${data.metadata[0]?.year ?? '?'}--${data.metadata[data.metadata.length - 1]?.year ?? '?'}`;
+    const yearRange = `${data.metadata[0]?.year ?? '?'}\u2013${data.metadata[data.metadata.length - 1]?.year ?? '?'}`;
     const presidents = new Set(data.metadata.map((m) => m.president)).size;
     const themes = data.taxonomy.themes.length;
 
@@ -243,7 +245,10 @@ function StatsPage() {
   if (loading) {
     return (
       <div className="stats-dashboard">
-        <div className="stats-loading">Loading statistics...</div>
+        <div className="stats-loading">
+          <LoadingSpinner size={48} />
+          <p>Loading statistics...</p>
+        </div>
       </div>
     );
   }
@@ -251,7 +256,9 @@ function StatsPage() {
   if (error) {
     return (
       <div className="stats-dashboard">
-        <div className="stats-error">{error}</div>
+        <div className="stats-error">
+          <p>{error}</p>
+        </div>
       </div>
     );
   }
@@ -263,7 +270,7 @@ function StatsPage() {
         <p>
           Aggregate metrics derived from {summaryStats?.totalSpeeches ?? 0}{' '}
           State of the Union addresses spanning{' '}
-          {summaryStats?.yearRange ?? '1790--2026'}.
+          {summaryStats?.yearRange ?? '1790\u20132026'}.
         </p>
       </div>
 

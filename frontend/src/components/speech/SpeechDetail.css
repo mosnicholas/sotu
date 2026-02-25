@@ -316,7 +316,7 @@
 }
 
 .speech-key-passage:hover {
-  background: rgba(212, 168, 75, 0.55);
+  background: color-mix(in srgb, var(--color-accent) 55%, transparent);
 }
 
 /* ---- Entity Highlights ---------------------------------------------- */
@@ -438,7 +438,7 @@
 }
 
 .speech-spider-polygon:hover {
-  fill: rgba(212, 168, 75, 0.5);
+  fill: color-mix(in srgb, var(--color-accent) 50%, transparent);
 }
 
 .speech-spider-label {
@@ -474,6 +474,14 @@
 
 .speech-sidebar-entity:hover {
   background: var(--color-bg-tertiary);
+}
+
+.speech-sidebar-entity--clickable {
+  cursor: pointer;
+}
+
+.speech-sidebar-entity--clickable:hover .speech-sidebar-entity-label {
+  color: var(--color-accent);
 }
 
 .speech-sidebar-entity-name {

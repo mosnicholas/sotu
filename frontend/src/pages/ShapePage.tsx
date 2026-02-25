@@ -1,8 +1,9 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { Link } from 'react-router';
 import {
   loadSpeechMetadata,
-  loadThemeTaxonomy,
   loadSpeechThemeMatrix,
+  deriveThemesFromScores,
 } from '@/lib/data-loader';
 import type {
   SpeechMetadata,
@@ -82,9 +83,8 @@ function ShapePage() {
 
     async function load() {
       try {
-        const [meta, taxonomy, scoreMatrix] = await Promise.all([
+        const [meta, scoreMatrix] = await Promise.all([
           loadSpeechMetadata(),
-          loadThemeTaxonomy(),
           loadSpeechThemeMatrix().catch(() => ({} as SpeechThemeMatrix)),
         ]);
 
@@ -96,8 +96,11 @@ function ShapePage() {
           return a.date.localeCompare(b.date);
         });
 
+        // Derive themes from score keys (taxonomy IDs may not match)
+        const derivedThemes = deriveThemesFromScores(scoreMatrix);
+
         setSpeeches(sorted);
-        setThemes(taxonomy.themes);
+        setThemes(derivedThemes);
         setMatrix(scoreMatrix);
         setLoading(false);
       } catch (err) {
@@ -231,6 +234,18 @@ function ShapePage() {
           </div>
         )}
       </div>
+
+      {/* Speech detail link bar */}
+      {currentSpeech && (
+        <div className="shape-speech-bar">
+          <Link
+            to={`/speech/${currentSpeech.id}`}
+            className="shape-speech-link"
+          >
+            View full speech: {currentSpeech.president} ({currentSpeech.year}) &rarr;
+          </Link>
+        </div>
+      )}
 
       <ShapeControls
         speeches={speeches}

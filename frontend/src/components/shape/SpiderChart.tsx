@@ -1,4 +1,4 @@
-import { useRef, useEffect } from 'react';
+import { useRef, useEffect, useMemo } from 'react';
 import * as d3 from 'd3';
 import type { ThemeNode } from '@/types/data';
 import './SpiderChart.css';
@@ -32,15 +32,24 @@ interface SpiderChartProps {
 
 // -- Helpers ------------------------------------------------------------------
 
-/** Short label: keep first 2-3 meaningful words */
+/** Short label: keep meaningful words within character budget */
 function shortLabel(name: string): string {
   const cleaned = name
     .replace(/,.*$/, '')
     .replace(/ and .*$/, '')
     .replace(/ & .*$/, '');
   const words = cleaned.split(' ');
-  if (words.length <= 3) return cleaned;
-  return words.slice(0, 3).join(' ');
+  // Allow up to 20 characters, minimum 2 words
+  if (cleaned.length <= 20) return cleaned;
+  if (words.length <= 2) return cleaned;
+  // Take as many words as fit under 20 chars
+  let result = words[0];
+  for (let i = 1; i < words.length; i++) {
+    const next = result + ' ' + words[i];
+    if (next.length > 20 && i >= 2) break;
+    result = next;
+  }
+  return result;
 }
 
 /** Convert scores to a polygon points string */
@@ -53,7 +62,7 @@ function toPointsString(
   return themes
     .map((theme, i) => {
       const angle = angleSlice * i - Math.PI / 2;
-      const val = Math.min(1, Math.max(0, scores[theme.id] ?? 0));
+      const val = Math.max(0, scores[theme.id] ?? 0);
       const r = rScale(val);
       return `${r * Math.cos(angle)},${r * Math.sin(angle)}`;
     })
@@ -72,7 +81,19 @@ export function SpiderChart({
   const svgRef = useRef<SVGSVGElement>(null);
   const initializedRef = useRef(false);
 
-  // Draw static elements once when themes change
+  // Auto-scale: theme scores are proportional (sum to ~1 across 19 themes)
+  // so individual scores are typically 0.01–0.25. Scale to fit the data.
+  const maxDomain = useMemo(() => {
+    const vals = themes.map((t) => currentScores[t.id] ?? 0);
+    const ghostVals = ghostScores
+      ? themes.map((t) => ghostScores[t.id] ?? 0)
+      : [];
+    const max = Math.max(...vals, ...ghostVals, 0.05);
+    // Round up to nearest 0.05 for clean grid labels
+    return Math.ceil(max * 20) / 20;
+  }, [themes, currentScores, ghostScores]);
+
+  // Draw static elements when themes or scale change
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg || themes.length === 0) return;
@@ -87,8 +108,8 @@ export function SpiderChart({
     const cy = height / 2;
     const radius = Math.min(width, height) / 2 - margin;
     const angleSlice = (2 * Math.PI) / n;
-    const rScale = d3.scaleLinear().domain([0, 1]).range([0, radius]);
-    const gridLevels = [0.2, 0.4, 0.6, 0.8, 1.0];
+    const rScale = d3.scaleLinear().domain([0, maxDomain]).range([0, radius]);
+    const gridLevels = [0.2, 0.4, 0.6, 0.8, 1.0].map((f) => maxDomain * f);
 
     const g = sel.append('g').attr('transform', `translate(${cx},${cy})`);
 
@@ -112,7 +133,7 @@ export function SpiderChart({
         .attr('class', 'spider-grid-label')
         .attr('x', 4)
         .attr('y', -r - 2)
-        .text(level.toFixed(1));
+        .text(level < 0.1 ? level.toFixed(2) : level.toFixed(1));
     }
 
     // --- Axis lines ---
@@ -179,7 +200,7 @@ export function SpiderChart({
     }
 
     initializedRef.current = true;
-  }, [themes, width, height]);
+  }, [themes, width, height, maxDomain]);
 
   // Animate data-driven elements when scores change
   useEffect(() => {
@@ -191,7 +212,7 @@ export function SpiderChart({
     const margin = Math.min(width, height) * 0.18;
     const radius = Math.min(width, height) / 2 - margin;
     const angleSlice = (2 * Math.PI) / n;
-    const rScale = d3.scaleLinear().domain([0, 1]).range([0, radius]);
+    const rScale = d3.scaleLinear().domain([0, maxDomain]).range([0, radius]);
 
     const currentPointsStr = toPointsString(themes, currentScores, angleSlice, rScale);
 
@@ -221,7 +242,7 @@ export function SpiderChart({
     // Transition vertex dots
     for (let i = 0; i < n; i++) {
       const angle = angleSlice * i - Math.PI / 2;
-      const val = Math.min(1, Math.max(0, currentScores[themes[i].id] ?? 0));
+      const val = Math.max(0, currentScores[themes[i].id] ?? 0);
       const r = rScale(val);
       const px = r * Math.cos(angle);
       const py = r * Math.sin(angle);
@@ -233,7 +254,7 @@ export function SpiderChart({
         .attr('cx', px)
         .attr('cy', py);
     }
-  }, [themes, currentScores, ghostScores, width, height]);
+  }, [themes, currentScores, ghostScores, width, height, maxDomain]);
 
   if (themes.length === 0) {
     return <div className="spider-empty">No theme data available</div>;

@@ -530,3 +530,29 @@
   font-size: var(--text-xs);
   color: var(--color-text-tertiary);
 }
+
+/* ----------------------------------------------------------
+   Responsive — Small Screens
+   ---------------------------------------------------------- */
+
+@media (max-width: 640px) {
+  .compare-page {
+    padding: var(--space-4);
+  }
+
+  .compare-selectors {
+    flex-direction: column;
+  }
+
+  .compare-selector-slot {
+    max-width: none;
+  }
+
+  .compare-summary-panel {
+    max-height: none;
+  }
+
+  .compare-timeline-year {
+    font-size: 8px;
+  }
+}
