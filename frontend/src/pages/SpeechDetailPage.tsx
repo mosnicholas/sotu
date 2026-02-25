@@ -62,8 +62,8 @@ function SpeechDetailPage() {
         // Load extraction, raw text, and theme matrix in parallel.
         // Each may fail gracefully without breaking the page.
         const [extraction, rawText, themeMatrix] = await Promise.all([
-          loadSpeechExtraction(id).catch(() => null),
-          loadSpeechRawText(id).catch(() => ''),
+          loadSpeechExtraction(id!).catch(() => null),
+          loadSpeechRawText(id!).catch(() => ''),
           loadSpeechThemeMatrix().catch(() => null),
         ]);
 
