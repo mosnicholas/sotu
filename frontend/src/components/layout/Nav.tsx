@@ -10,6 +10,7 @@ const primaryLinks = [
 ] as const;
 
 const secondaryLinks = [
+  { to: '/speeches', label: 'Speeches' },
   { to: '/stats', label: 'Trends' },
   { to: '/compare', label: 'Compare' },
   { to: '/data', label: 'Data' },

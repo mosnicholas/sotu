@@ -504,11 +504,25 @@
   white-space: nowrap;
 }
 
-.speech-sidebar-entity-count {
+.speech-sidebar-entity-counts {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
   flex-shrink: 0;
+}
+
+.speech-sidebar-entity-count {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   color: var(--color-text-tertiary);
+}
+
+.speech-sidebar-entity-indirect {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-text-tertiary);
+  opacity: 0.5;
+  cursor: help;
 }
 
 /* ---- Lists (Commitments / Problems) -------------------------------- */

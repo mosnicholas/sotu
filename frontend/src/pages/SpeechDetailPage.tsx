@@ -238,6 +238,7 @@ function SpeechDetailPage() {
         taxonomy={taxonomy}
         themeMatrix={themeMatrix}
         speechId={id ?? ''}
+        rawText={rawText}
         onEntityClick={handleEntityClick}
         onThemeClick={handleThemeClick}
       />

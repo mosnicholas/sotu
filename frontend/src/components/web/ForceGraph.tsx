@@ -208,17 +208,17 @@ export function ForceGraph({
         d3
           .forceLink<SimNode, SimEdge>(simEdges)
           .id((d) => d.id)
-          .distance((d) => 80 / Math.sqrt(d.weight))
-          .strength((d) => Math.min(0.3, d.weight * 0.05)),
+          .distance((d) => 120 / Math.sqrt(d.weight))
+          .strength((d) => Math.min(0.2, d.weight * 0.03)),
       )
-      .force('charge', d3.forceManyBody().strength(-120).distanceMax(400))
-      .force('center', d3.forceCenter(0, 0).strength(0.05))
+      .force('charge', d3.forceManyBody().strength(-300).distanceMax(800))
+      .force('center', d3.forceCenter(0, 0).strength(0.02))
       .force(
         'collision',
-        d3.forceCollide<SimNode>().radius((d) => d.radius + 2),
+        d3.forceCollide<SimNode>().radius((d) => d.radius + 6),
       )
-      .alphaDecay(0.02)
-      .velocityDecay(0.4);
+      .alphaDecay(0.015)
+      .velocityDecay(0.35);
 
     simRef.current = sim;
 
@@ -479,8 +479,8 @@ export function ForceGraph({
           isSelected ||
           isHovered ||
           isHighlighted ||
-          (node.active && r > 10 && t.k > 0.6) ||
-          t.k > 1.5;
+          (node.active && r > 14 && t.k > 0.7) ||
+          t.k > 2;
 
         if (showLabel) {
           const fontSize = Math.max(9, Math.min(12, 10 / Math.sqrt(t.k)));

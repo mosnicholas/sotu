@@ -46,7 +46,7 @@ export function SpeechHeader({
   return (
     <header className="speech-header">
       <div className="speech-header-nav">
-        <Link to="/" className="speech-header-back">
+        <Link to="/speeches" className="speech-header-back">
           &larr; All Speeches
         </Link>
 

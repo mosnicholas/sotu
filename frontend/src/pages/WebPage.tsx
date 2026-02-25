@@ -18,7 +18,6 @@ import './WebPage.css';
 function WebPage() {
   const { data, loading, error } = useGraphData();
   const [searchParams] = useSearchParams();
-
   // Derive min/max year from loaded metadata
   const minYear = useMemo(() => {
     if (!data?.metadata.length) return 1790;
