@@ -1,0 +1,40 @@
+/* ============================================================
+   ThemeTag — Pill / Chip for Theme Labels
+   ============================================================ */
+
+.theme-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-2) 2px 6px;
+  border-radius: 100px;
+  border: 1px solid;
+  font-size: var(--text-xs);
+  line-height: var(--leading-tight);
+  white-space: nowrap;
+  user-select: none;
+  transition: opacity var(--duration-fast) var(--ease-default);
+}
+
+.theme-tag:hover {
+  opacity: 0.85;
+}
+
+.theme-tag-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.theme-tag-name {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.theme-tag-score {
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem; /* 11px */
+  margin-left: 2px;
+}

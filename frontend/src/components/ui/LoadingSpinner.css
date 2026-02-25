@@ -1,0 +1,44 @@
+/* ============================================================
+   LoadingSpinner — Subtle Animated Ring
+   ============================================================ */
+
+.loading-spinner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--spinner-size, 32px);
+  height: var(--spinner-size, 32px);
+}
+
+.loading-spinner-ring {
+  width: 100%;
+  height: 100%;
+  animation: spinner-rotate 1s linear infinite;
+}
+
+.loading-spinner-track {
+  stroke: var(--color-border-subtle);
+}
+
+.loading-spinner-arc {
+  stroke: var(--color-accent);
+  animation: spinner-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes spinner-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinner-pulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}

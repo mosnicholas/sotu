@@ -1,0 +1,190 @@
+/* ============================================================
+   SOTU Explorer — Design Tokens
+   CSS Custom Properties for the entire design system.
+   ============================================================ */
+
+:root {
+  /* ----------------------------------------------------------
+     COLORS — Background Layers
+     ---------------------------------------------------------- */
+  --color-bg-primary: #0a0a0f;
+  --color-bg-secondary: #12121a;
+  --color-bg-tertiary: #1a1a25;
+  --color-bg-elevated: #22222f;
+
+  /* ----------------------------------------------------------
+     COLORS — Text
+     ---------------------------------------------------------- */
+  --color-text-primary: #e8e6e3;
+  --color-text-secondary: #9994a1;
+  --color-text-tertiary: #5a5565;
+
+  /* ----------------------------------------------------------
+     COLORS — Borders
+     ---------------------------------------------------------- */
+  --color-border-subtle: #2a2a35;
+  --color-border-default: #3a3a45;
+
+  /* ----------------------------------------------------------
+     COLORS — Accent
+     ---------------------------------------------------------- */
+  --color-accent: #d4a84b;
+  --color-accent-muted: rgba(212, 168, 75, 0.4);
+
+  /* ----------------------------------------------------------
+     COLORS — Status
+     ---------------------------------------------------------- */
+  --color-success: #4aba8a;
+  --color-warning: #e0a458;
+  --color-error: #d6556e;
+
+  /* ----------------------------------------------------------
+     COLORS — Theme Palette (Data Visualization)
+     20 perceptually distinct hues. No partisan red/blue.
+     Teals, golds, purples, greens, corals, slates, etc.
+     ---------------------------------------------------------- */
+  --color-theme-1: #2ec4b6;          /* teal */
+  --color-theme-1-dim: rgba(46, 196, 182, 0.3);
+
+  --color-theme-2: #d4a84b;          /* amber gold */
+  --color-theme-2-dim: rgba(212, 168, 75, 0.3);
+
+  --color-theme-3: #9b72cf;          /* medium purple */
+  --color-theme-3-dim: rgba(155, 114, 207, 0.3);
+
+  --color-theme-4: #5db87e;          /* sage green */
+  --color-theme-4-dim: rgba(93, 184, 126, 0.3);
+
+  --color-theme-5: #e07a5f;          /* terracotta coral */
+  --color-theme-5-dim: rgba(224, 122, 95, 0.3);
+
+  --color-theme-6: #7eb8da;          /* steel blue */
+  --color-theme-6-dim: rgba(126, 184, 218, 0.3);
+
+  --color-theme-7: #c9b44a;          /* ochre */
+  --color-theme-7-dim: rgba(201, 180, 74, 0.3);
+
+  --color-theme-8: #c468cc;          /* orchid pink */
+  --color-theme-8-dim: rgba(196, 104, 204, 0.3);
+
+  --color-theme-9: #45b5aa;          /* deep teal */
+  --color-theme-9-dim: rgba(69, 181, 170, 0.3);
+
+  --color-theme-10: #e8985e;         /* warm tangerine */
+  --color-theme-10-dim: rgba(232, 152, 94, 0.3);
+
+  --color-theme-11: #7a8fe0;         /* periwinkle */
+  --color-theme-11-dim: rgba(122, 143, 224, 0.3);
+
+  --color-theme-12: #8bc464;         /* lime green */
+  --color-theme-12-dim: rgba(139, 196, 100, 0.3);
+
+  --color-theme-13: #cf7ea3;         /* dusty rose */
+  --color-theme-13-dim: rgba(207, 126, 163, 0.3);
+
+  --color-theme-14: #60c1d4;         /* cyan */
+  --color-theme-14-dim: rgba(96, 193, 212, 0.3);
+
+  --color-theme-15: #b5a25c;         /* dark gold */
+  --color-theme-15-dim: rgba(181, 162, 92, 0.3);
+
+  --color-theme-16: #a88ad4;         /* lavender */
+  --color-theme-16-dim: rgba(168, 138, 212, 0.3);
+
+  --color-theme-17: #6abf97;         /* mint */
+  --color-theme-17-dim: rgba(106, 191, 151, 0.3);
+
+  --color-theme-18: #d98a6a;         /* peach */
+  --color-theme-18-dim: rgba(217, 138, 106, 0.3);
+
+  --color-theme-19: #8898b0;         /* cool slate */
+  --color-theme-19-dim: rgba(136, 152, 176, 0.3);
+
+  --color-theme-20: #c4c25a;         /* chartreuse */
+  --color-theme-20-dim: rgba(196, 194, 90, 0.3);
+
+  /* ----------------------------------------------------------
+     TYPOGRAPHY — Font Families
+     ---------------------------------------------------------- */
+  --font-primary: -apple-system, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+
+  /* ----------------------------------------------------------
+     TYPOGRAPHY — Type Scale
+     ---------------------------------------------------------- */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.875rem;  /* 14px */
+  --text-md: 1rem;        /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 2.25rem;    /* 36px */
+
+  /* ----------------------------------------------------------
+     TYPOGRAPHY — Font Weights
+     ---------------------------------------------------------- */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ----------------------------------------------------------
+     TYPOGRAPHY — Line Heights
+     ---------------------------------------------------------- */
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  /* ----------------------------------------------------------
+     SPACING — 4px base scale
+     ---------------------------------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-11: 44px;
+  --space-12: 48px;
+
+  /* ----------------------------------------------------------
+     ANIMATION — Durations
+     ---------------------------------------------------------- */
+  --duration-fast: 100ms;
+  --duration-normal: 200ms;
+  --duration-slow: 400ms;
+  --duration-glacial: 800ms;
+
+  /* ----------------------------------------------------------
+     ANIMATION — Easing Curves
+     ---------------------------------------------------------- */
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ----------------------------------------------------------
+     LAYOUT
+     ---------------------------------------------------------- */
+  --nav-height: 56px;
+  --sidebar-width: 320px;
+
+  /* ----------------------------------------------------------
+     LAYOUT — Border Radius
+     ---------------------------------------------------------- */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* ----------------------------------------------------------
+     LAYOUT — Z-Index Scale
+     ---------------------------------------------------------- */
+  --z-nav: 100;
+  --z-tooltip: 200;
+  --z-modal: 300;
+}

@@ -1,0 +1,145 @@
+/* ============================================================
+   TimeSlider — Year Range Scrubber
+   ============================================================ */
+
+.time-slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 480px;
+}
+
+.time-slider-label {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ----------------------------------------------------------
+   Track Wrapper
+   ---------------------------------------------------------- */
+
+.time-slider-track-wrapper {
+  position: relative;
+  padding: var(--space-1) 0;
+}
+
+/* ----------------------------------------------------------
+   Range Input — Reset & Custom Styling
+   ---------------------------------------------------------- */
+
+.time-slider-input {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+  background: linear-gradient(
+    to right,
+    var(--color-accent) 0%,
+    var(--color-accent) var(--slider-progress, 0%),
+    var(--color-border-default) var(--slider-progress, 0%),
+    var(--color-border-default) 100%
+  );
+  transition: background var(--duration-fast) var(--ease-default);
+}
+
+/* Webkit Thumb */
+.time-slider-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-bg-primary);
+  box-shadow: 0 0 0 2px var(--color-accent-muted);
+  cursor: grab;
+  transition:
+    box-shadow var(--duration-fast) var(--ease-default),
+    transform var(--duration-fast) var(--ease-default);
+}
+
+.time-slider-input::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 4px var(--color-accent-muted);
+}
+
+.time-slider-input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.05);
+}
+
+/* Firefox Thumb */
+.time-slider-input::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-bg-primary);
+  box-shadow: 0 0 0 2px var(--color-accent-muted);
+  cursor: grab;
+  transition:
+    box-shadow var(--duration-fast) var(--ease-default),
+    transform var(--duration-fast) var(--ease-default);
+}
+
+.time-slider-input::-moz-range-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 4px var(--color-accent-muted);
+}
+
+.time-slider-input::-moz-range-thumb:active {
+  cursor: grabbing;
+}
+
+/* Firefox Track */
+.time-slider-input::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-border-default);
+}
+
+.time-slider-input::-moz-range-progress {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-accent);
+}
+
+/* Focus ring */
+.time-slider-input:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px var(--color-accent-muted);
+}
+
+.time-slider-input:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 4px var(--color-accent-muted);
+}
+
+/* ----------------------------------------------------------
+   Footer — Min / Value / Max Labels
+   ---------------------------------------------------------- */
+
+.time-slider-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.time-slider-bound {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.time-slider-value {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+}

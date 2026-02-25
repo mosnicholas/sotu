@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+coverage/
+.vite/
+
+# Large data caches
+data/speeches/raw_texts/
+data/speeches/extractions/
+data/scores/
+data/entities/
+data/relationships/
+data/taxonomy/
+data/metadata/
+!data/**/.gitkeep

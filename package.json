@@ -1,0 +1,21 @@
+{
+  "name": "sotu-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "State of the Union Explorer — corpus-level analytical instrument for 230+ years of presidential addresses",
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "pipeline"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=frontend",
+    "preview": "npm run preview --workspace=frontend",
+    "lint": "npm run lint --workspace=frontend",
+    "pipeline": "npm run start --workspace=pipeline"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
