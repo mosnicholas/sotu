@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
+import { Link } from 'react-router';
 import { WorldMap } from '@/components/map/WorldMap';
 import type { GeoAttentionPoint } from '@/components/map/WorldMap';
 import { MapControls } from '@/components/map/MapControls';
@@ -173,6 +174,12 @@ function MapPage() {
     return { points: pts, maxMentions: max };
   }, [extractions, metadata, year, windowSize]);
 
+  // Track year via ref so the interval callback can read current value
+  const yearRef = useRef(year);
+  yearRef.current = year;
+  const maxYearRef = useRef(maxYear);
+  maxYearRef.current = maxYear;
+
   // ---- Autoplay logic ----
   useEffect(() => {
     if (isPlaying) {
@@ -180,13 +187,11 @@ function MapPage() {
       const intervalMs = 600 / speed;
 
       playIntervalRef.current = setInterval(() => {
-        setYear((prev) => {
-          if (prev >= maxYear) {
-            setIsPlaying(false);
-            return prev;
-          }
-          return prev + 1;
-        });
+        if (yearRef.current >= maxYearRef.current) {
+          setIsPlaying(false);
+        } else {
+          setYear((prev) => prev + 1);
+        }
       }, intervalMs);
     }
 
@@ -196,7 +201,7 @@ function MapPage() {
         playIntervalRef.current = null;
       }
     };
-  }, [isPlaying, speed, maxYear]);
+  }, [isPlaying, speed]);
 
   // ---- Handlers ----
   const handleTogglePlay = useCallback(() => {
@@ -359,7 +364,7 @@ function MapPage() {
               <ul className="map-page-detail-speech-list">
                 {selectedRegion.speeches.map((s) => (
                   <li key={s.id} className="map-page-detail-speech-item">
-                    <a href={`/speech/${s.id}`} className="map-page-detail-speech-link">
+                    <Link to={`/speech/${s.id}`} className="map-page-detail-speech-link">
                       <span className="map-page-detail-speech-year">
                         {s.year}
                       </span>
@@ -369,7 +374,7 @@ function MapPage() {
                       <span className="map-page-detail-speech-mentions">
                         {s.mentions}x
                       </span>
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>

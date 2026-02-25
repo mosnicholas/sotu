@@ -10,7 +10,6 @@ import {
   loadThemeTaxonomy,
   loadSpeechThemeMatrix,
   loadSpeechExtractions,
-  deriveThemesFromScores,
 } from '@/lib/data-loader';
 import {
   TimeSeriesChart,

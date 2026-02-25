@@ -21,7 +21,7 @@ import { SPEECH_SUBSET } from "./speech-subset.js";
 // ---------------------------------------------------------------------------
 
 const MODEL = process.env.LLM_MODEL || "claude-sonnet-4-6";
-const CONCURRENCY = 10;
+const CONCURRENCY = 5;
 const MAX_RETRIES = 3;
 const MAX_OUTPUT_TOKENS = 32768;
 
@@ -214,10 +214,46 @@ async function extractSpeech(
       const extraction = JSON.parse(jsonStr);
       extraction.speechId = speechId;
 
+      // Validate required fields exist and have correct types
+      if (!Array.isArray(extraction.topics)) {
+        throw new Error("topics must be an array");
+      }
+      for (const topic of extraction.topics) {
+        if (typeof topic.name !== "string" || typeof topic.relevance !== "number") {
+          throw new Error("Each topic must have a string 'name' and number 'relevance'");
+        }
+      }
+      if (!Array.isArray(extraction.entities)) {
+        throw new Error("entities must be an array");
+      }
+      if (typeof extraction.summary !== "string") {
+        throw new Error("summary must be a string");
+      }
+      if (typeof extraction.analysis !== "string") {
+        throw new Error("analysis must be a string");
+      }
+      if (!Array.isArray(extraction.rhetoricalArc)) {
+        throw new Error("rhetoricalArc must be an array");
+      }
+      if (
+        typeof extraction.domesticVsInternational?.domestic !== "number" ||
+        typeof extraction.domesticVsInternational?.international !== "number"
+      ) {
+        throw new Error("domesticVsInternational must have numeric domestic and international");
+      }
+      const focusSum =
+        extraction.domesticVsInternational.domestic +
+        extraction.domesticVsInternational.international;
+      if (Math.abs(focusSum - 1.0) > 0.1) {
+        throw new Error(
+          `domesticVsInternational.domestic + international = ${focusSum}, expected ~1.0`,
+        );
+      }
+
       // Basic quality checks
-      const topicCount = extraction.topics?.length || 0;
-      const entityCount = extraction.entities?.length || 0;
-      const summaryLen = (extraction.summary || "").length;
+      const topicCount = extraction.topics.length;
+      const entityCount = extraction.entities.length;
+      const summaryLen = extraction.summary.length;
 
       if (topicCount < 3) {
         throw new Error(

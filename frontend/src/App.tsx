@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Routes, Route, Link } from "react-router";
 import { Layout } from "./components/layout/Layout";
 import HomePage from "./pages/HomePage";
 import RiverPage from "./pages/RiverPage";
@@ -9,6 +9,20 @@ import SpeechDetailPage from "./pages/SpeechDetailPage";
 import ComparePage from "./pages/ComparePage";
 import StatsPage from "./pages/StatsPage";
 import DataPage from "./pages/DataPage";
+
+function NotFound() {
+  return (
+    <div style={{ padding: "4rem 2rem", textAlign: "center" }}>
+      <h1>404 - Page Not Found</h1>
+      <p style={{ marginTop: "1rem", color: "var(--color-text-secondary)" }}>
+        The page you are looking for does not exist.
+      </p>
+      <Link to="/" style={{ marginTop: "1.5rem", display: "inline-block" }}>
+        Back to Home
+      </Link>
+    </div>
+  );
+}
 
 function App() {
   return (
@@ -24,6 +38,7 @@ function App() {
           <Route path="compare" element={<ComparePage />} />
           <Route path="stats" element={<StatsPage />} />
           <Route path="data" element={<DataPage />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>

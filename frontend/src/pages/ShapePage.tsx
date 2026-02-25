@@ -116,18 +116,20 @@ function ShapePage() {
 
   // -- Autoplay ---------------------------------------------------------------
 
+  // Track currentIndex via ref so callbacks can read the latest value
+  const currentIndexRef = useRef(currentIndex);
+  currentIndexRef.current = currentIndex;
+
   const advanceFrame = useCallback(() => {
     if (!playingRef.current) return;
 
-    setCurrentIndex((prev) => {
-      const next = prev + 1;
-      if (next >= speeches.length) {
-        // Reached the end — stop playing
-        setIsPlaying(false);
-        return prev;
-      }
-      return next;
-    });
+    if (currentIndexRef.current + 1 >= speeches.length) {
+      // Reached the end — stop playing
+      setIsPlaying(false);
+      return;
+    }
+
+    setCurrentIndex((prev) => prev + 1);
 
     // Schedule next frame
     timerRef.current = setTimeout(advanceFrame, speedRef.current);

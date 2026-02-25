@@ -115,6 +115,10 @@ export function ForceGraph({
   const hoveredRef = useRef<string | null>(null);
   const animFrameRef = useRef<number>(0);
   const breathTimeRef = useRef(0);
+  const needsRedrawRef = useRef(true);
+  const zoomBehaviorRef = useRef<d3.ZoomBehavior<HTMLCanvasElement, unknown> | null>(null);
+  const connectedToSelectedRef = useRef<Set<string>>(new Set());
+  const connectedToHoveredRef = useRef<Set<string>>(new Set());
 
   const [tooltip, setTooltip] = useState<{
     x: number;
@@ -258,6 +262,7 @@ export function ForceGraph({
     if (simRef.current) {
       simRef.current.alpha(0.3).restart();
     }
+    needsRedrawRef.current = true;
   }, [activeSpeechIds]);
 
   // Canvas rendering loop
@@ -293,6 +298,17 @@ export function ForceGraph({
     // Draw function
     function draw() {
       if (!ctx || !canvas) return;
+
+      // Idle detection: only continue the loop if something needs rendering
+      const sim = simRef.current;
+      const simActive = sim !== null && sim.alpha() > sim.alphaMin();
+      if (!needsRedrawRef.current && !simActive) {
+        // Nothing to draw — stop the loop. It will be restarted on interaction.
+        animFrameRef.current = 0;
+        return;
+      }
+      needsRedrawRef.current = false;
+
       const width = canvas.clientWidth;
       const height = canvas.clientHeight;
       const t = transformRef.current;
@@ -309,27 +325,9 @@ export function ForceGraph({
       const selectedId = selectedRef.current;
       const hoveredId = hoveredRef.current;
 
-      // Build adjacency set for selected node
-      const connectedToSelected = new Set<string>();
-      const connectedToHovered = new Set<string>();
-      if (selectedId) {
-        connectedToSelected.add(selectedId);
-        for (const e of simEdges) {
-          const src = (e.source as SimNode).id;
-          const tgt = (e.target as SimNode).id;
-          if (src === selectedId) connectedToSelected.add(tgt);
-          if (tgt === selectedId) connectedToSelected.add(src);
-        }
-      }
-      if (hoveredId && hoveredId !== selectedId) {
-        connectedToHovered.add(hoveredId);
-        for (const e of simEdges) {
-          const src = (e.source as SimNode).id;
-          const tgt = (e.target as SimNode).id;
-          if (src === hoveredId) connectedToHovered.add(tgt);
-          if (tgt === hoveredId) connectedToHovered.add(src);
-        }
-      }
+      // Use precomputed adjacency sets
+      const connectedToSelected = connectedToSelectedRef.current;
+      const connectedToHovered = connectedToHoveredRef.current;
 
       const hasSelection = selectedId !== null;
       const hasHover = hoveredId !== null && hoveredId !== selectedId;
@@ -498,16 +496,28 @@ export function ForceGraph({
 
       ctx.restore();
 
+      // Schedule next frame (loop continues until idle detection stops it)
       animFrameRef.current = requestAnimationFrame(draw);
     }
 
-    // Start draw loop
-    animFrameRef.current = requestAnimationFrame(draw);
+    // Helper to ensure the draw loop is running
+    function scheduleRedraw() {
+      needsRedrawRef.current = true;
+      if (animFrameRef.current === 0) {
+        animFrameRef.current = requestAnimationFrame(draw);
+      }
+    }
 
-    // Simulation tick just requests a repaint (canvas loop handles it)
+    // Start draw loop
+    scheduleRedraw();
+
+    // Simulation tick requests a repaint
     if (simRef.current) {
       simRef.current.on('tick', () => {
-        // draw loop already running via rAF
+        needsRedrawRef.current = true;
+        if (animFrameRef.current === 0) {
+          animFrameRef.current = requestAnimationFrame(draw);
+        }
       });
     }
 
@@ -535,9 +545,11 @@ export function ForceGraph({
       .on('zoom', (event: d3.D3ZoomEvent<HTMLCanvasElement, unknown>) => {
         if (!isDragging) {
           transformRef.current = event.transform;
+          needsRedrawRef.current = true;
         }
       });
 
+    zoomBehaviorRef.current = zoom;
     sel.call(zoom);
 
     // Manual drag handling via pointer events for node dragging
@@ -590,6 +602,24 @@ export function ForceGraph({
     canvas.addEventListener('pointermove', handlePointerMove);
     canvas.addEventListener('pointerup', handlePointerUp);
 
+    // Recompute adjacency sets for a given node ID
+    function recomputeAdjacency(
+      nodeId: string | null,
+      targetSet: React.MutableRefObject<Set<string>>,
+    ) {
+      const set = new Set<string>();
+      if (nodeId) {
+        set.add(nodeId);
+        for (const e of edgesRef.current) {
+          const src = (e.source as SimNode).id;
+          const tgt = (e.target as SimNode).id;
+          if (src === nodeId) set.add(tgt);
+          if (tgt === nodeId) set.add(src);
+        }
+      }
+      targetSet.current = set;
+    }
+
     // Mouse move for hover tooltips
     function handleMouseMove(event: MouseEvent) {
       const rect = canvas!.getBoundingClientRect();
@@ -597,6 +627,7 @@ export function ForceGraph({
       const y = event.clientY - rect.top;
       const node = findNodeAt(x, y);
 
+      const prevHovered = hoveredRef.current;
       if (node) {
         hoveredRef.current = node.id;
         canvas!.style.cursor = 'pointer';
@@ -605,6 +636,10 @@ export function ForceGraph({
         hoveredRef.current = null;
         canvas!.style.cursor = isDragging ? 'grabbing' : 'grab';
         setTooltip(null);
+      }
+      if (hoveredRef.current !== prevHovered) {
+        recomputeAdjacency(hoveredRef.current, connectedToHoveredRef);
+        needsRedrawRef.current = true;
       }
     }
 
@@ -617,6 +652,7 @@ export function ForceGraph({
 
       if (node) {
         selectedRef.current = node.id;
+        recomputeAdjacency(node.id, connectedToSelectedRef);
         setSelectedNode(node);
 
         // Find connected nodes
@@ -633,10 +669,12 @@ export function ForceGraph({
         onNodeSelect(node.id);
       } else {
         selectedRef.current = null;
+        recomputeAdjacency(null, connectedToSelectedRef);
         setSelectedNode(null);
         setConnectedNodes([]);
         onNodeSelect(null);
       }
+      needsRedrawRef.current = true;
     }
 
     canvas.addEventListener('mousemove', handleMouseMove);
@@ -662,6 +700,8 @@ export function ForceGraph({
     const canvas = canvasRef.current;
     const width = canvas.clientWidth;
     const height = canvas.clientHeight;
+    const zoom = zoomBehaviorRef.current;
+    if (!zoom) return;
 
     const targetK = 1.5;
     const targetX = width / 2 - node.x * targetK;
@@ -672,14 +712,23 @@ export function ForceGraph({
       .transition()
       .duration(600)
       .call(
-        (d3.zoom<HTMLCanvasElement, unknown>().on('zoom', (event) => {
-          transformRef.current = event.transform;
-        }) as d3.ZoomBehavior<HTMLCanvasElement, unknown>).transform,
+        zoom.transform,
         d3.zoomIdentity.translate(targetX, targetY).scale(targetK),
       );
 
     // Also select the node
     selectedRef.current = highlightedNodeId;
+
+    // Recompute adjacency for the newly selected node
+    const adjacencySet = new Set<string>([highlightedNodeId]);
+    for (const edge of edgesRef.current) {
+      const src = (edge.source as SimNode).id;
+      const tgt = (edge.target as SimNode).id;
+      if (src === highlightedNodeId) adjacencySet.add(tgt);
+      if (tgt === highlightedNodeId) adjacencySet.add(src);
+    }
+    connectedToSelectedRef.current = adjacencySet;
+
     setSelectedNode(node);
     const connected: SimNode[] = [];
     for (const edge of edgesRef.current) {
@@ -690,11 +739,14 @@ export function ForceGraph({
     }
     connected.sort((a, b) => b.size - a.size);
     setConnectedNodes(connected.slice(0, 12));
+    needsRedrawRef.current = true;
   }, [highlightedNodeId]);
 
   // Close info panel
   const handleClosePanel = useCallback(() => {
     selectedRef.current = null;
+    connectedToSelectedRef.current = new Set();
+    needsRedrawRef.current = true;
     setSelectedNode(null);
     setConnectedNodes([]);
     onNodeSelect(null);

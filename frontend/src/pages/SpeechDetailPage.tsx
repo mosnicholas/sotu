@@ -68,9 +68,15 @@ function SpeechDetailPage() {
         ]);
 
         if (!cancelled) {
+          // Sort allMetadata chronologically for prev/next navigation
+          const sortedMetadata = [...allMetadata].sort((a, b) => {
+            if (a.year !== b.year) return a.year - b.year;
+            return a.date.localeCompare(b.date);
+          });
+
           setData({
             metadata: meta,
-            allMetadata,
+            allMetadata: sortedMetadata,
             extraction,
             rawText,
             taxonomy,
@@ -222,7 +228,6 @@ function SpeechDetailPage() {
         <SpeechText
           rawText={rawText}
           extraction={extraction}
-          taxonomy={taxonomy}
           onEntityClick={handleEntityClick}
         />
       )}

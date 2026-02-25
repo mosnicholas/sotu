@@ -436,7 +436,8 @@ function SummaryComparison({ selectedSpeeches, extractions, themes, matrix }: Su
           {selectedSpeeches.map((speech, i) => {
             const ext = extractions[speech.id];
             const entities = ext?.entities
-              ?.sort((a, b) => b.mentions - a.mentions)
+              ?.slice()
+              .sort((a, b) => b.mentions - a.mentions)
               .slice(0, 6) ?? [];
 
             return (

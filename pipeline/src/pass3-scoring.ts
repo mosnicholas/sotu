@@ -23,7 +23,6 @@ const repoRoot = path.resolve(scriptDir, "../..");
 const MODEL = process.env.LLM_MODEL || "claude-sonnet-4-6";
 const CONCURRENCY = 5;
 const MAX_RETRIES = 3;
-const rawTextsDir = path.join(repoRoot, "data", "speeches", "raw_texts");
 const extractionsDir = path.join(repoRoot, "data", "speeches", "extractions");
 const taxonomyPath = path.join(repoRoot, "data", "taxonomy", "themes.json");
 const scoresDir = path.join(repoRoot, "data", "scores");
@@ -124,6 +123,11 @@ async function scoreSpeech(
     return null;
   }
 
+  if (!Array.isArray(extraction.topics)) {
+    console.warn(`  [skip] ${speechId} — extraction has no valid topics array`);
+    return null;
+  }
+
   const topicNames = extraction.topics.map((t) => t.name);
   const userMessage = buildUserMessage(extraction.summary, topicNames);
 
@@ -153,7 +157,15 @@ async function scoreSpeech(
         jsonStr = jsonStr.replace(/^```(?:json)?\n?/, "").replace(/\n?```$/, "");
       }
 
-      const scores = JSON.parse(jsonStr) as Record<string, number>;
+      const rawScores = JSON.parse(jsonStr) as Record<string, unknown>;
+
+      // Validate and filter: keep only entries with numeric values in [0, 1]
+      const scores: Record<string, number> = {};
+      for (const [key, value] of Object.entries(rawScores)) {
+        if (typeof value === "number" && value >= 0 && value <= 1) {
+          scores[key] = value;
+        }
+      }
 
       // Basic validation
       const scoreCount = Object.keys(scores).length;

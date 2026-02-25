@@ -1,4 +1,4 @@
-import { useRef, useEffect, useCallback, useState } from 'react';
+import { useRef, useEffect, useCallback, useState, useId } from 'react';
 import * as d3 from 'd3';
 import type { SpeechMetadata, ThemeNode } from '@/types/data';
 import type { SpeechThemeMatrix } from '@/types/data';
@@ -64,6 +64,7 @@ export function StreamGraph({
   playheadYear,
   onBandClick,
 }: StreamGraphProps) {
+  const clipId = useId();
   const containerRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const [dimensions, setDimensions] = useState({ width: 960, height: MIN_HEIGHT });
@@ -173,11 +174,12 @@ export function StreamGraph({
     root.selectAll('*').remove();
     root.attr('width', width).attr('height', height);
 
-    // Defs for clip path
+    // Defs for clip path (use unique ID to avoid collisions)
+    const safeClipId = CSS.escape(clipId);
     root
       .append('defs')
       .append('clipPath')
-      .attr('id', 'stream-clip')
+      .attr('id', safeClipId)
       .append('rect')
       .attr('width', innerWidth)
       .attr('height', innerHeight);
@@ -191,7 +193,7 @@ export function StreamGraph({
     const streamGroup = g
       .append('g')
       .attr('class', 'stream-bands')
-      .attr('clip-path', 'url(#stream-clip)');
+      .attr('clip-path', `url(#${safeClipId})`);
 
     // Draw bands
     const bands = streamGroup
@@ -372,7 +374,7 @@ export function StreamGraph({
     return () => {
       root.selectAll('*').remove();
     };
-  }, [dimensions, speeches, themes, matrix, buildStackData, onBandClick]);
+  }, [dimensions, speeches, themes, matrix, buildStackData, onBandClick, clipId]);
 
   // ---- Update playhead cheaply (runs on every frame during autoplay) --------
 

@@ -1,4 +1,4 @@
-import { useRef, useCallback } from 'react';
+import { useCallback } from 'react';
 import './RiverControls.css';
 
 interface RiverControlsProps {
@@ -34,8 +34,6 @@ export function RiverControls({
   speed,
   onSpeedChange,
 }: RiverControlsProps) {
-  const sliderRef = useRef<HTMLInputElement>(null);
-
   const handleSliderChange = useCallback(
     (e: React.ChangeEvent<HTMLInputElement>) => {
       onScrub(Number(e.target.value));
@@ -88,7 +86,6 @@ export function RiverControls({
         {/* Timeline scrubber */}
         <div className="river-controls-slider-wrap">
           <input
-            ref={sliderRef}
             type="range"
             className="river-controls-slider"
             min={minYear}

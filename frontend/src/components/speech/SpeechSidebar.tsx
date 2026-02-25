@@ -175,10 +175,9 @@ export function SpeechSidebar({
   themeMatrix,
   speechId,
   onEntityClick,
-  onThemeClick,
+  onThemeClick: _onThemeClick,
 }: SpeechSidebarProps) {
-  // Suppress unused variable warning -- onThemeClick reserved for future theme label click
-  void onThemeClick;
+  // _onThemeClick reserved for future theme label click
   // Build spider graph data from theme matrix or extraction topics
   const spiderData = useMemo((): SpiderDataPoint[] => {
     // Try theme matrix first

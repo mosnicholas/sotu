@@ -7,7 +7,7 @@
 // selection with connection highlighting.
 // ---------------------------------------------------------------------------
 
-import { useState, useCallback, useMemo, useEffect } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router';
 import { useGraphData } from '@/components/web/useGraphData';
 import { ForceGraph } from '@/components/web/ForceGraph';
@@ -19,9 +19,29 @@ function WebPage() {
   const { data, loading, error } = useGraphData();
   const [searchParams] = useSearchParams();
 
+  // Derive min/max year from loaded metadata
+  const minYear = useMemo(() => {
+    if (!data?.metadata.length) return 1790;
+    return Math.min(...data.metadata.map((m) => m.year));
+  }, [data]);
+  const maxYear = useMemo(() => {
+    if (!data?.metadata.length) return 2024;
+    return Math.max(...data.metadata.map((m) => m.year));
+  }, [data]);
+
   // Time filter state
   const [yearFrom, setYearFrom] = useState(1790);
   const [yearTo, setYearTo] = useState(2024);
+  const initializedRef = useRef(false);
+
+  // Initialize year bounds once data loads
+  useEffect(() => {
+    if (data && !initializedRef.current) {
+      initializedRef.current = true;
+      setYearFrom(minYear);
+      setYearTo(maxYear);
+    }
+  }, [data, minYear, maxYear]);
 
   // Search/highlight state
   const [highlightedNodeId, setHighlightedNodeId] = useState<string | null>(
@@ -46,7 +66,7 @@ function WebPage() {
   const activeSpeechIds = useMemo(() => {
     if (!data) return new Set<string>();
     // "All" means no filtering
-    if (yearFrom <= 1790 && yearTo >= 2024) return new Set<string>();
+    if (yearFrom <= minYear && yearTo >= maxYear) return new Set<string>();
 
     const ids = new Set<string>();
     for (const meta of data.metadata) {
@@ -97,10 +117,10 @@ function WebPage() {
   }, []);
 
   const handleReset = useCallback(() => {
-    setYearFrom(1790);
-    setYearTo(2024);
+    setYearFrom(minYear);
+    setYearTo(maxYear);
     setHighlightedNodeId(null);
-  }, []);
+  }, [minYear, maxYear]);
 
   // Loading state
   if (loading) {

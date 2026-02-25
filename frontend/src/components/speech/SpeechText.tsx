@@ -1,11 +1,10 @@
 import { useState, useMemo, useCallback, type ReactNode } from 'react';
 import { Tooltip } from '@/components/ui/Tooltip';
-import type { SpeechExtraction, ThemeTaxonomy } from '@/types/data';
+import type { SpeechExtraction } from '@/types/data';
 
 interface SpeechTextProps {
   rawText: string;
   extraction: SpeechExtraction | null;
-  taxonomy: ThemeTaxonomy | null;
   onEntityClick?: (entityName: string) => void;
 }
 
@@ -127,7 +126,7 @@ function highlightEntities(
   });
 }
 
-export function SpeechText({ rawText, extraction, taxonomy, onEntityClick }: SpeechTextProps) {
+export function SpeechText({ rawText, extraction, onEntityClick }: SpeechTextProps) {
   const [activeLayers, setActiveLayers] = useState<Set<LayerKey>>(new Set());
   const [tooltipState, setTooltipState] = useState<{
     visible: boolean;
@@ -184,9 +183,6 @@ export function SpeechText({ rawText, extraction, taxonomy, onEntityClick }: Spe
   const handlePassageLeave = useCallback(() => {
     setTooltipState((prev) => ({ ...prev, visible: false }));
   }, []);
-
-  // Suppress unused variable warning -- taxonomy is reserved for future theme label mapping
-  void taxonomy;
 
   return (
     <section className="speech-text-section">

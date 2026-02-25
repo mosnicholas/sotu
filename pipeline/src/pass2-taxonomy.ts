@@ -64,7 +64,10 @@ async function main(): Promise<void> {
   // 2. Build the prompt
   const topicSummary = allTopics
     .map((s) => {
-      const topicList = s.topics.map((t) => `${t.name} (${t.relevance.toFixed(2)})`).join(", ");
+      const topicList = s.topics.map((t) => {
+        const relevance = typeof t.relevance === "number" ? t.relevance : 0.5;
+        return `${t.name} (${relevance.toFixed(2)})`;
+      }).join(", ");
       return `${s.year} (${s.speechId}): ${topicList}`;
     })
     .join("\n");

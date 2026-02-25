@@ -198,9 +198,6 @@ async function main(): Promise<void> {
     speechIds: SPEECH_SUBSET,
   };
 
-  await fs.writeFile(statsPath, JSON.stringify(stats, null, 2) + "\n", "utf-8");
-  ok(`Corpus stats saved to ${statsPath}`);
-
   // Summary
   console.log("\n=== Validation Summary ===");
   console.log(`Errors:   ${errors}`);
@@ -209,7 +206,12 @@ async function main(): Promise<void> {
   if (errors > 0) {
     console.log("\nValidation FAILED — fix errors above before proceeding.");
     process.exit(1);
-  } else if (warnings > 0) {
+  }
+
+  await fs.writeFile(statsPath, JSON.stringify(stats, null, 2) + "\n", "utf-8");
+  ok(`Corpus stats saved to ${statsPath}`);
+
+  if (warnings > 0) {
     console.log("\nValidation PASSED with warnings.");
   } else {
     console.log("\nValidation PASSED — all checks OK.");

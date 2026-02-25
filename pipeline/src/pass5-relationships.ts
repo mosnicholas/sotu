@@ -123,11 +123,21 @@ function pearsonCorrelation(x: number[], y: number[]): number {
 async function computeThemeCorrelations(): Promise<ThemeCorrelation[]> {
   console.log("Computing theme correlations...");
 
-  const taxonomyRaw = await fs.readFile(taxonomyPath, "utf-8");
+  let taxonomyRaw: string;
+  try {
+    taxonomyRaw = await fs.readFile(taxonomyPath, "utf-8");
+  } catch {
+    throw new Error(`Cannot read taxonomy file: ${taxonomyPath} — Run pass2 before pass5`);
+  }
   const taxonomy: ThemeTaxonomy = JSON.parse(taxonomyRaw);
   const themeIds = flattenThemeIds(taxonomy.themes);
 
-  const matrixRaw = await fs.readFile(matrixPath, "utf-8");
+  let matrixRaw: string;
+  try {
+    matrixRaw = await fs.readFile(matrixPath, "utf-8");
+  } catch {
+    throw new Error(`Cannot read score matrix: ${matrixPath} — Run pass3 before pass5`);
+  }
   const matrix: SpeechThemeMatrix = JSON.parse(matrixRaw);
   const speechIds = Object.keys(matrix);
 
@@ -187,10 +197,20 @@ async function computeThemeCorrelations(): Promise<ThemeCorrelation[]> {
 async function computeEntityGraph(): Promise<{ nodes: EntityGraphNode[]; edges: EntityGraphEdge[] }> {
   console.log("Computing entity co-occurrence graph...");
 
-  const registryRaw = await fs.readFile(registryPath, "utf-8");
+  let registryRaw: string;
+  try {
+    registryRaw = await fs.readFile(registryPath, "utf-8");
+  } catch {
+    throw new Error(`Cannot read entity registry: ${registryPath} — Run pass4 before pass5`);
+  }
   const registry: { entities: EntityRecord[] } = JSON.parse(registryRaw);
 
-  const mentionsRaw = await fs.readFile(mentionsPath, "utf-8");
+  let mentionsRaw: string;
+  try {
+    mentionsRaw = await fs.readFile(mentionsPath, "utf-8");
+  } catch {
+    throw new Error(`Cannot read entity mentions: ${mentionsPath} — Run pass4 before pass5`);
+  }
   const mentionsMap: EntityMentionsMap = JSON.parse(mentionsRaw);
 
   // Build nodes from registry
