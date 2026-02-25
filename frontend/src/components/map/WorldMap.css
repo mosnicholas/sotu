@@ -23,65 +23,35 @@
    ---------------------------------------------------------- */
 
 .map-country {
-  transition: fill var(--duration-normal) var(--ease-default);
+  transition: fill 400ms var(--ease-default),
+              stroke 400ms var(--ease-default);
 }
 
-.map-country:hover {
-  fill: var(--color-bg-tertiary);
+/* Highlighted country interaction */
+.map-country--active:hover {
+  filter: brightness(1.4);
+}
+
+/* Subtle pulse for high-intensity countries */
+.map-country--hot {
+  animation: country-pulse 3s ease-in-out infinite;
+}
+
+@keyframes country-pulse {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.25);
+  }
 }
 
 /* ----------------------------------------------------------
-   Attention point glow animation
+   Fallback point dots (for unmappable references)
    ---------------------------------------------------------- */
 
-.glow-pulse {
-  animation: pulse-ring 2.5s ease-out infinite;
-}
-
-@keyframes pulse-ring {
-  0% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  70% {
-    opacity: 0;
-    transform: scale(2.2);
-  }
-  100% {
-    opacity: 0;
-    transform: scale(2.2);
-  }
-}
-
-/* Stagger pulse animations for visual variety */
-.attention-point:nth-child(2n) .glow-pulse {
-  animation-delay: 0.6s;
-}
-
-.attention-point:nth-child(3n) .glow-pulse {
-  animation-delay: 1.2s;
-}
-
-.attention-point:nth-child(5n) .glow-pulse {
-  animation-delay: 0.3s;
-}
-
-/* ----------------------------------------------------------
-   Glow layers
-   ---------------------------------------------------------- */
-
-.glow-outer,
-.glow-mid {
+.fallback-point {
   pointer-events: none;
-  mix-blend-mode: screen;
-}
-
-.glow-core {
-  pointer-events: none;
-}
-
-/* Subtle entrance animation for points */
-.attention-point {
   animation: point-appear 0.6s var(--ease-out) both;
 }
 
@@ -95,15 +65,3 @@
     transform: scale(1);
   }
 }
-
-/* Stagger appearance */
-.attention-point:nth-child(1) { animation-delay: 0.0s; }
-.attention-point:nth-child(2) { animation-delay: 0.03s; }
-.attention-point:nth-child(3) { animation-delay: 0.06s; }
-.attention-point:nth-child(4) { animation-delay: 0.09s; }
-.attention-point:nth-child(5) { animation-delay: 0.12s; }
-.attention-point:nth-child(6) { animation-delay: 0.15s; }
-.attention-point:nth-child(7) { animation-delay: 0.18s; }
-.attention-point:nth-child(8) { animation-delay: 0.21s; }
-.attention-point:nth-child(9) { animation-delay: 0.24s; }
-.attention-point:nth-child(10) { animation-delay: 0.27s; }

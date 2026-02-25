@@ -1,0 +1,884 @@
+{
+  "speechId": "1972-richard-nixon-02",
+  "summary": "Nixon's 1972 State of the Union, delivered on the third anniversary of his inauguration, is a sweeping administrative review and legislative agenda-setting address delivered at a pivotal moment: an election year, mid-Vietnam drawdown, on the eve of historic diplomatic openings to China and the Soviet Union. The speech is structured around the theme of 'perseverance' — the argument that beginnings made in 1969 must now be sustained through follow-through. Nixon presents himself as a president of measured realism who has navigated between extremes: between over-engagement and isolationism abroad, between inflation and unemployment at home, between federal overreach and governmental abandonment. The speech is remarkable for its breadth — touching on Vietnam withdrawal, détente, defense spending, welfare reform, revenue sharing, executive reorganization, environmental protection, health care, education finance, drug abuse, crime, aging, minority rights, women's rights, Indian self-determination, farm policy, rural development, urban renewal, transportation, science and technology, and career education. This is less a speech with a single thesis than a comprehensive governmental program — essentially a presidential budget message wrapped in aspirational rhetoric, functioning simultaneously as a policy document and a reelection brief.",
+  "analysis": "Nixon's 1972 State of the Union is a fascinating document precisely because of its contradictions and its historical position at a genuinely transformative hinge point. The speech was delivered on January 20, 1972 — exactly three years after Nixon's inaugural, as he consciously notes — and it is steeped in the rhetoric of continuity and completion. Nixon frames his entire presidency through the metaphor of 'staying the course,' a phrase that would echo through Republican rhetoric for decades. But what course, exactly? The speech reveals a Nixon who defies simple ideological placement. He is simultaneously winding down a war while requesting defense budget increases; embracing détente with Communist powers while maintaining robust containment commitments; proposing sweeping new federal social programs while rhetorically championing decentralization and local control. This tension between an expanded federal role and devolutionary rhetoric runs through the entire document and captures something essential about the Nixon paradox.\n\nThe Vietnam sections are striking in their statistical defensiveness — Nixon deploys casualty figures and troop withdrawal numbers as political shields, translating moral catastrophe into managerial achievement. The 87 percent reduction in troop ceilings and 95 percent reduction in combat deaths are offered not as evidence of national failure but as proof of administrative competence. This statisticization of the war is itself historically significant: it reflects a president who learned from Lyndon Johnson's body-count approach to war communication while adapting it to a withdrawal rather than escalation narrative.\n\nPerhaps the speech's most historically consequential passages concern the forthcoming visits to Beijing and Moscow. Nixon's language here is carefully calibrated — he neither oversells the diplomatic openings (explicitly warning against 'expecting too much too quickly') nor undersells them. The Peking-Moscow framing represents the Nixon Doctrine in its clearest articulation: a shift from bilateral Cold War confrontation toward a triangular great-power management system. What is notable is how Nixon frames these initiatives not as ideological accommodations but as realist necessities — the language of 'lines of communication' rather than friendship or alignment.\n\nDomestically, the speech reveals how much Nixon's agenda had shifted leftward under political and cultural pressure. His proposals on environmental protection, welfare reform, health care, equal opportunity for women, Indian self-determination, and consumer protection would have seemed radical from a Republican president a decade earlier. Yet Nixon packages them consistently in the language of efficiency, local control, and anti-bureaucracy — a rhetorical strategy that allows progressive ends to be pursued through conservative-sounding means. Revenue sharing is the clearest example: a massive federal spending program framed as a return of power to localities.\n\nThe speech is also notable for its explicit invocation of the approaching Bicentennial — 1976 loomed as a deadline for national self-assessment. Nixon frames many of his proposals as appropriate preparations for this celebration, subtly casting his administration as the steward of the nation's 200th birthday. This temporal framing would prove ironic given Watergate's unfolding trajectory.\n\nRhetorically, the speech is exhaustive rather than soaring. It reads more like a governing memorandum than an oration, reflecting Nixon's governing style and perhaps the shift to written delivery. The closing passages about dreams and realism, about dispersing power and discovering destiny, gesture toward inspiration but feel grafted onto what is fundamentally a bureaucratic document. The speech's greatest historical value may lie precisely in this quality: as a comprehensive X-ray of what the American federal government was being asked to do in 1972, the breadth of commitments reveals an expansive vision of government responsibility that would become politically contested in subsequent decades.",
+  "topics": [
+    {
+      "name": "Vietnam War Withdrawal and Vietnamization",
+      "relevance": 0.85
+    },
+    {
+      "name": "Détente and Diplomatic Opening to China and the Soviet Union",
+      "relevance": 0.8
+    },
+    {
+      "name": "Military Modernization and Strategic Nuclear Deterrence",
+      "relevance": 0.7
+    },
+    {
+      "name": "Anti-Inflation Policy and Wage-Price Controls",
+      "relevance": 0.75
+    },
+    {
+      "name": "International Monetary Reform and Trade Competitiveness",
+      "relevance": 0.65
+    },
+    {
+      "name": "Welfare Reform and Work Incentives",
+      "relevance": 0.7
+    },
+    {
+      "name": "Revenue Sharing and Decentralization of Federal Power",
+      "relevance": 0.72
+    },
+    {
+      "name": "Executive Branch Reorganization and Government Efficiency",
+      "relevance": 0.6
+    },
+    {
+      "name": "Environmental Protection and Pollution Control",
+      "relevance": 0.65
+    },
+    {
+      "name": "National Health Strategy, Health Insurance, and Medical Costs",
+      "relevance": 0.65
+    },
+    {
+      "name": "Education Reform, School Finance, and Desegregation",
+      "relevance": 0.65
+    },
+    {
+      "name": "Crime Control, Law Enforcement, and Drug Abuse",
+      "relevance": 0.6
+    },
+    {
+      "name": "Equal Opportunity for Minorities, Women, and Indigenous Americans",
+      "relevance": 0.6
+    },
+    {
+      "name": "Science and Technology Investment for Domestic Productivity",
+      "relevance": 0.55
+    },
+    {
+      "name": "Agricultural Policy and Farm Income",
+      "relevance": 0.45
+    },
+    {
+      "name": "Rural Development and Balanced Population Growth",
+      "relevance": 0.4
+    },
+    {
+      "name": "Urban Development and Transportation Infrastructure",
+      "relevance": 0.5
+    },
+    {
+      "name": "Programs for the Elderly and Pension Reform",
+      "relevance": 0.5
+    },
+    {
+      "name": "Veterans Employment and Benefits",
+      "relevance": 0.4
+    },
+    {
+      "name": "Career Education and Manpower Development",
+      "relevance": 0.45
+    },
+    {
+      "name": "Foreign Assistance and International Economic Policy",
+      "relevance": 0.45
+    },
+    {
+      "name": "National Spirit, Bipartisanship, and National Cohesion",
+      "relevance": 0.5
+    }
+  ],
+  "entities": [
+    {
+      "name": "Richard Nixon",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Vietnam",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "South Vietnam",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Soviet Union",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "People's Republic of China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peking",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Moscow",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United Nations",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Defense",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Health, Education, and Welfare",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of Natural Resources",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Human Resources",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Community Development",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Economic Affairs",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Council on Environmental Quality",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Oceanic and Atmospheric Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bureau of Indian Affairs",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Equal Employment Opportunity Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Rights Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Law Enforcement Assistance Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Office of Management and Budget",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Domestic Council",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Council on International Economic Policy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Alliance of Businessmen",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "National Science Foundation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Aeronautics and Space Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Atomic Energy Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "ACTION",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Peace Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "VISTA",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Farmers Home Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Housing and Urban Development",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Transportation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Labor",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "United States Postal Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Revenue Act of 1971",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Economic Stabilization Act Amendments of 1971",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Agricultural Act of 1970",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Organized Crime Control Act of 1970",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia Court Reform Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Omnibus Crime Control Act of 1970",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Urban Mass Transportation Assistance Act of 1970",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Emergency Employment Act of 1971",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "National Cancer Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Comprehensive Health Manpower Training Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Nurse Training Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Refuse Act of 1899",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "H.R. 1",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Allied Services Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Emergency Public Interest Protection Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Housing Consolidation and Simplification Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Civil Rights Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Public Law 480",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Nixon Doctrine",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Vietnamization",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Revenue Sharing",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "New American Revolution",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Workfare",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Career Education",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Health Maintenance Organizations",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "National Health Insurance Partnership",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Détente",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Strategic Arms Limitation",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Polaris Submarines",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Poseidon Missile",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Minuteman III",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "SAFEGUARD Antiballistic Missile System",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Space Shuttle",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Philadelphia Plan",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Taos Pueblo Indians",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Navajo Community College",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Blue Lake",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Berlin",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Canada",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "South Asia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Middle East",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Benjamin Franklin",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Cabinet Committee on International Narcotics Control",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Special Action Office for Drug Abuse Prevention",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Heart and Lung Institute",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Advisory Commission on Intergovernmental Relations",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "President's Commission on School Finance",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "House Ways and Means Committee",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Senate Finance Committee",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "White House Conference on Aging",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Administration on Aging",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Retired Senior Volunteers",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Foster Grandparents",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Washington D.C.",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "The American Dream",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Free Enterprise System",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Setting the course is not enough. Staying the course is an equally important challenge. Good government involves both the responsibility for making fresh starts and the responsibility for perseverance.",
+      "startIndex": 721,
+      "endIndex": 928,
+      "significance": "The speech's thesis statement, establishing Nixon's central claim that his administration's value lies in follow-through rather than novelty. The phrase 'staying the course' would become a defining metaphor of Nixon-era and later Republican rhetoric, used most famously in future administrations to justify continued military commitments."
+    },
+    {
+      "text": "It is my hope that we can end this tragic conflict through negotiation. If we cannot, then we will end it through Vietnamization. But end it we shall",
+      "startIndex": 4210,
+      "endIndex": 4357,
+      "significance": "A pivotal policy commitment on Vietnam — the binary formulation of negotiation versus Vietnamization frames the war's end as inevitable while preserving Nixon's flexibility. The rhetorical certainty ('end it we shall') is notable for a conflict that would continue for three more years."
+    },
+    {
+      "text": "I will soon be visiting the capitals of both the People's Republic of China and the Soviet Union.",
+      "startIndex": 6420,
+      "endIndex": 6518,
+      "significance": "One of the most consequential diplomatic announcements in post-WWII American history, delivered with deliberate understatement. The simultaneous mention of both capitals signals the triangular strategy at the heart of Nixon-Kissinger foreign policy and represents a fundamental reorientation of Cold War diplomacy."
+    },
+    {
+      "text": "Without sacrificing any of our security interests, we have been able to bring defense spending below the level of human resource spending for the first time in 20 years.",
+      "startIndex": 8750,
+      "endIndex": 8918,
+      "significance": "A historically significant policy milestone — the first time since WWII that domestic social spending surpassed military spending, representing a structural shift in federal priorities that Nixon presents as compatible with national security rather than contrary to it."
+    },
+    {
+      "text": "The United States is not the world's policeman nor the keeper of its moral conscience. But--whether we like it or not-we still represent a force for stability",
+      "startIndex": 11400,
+      "endIndex": 11558,
+      "significance": "The clearest articulation of the Nixon Doctrine in this speech — simultaneously rejecting the role of global policeman (a direct rebuke of interventionist Cold War policy) while asserting a continuing obligation to global stability. This tension defines post-Vietnam American foreign policy for decades."
+    },
+    {
+      "text": "today only 9 percent are attending schools which are entirely black. Nationally, the number of 100 percent minority schools has decreased by 70 percent during the past 3 years.",
+      "startIndex": 35200,
+      "endIndex": 35375,
+      "significance": "Nixon's claim of dramatic school desegregation progress in the South — often overlooked in popular memory — reflects a historically accurate if politically complicated achievement. The statistics document the practical implementation of Brown v. Board during Nixon's first term, complicating simple narratives about Nixon and race."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: The Mandate of Perseverance",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "National Morale Recovery and Spirit of Reason",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    },
+    {
+      "section": "Vietnam Withdrawal: Statistical Achievement",
+      "sentiment": 0.3,
+      "intensity": 0.65
+    },
+    {
+      "section": "Foreign Policy: Diplomatic Openings and Defense Doctrine",
+      "sentiment": 0.5,
+      "intensity": 0.7
+    },
+    {
+      "section": "Military Modernization and Nuclear Deterrence",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Economic Recovery and New Prosperity",
+      "sentiment": 0.75,
+      "intensity": 0.65
+    },
+    {
+      "section": "Unfinished Domestic Agenda: Welfare, Revenue Sharing, Reorganization",
+      "sentiment": 0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "Social Programs: Health, Environment, Education, Crime",
+      "sentiment": 0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Equal Opportunity: Minorities, Women, Indians, Youth, Veterans",
+      "sentiment": 0.5,
+      "intensity": 0.55
+    },
+    {
+      "section": "Science, Technology, and Future Investment",
+      "sentiment": 0.7,
+      "intensity": 0.6
+    },
+    {
+      "section": "Closing: Call to Reason, Realism, and Perseverance",
+      "sentiment": 0.55,
+      "intensity": 0.65
+    }
+  ],
+  "commitments": [
+    "Reduce U.S. troop ceiling in Vietnam to 69,000 by May 1, 1972",
+    "Achieve zero draft calls by mid-1973",
+    "Visit Beijing (People's Republic of China) before the end of the current diplomatic period",
+    "Visit Moscow (Soviet Union) to advance arms limitation and bilateral cooperation",
+    "Allocate over $900 million to improve sea-based strategic nuclear deterrent",
+    "Build additional missile-launching submarines carrying a new more effective missile",
+    "Deploy SAFEGUARD Antiballistic Missile System",
+    "Increase Navy budget by $2 billion for shipbuilding",
+    "Increase military R&D budget by $838 million next year",
+    "Double military pay for first-time enlistees and propose further pay increases",
+    "Submit overall reform of military retirement and survivor benefit programs",
+    "Enact Revenue Sharing providing $17.6 billion in first full year of operation",
+    "Pass welfare reform (H.R. 1) placing national income floor under all older Americans",
+    "Increase Administration on Aging budget fivefold to $100 million",
+    "Extend Civil Rights Commission for another 5-year period",
+    "Propose 36 percent budget increase for EEOC",
+    "Propose $90 million increase in Federal aid to minority business enterprise",
+    "Submit legislation to strengthen EEOC enforcement powers including over state and local government hiring",
+    "Nearly double budget for United States Travel Service",
+    "Submit Emergency Public Interest Protection Act to deal with transportation strikes",
+    "Propose 65 percent increase to $1 billion level for mass transportation budget",
+    "Submit legislation for juvenile delinquency prevention programs",
+    "Propose further funding increases for drug treatment, rehabilitation, and enforcement",
+    "Initiate major new program of nationwide investigative units to drive drug traffickers off streets",
+    "Submit Special Action Office for Drug Abuse Prevention legislation with funding",
+    "Fund the space shuttle development program",
+    "Increase civilian research and development spending by $700 million (15 percent increase over prior year)",
+    "Submit special message on science and technology with new program proposals",
+    "Submit legislation for National Health Insurance Partnership",
+    "Submit Health Maintenance Organization Act",
+    "Expand National Heart and Lung Institute budget",
+    "Assign panel of experts to study prevalence of heart disease",
+    "Submit $1.5 billion Emergency School Aid program for school desegregation",
+    "Make final recommendations on school finance reform after receiving commission reports",
+    "Propose National Institute of Education and National Foundation for Higher Education",
+    "Submit $1.1 billion Special Revenue Sharing program for Rural Community Development",
+    "Propose expansion of Farmers Home Administration credit authorities",
+    "Submit legislation extending and improving the Older Americans Act",
+    "Submit pension reform legislation for private pension plan coverage",
+    "Propose broadening of Commission on Civil Rights jurisdiction to include sex-based discrimination",
+    "Submit new Department of Natural Resources, Human Resources, Community Development, and Economic Affairs proposals",
+    "Submit Allied Services Act to reform delivery of social services",
+    "Submit further environmental legislation covering pesticides, noise pollution, ocean dumping, land use, strip mining",
+    "Fund programs for career education model development",
+    "Submit special message to Congress on DC development as part of Bicentennial celebration"
+  ],
+  "problemsIdentified": [
+    "Vietnam War still ongoing despite major troop withdrawals, with prisoners of war not yet released",
+    "Post-Vietnam temptation to swing toward excessive isolationism and withdrawal from international responsibilities",
+    "Persistent inflation inherited from the late 1960s, fueled by deficit-financing of the Vietnam War",
+    "Unemployment rate of 6 percent deemed unacceptably high",
+    "Deteriorating U.S. international economic position due to unfair trade and monetary rules",
+    "U.S. balance of payments deficit, partly attributable to tourism imbalance",
+    "Soviet and other nations' continued arms buildups despite U.S. defense reductions",
+    "Welfare rolls growing by 4 million persons since 1969, with costs rising $4.2 billion",
+    "Antiquated welfare system driving families apart and keeping people from employment",
+    "Financial crisis of state and local governments deepening due to lack of revenue sharing",
+    "Federal government too sluggish and unresponsive due to haphazard organizational growth",
+    "Fragmented social services failing families by treating individuals in isolated categorical programs",
+    "18 major environmental legislative proposals still awaiting final Congressional action",
+    "Energy supply inadequate to meet growing industrial demand without environmental damage",
+    "Quality and availability of medical care declining while costs rise uncontrollably",
+    "Health insurance failing to cover outpatient services and catastrophic costs",
+    "Dual school system in some areas and inadequate school financing through inequitable property taxes",
+    "Educational system too rigid, separating academic and vocational tracks, leaving students unmotivated",
+    "Drug abuse sapping national strength, with federal agencies fragmented across nine separate bodies",
+    "Crime still increasing nationally though rate of increase slowing",
+    "115,000 Americans killed in accidents annually with inadequate emergency medical response systems",
+    "50,000 highway deaths annually, half linked to alcohol abuse",
+    "Indian Americans subject to paternalism and inadequate self-determination",
+    "Women systematically denied equal employment opportunities in private and public sectors",
+    "Veterans experiencing higher unemployment than non-veterans",
+    "Rural areas losing population with unbalanced national growth patterns",
+    "Urban decay, suburban sprawl, and inadequate planning for growing cities",
+    "Prolonged transportation strikes devastating farmers and the broader economy with no permanent resolution mechanism",
+    "Older Americans facing inadequate income protection, inequitable property taxes, and substandard nursing homes",
+    "Only half the workforce covered by private pension plans, many without vesting protections",
+    "U.S. losing competitive edge in technology application to civilian purposes",
+    "Persistent backlog of approximately 90 major pending legislative proposals unenacted by Congress",
+    "Congress moving too slowly on administration legislative agenda under election year political pressures"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.65,
+    "international": 0.35
+  },
+  "geographicReferences": [
+    {
+      "name": "Vietnam",
+      "type": "country"
+    },
+    {
+      "name": "South Vietnam",
+      "type": "country"
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region"
+    },
+    {
+      "name": "People's Republic of China",
+      "type": "country"
+    },
+    {
+      "name": "Soviet Union",
+      "type": "country"
+    },
+    {
+      "name": "Peking",
+      "type": "city"
+    },
+    {
+      "name": "Moscow",
+      "type": "city"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "South Asia",
+      "type": "region"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Washington D.C.",
+      "type": "city"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "New Jersey",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "The South",
+      "type": "region"
+    },
+    {
+      "name": "Blue Lake",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "state"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Scandinavia",
+      "type": "region"
+    },
+    {
+      "name": "rural America",
+      "type": "region"
+    },
+    {
+      "name": "the frontier",
+      "type": "region"
+    }
+  ]
+}

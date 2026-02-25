@@ -1,0 +1,741 @@
+{
+  "speechId": "1895-grover-cleveland",
+  "summary": "Delivered in December 1895 during a moment of acute national financial crisis, Cleveland's third annual message of his second term is dominated by two overwhelming preoccupations: the management of American foreign relations across a remarkably wide global canvas, and — most urgently — the dangerous deterioration of the nation's gold reserve. The speech arrives at the tail end of the Gilded Age's great currency wars, with the free silver movement cresting and the Treasury repeatedly hemorrhaging gold despite three separate bond issuances totaling over $162 million. Cleveland uses this platform to make an exhaustive, almost prosecutorial case against both the legal architecture that perpetuates the gold drain (the greenback perpetuation law of 1878 and the Silver Purchase Act of 1890) and the free silver alternative championed by his political opponents. On foreign affairs, Cleveland ranges from the Venezuela boundary crisis with Britain — where he invokes the Monroe Doctrine with unusual directness — to anti-Christian massacres in Ottoman Armenia, anti-foreign riots in China, Cuban insurrection, Samoan entanglement, and disputes with Germany, France, Japan, Russia, and multiple Latin American states. This is simultaneously a comprehensive survey of American global interests and a desperate domestic financial manifesto.",
+  "analysis": "This speech occupies a singular place in the SOTU corpus: it is perhaps the most technically detailed treatment of monetary theory ever delivered in such an address, and yet it arrives embedded in one of the broadest foreign-affairs surveys of the late nineteenth century. The juxtaposition is itself historically revealing. Cleveland governs at the precise moment when the United States is being dragged — sometimes reluctantly, sometimes eagerly — into a posture of global engagement, while simultaneously convulsing over the most fundamental question of domestic political economy: what shall serve as money?\n\nThe financial section deserves close reading as a document of its historical moment. Cleveland's account of the gold reserve's repeated near-collapse — down to $41 million in February 1895, the emergency private bond contract with bankers (clearly J.P. Morgan's syndicate, though unnamed), three separate bond issuances adding $162 million to the national debt without solving the structural problem — reads less like a state paper than a diagnosis of systemic institutional failure. The mechanism he identifies is elegant and damning: because the laws of 1878 and 1890 require that redeemed greenbacks be reissued rather than canceled, the government is trapped in an endless loop. It pays gold on demand to note-holders, but can never extinguish the note itself, so the same note returns to drain gold again. This is the 'perpetual motion machine of gold depletion' that Cleveland describes with mounting exasperation. His proposed remedy — exchange all greenbacks and silver-purchase notes for long-term bonds, expand national bank circulation to fill the currency vacuum — is orthodox hard-money doctrine, and the speech is a sustained polemic against the free silver alternative.\n\nWhat is historically remarkable is the ferocity and length of Cleveland's anti-silver argument. He devotes more space to refuting free coinage than to any foreign crisis. This reflects the political reality: William Jennings Bryan is rising, agrarian discontent is explosive, and the Democratic Party is fracturing precisely over this issue. Cleveland is fighting a rear-guard action within his own coalition. His language becomes almost messianic: free silver is described as a 'nostrums,' a 'false allurement,' a threat to 'public and private integrity,' a departure from 'all the enlightened and progressive nations of the world.' The intensity reveals fear.\n\nOn foreign affairs, the Venezuela section is the most consequential passage for subsequent history. Cleveland's invocation of the Monroe Doctrine against British encroachment in Venezuela — demanding that Britain submit the entire boundary dispute to arbitration — represents one of the most assertive statements of hemispheric hegemony since Monroe himself. The language is careful but unmistakable: the United States will not permit forcible European territorial expansion in the Americas. This nearly triggered a genuine Anglo-American crisis and would eventually lead to the Olney-Pauncefote arbitration treaty.\n\nThe China section reveals the emerging pattern of American missionary imperialism — the use of diplomatic and even military pressure to protect Protestant missions in the Chinese interior — that will culminate in the Open Door Policy and American participation in suppressing the Boxer Rebellion five years later. Cleveland's careful insistence that the US seeks 'no ulterior designs or objects, political or otherwise' in China is precisely the kind of disavowal that marks a power beginning to exercise influence it has not yet acknowledged to itself.\n\nThe Armenian massacre section is striking in its restraint. Cleveland knows what is happening in Ottoman Armenia — the Hamidian massacres of 1894-96 are killing tens of thousands of Christians — but is limited by treaty structure (the Concert of Europe claims primary jurisdiction) and by the practical limits of American power. The speech sends ships, protests, and demands assurances, but ultimately defers to European powers. This will become a template for American responses to atrocities throughout the twentieth century.\n\nThe Samoan entanglement and the repeated calls for arbitration on multiple fronts (Bering Sea seals, British Guiana boundary, various claims commissions) collectively paint a picture of a nation developing the institutional habits of a major power — treaty frameworks, arbitration procedures, consular reform — without yet having the ideological or military infrastructure to fully sustain that role. Cleveland himself seems uncomfortable with this trajectory, repeatedly expressing preference for non-intervention and restraint, yet in nearly every case finding himself doing precisely the interventionist things he deplores.",
+  "topics": [
+    {
+      "name": "Gold Reserve Crisis and Treasury Financial Instability",
+      "relevance": 0.35
+    },
+    {
+      "name": "Free Silver Coinage Debate and Bimetallism",
+      "relevance": 0.2
+    },
+    {
+      "name": "Greenback Retirement and Currency Reform",
+      "relevance": 0.12
+    },
+    {
+      "name": "Venezuela-British Guiana Boundary Dispute and Monroe Doctrine",
+      "relevance": 0.07
+    },
+    {
+      "name": "Cuban Insurrection and American Neutrality Obligations",
+      "relevance": 0.05
+    },
+    {
+      "name": "Anti-Christian Violence in China and Protection of American Missionaries",
+      "relevance": 0.04
+    },
+    {
+      "name": "Armenian Massacres and Ottoman Crisis",
+      "relevance": 0.04
+    },
+    {
+      "name": "Bering Sea Seal Preservation and Anglo-American Arbitration",
+      "relevance": 0.03
+    },
+    {
+      "name": "Alaskan Boundary Survey and Yukon Mineral Discoveries",
+      "relevance": 0.025
+    },
+    {
+      "name": "Tariff Policy and Trade Reciprocity with Foreign Nations",
+      "relevance": 0.02
+    },
+    {
+      "name": "American Bond Issuances and National Debt",
+      "relevance": 0.02
+    },
+    {
+      "name": "Consular Service Reform and Diplomatic Apparatus",
+      "relevance": 0.02
+    },
+    {
+      "name": "Padroni Labor System and Immigration of Contract Workers",
+      "relevance": 0.015
+    },
+    {
+      "name": "Samoan Joint Protectorate and Entangling Foreign Commitments",
+      "relevance": 0.015
+    },
+    {
+      "name": "National Bank Circulation and Banking System Reform",
+      "relevance": 0.015
+    },
+    {
+      "name": "Sino-Japanese War Aftermath and American Neutrality",
+      "relevance": 0.01
+    },
+    {
+      "name": "Russian Discrimination Against American Jewish Citizens",
+      "relevance": 0.01
+    },
+    {
+      "name": "Hawaii Royalist Uprising and American Citizen Protections",
+      "relevance": 0.01
+    },
+    {
+      "name": "International Arbitration as Instrument of Diplomacy",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grover Cleveland",
+      "type": "person",
+      "mentions": 12
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 35
+    },
+    {
+      "name": "United States Treasury",
+      "type": "institution",
+      "mentions": 30
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Gold Reserve",
+      "type": "concept",
+      "mentions": 28
+    },
+    {
+      "name": "United States Notes (Greenbacks)",
+      "type": "concept",
+      "mentions": 25
+    },
+    {
+      "name": "Silver Purchase Act of 1890",
+      "type": "legislation",
+      "mentions": 12
+    },
+    {
+      "name": "Treasury Notes (Silver Purchase Notes)",
+      "type": "concept",
+      "mentions": 18
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Free Silver Coinage",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Bimetallism",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Argentina (Argentine Republic)",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Hawaii",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Samoa",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Armenia",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "British Guiana",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "National Banks",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Resumption Act of 1875",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Law of 1878 (Greenback Perpetuation)",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Paris Tribunal of Arbitration (Bering Sea)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water",
+      "mentions": 5
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Yukon",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "John L. Waller",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Allianca (ship)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Antonio Maximo Mora",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Mr. Thurston (Hawaiian minister)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Canadian Dominion",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Padroni System",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Kiel Canal",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "American Missionary Societies",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "American Navy (New Navy)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Czar of Russia",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Sultan of the Ottoman Empire",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Hovas of Madagascar",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Madison/Passamaquoddy Bay Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Coast and Geodetic Survey",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Gold Standard",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Mosquito Nation (Nicaragua)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela Steam Transportation Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Concert of European Powers",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "American College at Scutari",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 5
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "the traditional and established policy of this Government is firmly opposed to a forcible increase by any European power of its territorial possessions on this continent",
+      "startIndex": 14800,
+      "endIndex": 14980,
+      "significance": "Cleveland's clearest invocation of the Monroe Doctrine in the Venezuela crisis — a direct challenge to British imperial expansion in South America that nearly triggered a diplomatic rupture with Britain in 1895 and marks a pivotal assertion of American hemispheric hegemony."
+    },
+    {
+      "text": "the Government has paid in gold more than nine-tenths of its United States notes and still owes them all.",
+      "startIndex": 39200,
+      "endIndex": 39320,
+      "significance": "The most damning single sentence in Cleveland's diagnosis of the greenback trap: the structural impossibility of retiring gold obligations under the 1878 law, captured with stark mathematical precision. Encapsulates the systemic failure he is trying to solve."
+    },
+    {
+      "text": "No government, no human contrivance or act of legislation, has ever been able to hold the two metals together in free coinage at a ratio appreciably different from that which is established in the markets of the world.",
+      "startIndex": 47500,
+      "endIndex": 47720,
+      "significance": "Cleveland's core theoretical argument against free silver — an appeal to Gresham's Law and historical experience over legislative voluntarism. This is the intellectual center of his anti-bimetallism case."
+    },
+    {
+      "text": "Cuba is again gravely disturbed. An insurrection in some respects more active than the last preceding revolt, which continued from 1868 to 1878, now exists",
+      "startIndex": 17800,
+      "endIndex": 17960,
+      "significance": "First major SOTU treatment of the Cuban insurrection that will culminate in the Spanish-American War of 1898 — Cleveland observes it with concern while insisting on American neutrality, a posture his successor McKinley will ultimately abandon."
+    },
+    {
+      "text": "I am convinced the only thorough and practicable remedy for our troubles is found in the retirement and cancellation of our United States notes, commonly called greenbacks",
+      "startIndex": 42800,
+      "endIndex": 42980,
+      "significance": "Cleveland's explicit policy prescription — the retirement of greenbacks through bond exchange — stated with unusual directness. Represents orthodox hard-money doctrine at its apex before the Populist triumph within the Democratic Party."
+    },
+    {
+      "text": "Whatever is attempted should be entered upon fully appreciating the fact that by careless, easy descent we have reached a dangerous depth, and that our ascent will not be accomplished without laborious toil and struggle.",
+      "startIndex": 46200,
+      "endIndex": 46430,
+      "significance": "One of the speech's most rhetorically powerful passages — Cleveland's acknowledgment of institutional complicity in the financial crisis, delivered with the gravity of a physician delivering an unwelcome diagnosis."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Scope and Purpose — Foreign and Financial Priority",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Latin American Relations: Trade, Arbitration, and Regional Order",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "China and Missionary Crisis: Firm but Measured Diplomacy",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "European Relations: France, Germany, Trade Friction, and Naval Pride",
+      "sentiment": 0,
+      "intensity": 0.35
+    },
+    {
+      "section": "British Affairs: Bering Sea Seals, Alaskan Boundary, Great Lakes Disputes",
+      "sentiment": -0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Venezuela and Monroe Doctrine: Assertive Hemispheric Warning",
+      "sentiment": -0.1,
+      "intensity": 0.65
+    },
+    {
+      "section": "Cuba, Hawaii, Italy, Japan, Armenia: Catalogue of Crises",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Financial Situation Overview: Alarm and Historical Context",
+      "sentiment": -0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Gold Reserve Collapse: Detailed Forensic Account of Bond Issuances",
+      "sentiment": -0.6,
+      "intensity": 0.7
+    },
+    {
+      "section": "Proposed Remedy: Greenback Retirement and Bank Circulation Expansion",
+      "sentiment": 0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Anti-Silver Polemic: Passionate Refutation of Free Coinage",
+      "sentiment": -0.3,
+      "intensity": 0.85
+    },
+    {
+      "section": "Closing Appeal: Call to Legislative Action and National Integrity",
+      "sentiment": 0.2,
+      "intensity": 0.75
+    }
+  ],
+  "commitments": [
+    "Recommends Congress accept France's invitation to participate in the 1900 Paris International Exposition and provide adequate funding for American representation",
+    "Recommends Congress appropriate funds to repay railway companies for transporting stranded Alabama Black colonists back from Mexico",
+    "Urges Congress to provide further appropriation to complete the Alaskan coastal boundary survey under the 1892 and 1894 conventions with Great Britain",
+    "Urges Congress to authorize and fund an international commission to jointly delimit the 141st meridian Alaskan boundary with Great Britain",
+    "Urges Congress to establish a joint commission to determine the United States-Canada boundary in the Great Lakes narrows to prevent fishing vessel seizures",
+    "Urges Congress to appropriate funds for consular inspection by appointed officers",
+    "Recommends Congress approve official government residences for American ambassadors and ministers at foreign courts",
+    "Urges Congress to ratify the $425,000 lump-sum settlement with Great Britain for British sealing vessel seizures, or alternatively ratify the treaty of arbitration on those claims",
+    "Urges Congress to authorize the Secretary of the Treasury to issue bonds payable in gold for the retirement and cancellation of all outstanding United States notes (greenbacks) and silver-purchase Treasury notes",
+    "Recommends Congress allow national banks to issue circulation equal to par value of deposited bonds, and reduce the tax on circulation to one-quarter of one percent",
+    "Recommends Congress take legislative action regarding the padroni system governing immigrant labor if legislation can reach the evil",
+    "Urges Congress to pass legislation enabling legislative expression leading to relief from American obligations in Samoa",
+    "Directs American minister to imperial Russian court to represent the United States at the coronation of the Czar in Moscow"
+  ],
+  "problemsIdentified": [
+    "The gold reserve has been repeatedly depleted despite three bond issuances totaling over $162 million, falling as low as $41 million in February 1895, threatening the end of gold payments",
+    "The law of 1878 requiring reissuance of redeemed greenbacks creates an endless loop: gold is paid out on notes that can never be retired, enabling perpetual gold drain",
+    "Silver Purchase Treasury notes of 1890, though the purchasing law was repealed, remain outstanding at $155 million and continue to draw gold from the Treasury",
+    "Gold is being hoarded domestically and shipped abroad in massive quantities — over $375 million withdrawn from the Treasury between 1890 and 1895",
+    "The free silver movement's advocacy of independent bimetallism at a 16-to-1 ratio would cause gold to disappear from circulation and collapse American credit",
+    "Anti-foreign mob violence and attacks on American missionary stations in China, with local provincial authorities failing or refusing to suppress them",
+    "Cuban insurrection threatening American commercial interests and inciting American citizens to violate neutrality laws",
+    "The Venezuela-British Guiana boundary dispute threatens a forcible European territorial expansion in the Americas in violation of the Monroe Doctrine",
+    "Massacres of Christians in Armenia and fanatic anti-Christian violence in the Ottoman Empire threatening American missionaries and citizens",
+    "Spain firing on American merchant vessels near Cuba and conducting military arrests of American citizens in Cuba",
+    "Alaskan boundary between the United States and Canada remains unsurveyed and unmarked in critical sections as mineral wealth is discovered in the Yukon",
+    "Pelagic seal hunting in Bering Sea is causing imminent extinction of the seal herds despite Bering Sea Arbitration Tribunal regulations",
+    "American food products and insurance companies facing discriminatory and unjust exclusions from European (particularly German) markets",
+    "The padroni system controls immigrant Italian laborers from arrival, farming them out in groups that generate violent conflict with domestic labor and spark lynching violence like the Colorado atrocity",
+    "American consular service lacks systematic appointment standards or inspection mechanisms, reducing its effectiveness for trade promotion",
+    "American ambassadors lack government-provided residences, undermining their diplomatic effectiveness through financial constraint",
+    "Great Britain has failed to provide adequate naval patrol of Bering Sea under agreed regulations, enabling continued decimation of seal herds",
+    "Russian consuls within the United States discriminate against American Jewish citizens by denying authentication of documents, potentially infringing treaty rights",
+    "Thousands of Black American colonists were left stranded, starving, and diseased in Mexico after a colonization scheme failed, requiring emergency government intervention",
+    "The Samoan joint protectorate with Britain and Germany entangles the United States in an arrangement inconsistent with American traditions of non-entanglement",
+    "The Dominion of Canada is seizing American fishing boats in the Great Lakes due to unclear boundary lines"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.55,
+    "international": 0.45
+  },
+  "geographicReferences": [
+    {
+      "name": "Argentine Republic",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Tientsin",
+      "type": "city"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Madagascar",
+      "type": "country"
+    },
+    {
+      "name": "Tamatave",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "region"
+    },
+    {
+      "name": "Kiel Canal",
+      "type": "region"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Passamaquoddy Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Alaska",
+      "type": "region"
+    },
+    {
+      "name": "Prince of Wales Island",
+      "type": "region"
+    },
+    {
+      "name": "Mount St. Elias",
+      "type": "region"
+    },
+    {
+      "name": "Yukon",
+      "type": "region"
+    },
+    {
+      "name": "Frozen Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Canada (Dominion of Canada)",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "British Guiana",
+      "type": "region"
+    },
+    {
+      "name": "Hawaii",
+      "type": "region"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Mosquito Strip",
+      "type": "region"
+    },
+    {
+      "name": "Corinto",
+      "type": "city"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Moscow",
+      "type": "city"
+    },
+    {
+      "name": "North Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "country"
+    },
+    {
+      "name": "Armenia",
+      "type": "region"
+    },
+    {
+      "name": "Erzerum",
+      "type": "city"
+    },
+    {
+      "name": "Harpoot",
+      "type": "city"
+    },
+    {
+      "name": "Sivas",
+      "type": "city"
+    },
+    {
+      "name": "Scutari",
+      "type": "city"
+    },
+    {
+      "name": "Constantinople",
+      "type": "city"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Colon",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Samoa",
+      "type": "region"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "speechId": "1826-john-quincy-adams",
+  "summary": "John Quincy Adams's Second Annual Message, delivered in December 1826, surveys the state of the nation at the precise midpoint of its first half-century of independence. The speech is a wide-ranging diplomatic and fiscal accounting, delivered against the backdrop of a nation growing rapidly in population and wealth but facing significant friction in its commercial relations — most notably with Great Britain over colonial trade access. Adams methodically reviews bilateral relations with Russia, France, the Netherlands, Denmark, Central America, and Brazil, before turning to detailed analysis of the Treasury's revenues and debt reduction progress. The naval expansion program inaugurated in 1816 receives sustained attention, as do internal improvements surveys, the Army's peacetime posture, postal service growth, and unresolved land title claims from the Louisiana and Florida cessions. The speech closes with a memorable elegiac passage on the deaths of John Adams and Thomas Jefferson on the same Fourth of July — the nation's fiftieth anniversary — transforming a routine administrative report into a meditation on republican mortality, generational succession, and national destiny. This juxtaposition of bureaucratic detail and soaring eulogistic rhetoric is characteristic of Adams's intellectually dense, classically inflected presidential voice.",
+  "analysis": "John Quincy Adams's 1826 Annual Message is, in many respects, a masterclass in the tension between the classical republican ideal of disinterested statesmanship and the grinding reality of commercial negotiation. Adams was perhaps the most intellectually sophisticated president to occupy the office in the antebellum era, and the speech reflects his particular vision: government as an active agent of national improvement, foreign policy as a vehicle for principled reciprocity, and fiscal management as a moral as well as economic obligation.\n\nThe central diplomatic drama of the speech — the British colonial trade dispute — reveals Adams at his most frustrated and revealing. The British position, that colonial trade is an 'exclusive possession' not subject to negotiation, struck Adams as a feudal anachronism incompatible with the liberal commercial order he championed. His language is notably restrained but seething underneath: the United States has been 'accustomed to consider the trade... as an interchange of mutual benefits rather than a mere favor received.' This framing — reciprocity as a moral right, not a diplomatic concession — would become a persistent theme in American trade rhetoric for the next century. That the British categorically refused to negotiate at all, and then closed colonial ports to American vessels entirely, left Adams in the politically awkward position of recommending retaliatory measures while professing friendship. The episode illustrates the structural weakness of his presidency: his insistence on high-minded principle in a world of power politics.\n\nThe fiscal sections of the speech deserve more credit than they typically receive. Adams was a genuine budget hawk operating in a moment of cyclical revenue uncertainty. His careful distinction between interest payments and principal reduction on the national debt — noting that the same $10 million annual appropriation was now retiring twice as much principal as it had in 1817 because interest charges had fallen — reflects a sophisticated understanding of compounding debt dynamics that would not have been out of place in a finance ministry. His proposal to refinance $31 million in 6% debt at 5% to save $500,000 annually is an early example of presidential engagement with debt management strategy.\n\nThe naval expansion argument is philosophically ambitious. Adams frames the Navy Act of 1816 not merely as a military measure but as a generational compact — a declaration by that Congress to posterity that the United States was 'destined' to become 'a great naval power.' This language of national destiny applied to seapower anticipates the Mahanian arguments of the 1890s by nearly seven decades. Adams understood that naval power was both an instrument of commerce protection and a signal of sovereign credibility.\n\nThe closing passage on the deaths of Jefferson and Adams is among the most remarkable peroration in SOTU history — indeed, it is arguably not fully a State of the Union passage at all, but a republican funeral oration grafted onto an administrative report. The coincidence of both men dying on July 4, 1826 — exactly fifty years after independence — struck contemporaries as nearly supernatural. Adams's rendering of it, with its transition from 'gloom to glory,' from mortal vestments sinking into 'the clod of the valley' to emancipated spirits ascending, achieves a genuine sublimity that his prose rarely reached elsewhere. It also serves a political function: by invoking the founding generation's sacrifice and legacy, Adams implicitly reminded Congress of the context of national purpose within which his ambitious program of internal improvements and naval expansion should be understood. The speech begins with Providence and ends with heaven — a framing that reveals how thoroughly Adams understood government as a moral, not merely administrative, enterprise.",
+  "topics": [
+    {
+      "name": "British Colonial Trade Dispute and Commercial Reciprocity",
+      "relevance": 0.22
+    },
+    {
+      "name": "Public Debt Reduction and Fiscal Management",
+      "relevance": 0.15
+    },
+    {
+      "name": "Naval Expansion and Maritime Defense",
+      "relevance": 0.12
+    },
+    {
+      "name": "Diplomatic Relations with European Powers",
+      "relevance": 0.1
+    },
+    {
+      "name": "Internal Improvements and Infrastructure Surveys",
+      "relevance": 0.08
+    },
+    {
+      "name": "Relations with Latin American Republics and the Panama Congress",
+      "relevance": 0.07
+    },
+    {
+      "name": "Franco-American Commercial Convention and Discriminating Duties",
+      "relevance": 0.06
+    },
+    {
+      "name": "Revenue Collection and Customs Administration",
+      "relevance": 0.05
+    },
+    {
+      "name": "Military Establishment and Army Organization",
+      "relevance": 0.04
+    },
+    {
+      "name": "Postal Service Expansion and Communication",
+      "relevance": 0.04
+    },
+    {
+      "name": "Indian Affairs and Indigenous Displacement",
+      "relevance": 0.03
+    },
+    {
+      "name": "Land Title Claims from Louisiana and Florida Cessions",
+      "relevance": 0.03
+    },
+    {
+      "name": "Fiftieth Anniversary of Independence and Founding Generation Legacy",
+      "relevance": 0.05
+    },
+    {
+      "name": "Netherlands Trade Dispute and Bounty Discrimination",
+      "relevance": 0.03
+    },
+    {
+      "name": "Pension and Veterans Obligations from Revolutionary War",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "John Quincy Adams",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor Alexander of Russia",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Emperor Nicholas of Russia",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "John Adams",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 28
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of the Navy",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post Office / PostMaster General",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Board of Engineers",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil / Brazilian Government",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Republic of Buenos Ayres",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico / United States of Mexico",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Federation of Central America",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 45
+    },
+    {
+      "name": "Ottoman Empire / Mediterranean Powers",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Convention of June 24, 1822 (Franco-American)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Act of Congress of April 20, 1818",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of Congress of January 7, 1824",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Act of April 29, 1816 (Naval Expansion)",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Act of April 30, 1824 (Roads and Canals Surveys)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of May 20, 1825 (Penitentiary, D.C.)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of March 3, 1817 (Debt Reduction)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Act of March 2, 1821 (Military Peace Establishment)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1815 (Anglo-American)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1818 (Anglo-American)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "British Parliament Act of July 1825",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Louisiana Purchase Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Florida Cession Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Amity with Denmark",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Amity with Central America",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Amity with Mexico",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Panama Congress",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Reciprocity",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Providence / Heaven / Giver of All Good",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Gradual Increase of the Navy",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Public Debt",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Internal Improvements",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Independence (American)",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Indian tribes",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Revolutionary War pensioners",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia Penitentiary",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "West India squadrons / Caribbean naval presence",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Mediterranean squadron",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Emperor of Brazil",
+      "type": "person",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The refusal, however, of Great Britain to negotiate leaves to the United States no other alternative than that of regulating or interdicting altogether the trade on their part",
+      "startIndex": 8200,
+      "endIndex": 8380,
+      "significance": "Adams's clearest statement of the British colonial trade impasse — a policy failure that would dog his presidency and contribute to his political defeat in 1828. Marks a shift from conciliation to conditional retaliation."
+    },
+    {
+      "text": "It was a declaration of that Congress to their constituents and to posterity that it was the destiny and the duty of these confederated States to become in regular process of time and by no petty advances a great naval power.",
+      "startIndex": 18900,
+      "endIndex": 19120,
+      "significance": "An extraordinary statement of Manifest Destiny applied to seapower, anticipating Mahan's arguments by 65 years. Frames naval expansion as a multigenerational national project, not merely a security measure."
+    },
+    {
+      "text": "two of the principal actors in that solemn scene -- the hand that penned the ever memorable Declaration and the voice that sustained it in debate -- were by one summons, at the distance of 700 miles from each other, called before the Judge of All",
+      "startIndex": 23800,
+      "endIndex": 24050,
+      "significance": "The eulogy for Jefferson and John Adams, who both died on July 4, 1826. One of the most memorable passages in any SOTU, transforming an administrative report into republican elegy. Adams's own father is one of the two men being mourned."
+    },
+    {
+      "text": "how resplendent and sublime is the transition from gloom to glory!",
+      "startIndex": 24300,
+      "endIndex": 24370,
+      "significance": "The rhetorical climax of the peroration — a phrase that encapsulates Adams's Whig vision of American historical progress and gives the speech its emotional culmination."
+    },
+    {
+      "text": "The appropriations to indemnify those unfortunate remnants of another race unable alike to share in the enjoyments and to exist in the presence of civilization",
+      "startIndex": 16200,
+      "endIndex": 16370,
+      "significance": "A rare but revealing passage on Native American policy — paternalistic and dismissive by later standards, but notable for its candid acknowledgment of displacement and its framing of appropriations as quasi-compensatory. Reflects the era's 'civilization' ideology."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Thanksgiving and National Prosperity",
+      "sentiment": 0.8,
+      "intensity": 0.4
+    },
+    {
+      "section": "Russian Relations — Eulogy for Alexander I, Continuity with Nicholas I",
+      "sentiment": 0.5,
+      "intensity": 0.5
+    },
+    {
+      "section": "Franco-American and Netherlands Commercial Disputes — Diplomatic Frustration",
+      "sentiment": 0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "British Colonial Trade Dispute — Sustained Grievance and Ultimatum",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Latin American Relations and Panama Congress — Cautious Optimism",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Fiscal Report — Revenue, Debt Reduction, Refinancing Proposals",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Military and Naval Expansion — National Destiny Argument",
+      "sentiment": 0.6,
+      "intensity": 0.6
+    },
+    {
+      "section": "Internal Improvements, Postal Growth, and Domestic Administration",
+      "sentiment": 0.5,
+      "intensity": 0.3
+    },
+    {
+      "section": "Closing Elegy — Deaths of Jefferson and Adams, Fiftieth Anniversary",
+      "sentiment": 0.7,
+      "intensity": 0.9
+    }
+  ],
+  "commitments": [
+    "Recommend Congress consider regulating or interdicting trade with British colonies in response to Britain's refusal to negotiate",
+    "Nominate a successor minister to the Panama Congress to replace the deceased envoy",
+    "Submit the Board of Engineers' report on the Potomac-Ohio-Lake Erie canal route to Congress",
+    "Propose a loan or stock exchange at 5% interest to refinance $16 million of 6% debt, saving approximately $500,000",
+    "Request Congressional sanction to treat the expired Swedish commercial treaty as still in force pending renewal negotiation",
+    "Recommend legislative action to settle outstanding land title claims from the Louisiana and Florida cessions",
+    "Submit a report on militia reform and cavalry/artillery tactics systems for Congressional consideration",
+    "Request supplementary legislation to resolve the colonel-of-artillery appointment dispute",
+    "Recommend legislative action to define offenses punishable in the new District of Columbia penitentiary",
+    "Continue annual appropriation of $500,000 for naval expansion, recommending application to timber seasoning, dry docks, or a naval school"
+  ],
+  "problemsIdentified": [
+    "Great Britain's categorical refusal to negotiate access to its colonial ports for American vessels, citing exclusive colonial monopoly doctrine",
+    "The Netherlands' use of indirect tonnage bounties to discriminate against American shipping, circumventing mutual abolition agreements",
+    "Unsettled financial claims of American citizens against the French government, stalled without progress",
+    "Unadjusted northeastern and northwestern boundary disputes with Great Britain",
+    "Stalled indemnity commission for slaves carried away by British forces after the War of 1812",
+    "Revenue shortfall caused by commercial depression spreading from Great Britain, reducing customs receipts",
+    "Fluctuating, cyclical nature of import-dependent federal revenues creating periodic fiscal instability",
+    "Irregularities in customs revenue collection at major ports, suggesting fraud or lax enforcement",
+    "Unresolved legal ambiguity preventing appointment of colonel to command artillery regiment",
+    "Acknowledged defective condition of the national militia system",
+    "Piracy in the Mediterranean increasing, threatening American commerce",
+    "Brazilian naval officers asserting illegal blockade principles damaging American neutral shipping rights",
+    "American diplomatic mission absent from Panama Congress due to death of one minister and delay of the other",
+    "Large backlog of unresolved land title claims from Louisiana and Florida treaties",
+    "Penitentiary system for District of Columbia lacking a legal framework for classification of offenses"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.42,
+    "international": 0.58
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Central America / Federation of Central America",
+      "type": "region"
+    },
+    {
+      "name": "Southern America / South America",
+      "type": "continent"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Panama / Isthmus",
+      "type": "region"
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Alexandria (county)",
+      "type": "city"
+    },
+    {
+      "name": "Eastern coast of South America",
+      "type": "region"
+    },
+    {
+      "name": "British colonies in America",
+      "type": "region"
+    },
+    {
+      "name": "Arctic seas",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Florida",
+      "type": "region"
+    },
+    {
+      "name": "Louisiana",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "speechId": "1894-grover-cleveland",
+  "summary": "Delivered in December 1894 at the opening of the final session of the 53rd Congress, Cleveland's second annual message of his second term is a sweeping administrative survey delivered in the shadow of severe economic crisis. The Panic of 1893 had produced the worst depression the nation had yet experienced — bank failures, mass unemployment, the Pullman Strike, Coxey's Army — and Cleveland's speech must be understood against this backdrop. The address is encyclopedic in scope, moving systematically through foreign relations, treasury finances, military affairs, postal operations, Indian policy, public lands, agriculture, pensions, civil service reform, and currency. Its distinctive character lies in the tension between its dry bureaucratic register and the urgency underlying its financial sections, where Cleveland argues forcefully for gold reserve protection, banking reform, and tariff modification. The speech is also notable for early gestures toward international arbitration (Venezuela-Britain boundary, Bering Sea sealing), skepticism about the Samoa entanglement as a warning against foreign entanglements, and a remarkable proto-public-health argument for a national board of health. Cleveland's federalist conservatism runs throughout — he consistently favors restraint, efficiency, and economy — but the monetary crisis forces him into extraordinary executive action and candid admission of fiscal distress.",
+  "analysis": "This speech rewards historical reading precisely because its bureaucratic surface conceals multiple layers of crisis. The United States in December 1894 was emerging from its most severe economic contraction to date, and Cleveland's address reflects the governing philosophy of a president caught between Gilded Age liberal orthodoxy and a world that was beginning to demand something different.\n\nThe financial sections are the speech's intellectual heart. Cleveland's extended discussion of the gold reserve, bond issuance, and the 'endless chain' problem reveals a president who understood the structural contradiction at the core of American monetary policy. He explains with unusual frankness that Treasury gold was being perpetually drained because redeemed greenbacks were reissued rather than canceled, creating a self-defeating loop. His advocacy for the Secretary of the Treasury's banking reform plan — permitting national bank note issuance against a capital guarantee rather than government bond deposits — anticipates debates that would not be settled until the Federal Reserve Act of 1913. What is striking is how clearly Cleveland identified the inelasticity of currency supply as a structural problem, not merely a political one. Yet his commitment to gold parity was absolute, and he deployed the Resumption Act of 1875 to sell bonds and replenish reserves, an action that would fuel the populist fury that would nominate Bryan two years later.\n\nThe tariff section is equally revealing. Cleveland, a lifelong tariff reformer, expresses genuine frustration with the Wilson-Gorman Tariff that his own party had passed — a measure he famously declined to sign but allowed to become law. His recommendation to put coal and iron on the free list, eliminate differential duties on refined sugar, and repeal restrictions on foreign-built ships reflects consistent free-trade principles, but also his growing isolation from the protectionist factions of both parties.\n\nThe foreign policy sections reveal an emerging American hemispheric consciousness. The Venezuela-Britain boundary dispute passage is prescient: Cleveland's insistence on arbitration here lays groundwork for his more forceful Monroe Doctrine invocation the following year. The Samoa discussion is extraordinary — a sitting president candidly urging Congress to consider withdrawing from a treaty entanglement because it has failed, citing the warnings of the 'wise and patriotic men who laid the foundations of our free institutions.' The China-Japan war section shows early awareness that Pacific commercial interests would shape American foreign policy, and the offer to mediate between the belligerents reflects confident but not yet imperial American self-conception.\n\nThe Indian policy section deserves attention as a document of Gilded Age paternalism in transition. Cleveland's caution about rapid allotment under the Dawes Act framework, his criticism of agents, and his concern about 'ill-advised allotment' producing 'wretched pauperism' represent a more nuanced position than most of his contemporaries — yet the framework of assimilation and civilization remains unquestioned.\n\nThe labor section — dominated by the railroad strike commission — is conspicuous for its brevity and neutrality. Cleveland had used federal troops against the Pullman strikers earlier in 1894, an action that defined his presidency in the eyes of organized labor. His terse reference to the commission report, promising transmission to Congress, sidesteps all the moral complexity of that decision. The silence speaks.\n\nThroughout, the rhetorical register is cool, administrative, almost deliberately anti-oratorical. Cleveland governs as a reforming executive, not a tribune. This voice — confident in executive competence, suspicious of legislative log-rolling, committed to economy and honest administration — would become increasingly anachronistic as the Progressive Era approached.",
+  "topics": [
+    {
+      "name": "Gold Reserve Crisis and Government Bond Issuance",
+      "relevance": 0.85
+    },
+    {
+      "name": "Banking and Currency Reform (National Bank Notes, Elastic Currency)",
+      "relevance": 0.8
+    },
+    {
+      "name": "Tariff Policy Reform (Coal, Iron, Sugar Duties, Free Trade Orientation)",
+      "relevance": 0.65
+    },
+    {
+      "name": "Federal Fiscal Condition (Revenue Deficits, Expenditures)",
+      "relevance": 0.72
+    },
+    {
+      "name": "Foreign Relations and Bilateral Disputes (Brazil, Chile, China-Japan War, Venezuela-Britain)",
+      "relevance": 0.6
+    },
+    {
+      "name": "Bering Sea Sealing Controversy and Paris Tribunal Award",
+      "relevance": 0.35
+    },
+    {
+      "name": "Samoa Entanglement and Anti-Foreign-Alliance Sentiment",
+      "relevance": 0.3
+    },
+    {
+      "name": "Indian Policy, Land Allotment, and Reservation Management",
+      "relevance": 0.5
+    },
+    {
+      "name": "Army Reorganization, Coastal Fortification, and Military Readiness",
+      "relevance": 0.45
+    },
+    {
+      "name": "Naval Expansion and Battleship Construction",
+      "relevance": 0.4
+    },
+    {
+      "name": "Pension System Administration and Fraud Prevention",
+      "relevance": 0.38
+    },
+    {
+      "name": "Post Office Finances and Second-Class Mail Rate Abuses",
+      "relevance": 0.35
+    },
+    {
+      "name": "Public Lands Management and Forestry Conservation",
+      "relevance": 0.3
+    },
+    {
+      "name": "Agricultural Statistics, Export Markets, and Department Operations",
+      "relevance": 0.3
+    },
+    {
+      "name": "Civil Service Reform and Merit-Based Employment",
+      "relevance": 0.25
+    },
+    {
+      "name": "National Public Health Board and Quarantine Authority",
+      "relevance": 0.2
+    },
+    {
+      "name": "Railroad Strike Commission and Labor-Capital Conflict",
+      "relevance": 0.22
+    },
+    {
+      "name": "Union Pacific Railway Receivership and Railroad Reorganization",
+      "relevance": 0.18
+    },
+    {
+      "name": "American Merchant Marine and Ship Registry Reform",
+      "relevance": 0.22
+    },
+    {
+      "name": "Spanish Fines on American Commerce in Cuba and Puerto Rico",
+      "relevance": 0.18
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grover Cleveland",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Da Gama (insurgent admiral)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Korea",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "President Carnot",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "Bering Sea",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Paris Tribunal of Arbitration",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "British Guiana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Hawaii",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Leon Baldwin",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Mosquito Indian Strip",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Bluefields",
+      "type": "city",
+      "mentions": 5
+    },
+    {
+      "name": "USS Bennington",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Czar of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Salvador (El Salvador)",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Cienfuegos",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mora case",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Armenians",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Miss Melton",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Samoa",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Berlin Treaty (Samoa)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Mataafa",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Malietoa (Samoan King)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Tamasese",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Resumption Act of 1875",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Gold Reserve",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Tariff Act of 1894 (Wilson-Gorman Tariff)",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Tariff Act of 1890 (McKinley Tariff)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Army (United States)",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Major-General John M. Schofield",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Apache Indians",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Sill",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Attorney-General",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Union Pacific Railway",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Fort Leavenworth Military Prison",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Universal Postal Union",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Navy (United States)",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "USS Iowa (battleship)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Rear-Admiral Benham",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Coast Survey",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Dawes Act (allotment in severalty policy)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Cheyennes",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Arapahoes",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Bureau of Pensions",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Dependent Pension Law (Act of June 27, 1890)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Eleventh Census",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Carroll D. Wright (Commissioner of Labor)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John D. Kernan",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Nicholas E. Worthington",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Pullman Strike Railroad Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Bureau of Animal Industry",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Weather Bureau",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Civil Service Reform",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Monroe Doctrine (implied)",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Antwerp Industrial Exposition",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Emilio Santos",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Krzeminski",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "D. E. Salmon (Chief, Bureau of Animal Industry)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mosul",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Canada (Dominion of Canada)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "SS Paris (International Navigation Company)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "SS New York (International Navigation Company)",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Thus we have an endless chain in operation constantly depleting the Treasury's gold and never near a final rest.",
+      "startIndex": 48200,
+      "endIndex": 48310,
+      "significance": "Cleveland's 'endless chain' metaphor is his clearest explanation of the structural contradiction in American monetary policy: redeemed greenbacks were reissued, perpetually draining gold reserves. This passage captures the core fiscal crisis of his second term and anticipates the Federal Reserve debates of the next two decades."
+    },
+    {
+      "text": "I shall renew the efforts heretofore made to bring about a restoration of diplomatic relations between the disputants and to induce a reference to arbitration",
+      "startIndex": 12800,
+      "endIndex": 12960,
+      "significance": "Cleveland's commitment to arbitration of the Venezuela-Britain boundary dispute foreshadows his dramatic Monroe Doctrine invocation of 1895, marking a pivotal moment in American hemispheric assertiveness."
+    },
+    {
+      "text": "our participation in its establishment against the wishes of the natives was in plain defiance of the conservative teachings and warnings of the wise and patriotic men who laid the foundations of our free institutions",
+      "startIndex": 21900,
+      "endIndex": 22110,
+      "significance": "A remarkable anti-interventionist statement on Samoa, invoking the Founders to argue against entangling alliances. Cleveland asks Congress to consider treaty withdrawal — an unusual presidential candor about foreign policy failure."
+    },
+    {
+      "text": "The ancient provision of our law denying American registry to ships built abroad and owned by Americans appears in the light of present conditions not only to be a failure for good at every point, but to be nearer a relic of barbarism",
+      "startIndex": 71400,
+      "endIndex": 71630,
+      "significance": "Cleveland's forceful rhetoric on merchant marine reform, calling existing shipping law 'a relic of barbarism,' reflects his frustration with protectionist legacy policies and his vision of American commercial expansion."
+    },
+    {
+      "text": "The accusation that an effort to detect pension frauds is evidence of unfriendliness toward our worthy veterans...indicates a willingness to be blind to the existence of mean and treacherous crimes which play upon demagogic fears",
+      "startIndex": 61400,
+      "endIndex": 61640,
+      "significance": "Cleveland's blunt defense of pension fraud investigation against 'demagogic fears' reflects his willingness to challenge politically powerful veteran lobbies — a characteristic act of political courage that also illustrates the GAR's formidable influence."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Duty, Constitution, and the Executive's Obligation",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Foreign Relations Survey: Measured Optimism with Scattered Concerns",
+      "sentiment": 0.2,
+      "intensity": 0.3
+    },
+    {
+      "section": "Samoa Warning: Skepticism, Anti-Entanglement Argument",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Fiscal Report: Revenue Deficits and Treasury Statistics",
+      "sentiment": -0.2,
+      "intensity": 0.2
+    },
+    {
+      "section": "Military and Naval Affairs: Confident Progress, Expansion Advocacy",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Policy: Cautious Paternalism, Reform Concern",
+      "sentiment": -0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Pension Fraud and Public Administration: Moral Indignation",
+      "sentiment": -0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Tariff and Trade Reform: Reformist Conviction",
+      "sentiment": 0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Gold Reserve Crisis and Banking Reform: Urgency and Warning",
+      "sentiment": -0.4,
+      "intensity": 0.75
+    },
+    {
+      "section": "Closing: Cooperation and Legislative Deference",
+      "sentiment": 0.2,
+      "intensity": 0.25
+    }
+  ],
+  "commitments": [
+    "Renew efforts to bring Great Britain and Venezuela to arbitration over the British Guiana boundary dispute",
+    "Recommend payment of $425,000 to Great Britain in settlement of Bering Sea sealing claims",
+    "Recommend repeal of the discriminating duty of one-tenth of one cent per pound on sugar from bounty-paying countries",
+    "Recommend authorization of additional battleships and torpedo boats for the Navy",
+    "Recommend transfer of Coast Survey functions to the Navy Department",
+    "Recommend creation of a national board of health or national health officer for quarantine and disease prevention",
+    "Transmit railroad strike commission report to Congress",
+    "Recommend placing coal and iron on the free list",
+    "Recommend repeal of law denying American registry to foreign-built ships owned by Americans",
+    "Continue to issue bonds under the Resumption Act of 1875 to maintain gold reserves whenever necessary",
+    "Recommend creation of a Federal court for Indian Territory",
+    "Recommend establishment of federal prisons (converting Fort Leavenworth military prison for federal convicts)",
+    "Recommend creation of a nonpartisan land court to adjudicate public land disputes",
+    "Endorse Secretary of the Treasury's banking reform plan for elastic currency through national bank note issuance",
+    "Recommend promotion/revival of lieutenant-general grade for General Schofield upon retirement",
+    "Support permanent establishment of a soil analysis division in the Department of Agriculture",
+    "Recommend discontinuation of gratuitous seed distribution through the Department of Agriculture",
+    "Support elimination of Post Office second-class mail rate abuses"
+  ],
+  "problemsIdentified": [
+    "Depletion of the Treasury gold reserve through the 'endless chain' of greenback redemption and reissuance",
+    "Government deficit of $69.8 million in fiscal year 1894, with projected $20 million deficit in 1895",
+    "Inelastic currency supply concentrated in financial centers, unavailable where needed",
+    "Belgian restrictions on importation of American food products",
+    "Ongoing Brazilian commercial treaty uncertainty following abrogation of 1890 tariff arrangement",
+    "German prohibition on American livestock and fresh meat imports (Texas fever pretext)",
+    "German protest against discriminating sugar duty as treaty violation",
+    "Instability and likely failure of Samoa tripartite government requiring continuous foreign military presence",
+    "Failure of Nicaraguan justice in the Wilson murder case at Rama",
+    "Spanish imposition of exorbitant fines on American vessels and cargo in Cuba and Puerto Rico",
+    "Unsettled Mora indemnity claim against Spain",
+    "Turkey imprisoning naturalized American citizens of Armenian origin",
+    "Disruption of American commercial interests by China-Japan War",
+    "Post Office annual deficit driven by second-class mail rate abuses by fake newspapers and paper-covered literature",
+    "Stagnation of promotion in the naval officer corps impairing service efficiency",
+    "Army effective strength below legal maximum of 25,000 men",
+    "Inadequate fortification armament despite coastal defense progress",
+    "Ill-advised rapid allotment of Indian reservation lands producing 'wretched pauperism'",
+    "Corrupt and incompetent Indian reservation agents undermining assimilation efforts",
+    "Extensive pension fraud on Civil War pension rolls",
+    "Inefficient adjudication of public land disputes without power to compel witness testimony",
+    "Government rapidly losing title to vast timber lands for inadequate consideration",
+    "Union Pacific Railway in receivership requiring urgent congressional enabling legislation",
+    "No federal prisons for US convicts — prisoners held in state facilities discreditably",
+    "Lack of a national health authority leaving the country vulnerable to epidemic invasion",
+    "American merchant marine abandoned due to foreign ship registry restrictions",
+    "Insufficient Post Office appropriations preventing free delivery in 93 entitled towns",
+    "Railroad labor conflict (Pullman Strike) requiring investigation and legislative response",
+    "Waste in Agriculture Department seed distribution and publication programs"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.68,
+    "international": 0.32
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Antwerp",
+      "type": "city"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "North Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Alaska",
+      "type": "region"
+    },
+    {
+      "name": "British Guiana",
+      "type": "region"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Hawaii",
+      "type": "region"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Durango",
+      "type": "region"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Colorado",
+      "type": "region"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Bluefields",
+      "type": "city"
+    },
+    {
+      "name": "Mosquito Indian Strip",
+      "type": "region"
+    },
+    {
+      "name": "Managua",
+      "type": "city"
+    },
+    {
+      "name": "Rama",
+      "type": "city"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "El Salvador",
+      "type": "country"
+    },
+    {
+      "name": "San Francisco",
+      "type": "city"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "country"
+    },
+    {
+      "name": "Mosul",
+      "type": "city"
+    },
+    {
+      "name": "Samoa",
+      "type": "region"
+    },
+    {
+      "name": "Upolu",
+      "type": "region"
+    },
+    {
+      "name": "Aana",
+      "type": "region"
+    },
+    {
+      "name": "Atua",
+      "type": "region"
+    },
+    {
+      "name": "Apia",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Mount Vernon Barracks",
+      "type": "region"
+    },
+    {
+      "name": "Fort Sill",
+      "type": "region"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region"
+    },
+    {
+      "name": "Fort Leavenworth",
+      "type": "region"
+    },
+    {
+      "name": "Kansas",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Washington (city)",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain (United Kingdom)",
+      "type": "country"
+    },
+    {
+      "name": "Poland",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

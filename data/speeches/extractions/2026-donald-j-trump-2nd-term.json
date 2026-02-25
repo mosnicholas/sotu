@@ -1,0 +1,997 @@
+{
+  "speechId": "2026-donald-j-trump-2nd-term",
+  "summary": "Delivered at the opening of America's semidecennial year, Trump's 2026 State of the Union is a maximalist triumph narrative centered on the claim of unprecedented national renewal after a single year of his second term. The speech weaves together economic boasts (record investment, falling inflation, tariff revenues), immigration enforcement achievements, foreign policy victories (including the dramatic claim of a U.S. military strike destroying Iran's nuclear program in 'Operation Midnight Hammer' and the capture of Venezuelan president Nicolás Maduro), and sweeping legislative accomplishments including the 'Big Beautiful Bill' tax cuts. Structurally, it follows a formula Trump has refined over multiple addresses: alternating between statistical claims and emotional vignettes featuring named guests in the gallery — crime victims, military heroes, rescued survivors, and beneficiaries of new policies. The speech is notable for its confrontational tone toward Democrats, its open defiance of a recent Supreme Court ruling on tariffs, its announcement of war on government fraud led by Vance, and its framing of the 250th anniversary of American independence as a moment of civilizational vindication. It is among the most event-dense and rhetorically aggressive SOTUs in the modern era, blending policy agenda with personal theatrics, military pageantry, and explicit partisan combat.",
+  "analysis": "This speech represents the fullest expression of what might be called the Trumpian State of the Union genre — a form that has fundamentally altered the conventions of an address that historically balanced ceremonial solemnity with policy substance. Where earlier presidents used the SOTU to present legislative agendas to Congress as a co-equal branch, Trump uses the format as a populist rally staged inside the Capitol, deploying the architecture of republican ritual against its own deliberative premises. The rhetorical structure is worth analyzing carefully: the speech proceeds not by argument but by accumulation — piling claim upon claim, anecdote upon anecdote, in a cadence designed to overwhelm skepticism rather than persuade through logic. The gallery guests function as a Greek chorus of vindication, each one proving a specific policy thesis: Delilah Coleman proves illegal alien danger; Megan Hemhauser proves tax cut benefits; Millie Kate McClelland and Scott Ruskin prove national heroism endures; Eric Slover and Royce Williams prove military supremacy. This dramaturgical technique, pioneered in modest form by Reagan, has been so amplified here that the policy agenda is almost entirely delivered through narrative rather than legislative specifics.\n\nThe historical framing around the 250th anniversary gives the speech an unusual grandeur that distinguishes it from the 2025 address. Trump explicitly positions himself within a providential arc of American history — from Jefferson to the present — claiming that 'the revolution that began in 1776 has not ended.' This is a deliberate and significant rhetorical move: by identifying the current political moment with the founding, Trump implicitly delegitimizes opposition as counter-revolutionary. The speech's closing peroration, with its enumeration of American geographic regions, echoes the biblical cadences of 19th-century civic religion, suggesting a millennial nationalism that would have been recognizable to Manifest Destiny-era orators.\n\nPerhaps the most historically remarkable claim in the speech — one that would define any other presidency — is the casual announcement of 'Operation Midnight Hammer,' described as a U.S. military strike that 'obliterated Iran's nuclear weapons program.' This is presented almost as an aside amid other foreign policy victories, normalized within a list that also includes diplomatic settlements. The nonchalance with which a unilateral military attack on a sovereign nation's soil is presented reflects either extraordinary genuine confidence or extraordinary rhetorical audacity — perhaps both. Similarly, the claim of capturing Venezuelan president Maduro in a military raid and installing new leadership represents a Monroe Doctrine interventionism that would have dominated any previous SOTU.\n\nThe speech's treatment of the Supreme Court is historically notable: Trump openly defies an 'unfortunate ruling' on tariffs, announcing that he will pursue alternative legal routes rather than comply, and reassuring his audience that 'congressional action will not be necessary.' This casual dismissal of judicial authority in a constitutionally prescribed address to Congress marks a significant departure from norms of presidential deference to the separation of powers.\n\nThe tariff-as-income-tax-replacement argument deserves attention as an ideological artifact: Trump explicitly invokes 19th-century fiscal policy, when tariff revenues largely funded the federal government, as a model for the future. This is a genuinely radical fiscal proposal buried in a passage that rushes past it — it would represent the most dramatic restructuring of American tax policy since the income tax amendment of 1913.\n\nThe speech's partisan aggression — directly accusing Democrats of lying, cheering crime, wanting open borders, and engineering election fraud — represents a further erosion of the SOTU's traditional bipartisan ritual framing, continuing a trend visible since at least 2019 but reaching new intensity here.",
+  "topics": [
+    {
+      "name": "Border Security and Immigration Enforcement",
+      "relevance": 0.92
+    },
+    {
+      "name": "Economic Triumphalism and Cost-of-Living Claims",
+      "relevance": 0.88
+    },
+    {
+      "name": "Tariff Policy and Trade as National Revenue Strategy",
+      "relevance": 0.75
+    },
+    {
+      "name": "Tax Cuts and the 'Big Beautiful Bill'",
+      "relevance": 0.7
+    },
+    {
+      "name": "Foreign Policy Military Interventionism — Iran, Venezuela, Gaza",
+      "relevance": 0.78
+    },
+    {
+      "name": "America's 250th Anniversary and Founding Mythology",
+      "relevance": 0.65
+    },
+    {
+      "name": "Military Honors and Battlefield Heroism",
+      "relevance": 0.6
+    },
+    {
+      "name": "Prescription Drug Pricing and Healthcare Reform",
+      "relevance": 0.55
+    },
+    {
+      "name": "Crime, Public Safety, and Repeat Offender Policy",
+      "relevance": 0.52
+    },
+    {
+      "name": "Election Integrity and Voter ID Legislation",
+      "relevance": 0.48
+    },
+    {
+      "name": "Government Fraud and Waste — War on Fraud Initiative",
+      "relevance": 0.42
+    },
+    {
+      "name": "Gender Identity Policy and Parental Rights",
+      "relevance": 0.38
+    },
+    {
+      "name": "NATO, Defense Spending, and Military Readiness",
+      "relevance": 0.45
+    },
+    {
+      "name": "Russia-Ukraine War and Peace Diplomacy",
+      "relevance": 0.4
+    },
+    {
+      "name": "AI Technology, Energy Infrastructure, and Data Centers",
+      "relevance": 0.35
+    },
+    {
+      "name": "Children's Savings Accounts — Trump Accounts Initiative",
+      "relevance": 0.32
+    },
+    {
+      "name": "Housing Affordability and Wall Street Investment Firm Restrictions",
+      "relevance": 0.3
+    },
+    {
+      "name": "Religion, Faith Renewal, and National Identity",
+      "relevance": 0.28
+    },
+    {
+      "name": "DEI Elimination and Federal Workforce Reform",
+      "relevance": 0.25
+    },
+    {
+      "name": "2028 Olympics and 2026 FIFA World Cup Hosting",
+      "relevance": 0.22
+    }
+  ],
+  "entities": [
+    {
+      "name": "Donald J. Trump",
+      "type": "person",
+      "mentions": 45
+    },
+    {
+      "name": "JD Vance",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Mike Johnson",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Marco Rubio",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Steve Witkoff",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Jared Kushner",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Melania Trump",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Joe Biden",
+      "type": "person",
+      "mentions": 7
+    },
+    {
+      "name": "Nancy Pelosi",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Douglas MacArthur",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Charlie Kirk",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Connor Hellebuyck",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Nicolás Maduro",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Eric Slover",
+      "type": "person",
+      "mentions": 10
+    },
+    {
+      "name": "Royce Williams",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Sarah Beckstrom",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Andrew Wolfe",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Scott Ruskin",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Millie Kate McClelland",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Megan Hemhauser",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Catherine Rayner",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Rachel Wiggins",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Delilah Coleman",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Anya Zarutska",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Iryna Zarutska",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Lizbeth Medina",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Sage Blair",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Buddy Taggart",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Michael Dell",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Brad Gerstner",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Alejandro Gonzalez",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Enrique Gonzalez",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Delcy Rodriguez",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Qasem Soleimani",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jonathan Braga",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "James Seward",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "United States Supreme Court",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Homeland Security",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Military",
+      "type": "institution",
+      "mentions": 15
+    },
+    {
+      "name": "National Guard",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Coast Guard",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Space Force",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Republican Party",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Democratic Party",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "US Treasury",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Hamas",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Ukraine",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Canada",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Pakistan",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Cambodia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Thailand",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Kosovo",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Serbia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Armenia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Azerbaijan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ethiopia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "The Congo",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Rwanda",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Philippines",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Big Beautiful Bill",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Affordable Care Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Save America Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Stop Insider Trading Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Delilah Law",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Most Favored Nation drug pricing agreement",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Operation Midnight Hammer",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Trump Accounts",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Golden Age of America",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "America First",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Drill Baby Drill",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Green New Scam",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "DEI",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Peace Through Strength",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Angel Moms and Families",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Sanctuary Cities",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Presidential Medal of Freedom",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Congressional Medal of Honor",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Purple Heart",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Legion of Merit",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Spirit of 1776",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Drug Cartels as Foreign Terrorist Organizations",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Fentanyl as Weapon of Mass Destruction",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Warrior Dividend",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "2028 Summer Olympics",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "2026 FIFA World Cup",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "250th Anniversary of American Independence",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "War on Fraud",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Battle of Manila",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Bragg",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Liberty University",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "S&P 500",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "In a breakthrough operation last June, the United States military obliterated Iran's nuclear weapons program with an attack on Iranian soil, known as Operation Midnight Hammer.",
+      "startIndex": 28400,
+      "endIndex": 28547,
+      "significance": "The most consequential policy claim in the speech — a unilateral U.S. military strike on Iranian soil presented almost as routine. If accurate, this would represent the most dramatic direct U.S. military action against a major adversary since World War II, here announced without legislative authorization or evident alarm."
+    },
+    {
+      "text": "Despite the disappointing ruling, these powerful country saving...tariffs...will remain in place under fully approved and tested alternative legal statutes. Congressional action will not be necessary.",
+      "startIndex": 19800,
+      "endIndex": 20050,
+      "significance": "An extraordinary declaration of executive defiance of a Supreme Court ruling, delivered from the floor of Congress. Trump signals he will circumvent judicial authority through alternative legal mechanisms, raising profound separation-of-powers questions."
+    },
+    {
+      "text": "As time goes by, I believe the tariffs, paid for by foreign countries, will, like in the past, substantially replace the modern-day system of income tax, taking a great financial burden off the people.",
+      "startIndex": 20200,
+      "endIndex": 20400,
+      "significance": "A radical fiscal proposal buried in a policy rush — explicitly calling for the replacement of the income tax with tariff revenue, echoing pre-1913 American fiscal policy. Among the most structurally consequential policy statements in the speech."
+    },
+    {
+      "text": "This is the golden age of America. When I last spoke in this chamber 12 months ago, I had just inherited a nation in crisis...But tonight, after just one year, I can say with dignity and pride that we have achieved a transformation like no one has ever seen before.",
+      "startIndex": 1200,
+      "endIndex": 1480,
+      "significance": "The foundational rhetorical frame of the entire address — the 'transformation narrative' that structures every subsequent claim. The phrase 'Golden Age' recurs throughout and defines the administration's self-declared historical significance."
+    },
+    {
+      "text": "The revolution that began in 1776 has not ended; it still continues because the flame of liberty and independence still burns in the heart of every American patriot.",
+      "startIndex": 52800,
+      "endIndex": 52970,
+      "significance": "The closing peroration's central thesis — positioning the current political moment as continuous with the American founding, implicitly framing political opposition as counter-revolutionary. A significant piece of civic-religious nationalist rhetoric timed for the 250th anniversary."
+    },
+    {
+      "text": "I ended eight wars, including Cambodia...Pakistan and India, would have been a nuclear war...Kosovo and Serbia, Israel and Iran...the Congo and Rwanda and, of course, the war in Gaza.",
+      "startIndex": 35200,
+      "endIndex": 35420,
+      "significance": "An extraordinary litany of claimed foreign policy achievements — the breadth and specificity invite scrutiny. The casual enumeration of eight ended conflicts including a claimed nuclear war averted between Pakistan and India reflects the speech's pattern of maximalist assertion without elaboration."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Triumphalist Opening — National Rebirth Proclamation",
+      "sentiment": 0.95,
+      "intensity": 0.85
+    },
+    {
+      "section": "Economic Achievement Claims — Border, Inflation, Jobs, Investment",
+      "sentiment": 0.88,
+      "intensity": 0.75
+    },
+    {
+      "section": "Celebratory Interlude — Olympic Hockey Team and Civilian Heroes",
+      "sentiment": 0.92,
+      "intensity": 0.7
+    },
+    {
+      "section": "Legislative Agenda — Tax Cuts, Trump Accounts, Healthcare, Drug Pricing",
+      "sentiment": 0.8,
+      "intensity": 0.65
+    },
+    {
+      "section": "Tariff Defense and Supreme Court Confrontation",
+      "sentiment": 0.55,
+      "intensity": 0.78
+    },
+    {
+      "section": "Partisan Attack — Democrats, Biden Legacy, Fraud, Immigration Crime",
+      "sentiment": -0.4,
+      "intensity": 0.88
+    },
+    {
+      "section": "Crime Victims and Enforcement Demands — Delilah, Iryna, Angel Moms",
+      "sentiment": -0.55,
+      "intensity": 0.85
+    },
+    {
+      "section": "Election Integrity and Voter ID Demands",
+      "sentiment": -0.2,
+      "intensity": 0.82
+    },
+    {
+      "section": "Gender Policy, First Lady's Initiatives, Faith Renewal",
+      "sentiment": 0.6,
+      "intensity": 0.65
+    },
+    {
+      "section": "Foreign Policy Triumphs — Wars Ended, Hostages Returned, Iran Strike, Venezuela Raid",
+      "sentiment": 0.75,
+      "intensity": 0.88
+    },
+    {
+      "section": "Military Heroes — Slover Medal of Honor, Beckstrom Tribute, Williams Medal",
+      "sentiment": 0.7,
+      "intensity": 0.9
+    },
+    {
+      "section": "Peroration — 250th Anniversary, Providential Nationalism, Golden Age",
+      "sentiment": 0.97,
+      "intensity": 0.95
+    }
+  ],
+  "commitments": [
+    "Present Connor Hellebuyck with the Presidential Medal of Freedom",
+    "Award Staff Sergeant Andrew Wolfe the Purple Heart",
+    "Award Chief Warrant Officer Eric Slover the Congressional Medal of Honor",
+    "Award Captain Royce Williams the Congressional Medal of Honor",
+    "Award Petty Officer Scott Ruskin the Legion of Merit",
+    "Call on Congress to codify Most Favored Nation drug pricing into permanent law",
+    "Call on Congress to pass the Stop Insider Trading Act",
+    "Call on Congress to pass the Save America Act requiring voter ID and citizenship proof",
+    "Call on Congress to pass the Delilah Law barring commercial driver's licenses for illegal aliens",
+    "Call on Congress to make the executive order banning large investment firms from buying single-family homes permanent",
+    "Call on Congress to pass legislation ensuring violent repeat offenders are incarcerated and kept incarcerated",
+    "Demand full restoration of all funding for the Department of Homeland Security",
+    "Announce the War on Fraud to be led by Vice President JD Vance",
+    "Give federal workers access to retirement plan matching up to $1,000 per year for non-federal workers",
+    "Continue tariffs through alternative legal statutes following Supreme Court ruling without congressional action",
+    "Negotiate the Ratepayer Protection Pledge requiring tech companies to build their own power plants",
+    "Pursue diplomacy with Iran while refusing to allow Iran to obtain a nuclear weapon",
+    "Continue pursuit of Russia-Ukraine peace settlement",
+    "Continue pursuing a balanced budget through fraud elimination",
+    "Work with new Venezuelan leadership toward economic development",
+    "Ensure justice for Iryna Zarutska's family",
+    "Ensure Los Angeles is safe for the 2028 Olympics",
+    "Match military service member compensation with $1,776 warrior dividend",
+    "Present 10 additional warriors from Venezuela raid with medals at White House ceremony"
+  ],
+  "problemsIdentified": [
+    "Ongoing Democratic Party obstruction of border security and immigration enforcement priorities",
+    "Democrat-initiated government shutdown cutting off DHS funding amid winter storm",
+    "Supreme Court ruling against tariff authority threatening trade deal enforcement",
+    "Iran continuing to pursue nuclear weapons program after Operation Midnight Hammer",
+    "Russia-Ukraine war killing an estimated 25,000 soldiers monthly",
+    "Drug cartels controlling large swaths of Mexican territory and enabling fentanyl imports",
+    "Violent and dangerous repeat offenders being released through no-cash bail policies",
+    "Large Wall Street investment firms purchasing single-family homes en masse, preventing individual homeownership",
+    "Big insurance companies profiting from the Affordable Care Act at taxpayer expense",
+    "Americans paying the world's highest prescription drug prices before Most Favored Nation policy",
+    "AI data center energy demand threatening to raise household electricity bills",
+    "Illegal aliens obtaining commercial driver's licenses and operating vehicles dangerously",
+    "Sanctuary cities blocking removal of criminal illegal aliens",
+    "Alleged $19 billion fraud by Somali community members in Minnesota and broader welfare fraud nationally",
+    "Election fraud facilitated by absence of voter ID requirements and mail-in ballot abuse",
+    "State officials socially transitioning minors without parental consent",
+    "Half of working Americans lacking access to employer-matched retirement plans",
+    "Members of Congress profiting from insider trading",
+    "Government spending imbalance and lack of a balanced budget",
+    "Historically high inflation inherited from Biden administration costing families $34,000",
+    "Open border policies allowing criminals, murderers, and mentally ill individuals into the country",
+    "Venezuelan political prisoners held in Caracas prison",
+    "Decay of American oil and energy infrastructure requiring expansion",
+    "Deteriorating NATO burden-sharing with allies not meeting defense spending commitments",
+    "Political violence and the murder of Charlie Kirk"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Ukraine",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Israel",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Pakistan",
+      "type": "country"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Cambodia",
+      "type": "country"
+    },
+    {
+      "name": "Thailand",
+      "type": "country"
+    },
+    {
+      "name": "Kosovo",
+      "type": "country"
+    },
+    {
+      "name": "Serbia",
+      "type": "country"
+    },
+    {
+      "name": "Armenia",
+      "type": "country"
+    },
+    {
+      "name": "Azerbaijan",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "Ethiopia",
+      "type": "country"
+    },
+    {
+      "name": "Congo",
+      "type": "country"
+    },
+    {
+      "name": "Rwanda",
+      "type": "country"
+    },
+    {
+      "name": "Philippines",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Western Hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "Gaza",
+      "type": "region"
+    },
+    {
+      "name": "Washington DC",
+      "type": "city"
+    },
+    {
+      "name": "Los Angeles",
+      "type": "city"
+    },
+    {
+      "name": "New York City",
+      "type": "city"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Charlotte, North Carolina",
+      "type": "city"
+    },
+    {
+      "name": "Memphis, Tennessee",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans, Louisiana",
+      "type": "city"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Iowa",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Maryland",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Michigan",
+      "type": "state"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "West Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Houston",
+      "type": "city"
+    },
+    {
+      "name": "the Dakotas",
+      "type": "region"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "Vietnam",
+      "type": "country"
+    },
+    {
+      "name": "Luzon",
+      "type": "region"
+    },
+    {
+      "name": "Manila",
+      "type": "city"
+    },
+    {
+      "name": "the Pacific",
+      "type": "region"
+    },
+    {
+      "name": "the Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "the Southern border",
+      "type": "region"
+    },
+    {
+      "name": "Fort Bragg",
+      "type": "region"
+    }
+  ]
+}

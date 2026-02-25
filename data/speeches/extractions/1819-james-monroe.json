@@ -1,0 +1,457 @@
+{
+  "speechId": "1819-james-monroe",
+  "summary": "Monroe's Third Annual Message, delivered in December 1819, is dominated by the diplomatic crisis surrounding Spain's failure to ratify the Adams-Onís Treaty, which had been concluded earlier that year to settle long-standing territorial and indemnity disputes between the United States and Spain, including the cession of Florida. Monroe devotes roughly half the speech to laying out, with meticulous documentary precision, the circumstances of Spain's non-ratification and the alleged pretexts offered by Madrid, while asserting American national honor and urging Congress to consider carrying the treaty's conditions into effect unilaterally. The speech also addresses the Latin American independence movements with conspicuous neutrality tinged by evident sympathy for the colonies, the state of U.S.-British commercial relations (particularly regarding West Indies trade), growing domestic economic distress including banking failures and manufacturing depression, coastal fortification and military expansion into the interior, naval operations in multiple theaters including anti-piracy and slave trade suppression, and the death of Commodore Oliver Hazard Perry. The speech reveals a nation simultaneously asserting continental ambitions, managing post-war economic turbulence, and cautiously watching empires crumble in the hemisphere — a pivotal moment in the transition toward what will become Monroe Doctrine thinking.",
+  "analysis": "Monroe's Third Annual Message is a document of striking geopolitical maturity, revealing a president who has absorbed the lessons of the post-Napoleonic international order and is deploying them with considerable sophistication. The speech is, at its structural core, a legal brief against Spain — and Monroe writes it explicitly as such. He catalogs the treaty's legitimacy through every available criterion: the minister had authority, kept within his instructions, the faith of Spain was 'pledged under circumstances of peculiar force and solemnity.' This is international law deployed as domestic rhetoric, an attempt to build a congressional and public consensus that would justify extraordinary measures — carrying the treaty's terms into effect unilaterally — without appearing aggressive or imperialistic.\n\nThe tension between American expansionist reality and republican ideological self-presentation is everywhere in this speech. Monroe insists the United States could have simply taken Florida by conquest and repeatedly disclaims any ambition toward aggrandizement, yet the entire thrust of the speech is toward annexation. Florida was 'surrounded by the Territories of the United States on every side except on that of the ocean' — Monroe uses geography itself as a form of destiny without quite saying so. The language about 'adventurers connected with savages' making Florida a means of 'unceasing annoyance' to the Union is a rhetorical move that frames American territorial absorption as a matter of order and civilization against chaos, prefiguring the ideological scaffolding that would be systematized in later decades.\n\nThe Latin American section is historically important as a precursor to the Monroe Doctrine itself, announced four years later. Monroe is here threading an extraordinarily fine needle: the United States wishes to remain neutral, has enforced its neutrality laws, yet cannot help but feel 'sensibility and sympathy' for the colonists. He explicitly mentions seeking to act 'in concert' with other powers and notes that European opinion — including France, Britain, and Russia — should be made known to Madrid. This is not yet the Monroe Doctrine's bold unilateralism; it is a more tentative multilateralism, feeling out whether the great powers can be aligned against Spanish colonial reconquest.\n\nThe economic sections deserve more attention than they typically receive. Monroe's description of the Panic of 1819 — 'pecuniary embarrassments,' banking contraction, falling commodity prices, foreign manufacturers dumping goods in American markets 'at a price below their current value at the place of manufacture' — is a remarkably clear-eyed diagnosis of a complex financial crisis. He identifies the interconnection between domestic banking dysfunction, international trade disruption, and manufacturing depression. His implicit protectionist sympathies are evident ('It is deemed of great importance to give encouragement to our domestic manufactures') without committing to specific tariff policy — he defers, characteristically, to Congressional wisdom.\n\nThe military buildup passages — coastal fortifications along the Gulf, Chesapeake, and New York Harbor; troops ascending the Missouri and Mississippi; naval deployments across the Mediterranean, Atlantic, Pacific, and Indian Oceans — collectively paint a picture of a nation rapidly projecting power in multiple directions simultaneously. This is the infrastructure of empire being quietly constructed under the language of commerce protection and border security. The mention of anti-slave-trade enforcement alongside this expansion represents one of the speech's few genuinely forward-looking moral commitments, though one immediately complicated by the very territorial ambitions that will expand the slave power's domain.",
+  "topics": [
+    {
+      "name": "Adams-Onís Treaty Non-Ratification and U.S.-Spain Diplomatic Crisis",
+      "relevance": 0.38
+    },
+    {
+      "name": "Florida Cession and Continental Territorial Expansion",
+      "relevance": 0.15
+    },
+    {
+      "name": "Latin American Independence and U.S. Neutrality Policy",
+      "relevance": 0.12
+    },
+    {
+      "name": "Domestic Manufacturing Depression and the Panic of 1819",
+      "relevance": 0.1
+    },
+    {
+      "name": "Coastal Fortifications and National Defense Infrastructure",
+      "relevance": 0.07
+    },
+    {
+      "name": "U.S.-British Commercial Relations and West Indies Trade Dispute",
+      "relevance": 0.06
+    },
+    {
+      "name": "Naval Expansion and Commerce Protection",
+      "relevance": 0.05
+    },
+    {
+      "name": "Federal Finance, Treasury Receipts, and Public Debt",
+      "relevance": 0.04
+    },
+    {
+      "name": "Suppression of the Slave Trade",
+      "relevance": 0.02
+    },
+    {
+      "name": "Western Military Expansion and Native American Relations",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 24
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 30
+    },
+    {
+      "name": "His Catholic Majesty",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Adams-Onís Treaty (Treaty of Amity, Settlement, and Limits)",
+      "type": "legislation",
+      "mentions": 12
+    },
+    {
+      "name": "Florida",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chili",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Commercial Convention between the United States and Great Britain (1818)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Commodore Oliver Hazard Perry",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "The Treasury",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Spanish colonies in the Americas",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Neutrality",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "National Honor",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Domestic Manufactures",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Specie Payments",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Capitol",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Mediterranean Squadron",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Slave Trade",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Board of Engineers and Naval Officers",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "La Plata Provinces",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "By this proceeding Spain has formed a relation between the two countries which will justify any measures on the part of the United States which a strong sense of injury and a proper regard for the rights and interests of the nation may dictate.",
+      "startIndex": 6800,
+      "endIndex": 7050,
+      "significance": "Monroe's most forceful assertion of American prerogative — a veiled threat that Spain's breach justifies unilateral U.S. action, up to and including annexing Florida without Spain's ratification. It is a pivotal moment where patient diplomacy tips toward coercive posture."
+    },
+    {
+      "text": "It is submitted, therefore, to the consideration of Congress whether it will not be proper for the United States to carry the conditions of the treaty into effect in the same manner as if it had been ratified by Spain.",
+      "startIndex": 7400,
+      "endIndex": 7620,
+      "significance": "Monroe's central legislative proposal: proceed with annexation unilaterally. This is a remarkable constitutional and diplomatic maneuver — a president asking Congress to act as though a foreign ratification existed when it did not."
+    },
+    {
+      "text": "The steadiness, consistency, and success with which they have pursued their object...evidently give them a strong claim to the favorable consideration of other nations.",
+      "startIndex": 11200,
+      "endIndex": 11390,
+      "significance": "Monroe's carefully hedged but unmistakable expression of sympathy for Latin American independence, a precursor to the Monroe Doctrine's more explicit hemispheric posture four years later."
+    },
+    {
+      "text": "It is deemed of great importance to give encouragement to our domestic manufacturers.",
+      "startIndex": 15600,
+      "endIndex": 15690,
+      "significance": "Monroe's succinct protectionist statement amid the Panic of 1819, signaling federal interest in manufacturing policy and anticipating the great tariff debates of the 1820s."
+    },
+    {
+      "text": "Due attention has likewise been paid to the suppression of the slave trade...Orders have been given to the commanders of all our public ships to seize all vessels navigated under our flag engaged in that trade.",
+      "startIndex": 18900,
+      "endIndex": 19100,
+      "significance": "One of the clearest enforcement commitments against the slave trade in a Monroe address, notable for its specificity — naval orders issued, law of the prior session cited — yet it exists in tension with the broader territorial expansion the speech champions."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening pleasantries and survey of domestic conditions",
+      "sentiment": 0.3,
+      "intensity": 0.2
+    },
+    {
+      "section": "History and legitimacy of the Adams-Onís Treaty",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Spain's failure to ratify — grievance and documentation",
+      "sentiment": -0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Rebuttal of Spain's pretexts — assertion of U.S. good faith",
+      "sentiment": -0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Warning and veiled threat — 'any measures may be dictated'",
+      "sentiment": -0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Appeal to magnanimity — brief delay before action",
+      "sentiment": 0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Latin American independence and neutrality",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "U.S.-British commercial negotiations",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Domestic economic distress and manufacturing depression",
+      "sentiment": -0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Military, naval, and westward expansion; death of Perry",
+      "sentiment": 0.1,
+      "intensity": 0.4
+    }
+  ],
+  "commitments": [
+    "Seek European support (France, Britain, Russia) for pressure on Spain to ratify the Adams-Onís Treaty",
+    "Carry the conditions of the Adams-Onís Treaty into effect unilaterally should Spain continue to withhold ratification, subject to Congressional approval",
+    "Await the Spanish minister's explanations before taking unilateral action, as a gesture of magnanimity and diplomatic courtesy",
+    "Continue enforcing neutrality laws with respect to the Spanish-colonial civil wars",
+    "Order naval commanders to seize all U.S.-flagged vessels engaged in the slave trade",
+    "Continue construction of coastal fortifications along the Gulf of Mexico, Chesapeake Bay, the Potomac, Delaware River, and New York Harbor",
+    "Complete the coastal survey and extend engineer examination to northern and northwestern frontiers",
+    "Maintain a strong naval force in the Mediterranean, southern Atlantic, Pacific, and Indian Oceans to protect commerce",
+    "Establish military posts at the mouth of the St. Peters River (Mississippi) and proceed to the Yellow Stone on the Missouri in spring",
+    "Pursue further diplomatic efforts on the slave compensation question under Article 5 of the 1818 convention with Great Britain",
+    "Give encouragement to domestic manufactures and submit the question of further protective provisions to Congress",
+    "Seek revision of neutrality laws to prevent evasion and designate ports for foreign warships and privateers"
+  ],
+  "problemsIdentified": [
+    "Spain's refusal to ratify the Adams-Onís Treaty, citing pretextual objections, constituting a new and serious injury to the United States",
+    "Spanish land grants in Florida potentially dated before the treaty's cutoff, threatening to render the cession clause nugatory",
+    "Alleged (and denied) U.S. toleration of an expedition against Texas, used by Spain as pretext for non-ratification",
+    "The Panic of 1819: banking contraction, loss of individual confidence, frequent commercial failures in principal cities",
+    "Depression of domestic manufacturing caused by banking withdrawal of credit and foreign dumping of goods below cost",
+    "An unusual drought in Middle and Western States reducing agricultural output",
+    "Sickness in several principal cities (since recovered)",
+    "Disruption of the circulating paper medium (banknote depreciation and bank failures)",
+    "Piracy in the southern Atlantic, Pacific, and Indian Oceans threatening American commerce",
+    "Risk that Mediterranean commerce would collapse if the naval squadron were withdrawn",
+    "Continued slave trade under American flag requiring vigorous naval enforcement",
+    "Instability in Florida under adventurers and Native American groups, threatening American borders",
+    "Unresolved dispute with Great Britain over slave compensation under the Treaty of Ghent",
+    "Unresolved commercial dispute with Great Britain over access to West Indies trade",
+    "Need for additional coastal fortifications and naval depots not yet completed",
+    "Absence of a government in Florida capable of preserving order"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.28,
+    "international": 0.72
+  },
+  "geographicReferences": [
+    {
+      "name": "Florida",
+      "type": "territory"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "region"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "Chili",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "La Plata",
+      "type": "region"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "North America",
+      "type": "continent"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Potomac",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Alexandria",
+      "type": "city"
+    },
+    {
+      "name": "Pea Patch (Delaware River)",
+      "type": "region"
+    },
+    {
+      "name": "Delaware",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New York Harbor",
+      "type": "region"
+    },
+    {
+      "name": "The Narrows",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Yellow Stone (Yellowstone River)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Council Bluff",
+      "type": "region"
+    },
+    {
+      "name": "St. Peters River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Indian Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Middle States",
+      "type": "region"
+    },
+    {
+      "name": "Western States",
+      "type": "region"
+    },
+    {
+      "name": "Capitol",
+      "type": "city"
+    }
+  ]
+}

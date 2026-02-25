@@ -1,0 +1,711 @@
+{
+  "speechId": "1836-andrew-jackson",
+  "summary": "Andrew Jackson's Eighth Annual Message, delivered in December 1836, is a valedictory address of remarkable sweep and ideological density. It is simultaneously a farewell accounting of his administration and an urgent warning about the financial dangers threatening the republic. At its core, the speech grapples with the twin crises of surplus revenue and currency inflation — the consequences, Jackson argues, of the very banking system he spent his presidency fighting. Having slain the Bank of the United States, Jackson now confronts the monster's offspring: rampant state bank speculation, a depreciating paper currency, and a Treasury overflowing with money that cannot be responsibly deployed. The speech is also a report on multiple military fronts — the Seminole War in Florida, Creek removal, Cherokee affairs, and the fraught Texas-Mexico borderlands — making it one of the most militarily active farewell addresses in early American history. Jackson's constitutional philosophy pervades every section: strict construction, hostility to federal accumulation of power, and deep suspicion of financial corporations. The speech is distinctive for its extraordinary length and detail on monetary theory, its barely concealed fury at the reconstituted Bank of the United States operating under a Pennsylvania charter, and its poignant closing — the words of a man who knows his era is ending.",
+  "analysis": "Jackson's 1836 farewell message is one of the most intellectually ambitious State of the Union addresses of the antebellum period, yet it has received far less attention than his famous Bank Veto Message of 1832. Read together, these two documents form the bookends of a coherent — if contested — political economy. In 1832, Jackson attacked the Bank as a monster of monopoly and unconstitutional power. In 1836, he surveys the wreckage of its defeat and finds, with evident dismay, that the problem has metastasized: dozens of state banks now do what one federal bank once did, and they do it worse.\n\nThe speech's most remarkable section is its extended monetary theory, which anticipates debates that would recur throughout American history. Jackson articulates a clear quantity theory of money: excessive bank note issuance depreciates the currency, raises nominal wages and prices, prices American goods out of export markets, drains specie abroad, and ultimately produces a deflationary crash that ruins debtors and concentrates wealth in the hands of creditors and 'cautious capitalists.' This is a sophisticated analysis, and it is delivered with genuine alarm. Jackson sees the Specie Circular — his executive order requiring payment for public lands in gold and silver — not as the cause of the coming Panic of 1837 (as his Whig opponents would argue) but as a necessary corrective to an orgy of speculative excess. History's verdict on this remains contested, but the clarity of his reasoning is striking.\n\nEqually significant is his extended constitutional argument against distributing surplus revenue to the states. This section, dense with arithmetic about apportionment ratios, reveals Jackson as a more subtle constitutional thinker than his populist image suggests. He argues that the deposit act's distribution formula — based on electoral votes rather than population — violates the spirit of uniform taxation embedded in the Constitution's direct tax clause. This is not mere partisanship; it anticipates genuine federalism tensions that would resurface in revenue-sharing debates for the next two centuries.\n\nThe treatment of Texas is diplomatically careful to the point of evasion. Jackson clearly sympathizes with Texan independence — 'the inhabitants of the United States should feel strong prepossessions for the one party' — but explicitly warns against letting sentiment drive policy. The real reason for caution, which he alludes to but cannot state plainly, is that Texas annexation would reignite the slavery controversy. Jackson's restraint here is one of the more politically revealing silences in presidential rhetoric.\n\nThe Seminole War passages deserve attention as well. Jackson describes ongoing military operations against the Seminoles with bureaucratic detachment — brevet promotions for gallant service, command changes, supply requests — that masks the violent reality of a war that would last seven years and cost the United States more than any Indian conflict to that point. The contrast between this clinical tone and his passionate rhetoric on banking reveals where Jackson's genuine intellectual energies lay.\n\nFinally, the closing is unexpectedly moving. Jackson, old and ill, invokes Providence, thanks the people, and acknowledges his errors — while firmly insisting his intentions were always pure. It is the rhetoric of a man settling his accounts, and it carries a weight that later farewell addresses (Washington's written, not spoken) achieved in different register. What is striking across the whole is how much of the speech is a warning: about banks, about speculation, about surplus revenue, about consolidation of federal power. Jackson leaves office triumphant in his own estimation but genuinely fearful for the republic's future.",
+  "topics": [
+    {
+      "name": "Currency Inflation, Bank Note Overissuance, and Specie Scarcity",
+      "relevance": 0.22
+    },
+    {
+      "name": "Surplus Revenue, Distribution to States, and Constitutional Limits on Federal Taxation",
+      "relevance": 0.18
+    },
+    {
+      "name": "Demise of the Bank of the United States and Rise of State Deposit Banks",
+      "relevance": 0.13
+    },
+    {
+      "name": "Seminole War and Military Operations in Florida",
+      "relevance": 0.08
+    },
+    {
+      "name": "Texas Independence, U.S.-Mexico Relations, and Frontier Neutrality",
+      "relevance": 0.08
+    },
+    {
+      "name": "Indian Removal, Cherokee Treaty, and Western Settlement Policy",
+      "relevance": 0.07
+    },
+    {
+      "name": "Public Land Sales, Speculation, and the Specie Circular",
+      "relevance": 0.07
+    },
+    {
+      "name": "Foreign Relations and Unsettled Commercial Claims",
+      "relevance": 0.05
+    },
+    {
+      "name": "Northeastern Boundary Dispute with Great Britain",
+      "relevance": 0.03
+    },
+    {
+      "name": "Naval Expansion and the Exploring Expedition",
+      "relevance": 0.03
+    },
+    {
+      "name": "Post Office Revenue, Mail Contracts, and Postal Reform",
+      "relevance": 0.03
+    },
+    {
+      "name": "Constitutional Reform of Presidential Electoral Selection",
+      "relevance": 0.02
+    },
+    {
+      "name": "Coastal Survey and Standardization of Weights and Measures",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 9
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 11
+    },
+    {
+      "name": "Seminoles",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Creeks",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Cherokees",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Naples",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Holland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Muscat",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Siam",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Morocco",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state",
+      "mentions": 2
+    },
+    {
+      "name": "Delaware",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Tennessee",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "PostMaster General",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Regular Army",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Marine Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Military Academy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Engineer Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Topographical Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ordnance Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Commissioner of Indian Affairs",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "General Edmund P. Gaines",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Governor Richard Keith Call",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Major General Thomas Jesup",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Deposit Act",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Specie Circular",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Cherokee Treaty",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Specie / Precious Metals",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "Paper Currency / Bank Notes",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "State Rights",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Internal Improvements",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Antwerp",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Nacogdoches",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "New York City",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Sabine River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water",
+      "mentions": 2
+    },
+    {
+      "name": "Barbary Powers",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "His Britannic Majesty's Government",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "West Indies",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Exploring Expedition",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Indian Country (West of Mississippi)",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Supreme Ruler of the Universe / Providence",
+      "type": "concept",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "To take from the people the right of bearing arms and put their weapons of defense in the hands of a standing army would be scarcely more dangerous to their liberties than to permit the Government to accumulate immense amounts of treasure beyond the supplies necessary to its legitimate wants.",
+      "startIndex": 8200,
+      "endIndex": 8490,
+      "significance": "Jackson's most rhetorically striking formulation, equating surplus Treasury accumulation with the threat of standing armies — a deliberate invocation of classical republican liberty arguments to make a fiscal policy point. Reveals the ideological framework underlying his entire economic program."
+    },
+    {
+      "text": "The progress of an expansion, or rather a depreciation, of the currency by excessive bank issues is always attended by a loss to the laboring classes.",
+      "startIndex": 16800,
+      "endIndex": 16950,
+      "significance": "Jackson's clearest articulation of a proto-quantity theory of money, showing sophisticated understanding of how inflation redistributes wealth from labor to speculators. Anticipates Populist and Progressive era monetary arguments by half a century."
+    },
+    {
+      "text": "It remains to be seen whether the persons who as managers of the old bank undertook to control the Government, retained the public dividends, shut their doors upon a committee of the House of Representatives, and filled the country with panic to accomplish their own sinister objects may now as managers of a new bank continue with impunity to flood the country with a spurious currency.",
+      "startIndex": 22100,
+      "endIndex": 22480,
+      "significance": "Jackson's most direct and furious attack on the reconstituted Bank of the United States operating under a Pennsylvania charter — accusing it of fraud, contempt of Congress, and deliberate financial manipulation. A remarkable indictment in a presidential address."
+    },
+    {
+      "text": "The known desire of the Texans to become a part of our system, although its gratification depends upon the reconcilement of various and conflicting interests, necessarily a work of time and uncertain in itself, is calculated to expose our conduct to misconstruction in the eyes of the world.",
+      "startIndex": 3800,
+      "endIndex": 4090,
+      "significance": "Jackson's diplomatically coded acknowledgment of the Texas annexation question — the 'conflicting interests' being an implicit reference to the slavery controversy, which he cannot name openly. A masterpiece of political euphemism that reflects the constitutional silence surrounding slavery."
+    },
+    {
+      "text": "All that has occurred during my Administration is calculated to inspire me with increased confidence in the stability of our institutions; and should I be spared to enter upon that retirement which is so suitable to my age and infirm health...",
+      "startIndex": 38500,
+      "endIndex": 38740,
+      "significance": "Jackson's valedictory closing — the words of a man in genuine physical decline, expressing qualified satisfaction while implicitly acknowledging the unfinished nature of his economic crusade. One of the more human moments in early presidential rhetoric."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Congratulations and Foreign Affairs Survey",
+      "sentiment": 0.7,
+      "intensity": 0.3
+    },
+    {
+      "section": "Texas, Mexico, and the Dangers of Partiality in Foreign Policy",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Treasury Surplus and the Danger of Revenue Accumulation",
+      "sentiment": -0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Constitutional Arguments Against Revenue Distribution to States",
+      "sentiment": -0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Currency Crisis, Bank Note Inflation, and the Laboring Classes",
+      "sentiment": -0.5,
+      "intensity": 0.8
+    },
+    {
+      "section": "Defeat of the Bank of the United States and the Specie Circular",
+      "sentiment": 0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "Fury at the Reconstituted Pennsylvania Bank",
+      "sentiment": -0.6,
+      "intensity": 0.9
+    },
+    {
+      "section": "Military Affairs: Seminoles, Creeks, Cherokees, and Frontier Defense",
+      "sentiment": 0,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Removal Completion and Western Settlement",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Navy, Post Office, and Administrative Housekeeping",
+      "sentiment": 0.5,
+      "intensity": 0.2
+    },
+    {
+      "section": "Valedictory Closing and Personal Farewell",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Direct the issuing of orders requiring payment for public lands in specie (the Specie Circular), with limited exceptions for actual settlers",
+    "Recommend Congress prohibit sales of public lands except to actual settlers at reduced prices with quantity limits",
+    "Recommend reduction of tariff duties, specifically on necessities such as salt, fuel, and provisions",
+    "Seek payment from the reconstituted Bank of the United States of the $7 million in government stock held in the institution",
+    "Pursue further diplomatic resolution of outstanding claims of American citizens against Portugal, Mexico, Holland, and Belgium",
+    "Transmit commercial treaties with Muscat and Siam to Congress upon receipt of ratifications",
+    "Complete fortifications on the sea-board begun in the previous season",
+    "Continue and complete the national exploring expedition authorized by Congress",
+    "Recommend Congress enact law compensating volunteers from Tennessee who reported for service but were not accepted",
+    "Recommend provision for indemnifying property owners whose goods were seized for military use in Florida, Alabama, and Georgia",
+    "Recommend congressional legislation to prescribe equitable basis for mail contracts with railroad companies",
+    "Recommend legislation to enable an exchange of international mails, particularly between New York and Liverpool",
+    "Recommend a constitutional amendment to prevent presidential elections devolving on the House of Representatives",
+    "Recommend Congress increase the rank and file of the Regular Army",
+    "Recommend legislation reorganizing and expanding the Engineer Corps and Topographical Corps",
+    "Recommend revision of Army pay",
+    "Recommend establishment of additional military posts in the Indian Country west of the Mississippi",
+    "Recommend a comprehensive system for the protection, supervision, and improvement of Indian tribes in the Indian Country",
+    "Recommend construction of a fire-proof building for Post Office Department records",
+    "Recommend devolution of coastal survey and weights-and-measures oversight to a dedicated board or the Navy Board"
+  ],
+  "problemsIdentified": [
+    "Chronic surplus revenue beyond the legitimate wants of the federal government, creating dangerous financial and political pressures",
+    "Excessive issuance of state bank paper currency causing inflation, speculation, and economic instability",
+    "Wild speculation in public lands financed by circular bank lending, threatening the integrity of land sales and the public fisc",
+    "The Deposit Act's distribution formula based on electoral votes rather than population, violating constitutional principles of uniform taxation",
+    "The reconstituted Bank of the United States (under Pennsylvania charter) fraudulently re-issuing notes of the expired federal charter and refusing to pay the government for its stock",
+    "The reconstituted Bank's refusal to provide Congress-authorized information about its condition to the Secretary of the Treasury",
+    "Depreciation of the currency injuring the laboring classes whose wages fail to keep pace with inflated prices",
+    "Bank credit inflation causing American goods to lose competitiveness in export markets, draining specie abroad",
+    "The ongoing Seminole War in Florida, with insufficient military force to bring it to conclusion",
+    "Alleged frauds in the purchase of Creek Indian land reservations, requiring investigation",
+    "The unresolved Northeastern boundary dispute with Great Britain",
+    "Burdens still imposed on American commerce with Spanish colonial possessions",
+    "Long-standing claims of American citizens against Mexico remaining unresolved and new grievances accumulating",
+    "No provision made to execute the treaty with Mexico for tracing the boundary line between the two countries",
+    "Mexican government's hostile interpretation of the U.S. military advance to Nacogdoches",
+    "Inadequate size and organization of the Regular Army, Engineer Corps, Topographical Corps, Ordnance Corps, and general staff",
+    "Defects in the militia system leaving national defense unreliable",
+    "Failure of Congress to reform the presidential electoral system to remove contingent elections in the House",
+    "Concentration of customs revenue collection in New York City drawing wealth from other regions and creating dangerous financial fluctuations",
+    "Danger of prodigality in state governments if federal revenue distribution relieves them of the discipline of self-taxation",
+    "Non-resident proprietorship of western public lands if speculation is unchecked",
+    "Insufficiency of existing laws to regulate mail contracts with railroad companies",
+    "Insecurity of correspondence between the United States and European nations, particularly British Islands"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.78,
+    "international": 0.22
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Naples",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Muscat",
+      "type": "country"
+    },
+    {
+      "name": "Siam",
+      "type": "country"
+    },
+    {
+      "name": "Morocco",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Antwerp",
+      "type": "city"
+    },
+    {
+      "name": "New York City",
+      "type": "city"
+    },
+    {
+      "name": "Liverpool",
+      "type": "city"
+    },
+    {
+      "name": "Nacogdoches",
+      "type": "city"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Delaware",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "region"
+    },
+    {
+      "name": "Indian Country west of the Mississippi",
+      "type": "region"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "Canadas",
+      "type": "region"
+    },
+    {
+      "name": "Cherokee country",
+      "type": "region"
+    },
+    {
+      "name": "Creek country",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Sabine River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Northeastern boundary",
+      "type": "region"
+    },
+    {
+      "name": "Old World",
+      "type": "continent"
+    },
+    {
+      "name": "Eastern cities",
+      "type": "region"
+    },
+    {
+      "name": "Western banks / Western states",
+      "type": "region"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "speechId": "1890-benjamin-harrison",
+  "summary": "Benjamin Harrison's Second Annual Message of 1890 is a wide-ranging State of the Union delivered at a pivotal moment in the Gilded Age — the year the McKinley Tariff took effect, the Sherman Silver Purchase Act passed, and the U.S. Census would soon reveal a continental population explosion. Harrison uses the address to defend his administration's fiscal management, champion the controversial McKinley Tariff against foreign and domestic critics, advocate for reciprocal trade expansion into Latin America and the Pacific, and push for federal protection of Black voters' electoral rights in the South. The speech also grapples with Indian land cession agreements, the admission of Wyoming and Idaho, Western water rights, Mormon polygamy, naval modernization, civil service reform, and a robust foreign affairs agenda spanning five continents. What makes this speech historically distinctive is the remarkable tension at its core: Harrison simultaneously celebrates surplus revenues and economic prosperity while warning of monetary disturbances from the Baring Crisis in London, defends protectionism while aggressively pursuing reciprocal trade agreements, and champions democratic rights for all citizens while stopping just short of demanding enforcement legislation by name. The speech captures a confident but anxious nation at the peak of its Gilded Age expansion.",
+  "analysis": "Harrison's 1890 Annual Message is one of the more intellectually substantive documents in the late nineteenth-century SOTU canon — not a soaring rhetorical performance, but a dense administrative and policy text that rewards careful reading as a window into the particular tensions of Gilded Age governance.\n\nThe most striking feature is the speech's fundamental anxiety about the McKinley Tariff, which Harrison defends with unusual argumentative length and sophistication. He is clearly on the defensive — the tariff had generated significant domestic complaint about rising consumer prices, and foreign governments (particularly European ones) were applying rhetorical and diplomatic pressure. Harrison's response is to attack the critics' motives directly, constructing an almost paradoxical argument: if foreigners think free trade would help their own countries, why are they advocating for it in America? And if they think American protectionism helps them, why do they oppose it? This rhetorical maneuver is clever but also reveals the fragility of his position. He is simultaneously defending protectionism as national self-interest and arguing that America's markets remain open — a tension that would define the Republican economic argument for decades.\n\nThe reciprocity provisions of the tariff act occupy enormous intellectual space in this speech and represent something genuinely new in American trade policy. Harrison articulates with precision the constitutional and practical advantages of embedding reciprocity authority in statute rather than in treaties requiring Senate ratification — delivery, as he puts it, has been made in advance. This is an early articulation of what would later become 'fast-track' or 'trade promotion authority,' a structure that would recur throughout twentieth-century trade policy debates.\n\nThe sections on Latin America reveal the emerging contours of what historians would later call Pan-Americanism. The International American Conference of 1889-1890 receives prominent treatment, as do individual nation-states: Brazil's transition to a republic, instability in Central America, Chile claims, Venezuelan arbitration. Harrison's recommendation to upgrade the Mexico City legation to first-class status signals the growing commercial importance of that relationship. The whole framework anticipates the more assertive hemispheric policy of the coming decades.\n\nPerhaps the most morally charged section — and the one most revealing of the era's contradictions — is Harrison's extended argument for federal election supervision. He invokes 'free and honest elections' as the foundational condition of national life, documents the constitutional authority for federal oversight, and essentially accuses Southern Democrats of using fraud and violence to disenfranchise Black voters, though he never names race explicitly. His pre-emptive answer to the charge that the law 'will revive race animosities' — that such animosities 'ought not to be confessed without shame' — is one of the more morally direct statements in any Gilded Age SOTU. The Federal Elections Bill (Lodge Bill) was at this moment pending in the Senate, and would ultimately fail in January 1891. Read against that outcome, Harrison's urgency here has a tragic quality.\n\nThe speech's treatment of Western issues is also historically rich: Indian land cessions are presented in the language of orderly administration rather than conquest; water rights in arid regions receive a surprisingly sophisticated analysis anticipating Progressive-era conservation debates; Mormon polygamy is handled with notable constitutional precision — the president distinguishes carefully between regulating belief and regulating practice. These passages together suggest an administration wrestling seriously with the implications of closing the continental frontier, a reality the 1890 Census would confirm.\n\nThe Baring Crisis of 1890 — the near-collapse of the London banking house Barings Brothers — appears as a looming external threat. Harrison's acknowledgment that American prosperity is partially hostage to 'surprising and very unfavorable monetary events which have recently taken place in England' is a significant admission of international financial interdependence, a theme that would grow enormously in SOTU speeches of the twentieth century. His response — insisting on America's strong gold position as leverage for eventual international bimetallism — reveals the ongoing silver debate's complexity: the Sherman Silver Purchase Act is defended simultaneously as a domestic monetary stimulus and as a bargaining chip for international monetary reform.",
+  "topics": [
+    {
+      "name": "McKinley Tariff Defense and Protective Trade Policy",
+      "relevance": 0.85
+    },
+    {
+      "name": "Reciprocal Trade Agreements and Hemispheric Commerce",
+      "relevance": 0.8
+    },
+    {
+      "name": "Federal Election Law and Voting Rights Enforcement",
+      "relevance": 0.72
+    },
+    {
+      "name": "Silver Purchase Legislation and Monetary Policy",
+      "relevance": 0.6
+    },
+    {
+      "name": "Pan-American Relations and Latin American Diplomacy",
+      "relevance": 0.65
+    },
+    {
+      "name": "Naval Modernization and Coastal Defense",
+      "relevance": 0.45
+    },
+    {
+      "name": "Indian Land Cessions and Reservation Policy",
+      "relevance": 0.45
+    },
+    {
+      "name": "Fiscal Surplus, Revenue Management, and Bond Redemption",
+      "relevance": 0.5
+    },
+    {
+      "name": "American Steamship Lines and Ocean Mail Service",
+      "relevance": 0.45
+    },
+    {
+      "name": "Western Water Rights and Arid Lands Policy",
+      "relevance": 0.38
+    },
+    {
+      "name": "Baring Crisis and International Monetary Disturbances",
+      "relevance": 0.35
+    },
+    {
+      "name": "Fur-Seal Fisheries Dispute in the Bering Sea",
+      "relevance": 0.3
+    },
+    {
+      "name": "Mormon Polygamy and Utah Territorial Governance",
+      "relevance": 0.3
+    },
+    {
+      "name": "Statehood for Wyoming and Idaho",
+      "relevance": 0.25
+    },
+    {
+      "name": "Agricultural Export Trade and Farm Prices",
+      "relevance": 0.4
+    },
+    {
+      "name": "Civil Service Administration and Government Efficiency",
+      "relevance": 0.3
+    },
+    {
+      "name": "African Slave Trade Suppression and Congo Basin",
+      "relevance": 0.28
+    },
+    {
+      "name": "Railroad Safety and Interstate Commerce Regulation",
+      "relevance": 0.22
+    },
+    {
+      "name": "Pension Reform and Disability Benefits for Veterans",
+      "relevance": 0.3
+    },
+    {
+      "name": "Samoan Tripartite Treaty and Pacific Island Governance",
+      "relevance": 0.25
+    }
+  ],
+  "entities": [
+    {
+      "name": "Benjamin Harrison",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "McKinley Tariff",
+      "type": "legislation",
+      "mentions": 12
+    },
+    {
+      "name": "Sherman Silver Purchase Act",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of the Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "International American Conference",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "International Marine Conference",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Conference of Brussels",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Customs Administration Board",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Land Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Salvador",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Norway",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Kingdom of Hawaii",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Independent State of the Kongo",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Switzerland",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Australia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "New South Wales",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "New Zealand",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "General Barrundia",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "General Ezeta",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Malietoa",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John Ericsson",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Wilford Woodruff",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Mr. Mizner",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Sir Edmund Monson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mormon Church",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Fifty-first Congress",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Oceanic Steamship Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Samoan Islands",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water",
+      "mentions": 3
+    },
+    {
+      "name": "Delagoa Bay Railway",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Disability Pension Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "General Act of Berlin",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "National Guard",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Sioux Indians",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Sisseton and Wahpeton tribes",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Sac and Fox tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Iowa tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Pottawatomies tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Coeur d'Alene tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Absentee Shawnees",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Free and Honest Elections",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Protective Tariff",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Reciprocity",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "American Workingmen",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Federal Supremacy in Elections",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Carlos Butterfield claim",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Van Bokkelen claim",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Nicaragua Canal",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Intercontinental Railway",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "International American Bank",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Wyoming",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Idaho",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Utah",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "New Mexico",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Beet-Sugar Industry",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Lottery Act of September 1890",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Customs Administration Act of June 1890",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "National Bankruptcy Law",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Copyright Legislation",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Favored-Nation Clause",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Baring Crisis",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Revised Statutes",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Federal Elections Bill",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Act of March 1 1889 (Census)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Acapulco (steamer)",
+      "type": "institution",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "If any intelligent and loyal company of American citizens were required to catalogue the essential human conditions of national life, I do not doubt that with absolute unanimity they would begin with 'free and honest elections.'",
+      "startIndex": 28500,
+      "endIndex": 28720,
+      "significance": "Harrison's most rhetorically elevated declaration, serving as the moral foundation for his push for federal election supervision. Remarkable for its implicit indictment of Southern Democratic practices while framing voting rights as a universal, non-sectional value. Anticipates the Lodge Federal Elections Bill debate that would fail in the Senate weeks later."
+    },
+    {
+      "text": "Our part of the bargain is complete; delivery has been made; and when the countries from which we receive sugar, coffee, tea, and hides have placed on their free lists such of our products as shall be agreed upon as an equivalent for our concession, a proclamation of that fact completes the transaction.",
+      "startIndex": 22100,
+      "endIndex": 22400,
+      "significance": "Harrison articulates the reciprocity mechanism embedded in the McKinley Tariff with precision — Congress has pre-authorized trade agreements, bypassing treaty ratification delays. This is an early precedent for executive trade authority that would shape twentieth-century trade policy architecture."
+    },
+    {
+      "text": "It were almost better that these lands should remain arid than that those who occupy them should become the slaves of unrestrained monopolies controlling the one essential element of land values and crop results.",
+      "startIndex": 33800,
+      "endIndex": 34010,
+      "significance": "A strikingly progressive statement on Western water monopoly — Harrison anticipates Progressive-era conservation arguments, warning against private control of water resources in arid regions decades before the issue became a dominant political concern. Unusually direct anti-monopoly language for a Republican of this era."
+    },
+    {
+      "text": "There is neither wisdom nor justice in the suggestion that the subject of tariff revision shall be again opened before this law has had a fair trial.",
+      "startIndex": 20900,
+      "endIndex": 21060,
+      "significance": "Harrison's firmest defense of the McKinley Tariff against immediate repeal efforts — a politically significant statement given the Democrats had won the House in the 1890 midterms. Sets up the tariff as the defining issue of the 1892 election cycle."
+    },
+    {
+      "text": "But it is said that this legislation will revive race animosities, and some have even suggested that when the peaceful methods of fraud are made impossible they may be supplanted by intimidation and violence.",
+      "startIndex": 31200,
+      "endIndex": 31410,
+      "significance": "Harrison directly confronts and dismisses the Southern Democratic argument against federal election oversight — acknowledging that 'fraud' is the existing method, and that the threat of violence as its replacement ought to be a confession of shame rather than a political argument."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Administrative Survey — Revenue, Efficiency, and Departmental Performance",
+      "sentiment": 0.6,
+      "intensity": 0.2
+    },
+    {
+      "section": "Foreign Affairs Overview — European and Atlantic Relations",
+      "sentiment": 0.5,
+      "intensity": 0.3
+    },
+    {
+      "section": "Pan-American Affairs — Brazil, Central America, Latin American Commerce",
+      "sentiment": 0.55,
+      "intensity": 0.35
+    },
+    {
+      "section": "Fiscal Accounts — Revenue Surpluses, Bond Redemption, Silver Legislation",
+      "sentiment": 0.5,
+      "intensity": 0.3
+    },
+    {
+      "section": "Defense of McKinley Tariff — Refuting Domestic and Foreign Critics",
+      "sentiment": 0.45,
+      "intensity": 0.65
+    },
+    {
+      "section": "Reciprocity and Export Trade Expansion — Agricultural and Manufacturing Markets",
+      "sentiment": 0.75,
+      "intensity": 0.55
+    },
+    {
+      "section": "Steamship Lines, Australian Mail, and Infrastructure of Trade",
+      "sentiment": 0.6,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Affairs, Western Settlement, Water Rights, and Utah Polygamy",
+      "sentiment": 0.35,
+      "intensity": 0.4
+    },
+    {
+      "section": "Federal Election Law — Impassioned Defense of Voting Rights Enforcement",
+      "sentiment": 0.2,
+      "intensity": 0.85
+    },
+    {
+      "section": "Closing Legislative Agenda and Call to Action for the Short Session",
+      "sentiment": 0.55,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Enforce with vigor all laws intended to secure to citizens their constitutional rights in elections",
+    "Recommend legislation to make federal election supervision more effective, closing the gap in certification authority",
+    "Seek international agreement on bimetallism when favorable opportunity arises",
+    "Continue purchasing silver bullion at maximum monthly amounts under the Sherman Act",
+    "Pursue reciprocal trade agreements with coffee- and sugar-exporting nations under tariff act authority",
+    "Recommend raising the U.S. legation in Mexico City to first-class status",
+    "Support continued appropriations for coast-defense works and naval ordnance",
+    "Push for enactment of a permanent national bankrupt law",
+    "Support legislation for freight train coupler and brake safety standards",
+    "Advocate for a well-guarded charter for an International American Bank",
+    "Recommend increased compensation for Australian mail steamship service",
+    "Pursue arbitration settlement of Delagoa Bay Railway claim with Portugal",
+    "Press France to remove restrictions on American meat products",
+    "Work toward treaty revision with Japan that protects U.S. interests while satisfying Japan's legitimate expectations",
+    "Submit Brussels Conference acts to the Senate for ratification once Netherlands approves",
+    "Support legislation enabling the Post-Office Department to test telegraph use for written communications",
+    "Recommend legislation creating a commission or tribunal for Spanish and Mexican land grant title disputes",
+    "Ensure full appropriations are made for the Sioux Indian land cession agreements"
+  ],
+  "problemsIdentified": [
+    "McKinley Tariff misunderstood domestically and attacked by foreign critics as prohibitory and retaliatory",
+    "Baring Crisis monetary disturbances in England creating financial contagion affecting American markets",
+    "Depreciation in silver prices following the Sherman Silver Purchase Act passage",
+    "Lack of effective federal election law — current statute stops short of controlling the certification process",
+    "Election fraud and intimidation suppressing Black voter participation in the South",
+    "Insufficient American steamship capacity to support expanded reciprocal trade with Latin America and the Pacific",
+    "Australia mail contract expiring with colonies refusing renewal unless U.S. pays equitable share",
+    "Nicaragua Canal preliminary conditions not yet fully secured",
+    "Fur-seal property rights in the Bering Sea disputed by Great Britain without satisfactory arbitration framework",
+    "Fraudulent naturalization certificates issued in large numbers undermining citizenship integrity",
+    "Chinese laborer border crossing without adequate conventional regulation with Mexico and Great Britain",
+    "Hawaiian reciprocity treaty inadvertently breached by McKinley Tariff provisions without exception clause",
+    "Indian reservation land cession agreements confirmed by executive but lacking full congressional appropriations",
+    "Mormon Church doctrine of polygamy unchanged despite Woodruff letter advising against practice",
+    "Railroad workers killed and maimed at rate of 2,000 deaths and 20,000 injuries per year from unsafe couplers and brakes",
+    "Water supply and reservoir sites in arid Western regions at risk of monopolization by private corporations",
+    "Spanish and Mexican land grant title disputes retarding prosperity of large Western communities",
+    "Supreme Court caseload crisis requiring judicial relief legislation",
+    "Lottery companies using public mails for fraudulent and demoralizing appeals",
+    "Army desertion rate requiring legislative remedy (partially addressed by June 1890 act)",
+    "Public building expenditure legislation prone to abuse and pork-barrel spending",
+    "Persistent undervaluation of dutiable merchandise at customs ports creating revenue loss and discriminating against honest importers"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.55,
+    "international": 0.45
+  },
+  "geographicReferences": [
+    {
+      "name": "Western Hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Kongo Basin",
+      "type": "region"
+    },
+    {
+      "name": "Brussels",
+      "type": "city"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Salvador",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "San Jose de Guatemala",
+      "type": "city"
+    },
+    {
+      "name": "Champerico",
+      "type": "city"
+    },
+    {
+      "name": "Acapulco",
+      "type": "city"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Santiago",
+      "type": "city"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Peking",
+      "type": "city"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Samoan Islands",
+      "type": "region"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Kingdom of Hawaii",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Delagoa Bay",
+      "type": "region"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "City of Mexico",
+      "type": "city"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Norway",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Australia",
+      "type": "country"
+    },
+    {
+      "name": "Sydney",
+      "type": "city"
+    },
+    {
+      "name": "Auckland",
+      "type": "city"
+    },
+    {
+      "name": "San Francisco",
+      "type": "city"
+    },
+    {
+      "name": "Vancouver",
+      "type": "city"
+    },
+    {
+      "name": "New South Wales",
+      "type": "region"
+    },
+    {
+      "name": "New Zealand",
+      "type": "country"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Wyoming",
+      "type": "state"
+    },
+    {
+      "name": "Idaho",
+      "type": "state"
+    },
+    {
+      "name": "Utah",
+      "type": "region"
+    },
+    {
+      "name": "New Mexico",
+      "type": "region"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Galveston",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Gulf ports",
+      "type": "region"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "England",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Mexican territory",
+      "type": "region"
+    },
+    {
+      "name": "Northwest",
+      "type": "region"
+    },
+    {
+      "name": "Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Arid regions",
+      "type": "region"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    }
+  ]
+}

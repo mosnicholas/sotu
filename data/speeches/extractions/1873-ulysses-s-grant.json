@@ -1,0 +1,871 @@
+{
+  "speechId": "1873-ulysses-s-grant",
+  "summary": "Grant's Fifth Annual Message arrives at a moment of acute national crisis: the Panic of 1873, the most severe financial collapse in American history to that point, has shattered the post-Civil War prosperity and demands urgent legislative attention. Simultaneously, the seizure of the American-registered steamship Virginius by Spanish forces in Cuban waters, and the summary execution of fifty-three of its passengers and crew, has brought the United States to the brink of war with Spain. Grant must navigate these twin emergencies — economic catastrophe and diplomatic confrontation — while also addressing an extraordinarily broad policy agenda spanning currency reform, Indian policy, civil service reform, tariff revision, postal savings banks, expatriation law, Utah territorial governance, bankruptcy reform, Reconstruction civil rights, and the proposed admission of Colorado as a state. The speech is distinctive for its sweep and its candor about the financial crisis — Grant acknowledges the panic directly, refuses easy reassurance, and engages seriously with monetary theory, including competing visions of currency elasticity versus hard-money discipline. The Alabama Claims settlement with Britain and ongoing disputes with Spain over Cuba give the address a strongly international cast, while the treatment of African American civil rights and Indian policy reveal the fault lines of Reconstruction's waning.",
+  "analysis": "Grant's 1873 message is one of the most consequential SOTU addresses of the Gilded Age, arriving at the intersection of two foundational crises that would define the era. The Panic of 1873, triggered by the collapse of Jay Cooke & Company in September, had devastated financial markets and exposed the structural contradictions of post-Civil War capitalism. Grant's extended treatment of monetary policy — spanning hard money, specie resumption, currency elasticity, banking reserve requirements, and the pathologies of seasonal credit contraction — is remarkable for a presidential document. It reveals a president genuinely grappling with economic theory rather than merely issuing platitudes. His observation that currency hoarding during the panic inverted the usual pattern (holders clinging to paper rather than gold) reflects careful observation of novel financial behavior. His diagnosis of the seasonal credit cycle — surplus capital draining to financial centers during off-crop months, then stampeding back during harvest — anticipates later progressive critiques of the national banking system that would fuel agrarian populism in the 1880s and 1890s. Yet Grant's conclusion — that specie resumption is the ultimate cure — aligns him with hard-money orthodoxy, setting up the political battle over the Inflation Bill that he would veto in 1874.\n\nThe Virginius affair dominates the international sections and represents the first serious war scare of the Gilded Age. Grant's measured but firm response — demanding reparations while authorizing naval mobilization — reveals the diplomacy of a former general: controlled escalation, face-saving for Spain, but unmistakable assertion of American sovereignty on the high seas. His citation of the 1858 Senate resolution on freedom of the seas signals the constitutional weight he attaches to the incident. That the affair is 'in the course of satisfactory adjustment' by the time he writes reflects skilled back-channel diplomacy, but Grant clearly wants Congress to understand how close to war the nation came.\n\nThe Cuba passages are historically striking. Grant articulates a proto-interventionist position — moral condemnation of slavery in Cuba as the root cause of colonial instability — while stopping short of recognizing the Cuban insurgency. His analysis of the 'proslavery and aristocratic party' in Havana as more dangerous than the Yara insurgents, because it operates through formal channels while subverting liberal governance, is a sophisticated reading of colonial politics. The speech thus anticipates the debates that would culminate in 1898, twenty-five years later.\n\nThe Indian policy section, brief but revealing, shows the Grant Peace Policy in its contradictions: assimilation and territorial concentration pursued simultaneously, with punishment for those 'found off their reservations.' The proposal to give Indian Territory a Territorial government — with treaty protections and homestead moratorium — reflects genuine paternalistic care alongside structural displacement. The treatment of civil rights for freedmen, relegated to a single sentence at the very end, is a telling structural choice: after thousands of words on monetary policy, foreign relations, and postal statistics, emancipated Americans receive one clause. This compression captures the fading political energy of Reconstruction with painful clarity.\n\nGrant's proposed constitutional amendments — a line-item veto and restrictions on legislation during extra sessions — are rarely discussed but represent a coherent theory of executive power and legislative discipline. They reflect his frustration with the 'logrolling' and appropriations abuses of late-session Congresses, a frustration that would grow throughout the Gilded Age. The call for civil service reform, now in its third successive message, reads increasingly plaintive — Grant acknowledges that without Congressional enforcement, his own rules are meaningless.",
+  "topics": [
+    {
+      "name": "Panic of 1873 and Currency Reform",
+      "relevance": 0.22
+    },
+    {
+      "name": "Virginius Affair and U.S.-Spain Diplomatic Crisis",
+      "relevance": 0.14
+    },
+    {
+      "name": "Cuban Slavery, Colonialism, and Insurrection",
+      "relevance": 0.1
+    },
+    {
+      "name": "Alabama Claims, Geneva Arbitration, and U.S.-Britain Relations",
+      "relevance": 0.08
+    },
+    {
+      "name": "Specie Resumption and National Banking System",
+      "relevance": 0.08
+    },
+    {
+      "name": "Indian Policy, Reservation System, and Territorial Governance",
+      "relevance": 0.06
+    },
+    {
+      "name": "Civil Service Reform and Patronage",
+      "relevance": 0.05
+    },
+    {
+      "name": "Post-Office Operations and Postal Savings Banks",
+      "relevance": 0.05
+    },
+    {
+      "name": "Expatriation Law and American Citizenship Abroad",
+      "relevance": 0.04
+    },
+    {
+      "name": "Cheap Transportation, Canals, and Inland Navigation",
+      "relevance": 0.04
+    },
+    {
+      "name": "Navy Modernization and Naval Readiness",
+      "relevance": 0.03
+    },
+    {
+      "name": "War Department and Army Reorganization",
+      "relevance": 0.03
+    },
+    {
+      "name": "Public Land Disposal and Homestead Settlement",
+      "relevance": 0.03
+    },
+    {
+      "name": "Fraudulent Claims Against the Government",
+      "relevance": 0.03
+    },
+    {
+      "name": "Utah Territory and Judicial Anarchy",
+      "relevance": 0.02
+    },
+    {
+      "name": "Colorado Statehood and Western Irrigation",
+      "relevance": 0.02
+    },
+    {
+      "name": "Constitutional Amendments: Line-Item Veto and Extra Sessions",
+      "relevance": 0.02
+    },
+    {
+      "name": "Civil Rights for Freedmen and General Amnesty",
+      "relevance": 0.02
+    },
+    {
+      "name": "District of Columbia Improvements and University Proposal",
+      "relevance": 0.02
+    },
+    {
+      "name": "Bankruptcy Law Reform",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 9
+    },
+    {
+      "name": "Virginius",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Alabama (Confederate commerce raider)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Geneva Tribunal of Arbitration",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Attorney-General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "National Banks",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bureau of Education",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Court of Claims",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Southern Claims Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil-Service Board",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Orange Free State",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Emperor of China",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Count Corti",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Emperor of Germany",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Sultan of Acheen",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "King of the Netherlands",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Queen Victoria (Her Majesty's Government)",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Florida (Confederate commerce raider)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Shenandoah (Confederate commerce raider)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Washington",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Expatriation Act of 1868",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Bankruptcy Act of 1867",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Homestead Laws",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Panic of 1873",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Specie Resumption",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Freedom of the Seas",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Perpetual Allegiance",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Civil Service Reform",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Reconstruction",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Cuban Insurrection (Ten Years War)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Chinese Coolie Trade",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia Board of Public Works",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Vienna International Exhibition",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Colorado",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "New York State Canal (Erie Canal)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Illinois Canal",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Amazon River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Lake of the Woods",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Missouri River",
+      "type": "region",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "the capture upon the high seas of a vessel bearing our flag has for a time threatened the most serious consequences, and has agitated the public mind from one end of the country to the other",
+      "startIndex": 182,
+      "endIndex": 370,
+      "significance": "Grant opens by framing the Virginius affair as a near-casus belli, signaling its centrality to the address and preparing Congress for his assertion of executive military authority in mobilizing the Navy."
+    },
+    {
+      "text": "My own judgment is that, however much individuals may have suffered, one long step has been taken toward specie payments; that we can never have permanent prosperity until a specie basis is reached",
+      "startIndex": 11800,
+      "endIndex": 11998,
+      "significance": "Grant's hard-money position, articulated amid the worst financial panic since the republic's founding, commits him to specie resumption as the organizing principle of economic recovery — a stance that will define Republican fiscal orthodoxy for two decades."
+    },
+    {
+      "text": "fifty-three of her passengers and crew were inhumanly, and, so far at least as relates to those who were citizens of the United States, without due process of law, put to death",
+      "startIndex": 19800,
+      "endIndex": 19978,
+      "significance": "The most charged language in the speech, directly accusing Spain of summary execution of American citizens. The phrase 'without due process of law' frames the atrocity in constitutional terms, strengthening the legal basis for American demands."
+    },
+    {
+      "text": "The proslavery and aristocratic party in Cuba is gradually arraigning itself in more and more open hostility and defiance of the home government",
+      "startIndex": 22100,
+      "endIndex": 22250,
+      "significance": "Grant's diagnosis of the reactionary Cuban planter class as the principal obstacle to reform is a prescient structural analysis that anticipates the configuration of interests that will produce the 1898 crisis."
+    },
+    {
+      "text": "I suggest for your consideration the enactment of a law to better secure the civil rights which freedom should secure, but has not effectually secured, to the enfranchised slave.",
+      "startIndex": 52800,
+      "endIndex": 52977,
+      "significance": "The final sentence of the address, brief and almost perfunctory after thousands of words on other topics, reveals the declining priority of Reconstruction civil rights — this passage anticipates the Civil Rights Act of 1875 but also reflects the political exhaustion of Radical Reconstruction."
+    },
+    {
+      "text": "Elasticity to our circulating medium, therefore, and just enough of it to transact the legitimate business of the country and to keep all industries employed, is what is most to be desired.",
+      "startIndex": 13200,
+      "endIndex": 13390,
+      "significance": "Grant's articulation of 'elasticity' as the monetary ideal captures the central tension of Gilded Age political economy between hard-money orthodoxy and the needs of an expanding agricultural and industrial economy — a tension that will fuel the Greenback and Populist movements."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Survey of the Year's Events",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Foreign Relations — Routine Diplomatic Affairs",
+      "sentiment": 0.3,
+      "intensity": 0.2
+    },
+    {
+      "section": "Alabama Claims Settlement and British Boundary Disputes",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Cuba, Spain, and the Virginius Crisis",
+      "sentiment": -0.5,
+      "intensity": 0.8
+    },
+    {
+      "section": "Financial Panic and Currency Reform",
+      "sentiment": -0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Treasury, Banking, and Specie Resumption",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Departmental Reports and Administrative Concerns",
+      "sentiment": 0.2,
+      "intensity": 0.2
+    },
+    {
+      "section": "Indian Policy and Western Settlement",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Civil Service Reform and Constitutional Amendments",
+      "sentiment": 0,
+      "intensity": 0.4
+    },
+    {
+      "section": "Colorado Statehood, Amnesty, and Civil Rights Coda",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    }
+  ],
+  "commitments": [
+    "Authorize the Secretary of the Navy to put the Navy on a war footing in response to the Virginius seizure",
+    "Recommend Congress create a commission to audit and pay direct losses from Alabama, Florida, and Shenandoah depredations",
+    "Recommend early passage of an act to pay the $1,929,819 arbitration award to Britain",
+    "Recommend legislation creating a special court to adjudicate alien claims arising from the Civil War insurrection",
+    "Recommend legislation to clarify expatriation law, including the status of American women marrying foreigners and children born abroad",
+    "Recommend Congress inquire whether additional legislation is needed to suppress the Chinese coolie trade",
+    "Recommend Congress provide national banks with expanded note-issuance authority through a seasonal bond-pledge mechanism",
+    "Recommend prohibition of national banks paying interest on deposits and requiring reserve maintenance in their own vaults",
+    "Recommend establishment of clearing houses to force bank note redemption",
+    "Recommend revision and codification of tariff laws and opening of additional mints",
+    "Recommend extension of free mail delivery to all cities with populations of at least 10,000",
+    "Recommend establishment of United States postal savings depositories",
+    "Recommend legislation to provide courts in Utah Territory with a lawful means of obtaining jurors",
+    "Recommend repeal of involuntary bankruptcy provisions of the Bankruptcy Act of 1867",
+    "Recommend legislation requiring early presentation of claims against the United States",
+    "Recommend an enabling act for Colorado statehood",
+    "Recommend a canal for irrigation from the eastern slope of the Rocky Mountains to the Missouri River with alternate section land grants",
+    "Recommend authorization for a naval vessel to explore the Amazon River and Madeira River for trade opportunities",
+    "Recommend a special Census in 1875 in advance of the national centennial",
+    "Recommend general amnesty for former Confederates still under disability",
+    "Recommend legislation to better secure civil rights for freedmen",
+    "Recommend Congress consider establishing a university of the highest class in the District of Columbia",
+    "Recommend a special Congressional committee to work with the Civil Service Board to devise enforceable rules",
+    "Recommend legislation for a line-item veto constitutional amendment",
+    "Recommend constitutional amendment restricting extra-session Congressional legislation to Executive-designated subjects",
+    "Recommend a protectorate over Santo Domingo be considered by Congress",
+    "Recommend liberal Government policy and financial contribution toward District of Columbia improvements"
+  ],
+  "problemsIdentified": [
+    "The Panic of 1873 has devastated fortunes, disrupted commerce, and reduced government revenues",
+    "The seizure of the Virginius by Spanish forces and execution of 53 passengers and crew threatens war",
+    "Cuban slavery and colonial misrule perpetuate instability and threaten American interests",
+    "Reactionary proslavery planters in Cuba are defeating liberal reforms and prolonging insurrection",
+    "Currency inelasticity causes seasonal financial crises as capital concentrates in financial centers during off-harvest months",
+    "Overreliance on credit-based currency prevents specie resumption and creates structural instability",
+    "Excessive national bank speculation fueled by deposit interest and callable reserves contributed to the panic",
+    "American shipbuilding and carrying trade remain undercompetitive despite recent improvement; $80 million annually paid to foreign shipping",
+    "Utah Territory courts are paralyzed — the Supreme Court ruling in Clinton v. Englebrecht has left the territory without functioning jury trials",
+    "Involuntary bankruptcy law is being weaponized by aggressive creditors against solvent businesses during the financial stringency",
+    "Fraudulent and fabricated claims against the government are accumulating rapidly, especially Civil War claims",
+    "Expatriation law is undefined, creating abuses where persons born abroad claim American protection from foreign military service",
+    "Army medical, pay, and ordnance departments are understaffed with vacancies creating operational deficiencies",
+    "Naval forces were inadequate for the Virginius crisis, exposing systemic weakness",
+    "Government revenues are likely to fall short of expenditures in the current fiscal year due to the panic",
+    "Civil service rules lack Congressional enforcement and are routinely ignored in favor of patronage",
+    "Venezuelan government refuses to honor its obligations under the 1866 joint commission",
+    "Foreign claims against the United States from the Civil War period remain unresolved",
+    "Indian-white conflicts continue as settlement encroaches on reservations",
+    "Chinese coolie trade continues despite congressional concern",
+    "Pension fraud is a persistent problem requiring stronger legislative safeguards",
+    "Ottoman and Egyptian judicial reforms threaten consular jurisdiction without Congressional authorization for change",
+    "Railroad and postal expansion is outpacing revenue growth, creating Post Office deficits",
+    "Arid belt between the Missouri River and Rocky Mountains is unproductive for lack of irrigation"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.58,
+    "international": 0.42
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Vienna",
+      "type": "city"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Geneva",
+      "type": "city"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Santiago de Cuba",
+      "type": "city"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Acheen (Aceh)",
+      "type": "region"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Orange Free State",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "Porto Rico (Puerto Rico)",
+      "type": "region"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Caribbean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the high seas",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Hudson River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Michigan",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Illinois River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Clair Flats",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Amazon River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Madeira River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Lake of the Woods",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region"
+    },
+    {
+      "name": "Kansas",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Utah Territory",
+      "type": "territory"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "the South",
+      "type": "region"
+    },
+    {
+      "name": "the West",
+      "type": "region"
+    },
+    {
+      "name": "the East",
+      "type": "region"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Melbourne",
+      "type": "city"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Norway",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Newfoundland",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "the Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "the Pacific coast",
+      "type": "region"
+    }
+  ]
+}

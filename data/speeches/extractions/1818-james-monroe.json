@@ -1,0 +1,632 @@
+{
+  "speechId": "1818-james-monroe",
+  "summary": "Monroe's Second Annual Message of 1818 is delivered at a moment of striking national confidence — a buoyant economy, surging revenues, and peaceful foreign relations — yet the speech is most consequential for its extended, legally careful justification of Andrew Jackson's military incursion into Spanish Florida during the First Seminole War. Monroe must thread an extraordinarily delicate needle: defending Jackson's seizure of Pensacola and St. Marks as acts of legitimate self-defense under the law of nations, while simultaneously ordering the posts restored to Spain and disclaiming any intent to alter formal diplomatic relations — a power reserved to Congress. The speech also reflects the Era of Good Feelings in its expansive optimism about westward growth, federal revenues, manufacturing protection, and the admission of Illinois as the newest state. Most chilling to modern eyes is Monroe's frank articulation of an assimilationist-exterminationist logic toward Native peoples: arguing that independent Indian communities cannot survive within a 'civilized' population and that U.S. control must become 'complete and undisputed.' The speech thus captures a republic simultaneously celebrating its ideals and rationalizing imperial expansion — diplomatic, territorial, and cultural — across its continental borderlands.",
+  "analysis": "Monroe's 1818 message is a masterwork of executive self-justification dressed in the language of legal restraint. The Florida crisis dominates the speech's intellectual core, and Monroe's handling of it reveals the constitutional and diplomatic tensions inherent in republican empire-building. He must simultaneously defend Jackson — whose execution of orders had dramatically exceeded their stated scope, including the execution of British subjects Arbuthnot and Ambrister — while preserving the fiction that the United States harbors no territorial ambitions and that relations with Spain remain unaltered. The rhetorical strategy Monroe employs is layered: first, he establishes Florida as a failed state, a 'derelict' territory harboring outlaws, escaped slaves, and 'savage' tribes beyond Spain's meaningful control. This framing is crucial — it allows Monroe to argue that American military action was not aggression against a sovereign but suppression of a lawless combination operating in a political vacuum. Second, he invokes the 'right of self-defense' as essentially unlimited, arguing that an imaginary boundary line cannot protect enemies who use it as a shield. This doctrine anticipates later American rationales for cross-border military action by more than a century. Third, by ordering the prompt restitution of the seized posts, Monroe insulates the executive from the charge of warmongering and explicitly acknowledges that altering diplomatic relations is Congress's prerogative — a rare and politically significant concession to legislative authority.\n\nThe speech also illuminates the racial and ethnic hierarchies structuring American policy in 1818. Native peoples are consistently described through a vocabulary of savagery and ferocity, their military resistance framed as atrocity while American military action is framed as civilizing order. The passage on Indian policy is particularly revealing: Monroe articulates a 'benevolent' assimilation program, but his logic — that 'independent savage communities can not long exist within the limits of a civilized population' — is a frank prediction of extinction masquerading as humanitarian concern. The dissolution of tribal independence is presented not as a choice but as an inevitable historical law, one that the United States can at most manage compassionately. This framing will echo through decades of subsequent removal and reservation policy.\n\nEconomically, the speech radiates the optimism of the Era of Good Feelings. Revenue figures are cited with visible pride — $26 million projected for customs alone — and Monroe uses the occasion to advocate cautiously for continued tariff protection for domestic manufactures, a politically sensitive issue that foreshadows the coming sectional battles over protectionism. The admission of Illinois is celebrated not merely as a demographic milestone but as philosophical proof of the viability of republican federalism at continental scale — a direct rebuttal to classical political theory that republics must remain small to survive. Monroe's argument that expanding the number of states diminishes rather than increases threats to state autonomy is a sophisticated piece of constitutional reasoning that reflects the nationalist-but-federal optimism of the immediate post-war moment.\n\nThe South American independence movements receive careful, neutral treatment. Monroe's government is gathering intelligence, maintaining impartiality, and watching the Concert of Europe's potential intervention with cautious hope that force will be withheld. This passage anticipates the fully developed Monroe Doctrine five years later — the fundamental logic of hemispheric separation and non-European intervention is already present in embryonic form. The speech thus sits at an extraordinary historical hinge: looking backward at the unresolved legacies of Spanish colonialism and Indian dispossession, and forward toward continental empire and hemispheric hegemony.",
+  "topics": [
+    {
+      "name": "First Seminole War and Military Incursion into Spanish Florida",
+      "relevance": 0.3
+    },
+    {
+      "name": "U.S.-Spain Diplomatic Relations and Florida Territorial Claims",
+      "relevance": 0.2
+    },
+    {
+      "name": "Native American Policy, Forced Cessions, and Assimilation Doctrine",
+      "relevance": 0.12
+    },
+    {
+      "name": "Fiscal Health, Treasury Revenue, and Public Debt Reduction",
+      "relevance": 0.08
+    },
+    {
+      "name": "South American Independence Movements and U.S. Neutrality",
+      "relevance": 0.07
+    },
+    {
+      "name": "Commercial Negotiation with Great Britain and Trade Reciprocity",
+      "relevance": 0.06
+    },
+    {
+      "name": "Domestic Manufacturing Protection and Tariff Policy",
+      "relevance": 0.05
+    },
+    {
+      "name": "Western Expansion, Statehood, and Federalist Consolidation",
+      "relevance": 0.05
+    },
+    {
+      "name": "Coastal and Inland Military Defense and Fortification",
+      "relevance": 0.03
+    },
+    {
+      "name": "Naval Operations in the Mediterranean and Gulf of Mexico",
+      "relevance": 0.02
+    },
+    {
+      "name": "Governance and Legislative Authority over the District of Columbia",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Chili",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Board of Commissioners",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Seminole",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Quapaw tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Great Osages",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Little Osages",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Chickasaws",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Choctaws",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Arbuthnot",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Ambristie",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Allied Powers",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Barbary Powers",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Amelia Island",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Florida",
+      "type": "region",
+      "mentions": 14
+    },
+    {
+      "name": "Pensacola",
+      "type": "city",
+      "mentions": 4
+    },
+    {
+      "name": "St. Augustine",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "St. Marks",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "Illinois",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Louisiana debt",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of 1795",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Commercial convention with Great Britain",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1802",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of April 20 (collection laws amendment)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Revolutionary pensions act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Right of Self-Defense",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Law of Nations",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Civilization vs. Savagery",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Federalism",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Banda Oriental",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Entre Rios",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Paraguay",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Santa Fee",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Monte Video",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Aix-la-Chapelle",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water",
+      "mentions": 2
+    },
+    {
+      "name": "Yellow Stone River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Mandan village",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Divine Providence",
+      "type": "concept",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The right of self defense never ceases. It is among the most sacred, and alike necessary to nations and to individuals, and whether the attack be made by Spain herself or by those who abuse her power, its obligation is not the less strong.",
+      "startIndex": 5820,
+      "endIndex": 6040,
+      "significance": "Monroe's most concentrated legal-philosophical claim: a near-unlimited national right of self-defense that transcends the identity of the attacker. This doctrine justifies Jackson's actions without blaming Spain directly, and foreshadows doctrines of hot pursuit and preemptive self-defense used in later American foreign policy."
+    },
+    {
+      "text": "Experience has clearly demonstrated that independent savage communities can not long exist within the limits of a civilized population. The progress of the latter has almost invariably terminated in the extinction of the former",
+      "startIndex": 12100,
+      "endIndex": 12330,
+      "significance": "A candid articulation of what would become the ideological foundation of Indian removal policy. Monroe frames extinction as historical inevitability and assimilation as humanitarian intervention, establishing the rhetorical template that Andrew Jackson would later use more aggressively."
+    },
+    {
+      "text": "In pursuing these savages to an imaginary line in the woods it would have been the height of folly to have suffered that line to protect them.",
+      "startIndex": 8500,
+      "endIndex": 8645,
+      "significance": "Monroe dismisses the U.S.-Florida boundary as an 'imaginary line,' asserting a right of cross-border military pursuit. This passage directly legalizes Jackson's unauthorized territorial invasion and establishes a precedent for disregarding sovereignty boundaries when pursuing non-state actors."
+    },
+    {
+      "text": "By extending our Government on the principles of our Constitution over the vast territory within our limits, on the Lakes and the Mississippi and its numerous streams, new life and vigor are infused into every part of our system.",
+      "startIndex": 14200,
+      "endIndex": 14430,
+      "significance": "Monroe articulates the expansionist nationalist vision of the Era of Good Feelings — that continental growth strengthens rather than strains republican government. This rebuts classical fears about large republics and provides the ideological scaffolding for Manifest Destiny."
+    },
+    {
+      "text": "Men who thus connect themselves with savage communities and stimulate them to war...deserve to be viewed in a worse light than the savages.",
+      "startIndex": 5200,
+      "endIndex": 5370,
+      "significance": "Monroe's justification for the executions of Arbuthnot and Ambrister — British subjects — by Jackson's forces. By placing white men who 'go native' below even 'savages' in the moral hierarchy, Monroe deflects the diplomatic crisis while reinforcing racial-civilizational ideology."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: National Abundance and Providential Gratitude",
+      "sentiment": 0.8,
+      "intensity": 0.4
+    },
+    {
+      "section": "British Commercial Negotiation: Optimistic Diplomatic Progress",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "Spanish Relations and the Florida Crisis: Building the Case for Action",
+      "sentiment": -0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Justification of Military Action: Asserting Self-Defense and Condemning Savagery",
+      "sentiment": -0.2,
+      "intensity": 0.85
+    },
+    {
+      "section": "Restitution and Constitutional Restraint: Executive Deference to Congress",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "South American Independence and European Mediation: Cautious Optimism",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Domestic Fiscal Success and Revenue Surplus",
+      "sentiment": 0.75,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Policy: Assimilation, Cessions, and Frontier Security",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Illinois Statehood, Western Expansion, and Federalist Optimism",
+      "sentiment": 0.85,
+      "intensity": 0.6
+    },
+    {
+      "section": "Closing: Providence, National Blessings, and Posterity",
+      "sentiment": 0.9,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Continue negotiation with Great Britain on a comprehensive commercial convention covering all major bilateral concerns",
+    "Maintain the extension of the existing Anglo-American commercial convention for at least eight years pending the outcome of negotiations",
+    "Lay before Congress all documents relating to the Florida military operations, including Jackson's instructions, correspondence, and the Arbuthnot and Ambrister court-martial proceedings",
+    "Restore Pensacola unconditionally and St. Marks conditionally to Spanish authority",
+    "Continue the coastal and inland fortification survey and present Congress with a general defense plan",
+    "Establish military posts at the mouth of the Yellowstone River, the Mandan village on the Missouri, and at the mouth of the St. Peters River on the Mississippi",
+    "Continue ongoing treaty negotiations with tribes in Illinois Territory and with the Choctaws",
+    "Present Congress with commissioner reports on the state of South American independence movements",
+    "Lay before Congress a naval depot site recommendation from the Board of Commissioners",
+    "Submit to Congress the question of expanded tariff protection for domestic manufactures",
+    "Recommend that Congress consider legislative arrangements for the governance of the District of Columbia"
+  ],
+  "problemsIdentified": [
+    "Spain's failure to honor the Convention of 1802 or provide indemnity to American citizens for spoliation claims",
+    "Spain's inability or unwillingness to exercise sovereignty over Florida, leaving it a haven for outlaws, escaped slaves, and hostile tribes",
+    "The Seminole War, attributed to foreign adventurers manipulating tribal grievances and inciting attacks on American citizens",
+    "Cross-border raids and violation of U.S. revenue and anti-slave-trade laws by combinations operating from Florida",
+    "The near-total extinction of effective Spanish authority in Florida, creating a power vacuum exploited by buccaneers and international adventurers",
+    "Spanish officers in Florida actively supplying and encouraging Seminole hostilities in violation of the 1795 treaty",
+    "The ongoing civil war between Spain and its South American colonies, with uncertain prospects for European military intervention",
+    "The potential for European allied powers to intervene forcibly in the Western Hemisphere in the South American independence conflicts",
+    "The long-term threat of independent Native American communities resisting assimilation within expanding U.S. settlement",
+    "The constitutional inadequacy of the District of Columbia's governance structure, which denies residents legislative participation",
+    "The need for continued tariff protection for domestic manufactures still vulnerable to foreign competition"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.4,
+    "international": 0.6
+  },
+  "geographicReferences": [
+    {
+      "name": "Florida",
+      "type": "territory"
+    },
+    {
+      "name": "Pensacola",
+      "type": "city"
+    },
+    {
+      "name": "St. Augustine",
+      "type": "city"
+    },
+    {
+      "name": "Amelia Island",
+      "type": "region"
+    },
+    {
+      "name": "St. Marks",
+      "type": "city"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Chili",
+      "type": "country"
+    },
+    {
+      "name": "Banda Oriental",
+      "type": "region"
+    },
+    {
+      "name": "Entre Rios",
+      "type": "region"
+    },
+    {
+      "name": "Paraguay",
+      "type": "country"
+    },
+    {
+      "name": "Santa Fee",
+      "type": "city"
+    },
+    {
+      "name": "Monte Video",
+      "type": "city"
+    },
+    {
+      "name": "La Plata",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Aix-la-Chapelle",
+      "type": "city"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Indiana",
+      "type": "state"
+    },
+    {
+      "name": "Ohio",
+      "type": "state"
+    },
+    {
+      "name": "Michigan Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Illinois Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Arkansas",
+      "type": "region"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Yellowstone River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Peters River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "the Lakes",
+      "type": "region"
+    },
+    {
+      "name": "the Western country",
+      "type": "region"
+    },
+    {
+      "name": "the Atlantic States",
+      "type": "region"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "the northern boundaries",
+      "type": "region"
+    },
+    {
+      "name": "the southern coast",
+      "type": "region"
+    }
+  ]
+}

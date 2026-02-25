@@ -2,167 +2,300 @@
   "themes": [
     {
       "id": "national-defense",
-      "name": "National Defense and Military Affairs",
-      "description": "The organization, funding, readiness, and deployment of American military power, from the founding-era debates over standing armies to modern nuclear deterrence and global force projection.",
+      "name": "National Defense & Military Affairs",
+      "description": "The organization, funding, doctrine, and deployment of American military power, from the earliest militia debates through the standing army, nuclear deterrence, and global force projection.",
       "children": [
         {
-          "id": "national-defense/military-readiness",
-          "name": "Military Readiness and Force Structure",
-          "description": "The size, composition, training, and equipment of the armed forces, including debates over standing armies versus militias, army reorganization, and peacetime preparedness.",
-          "parentId": "national-defense",
-          "children": []
-        },
-        {
-          "id": "national-defense/naval-power",
-          "name": "Naval Power and Maritime Defense",
-          "description": "The construction, maintenance, and strategic deployment of naval forces, including harbor fortifications, merchant marine support, and the logic of sea power.",
+          "id": "national-defense/military-organization",
+          "name": "Military Organization & Readiness",
+          "description": "The structure, recruitment, training, and readiness of American armed forces, including debates over standing armies versus citizen militias, conscription, and force modernization.",
           "parentId": "national-defense",
           "children": []
         },
         {
           "id": "national-defense/defense-spending",
-          "name": "Defense Spending and Military Budget",
-          "description": "Appropriations, procurement, and fiscal debates surrounding the cost of maintaining military forces and infrastructure in both peacetime and wartime.",
+          "name": "Defense Spending & Procurement",
+          "description": "Appropriations for military forces, weapons systems, and defense infrastructure, including debates over the appropriate level of peacetime and wartime defense expenditure.",
+          "parentId": "national-defense",
+          "children": []
+        },
+        {
+          "id": "national-defense/naval-power",
+          "name": "Naval Power & Maritime Defense",
+          "description": "The construction, organization, and deployment of naval forces to protect American commerce, coastlines, and interests at sea, from the early frigate navy through the modern fleet.",
           "parentId": "national-defense",
           "children": []
         },
         {
           "id": "national-defense/nuclear-weapons",
-          "name": "Nuclear Weapons, Arms Control, and Deterrence",
-          "description": "The development, limitation, and abolition of nuclear arsenals, including strategic deterrence doctrine, arms reduction treaties, and nonproliferation efforts.",
+          "name": "Nuclear Weapons & Strategic Deterrence",
+          "description": "The development, deployment, and control of nuclear and thermonuclear weapons, including deterrence doctrine, arms control negotiations, and the strategic balance with adversaries.",
           "parentId": "national-defense",
           "children": []
         },
         {
-          "id": "national-defense/homeland-security",
-          "name": "Homeland Security and Domestic Defense",
-          "description": "The protection of the American homeland from attack, terrorism, and sabotage, including intelligence integration, bioterrorism preparedness, and border defense infrastructure.",
+          "id": "national-defense/coastal-fortifications",
+          "name": "Coastal Fortifications & Homeland Defense",
+          "description": "Physical defense infrastructure protecting American territory, including harbor fortifications, coastal artillery, civil defense planning, and later missile defense systems.",
+          "parentId": "national-defense",
+          "children": []
+        },
+        {
+          "id": "national-defense/veterans",
+          "name": "Veterans, Pensions & Military Welfare",
+          "description": "Policies providing for the care, compensation, and reintegration of military veterans, including pension systems, disability benefits, healthcare, and survivor support.",
           "parentId": "national-defense",
           "children": []
         }
       ]
     },
     {
-      "id": "war-and-armed-conflict",
-      "name": "War, Armed Conflict, and Military Operations",
-      "description": "The conduct, justification, strategy, and consequences of specific wars and military engagements involving the United States, from the Tripolitan War through the global war on terror.",
+      "id": "war-conflict",
+      "name": "War, Military Conflict & Peace",
+      "description": "The causes, conduct, justification, and resolution of specific armed conflicts in which the United States was a belligerent or major participant, and subsequent peace-making efforts.",
       "children": [
         {
-          "id": "war-and-armed-conflict/war-aims",
-          "name": "War Aims, Justification, and Grand Strategy",
-          "description": "Presidential articulation of why the nation is at war, what it seeks to achieve, and the overarching military and political strategy for prosecuting the conflict.",
-          "parentId": "war-and-armed-conflict",
+          "id": "war-conflict/war-justification",
+          "name": "War Justification & Strategic Framing",
+          "description": "Presidential explanations for the origins and moral justification of military conflicts, including the framing of enemies, war aims, and the articulation of national grievances.",
+          "parentId": "war-conflict",
           "children": []
         },
         {
-          "id": "war-and-armed-conflict/wartime-mobilization",
-          "name": "Wartime Mobilization and Industrial Production",
-          "description": "The conversion of the civilian economy to military purposes, including manpower conscription, armaments production targets, rationing, and home-front sacrifice.",
-          "parentId": "war-and-armed-conflict",
+          "id": "war-conflict/military-operations",
+          "name": "Military Operations & Campaign Progress",
+          "description": "Reporting on the operational conduct of wars, including battlefield victories and defeats, naval engagements, territorial gains, and the performance of commanders and troops.",
+          "parentId": "war-conflict",
           "children": []
         },
         {
-          "id": "war-and-armed-conflict/war-finance",
-          "name": "War Finance and Wartime Fiscal Policy",
-          "description": "Taxation, borrowing, bond drives, and currency measures adopted to fund military operations and manage wartime economic pressures.",
-          "parentId": "war-and-armed-conflict",
+          "id": "war-conflict/war-finance",
+          "name": "War Finance & Economic Mobilization",
+          "description": "The fiscal and economic dimensions of wartime, including war loans, taxation for military purposes, industrial mobilization, price controls, and rationing.",
+          "parentId": "war-conflict",
           "children": []
         },
         {
-          "id": "war-and-armed-conflict/peace-negotiations",
-          "name": "Peace Negotiations, Armistice, and Post-War Settlement",
-          "description": "Diplomatic efforts to end hostilities, secure favorable peace terms, and establish durable postwar order, including demobilization and veterans' reintegration.",
-          "parentId": "war-and-armed-conflict",
+          "id": "war-conflict/peace-negotiations",
+          "name": "Peace Negotiations & Post-War Settlement",
+          "description": "Efforts to end armed conflicts through diplomacy, including armistice negotiations, peace treaties, territorial settlements, and the management of post-war transitions.",
+          "parentId": "war-conflict",
           "children": []
         },
         {
-          "id": "war-and-armed-conflict/counterterrorism",
-          "name": "Counterterrorism and Irregular Warfare",
-          "description": "Military, intelligence, and law enforcement operations against non-state actors, terrorist organizations, and insurgencies threatening American interests at home and abroad.",
-          "parentId": "war-and-armed-conflict",
+          "id": "war-conflict/domestic-insurrection",
+          "name": "Domestic Insurrection & Civil Conflict",
+          "description": "Internal armed uprisings and civil wars, including the suppression of rebellions, constitutional questions of federal authority to use force domestically, and reconstruction after civil strife.",
+          "parentId": "war-conflict",
           "children": []
         }
       ]
     },
     {
       "id": "foreign-policy",
-      "name": "Foreign Policy, Diplomacy, and International Relations",
-      "description": "The conduct of American relations with foreign nations and international bodies, including treaty-making, diplomatic recognition, alliance management, and the articulation of foreign policy doctrines.",
+      "name": "Foreign Policy & International Relations",
+      "description": "The principles, doctrines, and conduct of American relations with foreign nations, alliances, and international organizations, including the foundational debates over engagement and non-entanglement.",
       "children": [
         {
-          "id": "foreign-policy/diplomatic-relations",
-          "name": "Bilateral Diplomatic Relations and Treaty Obligations",
-          "description": "The maintenance of formal relations with specific foreign nations, negotiation and enforcement of treaties, and resolution of bilateral disputes and claims.",
+          "id": "foreign-policy/diplomacy",
+          "name": "Bilateral Diplomacy & Treaty Relations",
+          "description": "The management of specific bilateral relationships with foreign powers, including treaty negotiation and implementation, claims settlements, and the conduct of formal diplomatic missions.",
+          "parentId": "foreign-policy",
+          "children": []
+        },
+        {
+          "id": "foreign-policy/neutrality-doctrine",
+          "name": "Neutrality, Non-Entanglement & Isolationism",
+          "description": "The recurring debate over American engagement or abstention from foreign conflicts, alliances, and international commitments, from Washington's Farewell Address through twentieth-century isolationism.",
           "parentId": "foreign-policy",
           "children": []
         },
         {
           "id": "foreign-policy/hemispheric-policy",
-          "name": "Western Hemisphere Policy and the Monroe Doctrine",
-          "description": "American policy toward Latin America and Canada, including the Monroe Doctrine's prohibition on European colonization, non-intervention principles, and inter-American cooperation.",
+          "name": "Western Hemisphere Policy & the Monroe Doctrine",
+          "description": "American claims to special authority and responsibility in the Western Hemisphere, including the Monroe Doctrine, Roosevelt Corollary, Good Neighbor Policy, and inter-American diplomacy.",
           "parentId": "foreign-policy",
           "children": []
         },
         {
-          "id": "foreign-policy/great-power-competition",
-          "name": "Great Power Competition and Alliance Management",
-          "description": "Relations with major world powers including European states, the Soviet Union, Russia, and China, including alliance commitments, superpower rivalry, and balance-of-power diplomacy.",
+          "id": "foreign-policy/collective-security",
+          "name": "Alliances, Collective Security & International Organizations",
+          "description": "American participation in multilateral security arrangements, from wartime coalitions through NATO and the United Nations, including debates over burden-sharing and sovereignty.",
           "parentId": "foreign-policy",
           "children": []
         },
         {
-          "id": "foreign-policy/international-organizations",
-          "name": "International Organizations and Multilateral Diplomacy",
-          "description": "American engagement with multilateral institutions including the United Nations, NATO, international arbitration bodies, and other collective security and cooperation frameworks.",
+          "id": "foreign-policy/democracy-promotion",
+          "name": "Democracy Promotion & Human Rights",
+          "description": "American efforts to advance democratic governance, civil liberties, and human rights abroad, including ideological competition with authoritarian systems and support for democratic transitions.",
           "parentId": "foreign-policy",
           "children": []
         },
         {
-          "id": "foreign-policy/foreign-policy-doctrine",
-          "name": "Foreign Policy Doctrine and Grand Strategy",
-          "description": "Presidential articulation of overarching principles guiding American engagement with the world, from Washington's Farewell Address neutrality to the Reagan Doctrine and beyond.",
-          "parentId": "foreign-policy",
-          "children": []
-        },
-        {
-          "id": "foreign-policy/human-rights-democracy",
-          "name": "Human Rights, Democracy Promotion, and Ideological Competition",
-          "description": "American advocacy for liberal democratic values, human rights, and self-determination abroad, including support for democratic movements and opposition to authoritarian regimes.",
+          "id": "foreign-policy/foreign-aid",
+          "name": "Foreign Aid, Development Assistance & Economic Diplomacy",
+          "description": "American programs providing financial, technical, and humanitarian assistance to foreign nations, including the Marshall Plan, Point Four, Alliance for Progress, and subsequent development aid.",
           "parentId": "foreign-policy",
           "children": []
         }
       ]
     },
     {
+      "id": "cold-war",
+      "name": "Cold War, Communism & Ideological Conflict",
+      "description": "The decades-long competition between the United States and the Soviet Union and their respective blocs, encompassing military rivalry, ideological contestation, proxy conflicts, and eventual resolution.",
+      "children": [
+        {
+          "id": "cold-war/containment",
+          "name": "Containment Strategy & Anti-Communism",
+          "description": "The overarching American strategy of limiting Soviet and communist expansion, including military containment, alliance building, economic competition, and ideological countermeasures.",
+          "parentId": "cold-war",
+          "children": []
+        },
+        {
+          "id": "cold-war/arms-control",
+          "name": "Arms Control, Disarmament & Nuclear Diplomacy",
+          "description": "Negotiations and agreements to limit, reduce, or regulate weapons arsenals, including strategic arms limitation treaties, nuclear test bans, and conventional force reductions in Europe.",
+          "parentId": "cold-war",
+          "children": []
+        },
+        {
+          "id": "cold-war/detente",
+          "name": "Détente, Engagement & Soviet-American Relations",
+          "description": "Periods of reduced tension and diplomatic engagement with the Soviet Union, including summit diplomacy, trade expansion, cultural exchange, and the management of bilateral relations.",
+          "parentId": "cold-war",
+          "children": []
+        },
+        {
+          "id": "cold-war/proxy-conflicts",
+          "name": "Proxy Conflicts & Regional Cold War Battlegrounds",
+          "description": "Armed conflicts in which the United States and Soviet Union supported opposing sides, including Korea, Vietnam, Central America, Angola, and Afghanistan.",
+          "parentId": "cold-war",
+          "children": []
+        },
+        {
+          "id": "cold-war/internal-security",
+          "name": "Internal Security, Subversion & Anti-Communist Loyalty",
+          "description": "Domestic measures to counter communist infiltration, espionage, and subversion, including loyalty programs, surveillance, immigration restrictions on political grounds, and civil liberties tensions.",
+          "parentId": "cold-war",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "territorial-expansion",
+      "name": "Territorial Expansion, Frontiers & Continental Growth",
+      "description": "The acquisition, settlement, governance, and incorporation of new lands into the United States, from the earliest western territories through overseas imperial acquisitions and statehood.",
+      "children": [
+        {
+          "id": "territorial-expansion/land-acquisition",
+          "name": "Land Acquisition & Treaty-Based Territorial Expansion",
+          "description": "The formal acquisition of territory through purchase, treaty, or conquest, including the Louisiana Purchase, Florida cession, Mexican cession, Alaska, and Pacific island acquisitions.",
+          "parentId": "territorial-expansion",
+          "children": []
+        },
+        {
+          "id": "territorial-expansion/western-settlement",
+          "name": "Western Settlement, Public Lands & Homesteading",
+          "description": "Federal policies encouraging and managing the settlement of the continental interior, including land sales, the Homestead Act, preemption rights, and the governance of frontier territories.",
+          "parentId": "territorial-expansion",
+          "children": []
+        },
+        {
+          "id": "territorial-expansion/statehood",
+          "name": "Territorial Governance & Statehood",
+          "description": "The organization of territorial governments and the process of admitting new states to the Union, from the Northwest Ordinance through Hawaii and Alaska statehood.",
+          "parentId": "territorial-expansion",
+          "children": []
+        },
+        {
+          "id": "territorial-expansion/overseas-empire",
+          "name": "Overseas Empire, Colonies & Insular Territories",
+          "description": "The acquisition and governance of non-contiguous territories including the Philippines, Puerto Rico, Cuba, Guam, and Pacific islands, and debates over imperial governance and self-determination.",
+          "parentId": "territorial-expansion",
+          "children": []
+        },
+        {
+          "id": "territorial-expansion/exploration",
+          "name": "Exploration, Geographic Survey & Continental Knowledge",
+          "description": "Federally sponsored exploration and geographic survey of American territory, including the Lewis and Clark expedition, Pacific railroad surveys, geological surveys, and scientific expeditions.",
+          "parentId": "territorial-expansion",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "native-american-policy",
+      "name": "Native American Policy & Indigenous Relations",
+      "description": "Federal policy toward the indigenous peoples of North America across the full arc of American history, from frontier conflict and forced removal through assimilation, reservation governance, and self-determination.",
+      "children": [
+        {
+          "id": "native-american-policy/frontier-conflict",
+          "name": "Frontier Conflict & Military Campaigns Against Indigenous Nations",
+          "description": "Armed conflicts between the United States and Native American nations, including the Northwest Indian Wars, Seminole Wars, plains Indian wars, and the suppression of indigenous resistance.",
+          "parentId": "native-american-policy",
+          "children": []
+        },
+        {
+          "id": "native-american-policy/removal-displacement",
+          "name": "Indian Removal, Displacement & Forced Relocation",
+          "description": "Federal policies forcing the removal of Native Americans from their ancestral lands, most notably the Indian Removal Act and the Trail of Tears, and subsequent western relocation policies.",
+          "parentId": "native-american-policy",
+          "children": []
+        },
+        {
+          "id": "native-american-policy/assimilation",
+          "name": "Assimilation, Civilization Programs & Federal Paternalism",
+          "description": "Federal programs designed to transform Native American societies through education, agricultural instruction, Christian conversion, and the replacement of tribal customs with Euro-American norms.",
+          "parentId": "native-american-policy",
+          "children": []
+        },
+        {
+          "id": "native-american-policy/reservation-allotment",
+          "name": "Reservation System, Land Allotment & Treaty Rights",
+          "description": "The establishment and management of reservation lands, the allotment of tribal lands to individual Native Americans under the Dawes Act, and the enforcement of treaty obligations.",
+          "parentId": "native-american-policy",
+          "children": []
+        }
+      ]
+    },
+    {
       "id": "fiscal-policy",
-      "name": "Fiscal Policy, Public Finance, and Taxation",
-      "description": "The management of federal revenues, expenditures, debt, and taxation, including perennial debates over tariff levels, tax reform, deficit reduction, and the soundness of public credit.",
+      "name": "Federal Finance, Fiscal Policy & Taxation",
+      "description": "The management of federal government revenues and expenditures, including taxation, public debt, budget balance, currency policy, and the philosophical debates over the proper scope of federal fiscal activity.",
       "children": [
         {
           "id": "fiscal-policy/taxation",
-          "name": "Taxation, Tariffs, and Revenue Policy",
-          "description": "Federal tax policy including tariff rates, internal taxes, income taxes, corporate taxes, and debates over the appropriate tax burden on individuals, businesses, and imports.",
+          "name": "Taxation, Revenue Policy & Tax Reform",
+          "description": "Federal tax policy including tariffs, excise taxes, income taxes, estate taxes, and corporate taxes, as well as recurring debates over tax levels, fairness, and economic effects.",
           "parentId": "fiscal-policy",
           "children": []
         },
         {
-          "id": "fiscal-policy/debt-deficit",
-          "name": "Public Debt, Deficit Reduction, and Budget Discipline",
-          "description": "Management of the national debt, efforts to balance the federal budget, debt retirement strategies, and debates over fiscal discipline versus deficit spending.",
+          "id": "fiscal-policy/public-debt",
+          "name": "Public Debt, Deficit Reduction & Fiscal Discipline",
+          "description": "Management of the national debt, recurring debates over deficit spending versus balanced budgets, debt retirement, and the fiscal philosophy underlying federal borrowing decisions.",
           "parentId": "fiscal-policy",
           "children": []
         },
         {
-          "id": "fiscal-policy/government-spending",
-          "name": "Government Expenditures and the Size of Government",
-          "description": "Debates over the overall level of federal spending, the reduction or expansion of government programs, efficiency in public administration, and the appropriate scope of federal activity.",
+          "id": "fiscal-policy/budget-spending",
+          "name": "Federal Budget, Appropriations & Government Spending",
+          "description": "The annual appropriations process, debates over the proper level of federal expenditure, spending priorities, government economy, and the reform of budget procedures.",
           "parentId": "fiscal-policy",
           "children": []
         },
         {
-          "id": "fiscal-policy/monetary-policy",
-          "name": "Monetary Policy, Currency, and Banking",
-          "description": "The regulation of the money supply, currency stability, banking system reform, specie payments, and the institutional framework for monetary governance including the Federal Reserve.",
+          "id": "fiscal-policy/banking-currency",
+          "name": "Banking, Currency & Monetary Policy",
+          "description": "Federal monetary institutions and policy, including the national bank debates, the gold and silver controversies, the Federal Reserve, and the management of the money supply and exchange rates.",
+          "parentId": "fiscal-policy",
+          "children": []
+        },
+        {
+          "id": "fiscal-policy/tariff",
+          "name": "Tariff Policy, Trade Protection & Revenue from Customs",
+          "description": "The perennial debate over the level and structure of import duties, balancing revenue needs against protection of domestic industry, reciprocal trade, and free trade arguments.",
           "parentId": "fiscal-policy",
           "children": []
         }
@@ -170,139 +303,132 @@
     },
     {
       "id": "economic-development",
-      "name": "Economic Development, Commerce, and Industry",
-      "description": "The growth, structure, and regulation of the American economy, encompassing agriculture, manufacturing, commerce, trade, corporate power, and the conditions that produce national prosperity.",
+      "name": "Economic Development, Commerce & Industry",
+      "description": "The broader development of the American economy, including commerce, manufacturing, agriculture, labor, and the role of government in fostering or regulating economic growth and distribution.",
       "children": [
+        {
+          "id": "economic-development/manufacturing",
+          "name": "Manufacturing, Industrial Policy & Domestic Production",
+          "description": "Policies encouraging the development of American manufacturing and industry, from infant industry protection and domestic manufacturing independence through industrial policy and reshoring.",
+          "parentId": "economic-development",
+          "children": []
+        },
         {
           "id": "economic-development/agriculture",
-          "name": "Agricultural Policy and Rural Economy",
-          "description": "Federal policy toward farming, including price supports, agricultural credit, crop adjustment, rural development, farm debt relief, and the economic welfare of agricultural communities.",
+          "name": "Agricultural Policy, Farming & Rural Economy",
+          "description": "Federal support for and regulation of American agriculture, including land policy, commodity price supports, farm credit, rural development, and the economic welfare of the farming population.",
           "parentId": "economic-development",
           "children": []
         },
         {
-          "id": "economic-development/industry-manufacturing",
-          "name": "Industry, Manufacturing, and Industrial Policy",
-          "description": "The promotion, regulation, and modernization of American manufacturing and industrial capacity, including domestic production incentives, industrial mobilization, and reindustrialization efforts.",
+          "id": "economic-development/trade",
+          "name": "Foreign Commerce, Trade Expansion & Maritime Commerce",
+          "description": "American commercial relations with foreign nations, the promotion of exports, reciprocal trade agreements, and the protection of American merchant ships and trading rights.",
           "parentId": "economic-development",
           "children": []
         },
         {
-          "id": "economic-development/trade-commerce",
-          "name": "Trade Policy and International Commerce",
-          "description": "Bilateral and multilateral trade agreements, export promotion, import competition, trade deficits, and the balance between free trade and protectionist economic interests.",
+          "id": "economic-development/antitrust",
+          "name": "Antitrust, Corporate Regulation & Monopoly Control",
+          "description": "Federal efforts to prevent the concentration of economic power, regulate corporate behavior, enforce competition, and protect consumers and small businesses from monopolistic practices.",
           "parentId": "economic-development",
           "children": []
         },
         {
-          "id": "economic-development/antitrust-regulation",
-          "name": "Antitrust, Corporate Regulation, and Market Competition",
-          "description": "Federal efforts to prevent monopolistic concentration, regulate corporate conduct and transparency, enforce antitrust law, and protect competitive markets from predatory business practices.",
+          "id": "economic-development/economic-crisis",
+          "name": "Economic Crisis, Recession & Recovery Policy",
+          "description": "Presidential responses to economic downturns, panics, depressions, and recessions, including emergency relief, stimulus measures, financial stabilization, and recovery programs.",
           "parentId": "economic-development",
           "children": []
         },
         {
-          "id": "economic-development/economic-growth",
-          "name": "Economic Growth, Recovery, and Business Cycles",
-          "description": "Presidential responses to recessions, depressions, and inflation, including stimulus measures, recovery programs, and broader strategies to sustain long-term economic growth and employment.",
+          "id": "economic-development/merchant-marine",
+          "name": "Merchant Marine, Shipping & Ocean Commerce",
+          "description": "Federal policy toward American commercial shipping, including the promotion of a strong merchant marine, mail subsidies, navigation laws, and the competitive position of American carriers.",
           "parentId": "economic-development",
           "children": []
         }
       ]
     },
     {
-      "id": "labor-and-workers",
-      "name": "Labor, Workers, and Employment",
-      "description": "The rights, conditions, and economic security of American workers, including labor-management relations, wage policy, workplace safety, unemployment, and the role of unions.",
+      "id": "labor-social-welfare",
+      "name": "Labor, Social Welfare & Economic Security",
+      "description": "The rights and conditions of American workers, the social safety net, poverty relief, and the government's role in ensuring the economic security and wellbeing of ordinary citizens.",
       "children": [
         {
-          "id": "labor-and-workers/labor-rights",
-          "name": "Labor Rights, Unions, and Collective Bargaining",
-          "description": "The legal framework governing organized labor, union recognition, collective bargaining rights, strike activity, and the balance of power between workers and employers.",
-          "parentId": "labor-and-workers",
+          "id": "labor-social-welfare/labor-rights",
+          "name": "Labor Rights, Collective Bargaining & Worker Protections",
+          "description": "Federal policy toward organized labor and individual workers, including the right to organize, minimum wages, hours limitations, occupational safety, and the regulation of labor-management conflict.",
+          "parentId": "labor-social-welfare",
           "children": []
         },
         {
-          "id": "labor-and-workers/wages-working-conditions",
-          "name": "Wages, Working Conditions, and Worker Protections",
-          "description": "Minimum wage legislation, maximum hours laws, child labor prohibition, workplace safety standards, and other regulatory protections for wage-earning workers.",
-          "parentId": "labor-and-workers",
+          "id": "labor-social-welfare/social-insurance",
+          "name": "Social Security, Unemployment Insurance & Retirement",
+          "description": "Federal social insurance programs providing income security against old age, unemployment, disability, and death, including Social Security, unemployment compensation, and Medicare.",
+          "parentId": "labor-social-welfare",
           "children": []
         },
         {
-          "id": "labor-and-workers/unemployment-jobs",
-          "name": "Unemployment, Job Creation, and Workforce Development",
-          "description": "Federal responses to unemployment including public works programs, job training, manpower development, and policies to stimulate private-sector employment.",
-          "parentId": "labor-and-workers",
-          "children": []
-        }
-      ]
-    },
-    {
-      "id": "social-welfare",
-      "name": "Social Welfare, Health, and Human Services",
-      "description": "Government programs and policies addressing the basic economic security, health, and social needs of American citizens across the life cycle, from New Deal relief programs to modern entitlements.",
-      "children": [
-        {
-          "id": "social-welfare/healthcare",
-          "name": "Healthcare, Health Insurance, and Public Health",
-          "description": "Federal health policy including national health insurance proposals, Medicare and Medicaid, prescription drug coverage, public health emergencies, and access to medical care.",
-          "parentId": "social-welfare",
+          "id": "labor-social-welfare/poverty-antipoverty",
+          "name": "Poverty, Antipoverty Programs & Economic Opportunity",
+          "description": "Federal programs and policies addressing poverty, including direct relief, public employment, the War on Poverty, welfare reform, and recurring debates over government assistance versus self-reliance.",
+          "parentId": "labor-social-welfare",
           "children": []
         },
         {
-          "id": "social-welfare/poverty-relief",
-          "name": "Poverty Relief, Welfare Programs, and Income Security",
-          "description": "Government programs to alleviate poverty and provide income support, including unemployment insurance, food assistance, housing aid, and debates over the structure and limits of the welfare state.",
-          "parentId": "social-welfare",
+          "id": "labor-social-welfare/healthcare",
+          "name": "Healthcare Policy, Medical Access & Public Health",
+          "description": "Federal involvement in healthcare financing and delivery, including debates over national health insurance, Medicare, Medicaid, the Affordable Care Act, and the accessibility and cost of medical care.",
+          "parentId": "labor-social-welfare",
           "children": []
         },
         {
-          "id": "social-welfare/retirement-pensions",
-          "name": "Retirement Security, Pensions, and Social Insurance",
-          "description": "Federal programs guaranteeing income security in old age and disability, including Civil War pensions, Social Security, veterans' benefits, and debates over the solvency of retirement systems.",
-          "parentId": "social-welfare",
-          "children": []
-        },
-        {
-          "id": "social-welfare/housing",
-          "name": "Housing Policy and Urban Development",
-          "description": "Federal programs addressing housing affordability, homeownership, urban renewal, public housing construction, and community development in cities and suburbs.",
-          "parentId": "social-welfare",
+          "id": "labor-social-welfare/housing",
+          "name": "Housing Policy, Urban Development & Community",
+          "description": "Federal programs addressing housing affordability, slum clearance, urban renewal, public housing construction, and community development in cities and rural areas.",
+          "parentId": "labor-social-welfare",
           "children": []
         }
       ]
     },
     {
       "id": "civil-rights-equality",
-      "name": "Civil Rights, Equality, and Social Justice",
-      "description": "The long American struggle to extend equal rights, legal protections, and full citizenship to historically marginalized groups including enslaved people, racial minorities, women, and others.",
+      "name": "Civil Rights, Equality & Social Justice",
+      "description": "The ongoing American struggle to extend the full rights of citizenship and equal treatment under law to all persons regardless of race, gender, religion, national origin, or other characteristics.",
       "children": [
         {
           "id": "civil-rights-equality/racial-equality",
-          "name": "Racial Equality, Civil Rights, and Anti-Discrimination",
-          "description": "Federal policy and rhetoric addressing racial discrimination, segregation, voting rights, equal employment, and the legal status of Black Americans and other racial minorities.",
+          "name": "Racial Equality, Civil Rights Legislation & Enforcement",
+          "description": "Federal efforts to secure equal rights for African Americans and other racial minorities, including Reconstruction-era laws, the civil rights movement, voting rights legislation, and enforcement.",
           "parentId": "civil-rights-equality",
           "children": []
         },
         {
           "id": "civil-rights-equality/slavery-emancipation",
-          "name": "Slavery, Emancipation, and Reconstruction",
-          "description": "Presidential discourse on the institution of slavery, its abolition, the legal status of freed people, Reconstruction policy, and the reintegration of the former Confederate states.",
+          "name": "Slavery, Emancipation & Abolition",
+          "description": "The institution of slavery, its expansion, restriction, and ultimate abolition through the Civil War and Thirteenth Amendment, as well as the sectional crisis slavery produced.",
           "parentId": "civil-rights-equality",
           "children": []
         },
         {
           "id": "civil-rights-equality/womens-rights",
-          "name": "Women's Rights, Gender Equity, and Reproductive Rights",
-          "description": "Federal policy concerning women's legal equality, workplace equity, reproductive autonomy, the Equal Rights Amendment, and the protection of women's health and bodily integrity.",
+          "name": "Women's Rights, Gender Equality & Suffrage",
+          "description": "Federal policy toward the rights and status of women, including suffrage, workplace equality, equal pay, reproductive rights, and protection against gender-based discrimination.",
           "parentId": "civil-rights-equality",
           "children": []
         },
         {
-          "id": "civil-rights-equality/civil-liberties",
-          "name": "Civil Liberties, Rule of Law, and Constitutional Rights",
-          "description": "Protection of individual freedoms including due process, jury rights, free expression, privacy, and habeas corpus, especially in tension with national security or majoritarian pressure.",
+          "id": "civil-rights-equality/voting-rights",
+          "name": "Voting Rights, Electoral Integrity & Political Participation",
+          "description": "The extension and protection of the franchise, including the suppression of Black voting in the post-Reconstruction South, later voting rights legislation, and contemporary debates over electoral integrity.",
+          "parentId": "civil-rights-equality",
+          "children": []
+        },
+        {
+          "id": "civil-rights-equality/immigration-citizenship",
+          "name": "Immigration, Naturalization & Citizenship",
+          "description": "Federal policy governing the entry, status, and naturalization of immigrants, including restriction legislation, national origins quotas, refugee policy, undocumented immigration, and the meaning of citizenship.",
           "parentId": "civil-rights-equality",
           "children": []
         }
@@ -310,167 +436,83 @@
     },
     {
       "id": "governance-institutions",
-      "name": "Governance, Federal Institutions, and Constitutional Order",
-      "description": "The structure, operation, and reform of the federal government itself, including the separation of powers, civil service, the judiciary, and the relationship between branches and levels of government.",
+      "name": "Constitutional Government, Institutions & Reform",
+      "description": "The design, operation, and reform of American governmental institutions, including separation of powers, federalism, civil service, and the recurring effort to make government more efficient, honest, and representative.",
       "children": [
         {
-          "id": "governance-institutions/executive-branch",
-          "name": "Executive Branch Organization and Administrative Reform",
-          "description": "The structure and efficiency of executive departments and agencies, civil service reform, merit-based employment, regulatory reform, and the professionalization of public administration.",
+          "id": "governance-institutions/constitutional-authority",
+          "name": "Constitutional Authority, Separation of Powers & Federalism",
+          "description": "Debates over the constitutional boundaries of federal, state, and local authority; the balance between executive, legislative, and judicial power; and strict versus expansive constitutional interpretation.",
           "parentId": "governance-institutions",
           "children": []
         },
         {
-          "id": "governance-institutions/legislative-relations",
-          "name": "Executive-Legislative Relations and Congressional Cooperation",
-          "description": "Presidential appeals for bipartisan cooperation, descriptions of the constitutional relationship between the executive and legislature, and strategies for managing divided or unified government.",
+          "id": "governance-institutions/civil-service",
+          "name": "Civil Service Reform, Patronage & Government Efficiency",
+          "description": "The professionalization of the federal bureaucracy, reform of the spoils system, introduction of merit-based hiring, and recurring efforts to eliminate waste, fraud, and inefficiency in government.",
+          "parentId": "governance-institutions",
+          "children": []
+        },
+        {
+          "id": "governance-institutions/electoral-reform",
+          "name": "Electoral Reform, Presidential Selection & Campaign Finance",
+          "description": "Proposals to reform the mechanisms of democratic elections, including presidential electoral college reform, direct primaries, campaign finance regulation, and the integrity of the electoral process.",
           "parentId": "governance-institutions",
           "children": []
         },
         {
           "id": "governance-institutions/judiciary",
-          "name": "Judiciary, Courts, and the Rule of Law",
-          "description": "Federal court organization and jurisdiction, judicial appointments, Supreme Court decisions, and debates over the proper role of the judiciary in constitutional governance.",
+          "name": "Judicial Reform, Federal Courts & Rule of Law",
+          "description": "The organization and jurisdiction of the federal judiciary, including circuit court expansion, Supreme Court reform, judicial appointments, and access to justice.",
           "parentId": "governance-institutions",
           "children": []
         },
         {
-          "id": "governance-institutions/federalism",
-          "name": "Federalism, States' Rights, and Intergovernmental Relations",
-          "description": "The constitutional distribution of power between the federal government and the states, including devolution, revenue sharing, and conflicts over state versus federal authority.",
+          "id": "governance-institutions/federalism-devolution",
+          "name": "Federalism, Revenue Sharing & Devolution to States",
+          "description": "The allocation of power and resources between the federal government and state and local governments, including revenue sharing, block grants, and the recurring debate over centralization versus decentralization.",
           "parentId": "governance-institutions",
-          "children": []
-        },
-        {
-          "id": "governance-institutions/democratic-integrity",
-          "name": "Democratic Integrity, Electoral Reform, and Political Accountability",
-          "description": "The health of democratic institutions including election administration, campaign finance, voting rights enforcement, government transparency, and threats to constitutional self-governance.",
-          "parentId": "governance-institutions",
-          "children": []
-        }
-      ]
-    },
-    {
-      "id": "law-order-crime",
-      "name": "Law Enforcement, Crime, and Public Safety",
-      "description": "Federal efforts to combat crime, maintain domestic order, and protect public safety, including debates over law enforcement resources, criminal justice reform, and the causes of lawbreaking.",
-      "children": [
-        {
-          "id": "law-order-crime/crime-policy",
-          "name": "Crime Policy, Law Enforcement, and Criminal Justice",
-          "description": "Federal anti-crime legislation, support for law enforcement agencies, sentencing policy, prison reform, and the broader politics of public safety and criminal justice.",
-          "parentId": "law-order-crime",
-          "children": []
-        },
-        {
-          "id": "law-order-crime/drugs-vice",
-          "name": "Drug Policy, Prohibition, and Vice Regulation",
-          "description": "Federal policy toward narcotics, alcohol prohibition and its repeal, drug trafficking, and the use of law enforcement to regulate morally contested behaviors.",
-          "parentId": "law-order-crime",
-          "children": []
-        },
-        {
-          "id": "law-order-crime/domestic-order",
-          "name": "Domestic Order, Civil Unrest, and Internal Security",
-          "description": "Presidential responses to labor strikes, riots, anarchism, insurrection, and other forms of domestic disorder, including the use of federal troops and emergency powers.",
-          "parentId": "law-order-crime",
-          "children": []
-        }
-      ]
-    },
-    {
-      "id": "immigration-citizenship",
-      "name": "Immigration, Citizenship, and National Identity",
-      "description": "Federal policy governing who may enter, remain in, and become a citizen of the United States, and the broader questions of national identity that immigration debates reflect.",
-      "children": [
-        {
-          "id": "immigration-citizenship/immigration-policy",
-          "name": "Immigration Policy, Border Control, and Enforcement",
-          "description": "Legislation and executive action governing the admission, exclusion, and removal of immigrants, including border security, visa policy, and responses to unauthorized immigration.",
-          "parentId": "immigration-citizenship",
-          "children": []
-        },
-        {
-          "id": "immigration-citizenship/naturalization-citizenship",
-          "name": "Naturalization, Citizenship Law, and National Belonging",
-          "description": "The legal and political terms of citizenship acquisition, naturalization procedures, and presidential rhetoric about what it means to be an American.",
-          "parentId": "immigration-citizenship",
-          "children": []
-        },
-        {
-          "id": "immigration-citizenship/refugees-displaced",
-          "name": "Refugees, Displaced Persons, and Humanitarian Migration",
-          "description": "American policy toward people fleeing persecution, war, or humanitarian crisis, including refugee admissions, asylum policy, and international obligations to displaced populations.",
-          "parentId": "immigration-citizenship",
-          "children": []
-        }
-      ]
-    },
-    {
-      "id": "territorial-expansion",
-      "name": "Territorial Expansion, Frontier, and Westward Settlement",
-      "description": "The acquisition, settlement, and governance of new American territories from the colonial frontier through continental expansion and overseas empire, including the displacement of indigenous peoples.",
-      "children": [
-        {
-          "id": "territorial-expansion/land-acquisition",
-          "name": "Land Acquisition, Annexation, and Territorial Claims",
-          "description": "Presidential advocacy for and management of territorial acquisitions including purchases, treaties, annexation of independent states, and boundary dispute resolution with foreign powers.",
-          "parentId": "territorial-expansion",
-          "children": []
-        },
-        {
-          "id": "territorial-expansion/public-lands-settlement",
-          "name": "Public Lands, Homesteading, and Frontier Settlement",
-          "description": "Federal land policy governing the survey, sale, preemption, and homesteading of public lands, and the promotion of westward migration and agricultural settlement.",
-          "parentId": "territorial-expansion",
-          "children": []
-        },
-        {
-          "id": "territorial-expansion/indigenous-peoples",
-          "name": "Indigenous Peoples, Indian Policy, and Tribal Relations",
-          "description": "Federal policy toward Native American tribes including military conflict, forced removal, treaty-making, reservation policy, assimilation programs, and the allotment system.",
-          "parentId": "territorial-expansion",
-          "children": []
-        },
-        {
-          "id": "territorial-expansion/colonial-governance",
-          "name": "Overseas Territories, Colonial Governance, and Imperial Policy",
-          "description": "Administration of territories acquired through war or purchase including the Philippines, Puerto Rico, Hawaii, Cuba, and other insular territories, and debates over their path to self-governance.",
-          "parentId": "territorial-expansion",
           "children": []
         }
       ]
     },
     {
       "id": "infrastructure-technology",
-      "name": "Infrastructure, Technology, and Innovation",
-      "description": "Federal investment in physical infrastructure and support for scientific and technological progress that binds the nation together and drives economic and strategic advancement.",
+      "name": "Infrastructure, Technology & Internal Improvements",
+      "description": "Federal investment in the physical and technological systems that bind the nation together, from early postal roads and canals through railroads, highways, the internet, and emerging digital infrastructure.",
       "children": [
         {
           "id": "infrastructure-technology/transportation",
-          "name": "Transportation Infrastructure: Roads, Canals, Railroads, and Transit",
-          "description": "Federal involvement in building and funding transportation networks including post roads, canals, railroads, highways, mass transit systems, and the interstate commerce they enable.",
+          "name": "Transportation Infrastructure: Roads, Canals, Railroads & Highways",
+          "description": "Federal investment in and regulation of transportation networks including post roads, canals, railroads, the interstate highway system, and modern multimodal transportation policy.",
           "parentId": "infrastructure-technology",
           "children": []
         },
         {
           "id": "infrastructure-technology/communications",
-          "name": "Communications, Postal Service, and Information Infrastructure",
-          "description": "Federal management of communications systems beginning with the postal service and extending to telegraph, telephone, broadcasting, internet, and cybersecurity infrastructure.",
-          "parentId": "infrastructure-technology",
-          "children": []
-        },
-        {
-          "id": "infrastructure-technology/science-innovation",
-          "name": "Science, Research, and Technological Innovation",
-          "description": "Federal support for scientific research, invention, and technological development, including patents, research funding, space exploration, and emerging technology governance.",
+          "name": "Postal Service, Telegraph, Telecommunications & the Internet",
+          "description": "Federal responsibility for communications infrastructure, from the postal system and telegraph through radio, telephone, and the internet, as instruments of national integration and democratic life.",
           "parentId": "infrastructure-technology",
           "children": []
         },
         {
           "id": "infrastructure-technology/energy",
-          "name": "Energy Policy, Resources, and Independence",
-          "description": "Federal policy governing energy production, consumption, and supply security, including oil dependence, fossil fuels, nuclear power, renewable energy, and strategic resource management.",
+          "name": "Energy Policy, Resource Development & Independence",
+          "description": "Federal policy toward energy production and consumption, including coal, oil, natural gas, nuclear, and renewable energy, with recurring themes of resource development, energy independence, and conservation.",
+          "parentId": "infrastructure-technology",
+          "children": []
+        },
+        {
+          "id": "infrastructure-technology/science-innovation",
+          "name": "Science, Technology, Innovation & Space Exploration",
+          "description": "Federal support for scientific research, technological development, space exploration, and the innovation economy, from early proposals for a national university through the space race and digital revolution.",
+          "parentId": "infrastructure-technology",
+          "children": []
+        },
+        {
+          "id": "infrastructure-technology/waterways",
+          "name": "Waterways, Flood Control & Water Resource Development",
+          "description": "Federal investment in river navigation, harbor development, flood control, irrigation, and water resource management, including major projects like the Tennessee Valley Authority and western reclamation.",
           "parentId": "infrastructure-technology",
           "children": []
         }
@@ -478,27 +520,34 @@
     },
     {
       "id": "environment-conservation",
-      "name": "Environment, Natural Resources, and Conservation",
-      "description": "Federal stewardship of the natural environment and public resources, from nineteenth-century forest conservation and irrigation to modern environmental regulation and climate policy.",
+      "name": "Environment, Conservation & Natural Resources",
+      "description": "Federal stewardship of the natural environment and natural resource base, from early timber and land preservation efforts through pollution control, environmental regulation, and climate change policy.",
       "children": [
         {
+          "id": "environment-conservation/public-lands",
+          "name": "Public Lands Management, Forests & Wildlife Preservation",
+          "description": "Federal management of public domain lands, including forest reserves, national parks, wilderness protection, endangered species, and the recurring tension between conservation and resource extraction.",
+          "parentId": "environment-conservation",
+          "children": []
+        },
+        {
+          "id": "environment-conservation/pollution-control",
+          "name": "Pollution Control, Environmental Regulation & Clean Air and Water",
+          "description": "Federal regulation of air and water pollution, toxic substances, hazardous waste, and the environmental protection framework built primarily from the 1960s onward.",
+          "parentId": "environment-conservation",
+          "children": []
+        },
+        {
+          "id": "environment-conservation/climate-change",
+          "name": "Climate Change, Clean Energy Transition & Environmental Sustainability",
+          "description": "Federal response to anthropogenic climate change, including clean energy investment, carbon regulation, international climate agreements, and the transition away from fossil fuels.",
+          "parentId": "environment-conservation",
+          "children": []
+        },
+        {
           "id": "environment-conservation/natural-resources",
-          "name": "Natural Resource Management and Public Lands Conservation",
-          "description": "Federal policy governing forests, minerals, water, grazing lands, and other public resources, including conservation programs, national parks, and the prevention of resource depletion.",
-          "parentId": "environment-conservation",
-          "children": []
-        },
-        {
-          "id": "environment-conservation/environmental-protection",
-          "name": "Environmental Protection, Pollution, and Public Health",
-          "description": "Federal regulation of air, water, and land pollution, the establishment of environmental standards, and agency oversight designed to protect public health and ecological integrity.",
-          "parentId": "environment-conservation",
-          "children": []
-        },
-        {
-          "id": "environment-conservation/climate-energy-transition",
-          "name": "Climate Change, Clean Energy, and Environmental Justice",
-          "description": "Presidential responses to global climate change including clean energy investment, international climate agreements, carbon reduction strategies, and the equitable distribution of environmental burdens.",
+          "name": "Natural Resource Extraction, Mining & Mineral Policy",
+          "description": "Federal policy governing the extraction and leasing of mineral, oil, gas, and timber resources from public lands, balancing revenue generation, economic development, and environmental protection.",
           "parentId": "environment-conservation",
           "children": []
         }
@@ -506,140 +555,308 @@
     },
     {
       "id": "education-culture",
-      "name": "Education, Culture, and National Character",
-      "description": "Federal interest in the intellectual, moral, and cultural formation of American citizens, from early proposals for a national university to modern debates over school reform and the culture of democracy.",
+      "name": "Education, Knowledge & National Culture",
+      "description": "Federal engagement with education at all levels, the promotion of knowledge and learning, support for arts and culture, and the cultivation of an informed citizenry as the foundation of republican self-government.",
       "children": [
         {
-          "id": "education-culture/education-policy",
-          "name": "Education Policy, School Reform, and Federal Aid",
-          "description": "Federal support for and regulation of education at all levels, including land grants for schools, aid to public education, higher education access, and standards-based reform.",
+          "id": "education-culture/public-education",
+          "name": "Public Education, School Reform & Federal Aid",
+          "description": "Federal support for and reform of elementary and secondary education, including school construction aid, national standards, teacher quality, school choice, and education for democratic citizenship.",
           "parentId": "education-culture",
           "children": []
         },
         {
-          "id": "education-culture/science-technology-education",
-          "name": "Scientific, Technical, and Vocational Education",
-          "description": "Training of the workforce for industrial and scientific roles, including land-grant agricultural colleges, technical education programs, workforce retraining, and STEM initiatives.",
+          "id": "education-culture/higher-education",
+          "name": "Higher Education, Workforce Training & Scientific Institutions",
+          "description": "Federal policy toward universities, colleges, vocational training, and scientific institutions, including proposals for a national university, land-grant colleges, student aid, and workforce development.",
           "parentId": "education-culture",
           "children": []
         },
         {
-          "id": "education-culture/national-values",
-          "name": "National Values, Civic Virtue, and American Identity",
-          "description": "Presidential rhetoric affirming core American values, democratic ideals, national character, patriotism, providential destiny, and the moral foundations of self-governance.",
-          "parentId": "education-culture",
-          "children": []
-        },
-        {
-          "id": "education-culture/family-society",
-          "name": "Family, Social Norms, and Cultural Policy",
-          "description": "Presidential commentary on the family as a social institution, moral standards in public life, media and cultural influences on children, and the social fabric of American communities.",
+          "id": "education-culture/arts-culture",
+          "name": "Arts, Humanities, Cultural Institutions & National Identity",
+          "description": "Federal support for arts, humanities, libraries, museums, and other cultural institutions, as well as the use of historical memory and national mythology to construct a shared American identity.",
           "parentId": "education-culture",
           "children": []
         }
       ]
     },
     {
-      "id": "reconstruction-reunion",
-      "name": "National Unity, Reconstruction, and Post-Conflict Reconciliation",
-      "description": "Presidential efforts to heal national divisions following armed conflict or acute political crisis, restore legitimate governance, and reintegrate disaffected populations into the constitutional order.",
+      "id": "law-order",
+      "name": "Law, Order, Crime & Justice",
+      "description": "Federal efforts to maintain public order, enforce the law, combat crime and drugs, reform the criminal justice system, and protect individual rights within the legal system.",
       "children": [
         {
-          "id": "reconstruction-reunion/postwar-reconciliation",
-          "name": "Post-War Reconciliation and Restoration of Civil Government",
-          "description": "Presidential policies for restoring normal governance after major conflicts, including Civil War Reconstruction, amnesty and pardon programs, and the reintegration of former enemies.",
-          "parentId": "reconstruction-reunion",
+          "id": "law-order/crime-law-enforcement",
+          "name": "Crime, Law Enforcement & Public Safety",
+          "description": "Federal responses to crime, including funding for law enforcement, criminal justice legislation, organized crime prosecution, gun violence, and the balance between public safety and civil liberties.",
+          "parentId": "law-order",
           "children": []
         },
         {
-          "id": "reconstruction-reunion/political-polarization",
-          "name": "Political Polarization, Partisan Division, and Calls for Unity",
-          "description": "Presidential rhetoric addressing dangerous levels of partisan conflict, ideological division, or threats to democratic norms, and appeals for national reconciliation across political lines.",
-          "parentId": "reconstruction-reunion",
+          "id": "law-order/drug-policy",
+          "name": "Drug Policy, Narcotics Control & Addiction",
+          "description": "Federal policy toward illegal drugs and narcotics, including prohibition, interdiction, mandatory minimum sentencing, the War on Drugs, treatment and rehabilitation, and opioid crisis response.",
+          "parentId": "law-order",
+          "children": []
+        },
+        {
+          "id": "law-order/counterterrorism",
+          "name": "Terrorism, Counterterrorism & Homeland Security",
+          "description": "Federal efforts to prevent and respond to terrorism, including domestic and international counterterrorism operations, intelligence reform, border security enhancements, and civil liberties trade-offs.",
+          "parentId": "law-order",
+          "children": []
+        },
+        {
+          "id": "law-order/criminal-justice-reform",
+          "name": "Criminal Justice Reform, Sentencing & Prisoner Reentry",
+          "description": "Efforts to reform the criminal justice system, including sentencing reform, prison conditions, rehabilitation, reentry programs, and addressing racial disparities in criminal justice outcomes.",
+          "parentId": "law-order",
           "children": []
         }
       ]
     },
     {
-      "id": "international-economy",
-      "name": "International Economic Relations and Financial Stability",
-      "description": "American engagement with the global economic order, including management of trade balances, foreign debt, international monetary stability, development finance, and economic diplomacy.",
+      "id": "reconstruction-racial-reconciliation",
+      "name": "Reconstruction, Post-War Reconciliation & National Unity",
+      "description": "The specific challenges of restoring national unity and reintegrating defeated or divided peoples after major domestic conflicts, most prominently the Civil War Reconstruction era but also post-war reconciliation more broadly.",
       "children": [
         {
-          "id": "international-economy/foreign-trade",
-          "name": "International Trade Agreements and Export Promotion",
-          "description": "Negotiation of trade treaties and multilateral trade frameworks, export market development, reciprocal trade agreements, and management of trade surpluses and deficits.",
-          "parentId": "international-economy",
+          "id": "reconstruction-racial-reconciliation/reconstruction-policy",
+          "name": "Reconstruction Policy & Readmission of States",
+          "description": "The contested federal policies governing the restoration of the former Confederate states to the Union, including competing presidential and congressional reconstruction plans and their implementation.",
+          "parentId": "reconstruction-racial-reconciliation",
           "children": []
         },
         {
-          "id": "international-economy/foreign-aid-development",
-          "name": "Foreign Aid, Development Assistance, and International Finance",
-          "description": "American economic assistance to foreign nations including reconstruction loans, development aid, the Marshall Plan, the Peace Corps, the Alliance for Progress, and multilateral development institutions.",
-          "parentId": "international-economy",
+          "id": "reconstruction-racial-reconciliation/freedpeople",
+          "name": "Freedpeople's Rights, Freedmen's Bureau & Post-Emancipation Society",
+          "description": "Federal policies and programs addressing the legal status, labor rights, land access, education, and political participation of formerly enslaved people in the post-Civil War period.",
+          "parentId": "reconstruction-racial-reconciliation",
           "children": []
         },
         {
-          "id": "international-economy/monetary-stability",
-          "name": "International Monetary Stability and Balance of Payments",
-          "description": "Management of the dollar's international role, balance-of-payments pressures, currency exchange rate coordination, war debt settlements, and American participation in international financial institutions.",
-          "parentId": "international-economy",
+          "id": "reconstruction-racial-reconciliation/reconciliation",
+          "name": "National Reconciliation, Amnesty & Sectional Healing",
+          "description": "Presidential efforts to restore national unity after periods of internal conflict, including amnesty programs, the withdrawal of occupation forces, and appeals for sectional reconciliation.",
+          "parentId": "reconstruction-racial-reconciliation",
           "children": []
         }
       ]
     },
     {
-      "id": "public-order-reform",
-      "name": "Reform Movements, Progressive Change, and Government Modernization",
-      "description": "Recurring presidential engagement with demands to reform government, regulate powerful private interests, expand democratic participation, and address the social costs of economic change.",
+      "id": "maritime-neutral-rights",
+      "name": "Maritime Rights, Neutral Commerce & Freedom of the Seas",
+      "description": "The recurring challenge of protecting American commercial shipping and neutral rights on the high seas, from the Quasi-War and Barbary Wars through impressment, the World Wars, and beyond.",
       "children": [
         {
-          "id": "public-order-reform/progressive-reform",
-          "name": "Progressive Reform, Regulation, and Social Uplift",
-          "description": "Broad reform movements seeking to democratize government, regulate corporate power, protect consumers and workers, and use the state to address the social dislocations of industrialization.",
-          "parentId": "public-order-reform",
+          "id": "maritime-neutral-rights/impressment-seizure",
+          "name": "Impressment, Ship Seizure & Violations of Neutral Rights",
+          "description": "Foreign interference with American merchant vessels and sailors, including British impressment, the seizure of neutral cargoes, violations of freedom of the seas, and American diplomatic and military responses.",
+          "parentId": "maritime-neutral-rights",
           "children": []
         },
         {
-          "id": "public-order-reform/consumer-protection",
-          "name": "Consumer Protection, Anti-Monopoly, and Market Fairness",
-          "description": "Federal efforts to protect consumers from price gouging, deceptive practices, unsafe products, and monopolistic market power, including food safety, financial protection, and antitrust enforcement.",
-          "parentId": "public-order-reform",
+          "id": "maritime-neutral-rights/barbary-piracy",
+          "name": "Piracy, Privateering & Barbary States Relations",
+          "description": "American confrontation with North African Barbary States demanding tribute, the suppression of Caribbean and Atlantic piracy, and the use of naval force to protect commercial interests.",
+          "parentId": "maritime-neutral-rights",
           "children": []
         },
         {
-          "id": "public-order-reform/government-reform",
-          "name": "Government Reform, Efficiency, and Anti-Corruption",
-          "description": "Efforts to root out patronage, corruption, and inefficiency in government, including civil service reform, campaign finance reform, ethics legislation, and the reinvention of government operations.",
-          "parentId": "public-order-reform",
+          "id": "maritime-neutral-rights/international-maritime-law",
+          "name": "International Maritime Law, Prize Courts & Law of Nations",
+          "description": "The development and application of international legal norms governing naval warfare, blockades, contraband, neutral shipping, and the adjudication of maritime captures.",
+          "parentId": "maritime-neutral-rights",
           "children": []
         }
       ]
     },
     {
-      "id": "global-order-peace",
-      "name": "International Peace, Security, and World Order",
-      "description": "American engagement with the project of building and maintaining a stable international order, including disarmament, collective security, international law, and the prevention of global conflict.",
+      "id": "international-peace",
+      "name": "International Peace, Arbitration & World Order",
+      "description": "American engagement with mechanisms for the peaceful resolution of international disputes, from early arbitration treaties through the League of Nations, United Nations, and arms control frameworks.",
       "children": [
         {
-          "id": "global-order-peace/disarmament-arms-control",
-          "name": "Disarmament, Arms Reduction, and International Security",
-          "description": "Multilateral and bilateral agreements to limit, reduce, or eliminate weapons systems, including conventional arms limitations, chemical weapons conventions, and nuclear disarmament treaties.",
-          "parentId": "global-order-peace",
+          "id": "international-peace/arbitration",
+          "name": "International Arbitration, Mediation & Peaceful Dispute Resolution",
+          "description": "American support for and use of arbitration and other peaceful mechanisms to resolve international disputes, from the Jay Treaty arbitration panels through the Hague Tribunals.",
+          "parentId": "international-peace",
           "children": []
         },
         {
-          "id": "global-order-peace/collective-security",
-          "name": "Collective Security, Alliances, and Peacekeeping",
-          "description": "American participation in alliances, mutual defense agreements, and multilateral peacekeeping operations designed to deter aggression and maintain international stability.",
-          "parentId": "global-order-peace",
+          "id": "international-peace/international-organizations",
+          "name": "International Organizations, the League of Nations & the United Nations",
+          "description": "American engagement with multilateral international institutions, including Wilson's League of Nations proposal, the founding of the United Nations, and subsequent debates over multilateralism versus sovereignty.",
+          "parentId": "international-peace",
           "children": []
         },
         {
-          "id": "global-order-peace/international-law",
-          "name": "International Law, Arbitration, and Conflict Resolution",
-          "description": "Support for the peaceful resolution of international disputes through arbitration, international courts, diplomatic mediation, and adherence to rules-based international norms.",
-          "parentId": "global-order-peace",
+          "id": "international-peace/nonproliferation",
+          "name": "Nuclear Nonproliferation, WMD Control & Global Security Threats",
+          "description": "International efforts to prevent the spread of nuclear, chemical, biological, and other weapons of mass destruction, including proliferation by rogue states and non-state actors.",
+          "parentId": "international-peace",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "democratic-ideology",
+      "name": "Democratic Ideals, American Identity & National Purpose",
+      "description": "The articulation of American founding principles, national identity, democratic ideology, and the rhetorical construction of national purpose and exceptionalism as expressed by presidents across the full sweep of history.",
+      "children": [
+        {
+          "id": "democratic-ideology/republicanism",
+          "name": "Republicanism, Self-Government & Constitutional Principles",
+          "description": "The foundational principles of American republican governance, including popular sovereignty, rule of law, constitutional limits on power, civic virtue, and the historic significance of American self-government.",
+          "parentId": "democratic-ideology",
+          "children": []
+        },
+        {
+          "id": "democratic-ideology/exceptionalism",
+          "name": "American Exceptionalism, Nationalism & National Identity",
+          "description": "Presidential rhetoric constructing American national identity, the sense of special national mission or destiny, appeals to patriotism, and the use of historical mythology to inspire collective purpose.",
+          "parentId": "democratic-ideology",
+          "children": []
+        },
+        {
+          "id": "democratic-ideology/democracy-autocracy",
+          "name": "Democracy vs. Autocracy as Civilizational Contest",
+          "description": "The framing of American foreign and domestic policy as part of a global struggle between democratic self-government and authoritarian or despotic systems, recurring most intensely in wartime addresses.",
+          "parentId": "democratic-ideology",
+          "children": []
+        },
+        {
+          "id": "democratic-ideology/religion-morality",
+          "name": "Religion, Civic Morality & Providential Nationalism",
+          "description": "Presidential invocations of divine providence, religious faith, civic morality, and the moral foundations of national life, including both civil religious rhetoric and specific policy debates over religion in public life.",
+          "parentId": "democratic-ideology",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "social-policy-culture-wars",
+      "name": "Social Policy, Cultural Values & the Culture Wars",
+      "description": "Federal engagement with contested social and moral issues, family structure, individual rights, and the culture wars that have divided American public opinion across multiple historical periods.",
+      "children": [
+        {
+          "id": "social-policy-culture-wars/family-marriage",
+          "name": "Family Policy, Marriage, Abortion & Social Conservatism",
+          "description": "Presidential engagement with contested social issues related to family structure, marriage definition, abortion, and traditional values, particularly prominent in the late twentieth and early twenty-first century.",
+          "parentId": "social-policy-culture-wars",
+          "children": []
+        },
+        {
+          "id": "social-policy-culture-wars/civil-liberties",
+          "name": "Civil Liberties, Privacy Rights & Free Expression",
+          "description": "The protection of individual freedoms from government overreach, including freedom of speech and press, privacy rights in the digital age, due process, and the balance between security and liberty.",
+          "parentId": "social-policy-culture-wars",
+          "children": []
+        },
+        {
+          "id": "social-policy-culture-wars/public-health-epidemic",
+          "name": "Public Health, Epidemic Disease & Health Infrastructure",
+          "description": "Federal responses to epidemic and pandemic diseases, the development of public health infrastructure, quarantine authority, and health emergencies from yellow fever through COVID-19.",
+          "parentId": "social-policy-culture-wars",
+          "children": []
+        },
+        {
+          "id": "social-policy-culture-wars/moral-reform",
+          "name": "Moral Reform, Prohibition, Polygamy & Social Order",
+          "description": "Federal engagement with moral reform movements including temperance and Prohibition, the suppression of polygamy in Utah, and other efforts to use federal power to enforce social norms.",
+          "parentId": "social-policy-culture-wars",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "slave-trade-abolition",
+      "name": "Slave Trade, Abolition & the Sectional Crisis",
+      "description": "The long national struggle over slavery and the Atlantic slave trade, the building sectional crisis, and the political controversies that ultimately produced the Civil War.",
+      "children": [
+        {
+          "id": "slave-trade-abolition/slave-trade-suppression",
+          "name": "Atlantic Slave Trade Suppression & Naval Enforcement",
+          "description": "Federal and international efforts to suppress the transatlantic slave trade, including naval patrols, treaty obligations, the 1808 constitutional deadline, and the enforcement of anti-slave-trade laws.",
+          "parentId": "slave-trade-abolition",
+          "children": []
+        },
+        {
+          "id": "slave-trade-abolition/sectional-crisis",
+          "name": "Sectional Crisis, Slavery in the Territories & the Road to Disunion",
+          "description": "The intensifying political conflict over the expansion of slavery into new territories, including the Missouri Compromise, the Compromise of 1850, Bleeding Kansas, and the collapse of sectional peace.",
+          "parentId": "slave-trade-abolition",
+          "children": []
+        },
+        {
+          "id": "slave-trade-abolition/emancipation-policy",
+          "name": "Emancipation Policy, Colonization & the End of Slavery",
+          "description": "Presidential policies moving toward the abolition of slavery, including gradual emancipation proposals, the Emancipation Proclamation, colonization schemes, and the Thirteenth Amendment.",
+          "parentId": "slave-trade-abolition",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "global-engagement",
+      "name": "Global Engagement, Imperialism & Decolonization",
+      "description": "America's expanding global role from regional power to world power, including the era of overseas imperialism, the response to decolonization, development aid, and the management of global economic integration.",
+      "children": [
+        {
+          "id": "global-engagement/pacific-asia",
+          "name": "Pacific Strategy, Asia Policy & Trans-Pacific Commerce",
+          "description": "American engagement with the Asia-Pacific region, from early Pacific commerce and the opening of Japan through Cold War alliances, the rise of China, and twenty-first century Indo-Pacific strategy.",
+          "parentId": "global-engagement",
+          "children": []
+        },
+        {
+          "id": "global-engagement/middle-east",
+          "name": "Middle East Policy, Regional Stability & Energy Security",
+          "description": "American engagement with the Middle East and North Africa, encompassing Barbary States relations, Suez, Arab-Israeli conflict, oil security, the Gulf Wars, and regional democratization efforts.",
+          "parentId": "global-engagement",
+          "children": []
+        },
+        {
+          "id": "global-engagement/global-economy",
+          "name": "Global Economic Integration, Trade Policy & International Finance",
+          "description": "American engagement with the international economic order, including multilateral trade negotiations, international monetary institutions, global supply chains, and the management of economic interdependence.",
+          "parentId": "global-engagement",
+          "children": []
+        },
+        {
+          "id": "global-engagement/decolonization",
+          "name": "Decolonization, Emerging Nations & the Global South",
+          "description": "American policy toward decolonization and newly independent nations in Africa, Asia, and the Middle East, including development assistance, Cold War competition for influence, and non-alignment.",
+          "parentId": "global-engagement",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "presidential-governance",
+      "name": "Presidential Leadership, Legacy & Executive Power",
+      "description": "The conduct of the presidency itself, including executive power claims, presidential-congressional relations, transitions of power, valedictions, and the rhetorical construction of presidential legacy.",
+      "children": [
+        {
+          "id": "presidential-governance/executive-powers",
+          "name": "Executive Power, War Powers & Presidential Authority",
+          "description": "Presidential claims of and debates over executive authority, including war powers, the use of executive orders, the veto power, removal power, and the boundaries of presidential prerogative.",
+          "parentId": "presidential-governance",
+          "children": []
+        },
+        {
+          "id": "presidential-governance/congressional-relations",
+          "name": "Presidential-Congressional Relations & Bipartisan Governance",
+          "description": "The management of relations between the executive and legislative branches, including appeals for bipartisan cooperation, responses to divided government, and the legislative record of presidential administrations.",
+          "parentId": "presidential-governance",
+          "children": []
+        },
+        {
+          "id": "presidential-governance/transitions-legacy",
+          "name": "Presidential Transitions, Succession & Legacy Accounts",
+          "description": "Addresses marking the beginning or end of administrations, including valedictory reviews of accomplishments, warnings to successors, and transitions between presidents.",
+          "parentId": "presidential-governance",
           "children": []
         }
       ]

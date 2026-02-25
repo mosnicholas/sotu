@@ -21,7 +21,7 @@ const repoRoot = path.resolve(scriptDir, "../..");
 // ---------------------------------------------------------------------------
 
 const MODEL = process.env.LLM_MODEL || "claude-sonnet-4-6";
-const CONCURRENCY = 5;
+const CONCURRENCY = 20;
 const MAX_RETRIES = 3;
 const extractionsDir = path.join(repoRoot, "data", "speeches", "extractions");
 const taxonomyPath = path.join(repoRoot, "data", "taxonomy", "themes.json");

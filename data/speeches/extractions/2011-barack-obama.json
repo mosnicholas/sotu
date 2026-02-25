@@ -1,0 +1,735 @@
+{
+  "speechId": "2011-barack-obama",
+  "summary": "Obama's 2011 State of the Union address, delivered to the first Republican-controlled House of his presidency, is fundamentally a speech about economic competitiveness and national renewal in the wake of the Great Recession. Delivered weeks after the Tucson shooting that wounded Representative Gabrielle Giffords, the address opens with a call for national unity before pivoting to its central thesis: that America must 'win the future' by out-innovating, out-educating, and out-building global competitors, particularly China and India. The speech reflects a post-recession political moment in which Obama sought to reframe his presidency around growth, competitiveness, and fiscal responsibility rather than the polarizing battles over stimulus and the Affordable Care Act. Rhetorically, it draws heavily on Sputnik-era imagery, invoking a 'Sputnik moment' to frame clean energy investment as the great national challenge of the age. The speech is distinctive for its triangulating impulse — proposing a five-year domestic spending freeze while defending core investments, acknowledging Republican concerns about regulation while defending health care reform, and weaving an aspirational 'We do big things' populist refrain throughout. It represents Obama at his most centrist and technocratic, blending JFK-era optimism with pragmatic governance language.",
+  "analysis": "Obama's 2011 SOTU arrives at a genuinely hinge moment in his presidency and in American political history. The 2010 midterms had delivered a shellacking that handed Republicans the House, and the speech reads as a careful recalibration — part olive branch, part reframing of the Obama project itself. The 'winning the future' frame is the speech's most consequential rhetorical choice. By casting America's challenge as a competitive race against China, India, and a globalized economy rather than as a class or distributional struggle, Obama deliberately moves the conversation away from the left-right axis onto a national unity axis. This is politically shrewd but historically significant: it marks the moment when economic anxiety about deindustrialization — which had been building since the 1970s — fully migrates from the AFL-CIO hall into the State of the Union chamber as the central organizing frame of presidential discourse.\n\nThe Sputnik analogy deserves particular attention. Obama reaches for the Eisenhower-Kennedy moment as a bipartisan template for government investment in basic research and technology. But where Sputnik produced a clear, bounded national project (reach the Moon), the 2011 'Sputnik moment' invokes multiple diffuse challenges simultaneously: clean energy, broadband, high-speed rail, biomedical research. The analogy flatters by association but may obscure the structural difference: the space race had a finish line. The innovation economy does not. This rhetorical move — invoking Cold War-era national mobilization to justify peacetime investment — had been used by previous presidents (Carter on energy, Clinton on the internet economy) and would recur after Obama, suggesting it is a durable American rhetorical template for domesticating the language of crisis into the language of opportunity.\n\nThe speech's treatment of fiscal policy reveals a genuine tension. Obama proposes a five-year domestic spending freeze — genuinely conservative fiscal policy — while simultaneously arguing for major new investments in clean energy, education, and infrastructure. The resolution he offers (eliminating oil subsidies, raising taxes on the wealthy two percent, simplifying the corporate tax code) is more aspirational than legislative, and the tension between austerity and investment is never fully resolved. This productive contradiction reflects the genuine dilemma of post-crisis governance: recession demands stimulus, recovery demands discipline, and political survival demands both simultaneously.\n\nThe speech's international section is notably compact compared to its domestic sweep. Iraq is declared nearly won ('the Iraq war is coming to an end'), Afghanistan is framed as winding down, and the emerging Arab Spring — Tunisia had just fallen to popular revolution days earlier — receives a brief, cautious benediction. The compactness of this section, combined with the domestic section's expansiveness, marks a deliberate pivot from the Bush-era foreign-policy-first presidency back toward domestic preoccupation. Obama explicitly names this shift when he says the country's leadership must be defined not just by power but by 'the purpose behind it.'\n\nThe 'We do big things' peroration, built around the Chilean mining rescue and the Allen Brothers, represents Obama's characteristic rhetorical move: grounding abstract national aspiration in specific individual stories. This populist-entrepreneurial frame — ordinary Americans achieving extraordinary things — descends from Reagan's habit of pointing to heroes in the gallery, but Obama consistently democratizes it, featuring small-business owners, community college students, and immigrant families rather than military heroes alone. The speech closes with a kind of pluralist patriotism — listing the demographic diversity of the troops, announcing the end of Don't Ask Don't Tell — that frames American identity as capacious rather than fixed. In the long arc of SOTU history, this speech represents a particular American moment: post-Cold War, post-9/11, post-financial crisis, and searching for a new organizing principle for national ambition.",
+  "topics": [
+    {
+      "name": "Economic Competitiveness and Global Innovation Race",
+      "relevance": 0.92
+    },
+    {
+      "name": "Education Reform and Workforce Development",
+      "relevance": 0.82
+    },
+    {
+      "name": "Clean Energy Investment and Transition from Fossil Fuels",
+      "relevance": 0.72
+    },
+    {
+      "name": "Infrastructure Modernization and High-Speed Transportation",
+      "relevance": 0.6
+    },
+    {
+      "name": "Federal Deficit Reduction and Spending Discipline",
+      "relevance": 0.68
+    },
+    {
+      "name": "Corporate Tax Reform and Business Regulation",
+      "relevance": 0.5
+    },
+    {
+      "name": "Bipartisanship and Post-Election Governance",
+      "relevance": 0.55
+    },
+    {
+      "name": "Affordable Care Act Defense and Health Care Costs",
+      "relevance": 0.45
+    },
+    {
+      "name": "Trade Policy and Export Expansion",
+      "relevance": 0.42
+    },
+    {
+      "name": "Afghanistan War and Counterterrorism Strategy",
+      "relevance": 0.4
+    },
+    {
+      "name": "Iraq War Withdrawal and Transition",
+      "relevance": 0.3
+    },
+    {
+      "name": "Immigration Reform and Undocumented Youth",
+      "relevance": 0.32
+    },
+    {
+      "name": "Nuclear Security and Non-Proliferation Diplomacy",
+      "relevance": 0.28
+    },
+    {
+      "name": "Government Efficiency and Reorganization",
+      "relevance": 0.38
+    },
+    {
+      "name": "Democratic Aspirations and Arab Spring",
+      "relevance": 0.22
+    },
+    {
+      "name": "Social Security and Medicare Long-Term Solvency",
+      "relevance": 0.3
+    },
+    {
+      "name": "Repeal of Don't Ask Don't Tell and Military Service",
+      "relevance": 0.25
+    },
+    {
+      "name": "Post-Tucson Shooting National Unity Appeal",
+      "relevance": 0.35
+    }
+  ],
+  "entities": [
+    {
+      "name": "Barack Obama",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John Boehner",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Gabby Giffords",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Joe Biden",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Robert Kennedy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Thomas Edison",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Wright Brothers",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Dwight Eisenhower",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Kathy Proctor",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Brandon Fisher",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "James Howard",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jim Houser",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Robert Allen",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Gary Allen",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Ms. Waters",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "112th Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "NASA",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Defense",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Interior Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Commerce Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "California Institute of Technology",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Oak Ridge National Laboratory",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Forsyth Tech",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bruce Randolph School",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Center Rock Inc.",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Al Qaida",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Taliban",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Google",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Facebook",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bipartisan Fiscal Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Race to the Top",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "No Child Left Behind",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Affordable Care Act",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "New START Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Don't Ask Don't Tell",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Tax Code",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "U.S.-South Korea Free Trade Agreement",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "South Korea",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Iraq",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Pakistan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "North Korea",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Tunisia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "South Sudan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "El Salvador",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Panama",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Soviet Union",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "American Dream",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Free Enterprise System",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "American Family",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Sputnik",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Innovation",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Internet",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Constitution",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Medicaid",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "ROTC",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "This is our generation's Sputnik moment.",
+      "startIndex": 8450,
+      "endIndex": 8492,
+      "significance": "The speech's most famous and quoted line. Obama invokes the 1957 Soviet satellite launch as a historical template for national mobilization through government investment in research and technology. The phrase frames clean energy and innovation as an existential competitive challenge equivalent to the Cold War space race, attempting to create bipartisan urgency around what might otherwise seem like partisan spending priorities."
+    },
+    {
+      "text": "We need to outinnovate, outeducate, and outbuild the rest of the world.",
+      "startIndex": 7280,
+      "endIndex": 7351,
+      "significance": "The speech's core policy trinity, structured as a parallel imperative. These three verbs organize the speech's domestic agenda and encode a specific theory of American competitiveness: that global economic leadership is not inherited but must be actively won through investment and effort. The construction echoes Cold War competitive language while applying it to an economic rather than military contest."
+    },
+    {
+      "text": "Cutting the deficit by gutting our investments in innovation and education is like lightening an overloaded airplane by removing its engine.",
+      "startIndex": 19870,
+      "endIndex": 20005,
+      "significance": "A rare moment of sharp rhetorical wit deployed in service of a substantive policy argument. Obama uses this analogy to rebut Tea Party-era calls for deep spending cuts, arguing that austerity applied to investment spending is self-defeating. The metaphor is one of the more memorable analogical arguments in modern SOTU rhetoric."
+    },
+    {
+      "text": "Starting this year, no American will be forbidden from serving the country they love because of who they love.",
+      "startIndex": 27850,
+      "endIndex": 27961,
+      "significance": "The formal SOTU announcement of the end of Don't Ask Don't Tell, embedded in a passage about military diversity. The phrasing is elegant and deliberately understated — the chiastic 'country they love / who they love' construction encodes the entire civil rights argument in a single clause. Historically significant as the first SOTU to affirmatively address gay Americans' right to serve."
+    },
+    {
+      "text": "We do big things.",
+      "startIndex": 30200,
+      "endIndex": 30218,
+      "significance": "The speech's peroration refrain, repeated three times in the closing section. Functions as a populist-exceptionalist credo — an answer to both domestic pessimism about American decline and international skepticism about American capacity. The brevity is deliberate; it is designed as a rallying cry that collapses the speech's complex policy agenda into a simple affirmation of national character."
+    },
+    {
+      "text": "The future is not a gift. It is an achievement.",
+      "startIndex": 7100,
+      "endIndex": 7148,
+      "significance": "Obama's attribution of this Robert F. Kennedy quote anchors the speech's competitive urgency in Democratic Party tradition while invoking the idealism of the 1960s. The quote functions as a pivot point between the speech's diagnosis of America's challenges and its prescription for action, framing national renewal as requiring active striving rather than passive inheritance."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Tucson, Unity, and the Weight of Shared Tragedy",
+      "sentiment": 0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Political Context: Shared Governance After the Midterms",
+      "sentiment": 0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Economic Diagnosis: The Changed World and Global Competition",
+      "sentiment": -0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Sputnik Moment: The Innovation Agenda and Clean Energy Vision",
+      "sentiment": 0.6,
+      "intensity": 0.8
+    },
+    {
+      "section": "Education Reform: Race to the Top and the Teaching Profession",
+      "sentiment": 0.5,
+      "intensity": 0.7
+    },
+    {
+      "section": "Infrastructure and Connectivity: Rebuilding for the 21st Century",
+      "sentiment": 0.45,
+      "intensity": 0.6
+    },
+    {
+      "section": "Fiscal Responsibility: Spending Freeze, Deficit, and Tax Reform",
+      "sentiment": -0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Health Care and Government Reform: Defending and Improving",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Foreign Policy: Iraq, Afghanistan, Nuclear Security, Arab Spring",
+      "sentiment": 0.3,
+      "intensity": 0.55
+    },
+    {
+      "section": "Peroration: We Do Big Things and the American Dream",
+      "sentiment": 0.85,
+      "intensity": 0.95
+    }
+  ],
+  "commitments": [
+    "Freeze annual domestic spending for the next 5 years to reduce the deficit by more than $400 billion over the next decade",
+    "Send a budget to Congress investing in biomedical research, information technology, and clean energy technology",
+    "Set a goal that 80 percent of America's electricity will come from clean energy sources by 2035",
+    "Reach 1 million electric vehicles on American roads by 2015",
+    "Fund Apollo-level clean energy research projects at universities and national laboratories",
+    "Eliminate billions in taxpayer subsidies to oil companies",
+    "Prepare 100,000 new teachers in science, technology, engineering, and math over the next 10 years",
+    "Make permanent the tuition tax credit worth $10,000 for 4 years of college",
+    "Revitalize community colleges for worker retraining",
+    "Achieve the highest proportion of college graduates in the world by the end of the decade",
+    "Give 80 percent of Americans access to high-speed rail within 25 years",
+    "Deploy next-generation high-speed wireless coverage to 98 percent of Americans within 5 years",
+    "Simplify the corporate tax code and lower the corporate tax rate without adding to the deficit",
+    "Double U.S. exports by 2014",
+    "Submit legislation to Congress to pass the U.S.-South Korea Free Trade Agreement",
+    "Pursue trade agreements with Panama and Colombia",
+    "Order a review of government regulations to eliminate unnecessary burdens on business",
+    "Submit a proposal to merge, consolidate, and reorganize the Federal Government",
+    "Create a web site allowing citizens to track how and where their tax dollars are spent",
+    "Veto any bill that arrives with earmarks",
+    "Work with Republicans and Democrats to find a bipartisan solution to strengthen Social Security",
+    "Begin bringing troops home from Afghanistan in July 2011",
+    "Travel to Brazil, Chile, and El Salvador to forge new alliances across the Americas",
+    "Replace No Child Left Behind with a more flexible education law",
+    "End Don't Ask Don't Tell — no American forbidden from serving because of who they love"
+  ],
+  "problemsIdentified": [
+    "Partisan rancor and political dysfunction following the 2010 midterm elections",
+    "Lingering effects of the worst recession in a generation, with insufficient job creation",
+    "Deindustrialization and disappearance of stable, non-degree-required manufacturing jobs",
+    "China and India rapidly increasing their competitiveness through education and research investment",
+    "America's education system falling behind: one-quarter of students not finishing high school, ranked ninth in college graduates",
+    "Low quality of math and science education relative to international competitors",
+    "Crumbling national infrastructure earning a 'D' grade from engineers",
+    "South Korea having greater home internet access than the United States",
+    "European and Russian investment in roads and railways outpacing American investment",
+    "China building faster trains and newer airports than the United States",
+    "Oil company dependence and need to transition to clean energy",
+    "A Tax Code rigged by lobbyists that lets some companies pay no taxes while imposing high rates on others",
+    "Federal deficit and legacy of deficit spending threatening long-term fiscal sustainability",
+    "Medicare and Medicaid as the single biggest contributors to long-term deficit",
+    "Government bureaucratic fragmentation — 12 agencies handling exports, 5 handling housing policy",
+    "Government operating on mid-20th century organizational models in the information age",
+    "Al Qaeda and affiliated groups continuing to plan attacks against the United States",
+    "Taliban attempting to reestablish control in Afghanistan",
+    "Iran failing to meet its nuclear obligations",
+    "North Korea failing to honor commitment to abandon nuclear weapons",
+    "Hundreds of thousands of undocumented students and DREAM Act-eligible youth facing deportation",
+    "Talented foreign graduates of American universities sent home to compete against the US",
+    "Health insurance industry exploiting patients prior to ACA protections",
+    "College affordability and taxpayer subsidies previously going to banks rather than students",
+    "Veterans' benefits and care insufficiently matched to the burdens service members bear"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.72,
+    "international": 0.28
+  },
+  "geographicReferences": [
+    {
+      "name": "Tucson",
+      "type": "city"
+    },
+    {
+      "name": "America",
+      "type": "country"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "South Korea",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Michigan",
+      "type": "state"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Midwest",
+      "type": "region"
+    },
+    {
+      "name": "Iowa",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "North Carolina",
+      "type": "region"
+    },
+    {
+      "name": "Denver",
+      "type": "city"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Berlin, Pennsylvania",
+      "type": "city"
+    },
+    {
+      "name": "Scranton",
+      "type": "city"
+    },
+    {
+      "name": "Cincinnati",
+      "type": "city"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Iraq",
+      "type": "country"
+    },
+    {
+      "name": "Pakistan",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "North Korea",
+      "type": "country"
+    },
+    {
+      "name": "Korean Peninsula",
+      "type": "region"
+    },
+    {
+      "name": "Tunisia",
+      "type": "country"
+    },
+    {
+      "name": "South Sudan",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "El Salvador",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Afghan border",
+      "type": "region"
+    },
+    {
+      "name": "Arabian Peninsula",
+      "type": "region"
+    },
+    {
+      "name": "Asia-Pacific",
+      "type": "region"
+    },
+    {
+      "name": "Moon",
+      "type": "region"
+    },
+    {
+      "name": "Main Street",
+      "type": "region"
+    },
+    {
+      "name": "Pentagon",
+      "type": "city"
+    }
+  ]
+}

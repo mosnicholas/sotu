@@ -1,0 +1,711 @@
+{
+  "speechId": "1833-andrew-jackson",
+  "summary": "Andrew Jackson's Fifth Annual Message, delivered in December 1833, arrives at a pivotal moment in the young republic's history: the imminent extinction of the national debt, the explosive controversy over the removal of federal deposits from the Bank of the United States, and the accelerating dispossession of Native American peoples. Jackson frames the moment as one of rare national prosperity — peace, abundant harvests, flourishing commerce — while simultaneously issuing sharp warnings about the Bank of the United States, which he characterizes as a corrupt electioneering engine threatening popular sovereignty. The speech is notable for its dual triumphalism: the near-elimination of the national debt (a signal achievement of Jacksonian fiscal orthodoxy) and the deposit removal, presented as a defense of democracy against concentrated financial power. Foreign affairs occupy considerable space, ranging from the unresolved French indemnity dispute to Spanish colonial discrimination against American shipping, to the collapse of Gran Colombia. The speech also advances Jackson's Indian removal agenda in blunt, paternalistic terms. Rhetorically, the address shifts between bureaucratic inventory and urgent political combat, most strikingly in its treatment of the Bank War, which emerges as the speech's emotional and ideological center of gravity.",
+  "analysis": "Jackson's Fifth Annual Message is one of the more revealing documents in the SOTU corpus, precisely because its surface tranquility — the opening catalogue of peace, health, abundance, divine favor — sits in such dramatic tension with the political warfare raging beneath. This speech comes at the height of the Bank War, just months after Jackson's Treasury Secretary Roger Taney (whose appointment was itself contested) removed federal deposits from the Bank of the United States and distributed them to state-chartered 'pet banks.' Jackson devotes more sustained, passionate argument to this issue than to any other, and the contrast in tone is stark: the foreign affairs sections are measured diplomatic dispatches; the Bank passages are prosecutorial.\n\nThe ideological architecture of Jackson's Bank critique is worth examining carefully. He frames the removal not as executive overreach but as democratic self-defense — the Bank, he argues, has become 'a permanent electioneering engine,' using money to manipulate elections and manufacture public panic. The language shifts from constitutional abstraction to conspiratorial concreteness: the bank 'curtails accommodations' to create artificial distress, controls 'presses known to have been sustained by its money,' and spends institutional funds to 'extort from Congress a renewal of its charter.' This is populist rhetoric of a distinctive American type — the virtuous productive people versus the corrupt money power — that will echo from Bryan through FDR and beyond. What is striking in 1833 is how early and how explicitly the president of the United States is mounting a class-inflected attack on a federally chartered financial institution.\n\nThe national debt section is equally revealing about Jacksonian political economy. Jackson's pride in the near-extinction of the debt is genuine and ideologically freighted: fiscal conservatism, hard money, limited government, and anti-corruption form an integrated worldview. His warning against 'lavish expenditure' and his explicit call for rigid economy anticipate the structural fiscal conservatism that will constrain American government for much of the nineteenth century. Paradoxically, he is celebrating the elimination of debt while warning that the tariff reductions his administration championed may create future revenue shortfalls — a tension he never fully resolves.\n\nThe Indian removal passages are chilling in their frankness. Jackson does not apologize or dress removal in missionary language alone; he states baldly that Native peoples 'can not exist surrounded by our settlements,' that they lack 'the intelligence, the industry, the moral habits' for improvement, and that they 'must necessarily yield to the force of circumstances and ere long disappear.' This is Jacksonian racial ideology stated without circumlocution — a permanent feature of the removal policy's intellectual justification that historians must not allow the bureaucratic framing to obscure.\n\nThe foreign affairs sections, while sprawling, reveal an America projecting commercial power across three continents — negotiating indemnity conventions with France, Denmark, Portugal, the Two Sicilies, and Belgium; pressing Spain over Cuban discriminatory duties; managing the fragmentation of Gran Colombia. The French indemnity dispute — over spoliation claims from the Napoleonic era — will escalate dramatically in subsequent messages. Here Jackson is still measured, but the frustration with French parliamentary delay is palpable and prefigures the near-rupture of 1835.\n\nFinally, Jackson's call for constitutional reform — limiting presidents to a single term of four or six years and eliminating the Electoral College intermediary — is easy to overlook but historically significant. It appears repeatedly in his messages and reflects a genuine Jacksonian conviction about democratic directness. That this reform never passed speaks to the limits of even a popular president's ability to reshape constitutional architecture.",
+  "topics": [
+    {
+      "name": "Bank of the United States and Federal Deposit Removal",
+      "relevance": 0.28
+    },
+    {
+      "name": "National Debt Retirement and Fiscal Conservatism",
+      "relevance": 0.12
+    },
+    {
+      "name": "French Spoliation Claims and Indemnity Convention",
+      "relevance": 0.09
+    },
+    {
+      "name": "Indian Removal and Native American Displacement",
+      "relevance": 0.08
+    },
+    {
+      "name": "Trade Discrimination and Commercial Reciprocity with Spain and Cuba",
+      "relevance": 0.07
+    },
+    {
+      "name": "Tariff Policy and Revenue Projections",
+      "relevance": 0.06
+    },
+    {
+      "name": "Diplomatic Relations with Latin American Republics",
+      "relevance": 0.06
+    },
+    {
+      "name": "Anglo-American Relations and Northeast Boundary Dispute",
+      "relevance": 0.04
+    },
+    {
+      "name": "Steamboat Safety and Regulatory Legislation",
+      "relevance": 0.04
+    },
+    {
+      "name": "Military Preparedness and Coastal Fortifications",
+      "relevance": 0.03
+    },
+    {
+      "name": "Post Office Expansion and Financial Accountability",
+      "relevance": 0.03
+    },
+    {
+      "name": "Naval Organization and Reform",
+      "relevance": 0.03
+    },
+    {
+      "name": "Consular System Reform",
+      "relevance": 0.02
+    },
+    {
+      "name": "Constitutional Reform of Presidential Elections",
+      "relevance": 0.02
+    },
+    {
+      "name": "Treasury Building Destruction and Public Records",
+      "relevance": 0.01
+    },
+    {
+      "name": "Russia-U.S. Commerce Treaty",
+      "relevance": 0.01
+    },
+    {
+      "name": "Danish and Portuguese Indemnity Settlements",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 9
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Two Sicilies",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "New Granada",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Central America",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Republic of Colombia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "General Post Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Committee of Ways and Means",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Sinking Fund Commissioners",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Government Directors",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "State banks",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Sac and Fox Indians",
+      "type": "entity",
+      "mentions": 1
+    },
+    {
+      "name": "Southern tribes",
+      "type": "entity",
+      "mentions": 1
+    },
+    {
+      "name": "Sublime Porte",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "French Chambers",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "French minister of finance",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "King of Spain",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "King of Portugal",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Roger Taney",
+      "type": "person",
+      "mentions": 0
+    },
+    {
+      "name": "Convention of July 4, 1831",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Act of Congress of July 13, 1832",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of 1783",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Convention with Denmark of March 28, 1830",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of navigation and commerce with Russia",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of limits with Mexico",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty with Chile",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "National debt",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Popular sovereignty",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Indian removal",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Tariff",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Electioneering",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Divine Providence",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "West of the Mississippi",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Falkland Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Bahamas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Balearic Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Canary Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Terceira",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "St. Croix",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Florida archives",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Postmaster General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "scire facias",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "It must now be determined whether the bank is to have its candidates for all offices in the country, from the highest to the lowest, or whether candidates on both sides of political questions shall be brought forward as heretofore",
+      "startIndex": 16800,
+      "endIndex": 17000,
+      "significance": "The ideological core of Jackson's Bank War argument: framing deposit removal as a defense of democratic elections against corporate capture of the political system. This passage encapsulates the Jacksonian populist tradition and will resonate across two centuries of American anti-monopoly rhetoric."
+    },
+    {
+      "text": "If Providence permits me to meet you at another session I shall have the high gratification of announcing to you that the national debt is extinguished.",
+      "startIndex": 11200,
+      "endIndex": 11360,
+      "significance": "Jackson's triumphant anticipation of debt retirement — arguably the signal fiscal achievement of his presidency and a touchstone of Jacksonian political economy. The near-religious framing ('Providence permits') elevates fiscal responsibility to a moral and providential category."
+    },
+    {
+      "text": "That those tribes can not exist surrounded by our settlements and in continual contact with our citizens is certain. They have neither the intelligence, the industry, the moral habits, nor the desire of improvement",
+      "startIndex": 20100,
+      "endIndex": 20320,
+      "significance": "The starkest explicit statement of racial-civilizationist ideology in Jackson's removal program — notable for its bluntness and its use as administrative justification for the forced displacement of tens of thousands of Native Americans."
+    },
+    {
+      "text": "We are beginning a new era in our Government. The national debt, which has so long been a burden on the Treasury, will be finally discharged in the course of the ensuing year.",
+      "startIndex": 12800,
+      "endIndex": 12980,
+      "significance": "Jackson explicitly names a new political-economic epoch: the post-debt era. This 'new era' framing carries enormous rhetorical weight and shapes the fiscal debate for decades, as politicians invoke the moment to argue against both taxation and expenditure."
+    },
+    {
+      "text": "through presses known to have been sustained by its money it attempts by unfounded alarms to create a panic in all",
+      "startIndex": 17400,
+      "endIndex": 17520,
+      "significance": "Jackson accuses the Bank of orchestrating a manufactured financial panic through a controlled press — an early American instance of the 'media-financial elite conspiracy' trope that will recur in populist political discourse from the Gilded Age onward."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Benediction: National Prosperity and Divine Favor",
+      "sentiment": 0.85,
+      "intensity": 0.3
+    },
+    {
+      "section": "Foreign Affairs Survey: Diplomatic Inventory and Commercial Progress",
+      "sentiment": 0.45,
+      "intensity": 0.25
+    },
+    {
+      "section": "French Indemnity Frustration: Measured Diplomatic Grievance",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Latin American Instability and Unresolved Diplomatic Questions",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "National Debt Triumph: Fiscal Pride and the New Era",
+      "sentiment": 0.9,
+      "intensity": 0.65
+    },
+    {
+      "section": "Tariff Caution and Fiscal Discipline Warning",
+      "sentiment": 0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Bank War Prosecution: Accusation, Populist Combat, and Justification",
+      "sentiment": -0.4,
+      "intensity": 0.9
+    },
+    {
+      "section": "Military, Indian Removal, and Domestic Administration",
+      "sentiment": 0.15,
+      "intensity": 0.35
+    },
+    {
+      "section": "Steamboat Safety and Constitutional Reform: Closing Legislative Agenda",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    }
+  ],
+  "commitments": [
+    "Appoint a minister plenipotentiary to Paris to press for French compliance with the 1831 indemnity convention",
+    "Continue negotiation with Great Britain over the Northeast boundary in conformity with the 1783 treaty line",
+    "Recommend countervailing duties on Spanish colonial ports (Cuba and Puerto Rico) discriminating against American shipping",
+    "Recommend amendment of the act governing Spanish tonnage duties to remove unintentional discrimination against Spain",
+    "Pursue removal of remaining eastern tribes to territory west of the Mississippi following Senate ratification of treaties",
+    "Recommend erection of a new Treasury building with enlarged public office accommodations and secure document depositories",
+    "Direct maintenance of federal deposits in designated state banks",
+    "Call for legislation to address fatal steamboat accidents through precautionary and penal measures",
+    "Urge rigid economy in government expenditures and resist enlargement of government wants",
+    "Renew recommendation for constitutional amendment limiting presidents to one term of four or six years and eliminating Electoral College intermediaries",
+    "Expedite delivery of Florida archives from Havana to the United States",
+    "Reform the consular system to better protect American commercial interests and seamen abroad"
+  ],
+  "problemsIdentified": [
+    "Bank of the United States using corporate funds and institutional power to influence elections and manufacture financial panic",
+    "French Government's failure to make required installment payments under the 1831 indemnity convention, citing lack of parliamentary appropriation",
+    "French delay in delivering documentary evidence needed for claims commissioners to complete their work",
+    "Spain's imposition of discriminating tonnage duties against American shipping in Cuba and Puerto Rico",
+    "Unresolved Northeast boundary with Great Britain",
+    "Mexico's failure to appoint commissioners to define the boundary under the treaty of limits, leaving the frontier insecure",
+    "Collapse of Gran Colombia leaving U.S. diplomatic relations with Venezuela and Ecuador in limbo",
+    "Argentina's unresolved aggression against American fishing vessels at the Falkland Islands",
+    "Chile treaty ratification lapsed due to expiration of time limit",
+    "No diplomatic relations yet established with Bolivia; no treaty with Peru",
+    "Post Office Department's accounting methods understating actual transportation expenses, producing structural deficit",
+    "Rapidly increasing fatal accidents from steamboat steam-power navigation, attributed to criminal negligence",
+    "Destruction of Treasury Department building with risk to public records",
+    "Native American tribes remaining east of the Mississippi unable to coexist with surrounding white settlements",
+    "Revenue expected to decline sharply in 1834 due to tariff reductions and accounting timing effects, risking fiscal imbalance",
+    "Florida archives not yet delivered by Spain, delayed partly by cholera outbreak in Havana"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Two Sicilies",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "New Granada",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Republic of Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Falkland Islands",
+      "type": "region"
+    },
+    {
+      "name": "Bahamas",
+      "type": "region"
+    },
+    {
+      "name": "Gulf of Florida",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Balearic Islands",
+      "type": "region"
+    },
+    {
+      "name": "Canary Islands",
+      "type": "region"
+    },
+    {
+      "name": "Terceira",
+      "type": "region"
+    },
+    {
+      "name": "St. Croix",
+      "type": "region"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Bogota",
+      "type": "city"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "West of the Mississippi",
+      "type": "region"
+    },
+    {
+      "name": "Northeast boundary",
+      "type": "region"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "the frontier",
+      "type": "region"
+    },
+    {
+      "name": "the southern part of this continent",
+      "type": "region"
+    },
+    {
+      "name": "Brussels",
+      "type": "city"
+    }
+  ]
+}

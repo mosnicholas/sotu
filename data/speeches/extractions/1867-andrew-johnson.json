@@ -1,0 +1,713 @@
+{
+  "speechId": "1867-andrew-johnson",
+  "summary": "Andrew Johnson's Third Annual Message of 1867 is a furious, sustained constitutional polemic against the Reconstruction Acts passed by the Radical Republican Congress. Delivered at the height of the impeachment crisis, it represents Johnson's most comprehensive and unyielding articulation of his opposition to Congressional Reconstruction — opposing military rule over the Southern states, Black suffrage, and the Tenure of Office Act. Johnson frames the entire conflict in constitutional terms, arguing that the Southern states never legally left the Union and therefore cannot be subject to military governance, that the Reconstruction Acts violate fundamental rights including habeas corpus and trial by jury, and that Black suffrage specifically represents a threat to republican government. The speech also addresses currency reform and the return to specie payments, Treasury finances, departmental reports from War, Navy, Interior, and Post Office, and significant foreign affairs matters including the acquisition of Alaska from Russia, negotiations over the Virgin Islands with Denmark, the Alabama Claims dispute with Britain, and the question of naturalized citizens' allegiance. It is distinctive for its explicitly racist argumentation against Black political participation, its unprecedented assault on Congressional authority, and its thinly veiled suggestion that the President might resist Congressional enactments — making it one of the most constitutionally combative SOTU addresses in American history.",
+  "analysis": "Johnson's 1867 address stands as perhaps the most remarkable State of the Union in American history for what it reveals about the fracture lines in post-Civil War constitutional governance. It is not merely a policy disagreement — it is an existential argument about the nature of the republic itself, pressed by a president who had survived one impeachment vote and would soon face another.\n\nThe speech's constitutional architecture is sophisticated but ultimately in service of a reactionary politics. Johnson's argument that the Southern states never left the Union — that secession was a legal nullity and therefore the war could not have dissolved the federal compact — was actually a position shared by many, including Lincoln. But Johnson weaponizes this legal insight: if the South never left, then Congress has no power to impose military rule, govern elections, or require new constitutional conditions. The logic is internally consistent, but it ignores the practical reality that the Southern states had waged four years of war and were now actively suppressing the rights of freed people. Johnson never reconciles this tension.\n\nWhat is most striking to the modern reader — and what contemporaries found alarming — is the extended section on Black suffrage. Johnson does not merely oppose the policy; he constructs an elaborate pseudo-scientific racial hierarchy to justify his opposition. His claim that Black Americans have 'shown less capacity for government than any other race of people' and that 'wherever they have been left to their own devices they have shown a constant tendency to relapse into barbarism' represents the fullest statement of white supremacist ideology ever uttered in a State of the Union address. This is not incidental rhetoric — it occupies the structural center of the speech and is offered as the decisive argument against Reconstruction. Johnson frames 'Negro domination' as a worse evil than military despotism, explicitly inverting the moral calculus in a way that subsequent Lost Cause mythology would inherit wholesale.\n\nThe Tenure of Office Act section is equally revealing of the constitutional crisis. Johnson's argument that the act unconstitutionally strips the president of removal power is substantively correct — the Supreme Court would ultimately vindicate this position in Myers v. United States (1926) — but in context it reads as preparation for exactly the confrontation that led to his impeachment in February 1868, when he defied the Act by removing Secretary of War Stanton.\n\nThe speech's currency sections are often neglected by historians focused on Reconstruction, but they reveal Johnson's coherent economic philosophy: hard money, specie resumption, reduced taxation, and fiscal conservatism. His critique of paper money echoes Jacksonian hard-money doctrine and anticipates the Greenback controversies of the 1870s. The famous quotation about paper money being 'the most effectual of inventions to fertilize the rich man's fields by the sweat of the poor man's brow' (attributed to Daniel Webster) gives the financial sections a surprisingly populist flavor incongruous with the speech's political conservatism.\n\nThe foreign affairs sections reveal a president who was more internationally active than his domestic crisis suggests. The Alaska purchase, the Danish Virgin Islands treaty, the Amazon navigation question, the Alabama Claims, and the naturalized citizens' allegiance dispute all receive serious attention. Johnson's argument for an Atlantic naval base anticipates the strategic logic that Mahan would theorize two decades later.\n\nWhat makes this speech historically unique is its position at the terminal crisis of executive-legislative relations. Johnson is essentially daring Congress to impeach him while simultaneously appealing over their heads to 'the people' — his repeated references to popular sovereignty as the ultimate check on Congressional overreach foreshadow the electoral argument he cannot make directly. It is a speech by a president who has lost almost all effective power but refuses to acknowledge it.",
+  "topics": [
+    {
+      "name": "Congressional Reconstruction and Military Rule of Southern States",
+      "relevance": 0.35
+    },
+    {
+      "name": "Constitutional Theory of Union, Secession, and State Rights",
+      "relevance": 0.2
+    },
+    {
+      "name": "Black Suffrage and Racial Hierarchy in Post-War Governance",
+      "relevance": 0.15
+    },
+    {
+      "name": "Tenure of Office Act and Presidential Removal Power",
+      "relevance": 0.08
+    },
+    {
+      "name": "Currency Reform and Specie Resumption",
+      "relevance": 0.07
+    },
+    {
+      "name": "Federal Finances, Public Debt, and Taxation",
+      "relevance": 0.05
+    },
+    {
+      "name": "Alaska Acquisition and Pacific Naval Strategy",
+      "relevance": 0.03
+    },
+    {
+      "name": "West Indies, Virgin Islands Annexation, and Atlantic Naval Strategy",
+      "relevance": 0.03
+    },
+    {
+      "name": "Alabama Claims and Anglo-American Disputes",
+      "relevance": 0.02
+    },
+    {
+      "name": "Pacific Railroad Construction and Western Development",
+      "relevance": 0.01
+    },
+    {
+      "name": "Indian Affairs and Western Frontier Policy",
+      "relevance": 0.01
+    },
+    {
+      "name": "Naturalized Citizen Allegiance and International Law",
+      "relevance": 0.01
+    },
+    {
+      "name": "Latin American Affairs and Non-Intervention Principle",
+      "relevance": 0.01
+    },
+    {
+      "name": "Treasury Corruption and Revenue System Reform",
+      "relevance": 0.01
+    },
+    {
+      "name": "African Slave Trade Suppression",
+      "relevance": 0.005
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Johnson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Reconstruction Acts",
+      "type": "legislation",
+      "mentions": 10
+    },
+    {
+      "name": "Tenure of Office Act",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "concept",
+      "mentions": 55
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 30
+    },
+    {
+      "name": "Southern States",
+      "type": "region",
+      "mentions": 25
+    },
+    {
+      "name": "Negro suffrage",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "Republican government",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Habeas corpus",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Military Reconstruction",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Abraham Lincoln",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Banks",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Legal-tender notes",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Pacific Railroad",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Emperor of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "King of Denmark",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Virgin Islands",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "St. Thomas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "St. John",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Alabama Claims",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "San Domingo",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Paraguay",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "North German Union",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Switzerland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "West Indies",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Amazon River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Coast",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Freedmen",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "National debt",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Specie payments",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Thirty-Ninth Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "July 22 1861 Congressional Resolution",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Paris Universal Exposition",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ordinances of secession",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Daniel Webster",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "African slave trade",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Hong Kong",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Sierra Nevada",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Omaha",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Sacramento",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Arkansas River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Platte River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Dakota Territory",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Popular sovereignty",
+      "type": "concept",
+      "mentions": 4
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "candor compels me to declare that at this time there is no Union as our fathers understood the term",
+      "startIndex": 1580,
+      "endIndex": 1670,
+      "significance": "Johnson's most explosive claim — that Radical Reconstruction has effectively dissolved the Union the founders created. This rhetorical inversion attacks Congress as the destroyer of the nation rather than its restorer, and sets the combative constitutional frame for the entire speech."
+    },
+    {
+      "text": "It is manifestly and avowedly the object of these laws to confer upon Negroes the privilege of voting and to disfranchise such a number of white citizens as will give the former a clear majority",
+      "startIndex": 11200,
+      "endIndex": 11400,
+      "significance": "Johnson's starkest statement of opposition to Black suffrage, presented not as a policy disagreement but as an existential racial threat. This passage is the ideological core of his Reconstruction opposition and a foundational text of post-war white supremacist politics."
+    },
+    {
+      "text": "it must be acknowledged that in the progress of nations Negroes have shown less capacity for government than any other race of people",
+      "startIndex": 12500,
+      "endIndex": 12640,
+      "significance": "The most explicitly racist passage in any State of the Union address, deploying pseudo-scientific racial hierarchy as constitutional argument. Historically significant as the fullest presidential articulation of white supremacist ideology in this genre."
+    },
+    {
+      "text": "usurpation is the most dangerous of political crimes. By that crime the enemies of free government in all ages have worked out their designs against public liberty",
+      "startIndex": 9800,
+      "endIndex": 9965,
+      "significance": "Johnson accuses Congress of the gravest constitutional crime — usurpation — while positioning himself as the defender of liberty against tyranny, inverting the moral roles in the Reconstruction drama."
+    },
+    {
+      "text": "Of all the contrivances for cheating the laboring classes of mankind, none has been more effectual than that which deludes them with paper money.",
+      "startIndex": 26400,
+      "endIndex": 26545,
+      "significance": "A quotation attributed to Daniel Webster, deployed to give Jacksonian hard-money doctrine the authority of a revered statesman. Represents the currency reform argument at its most rhetorically powerful and links Johnson to an older Democratic financial tradition."
+    },
+    {
+      "text": "The duty of obtaining such an outpost peacefully and lawfully...earnestly engaged the attention of the executive department before the close of the war",
+      "startIndex": 32100,
+      "endIndex": 32265,
+      "significance": "Johnson's strategic argument for naval outposts in the West Indies, providing the rationale for the Virgin Islands treaty with Denmark and anticipating Mahanian sea-power doctrine by two decades."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Lament: The Unrestored Union",
+      "sentiment": -0.7,
+      "intensity": 0.6
+    },
+    {
+      "section": "Constitutional Argument: Southern States Never Left the Union",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Attack on Reconstruction Acts as Unconstitutional Usurpation",
+      "sentiment": -0.8,
+      "intensity": 0.9
+    },
+    {
+      "section": "Racist Argument Against Black Suffrage",
+      "sentiment": -0.6,
+      "intensity": 0.8
+    },
+    {
+      "section": "Warning Against Despotism and Racial Disorder",
+      "sentiment": -0.9,
+      "intensity": 0.85
+    },
+    {
+      "section": "Tenure of Office Act and Presidential Authority",
+      "sentiment": -0.5,
+      "intensity": 0.7
+    },
+    {
+      "section": "Currency Reform and Return to Specie",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Departmental Reports: War, Navy, Interior, Post Office",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Foreign Affairs: Alaska, Virgin Islands, Alabama Claims, Latin America",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing Appeal for Constitutional Order and Prosperity",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Recommends repeal of the Reconstruction Acts placing ten Southern states under military governance",
+    "Proposes the Virgin Islands (St. Thomas and St. John) treaty with Denmark be submitted to the Senate for ratification",
+    "Calls for resumption of specie payments by the government and national banks at the earliest practicable period",
+    "Proposes excluding paper notes under $20 denomination from circulation once specie payments resume",
+    "Calls for thorough revision of the revenue system to tax luxury articles most heavily and relieve necessities",
+    "Recommends Congress declare the national will on the rights of naturalized citizens against foreign claims of perpetual allegiance",
+    "Pledges to renew good-offices efforts to end wars in South America (Paraguayan War and Pacific war with Spain)",
+    "Proposes consideration of suspending naval treaty with Britain for suppression of African slave trade given its effective end"
+  ],
+  "problemsIdentified": [
+    "The Union is effectively dissolved because ten Southern states are excluded from Congress and subjected to military rule",
+    "Reconstruction Acts violate constitutional guarantees including habeas corpus, trial by jury, and republican government",
+    "Black suffrage will produce 'Negro domination' over white citizens, destabilizing Southern society and threatening the republic",
+    "The Tenure of Office Act unconstitutionally strips the president of removal power, enabling corruption and preventing faithful execution of laws",
+    "Treasury corruption is rampant, with colossal fortunes made at public expense through fraud and evasion",
+    "Paper currency is severely depreciated relative to gold and silver, creating economic instability and injustice",
+    "Discrimination between classes of government creditors — some paid in coin, others in depreciated paper — is unjust",
+    "The national debt and military expenses of Reconstruction threaten the public credit and risk national bankruptcy",
+    "Southern commerce is paralyzed by insecurity, threat of confiscation, and fear of racial disorder",
+    "Britain refuses to acknowledge naturalized American citizens' release from original allegiance, creating legal conflict",
+    "Alabama Claims against Britain for depredations on American commerce remain unsettled, with arbitration terms unsatisfactory",
+    "Indian hostilities threaten emigrant routes and Pacific Railroad construction between the Arkansas and Platte rivers",
+    "The United States lacks an adequate Atlantic naval outpost, leaving the coast vulnerable to transatlantic enemies"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.78,
+    "international": 0.22
+  },
+  "geographicReferences": [
+    {
+      "name": "Southern States",
+      "type": "region"
+    },
+    {
+      "name": "the South",
+      "type": "region"
+    },
+    {
+      "name": "the North",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "St. Thomas",
+      "type": "region"
+    },
+    {
+      "name": "St. John",
+      "type": "region"
+    },
+    {
+      "name": "Virgin Islands",
+      "type": "region"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "San Domingo",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Paraguay",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Hong Kong",
+      "type": "region"
+    },
+    {
+      "name": "Pacific Coast",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Sierra Nevada",
+      "type": "region"
+    },
+    {
+      "name": "Omaha",
+      "type": "city"
+    },
+    {
+      "name": "Sacramento",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Arkansas River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Platte River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Dakota Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Amazon River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "valley of the Parana",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "American continent",
+      "type": "continent"
+    },
+    {
+      "name": "the frontier",
+      "type": "region"
+    }
+  ]
+}

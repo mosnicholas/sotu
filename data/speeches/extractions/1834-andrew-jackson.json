@@ -1,0 +1,764 @@
+{
+  "speechId": "1834-andrew-jackson",
+  "summary": "Delivered in December 1834, Jackson's Sixth Annual Message arrives at a pivotal moment in the Bank War, the emerging crisis with France over indemnity payments, and the closing chapter of Indian removal negotiations. The speech is distinctive for its extraordinary combativeness: Jackson uses the constitutionally mandated address to Congress as a platform for prosecuting his sustained war against the Second Bank of the United States, presenting an extended, quasi-legal indictment of that institution while simultaneously managing a near-diplomatic crisis with France over unpaid treaty obligations. The speech also celebrates the imminent retirement of the national debt — a milestone Jackson treats as a philosophical vindication of his governing philosophy of limited government and fiscal austerity. Beneath these headline struggles, the address reveals a president deeply engaged with constitutional theory, particularly the limits of federal power over internal improvements and the proper relationship between executive, legislative, and banking authority. The Indian removal policy appears as settled fact requiring only administrative completion, a rhetorical framing that masks the coercion embedded in that enterprise. Taken as a whole, this speech is a manifesto of Jacksonian democracy in action: populist, confrontational, constitutionalist, and suspicious of concentrated financial and governmental power.",
+  "analysis": "Jackson's 1834 Annual Message is one of the most combative State of the Union addresses in the early republic, and its texture reveals a presidency that had fundamentally reoriented the nature of executive communication with Congress. Where Washington and Adams treated these messages as sober administrative reports, and Madison and Monroe used them largely for diplomatic inventory, Jackson employs the form as a weapon — a vehicle for prosecuting political battles and mobilizing public opinion through the intermediary of the legislative branch.\n\nThe France dispute dominates the foreign policy section and is remarkable for the granular detail Jackson provides: specific treaty dates, installment schedules, the precise 25 million francs sum, the parliamentary calendar of the French Chambers. This is not incidental — Jackson is building a legal brief, establishing a public record of French bad faith so thorough that any subsequent diplomatic retreat by the United States would require refuting documented facts. His proposed remedy — statutory authorization for reprisals on French property if the Chambers fail to appropriate at their next session — is a dramatic escalation, essentially asking Congress to pre-authorize an act of war-adjacent economic coercion. The invocation of international law (the right to seize property of a debtor nation) is sophisticated and shows Jackson's lawyers had done their homework. Yet the passage also contains an implicit acknowledgment of weakness: he cannot act alone, and must persuade Congress to lend him the authority.\n\nThe Bank of the United States sections are remarkable for their intensity and the specificity of Jackson's accusations. He accuses the Bank not merely of maladministration but of a deliberate conspiracy to manufacture economic distress — the credit contraction of August 1833 to June 1834 — for the explicit purpose of coercing Congress. This is a remarkable charge: that a quasi-public institution had weaponized credit conditions against the democratic process. Whether accurate or not, the rhetoric is striking in its modern resonance. Jackson's description of the Bank as having 'wantonly produced' distress to 'affect through the sufferings of the people the legislative action of Congress' anticipates debates about the political independence of central banking that persist into the twenty-first century.\n\nHis constitutional argument about the Bank's seizure of dividend payments is equally arresting. He frames the Bank's self-help remedy as a revolutionary act — if private creditors can seize public funds without appropriation, the entire constitutional structure of fiscal governance collapses. The argument is sound and the language appropriately alarmed. What is interesting historiographically is that Jackson, who had been accused of executive overreach in removing the deposits, here positions himself as the defender of congressional appropriations power against executive-adjacent financial actors.\n\nThe Indian removal passages are the speech's most disturbing element from a modern perspective, and also among the most revealing about the era's racial and civilizational assumptions. Jackson expresses regret that the Cherokees have not 'determined as a community to remove' — a formulation that erases the coercive context entirely. The phrase 'ultimately inevitable measure' is the tell: removal is presented not as a policy choice but as a law of nature, the Cherokees' resistance framed as a tragic misunderstanding of their own interests. This rhetorical move — the paternal invocation of inevitability — will echo through American discourse about indigenous peoples for decades.\n\nThe internal improvements section represents Jackson's most systematic engagement with constitutional theory, and it is genuinely interesting as political philosophy. His distinction between harbor improvements (permissible as incidents of foreign commerce regulation) and inland road or canal construction (impermissible as reserved to the states) is not arbitrary — it tracks the constitutional grant of the commerce power in a defensible way. His recommendation for a constitutional amendment to authorize national internal improvements if the people so desire shows that his objection was to the process rather than the goal, a distinction often lost in historical shorthand.\n\nFinally, the speech's celebratory framing of the impending debt retirement — the 'most favorable epoch' for establishing sound principles — reveals a governing philosophy that sees fiscal independence as the precondition of political liberty. This is a specifically Jeffersonian inheritance: the idea that public debt corrupts governance by creating interests dependent on its perpetuation. That Jackson would retire the debt while simultaneously fighting a bank, resisting internal improvement appropriations, and challenging French treaty compliance gives the speech an unusual coherence: it is, at bottom, about the proper limits of power — financial, governmental, and foreign.",
+  "topics": [
+    {
+      "name": "French Indemnity Crisis and Treaty Non-Compliance",
+      "relevance": 0.28
+    },
+    {
+      "name": "War Against the Second Bank of the United States",
+      "relevance": 0.25
+    },
+    {
+      "name": "National Debt Retirement and Fiscal Philosophy",
+      "relevance": 0.1
+    },
+    {
+      "name": "Indian Removal and Western Frontier Policy",
+      "relevance": 0.08
+    },
+    {
+      "name": "Constitutional Limits on Federal Internal Improvements",
+      "relevance": 0.08
+    },
+    {
+      "name": "Diplomatic Relations with European Powers",
+      "relevance": 0.05
+    },
+    {
+      "name": "Latin American Political Instability and U.S. Commercial Claims",
+      "relevance": 0.04
+    },
+    {
+      "name": "Naval Expansion and Maritime Defense Strategy",
+      "relevance": 0.03
+    },
+    {
+      "name": "State Banking System as Federal Depository",
+      "relevance": 0.03
+    },
+    {
+      "name": "Revolutionary War Pension Fraud and Reform",
+      "relevance": 0.02
+    },
+    {
+      "name": "Post Office Reform and Franking Privilege Abuse",
+      "relevance": 0.02
+    },
+    {
+      "name": "Electoral Reform and Direct Presidential Election",
+      "relevance": 0.01
+    },
+    {
+      "name": "Federal Judiciary Expansion and Circuit Court Equity",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 52
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Second Bank of the United States",
+      "type": "institution",
+      "mentions": 28
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 35
+    },
+    {
+      "name": "French Chambers",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Holland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Kingdom of the Two Sicilies",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Ottoman Empire (Sublime Porte)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Algiers",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Morocco",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Argentina (Argentine Republic)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "New Granada",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Republic of Colombia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Central America",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "PostMaster General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Attorney General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "U.S. Mint",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Engineer Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Pension Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Colonel Dodge",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Leavenworth",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Queen of Spain",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "King of the Two Sicilies",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "King of France (Louis-Philippe)",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Emperor of Morocco",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Creek Nation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Seminole Nation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Dragoon Regiment",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Indemnity Treaty of 1831 (U.S.-France)",
+      "type": "legislation",
+      "mentions": 12
+    },
+    {
+      "name": "Treaty of 1783 (Northeast Boundary)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "U.S.-Belgium Treaty of Amity and Commerce",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "U.S.-Morocco Treaty of 1786",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Louisiana Purchase Treaty (Article 8)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Maysville Road Bill",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Maysville and Lexington Turnpike Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Wabash River Navigation Bill",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "National Debt",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "National Honor",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "The Constitution",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "Republican system",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Law of Nations (International Law)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Reprisals (international remedy)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "State banks",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Florida Archives",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Havana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Cumberland Road",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Gold coinage",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Tariff",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Indian Removal",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Western Frontier",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Franking Privilege",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Divine Providence",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Created for the convenience of the Government, that institution has become the scourge of the people.",
+      "startIndex": 18200,
+      "endIndex": 18295,
+      "significance": "Jackson's most concentrated indictment of the Bank of the United States — a rhetorical pivot from the Bank's founding rationale to its alleged tyranny. The phrase 'scourge of the people' encapsulates Jacksonian populism and was widely reprinted. It frames the Bank War as a moral conflict between democratic citizenship and financial oligarchy."
+    },
+    {
+      "text": "It is my conviction that the United States ought to insist on a prompt execution of the treaty, and in case it be refused or longer delayed take redress into their own hands.",
+      "startIndex": 13800,
+      "endIndex": 13975,
+      "significance": "Jackson's clearest statement that the executive branch is prepared to recommend unilateral reprisals against France. This passage directly precedes the request for congressional authorization, revealing the outer limits of his executive theory: he wants authority he does not yet have."
+    },
+    {
+      "text": "Free from public debt, at peace with all the world, and with no complicated interests to consult in our intercourse with foreign powers, the present may be hailed as the epoch in our history the most favorable for the settlement of those principles in our domestic policy",
+      "startIndex": 22100,
+      "endIndex": 22360,
+      "significance": "Jackson's celebration of the impending debt retirement as a civilizational milestone. This passage captures the Jeffersonian-Jacksonian fusion of fiscal conservatism with republican virtue — the idea that debt-free government is the precondition of self-governance. Remarkable given that simultaneous sections describe near-war with France."
+    },
+    {
+      "text": "The experience of every year adds to the conviction that emigration, and that alone, can preserve from destruction the remnant of the tribes yet living amongst us.",
+      "startIndex": 29600,
+      "endIndex": 29760,
+      "significance": "The core rhetorical move of Jacksonian Indian policy: framing forced removal as an act of preservation rather than dispossession. The phrase 'remnant of the tribes' performs demographic diminishment while 'emigration' launders coercion into voluntary movement."
+    },
+    {
+      "text": "Events have satisfied my mind, and I think the minds of the American people, that the mischiefs and dangers which flow from a national bank far overbalance all its advantages.",
+      "startIndex": 25800,
+      "endIndex": 25975,
+      "significance": "Jackson's summative judgment on the Bank question, asserting alignment between presidential conviction and popular will — a classic move of Jacksonian democracy that collapses the distinction between the president and the people. This framing is constitutionally significant: Jackson claims a popular mandate independent of Congress."
+    },
+    {
+      "text": "If by a collision with France in a case where she is clearly in the wrong the march of liberal principles shall be impeded, the responsibility for that result as well as every other will rest on her own head.",
+      "startIndex": 16900,
+      "endIndex": 17110,
+      "significance": "Jackson acknowledges France's ideological importance to global liberalism but insists national honor supersedes ideological solidarity. This is a significant statement of realpolitik: even an ally advancing compatible principles gets no diplomatic immunity when American treaty rights are violated."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Congratulations and Diplomatic Inventory",
+      "sentiment": 0.6,
+      "intensity": 0.2
+    },
+    {
+      "section": "Survey of European and Latin American Relations",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Escalating France Crisis — Building the Legal Brief",
+      "sentiment": -0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "France Crisis — Recommendation for Reprisals",
+      "sentiment": -0.5,
+      "intensity": 0.8
+    },
+    {
+      "section": "Celebration of Debt Retirement and Fiscal Health",
+      "sentiment": 0.8,
+      "intensity": 0.5
+    },
+    {
+      "section": "Assault on the Bank of the United States",
+      "sentiment": -0.6,
+      "intensity": 0.9
+    },
+    {
+      "section": "State Banks, Gold Coinage, and Alternative Fiscal Architecture",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Army, Indian Removal, and Western Frontier Affairs",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Naval Expansion and Maritime Defense",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Post Office, Judiciary, and Institutional Housekeeping",
+      "sentiment": 0.2,
+      "intensity": 0.2
+    },
+    {
+      "section": "Internal Improvements — Constitutional Philosophy and Veto of Wabash Bill",
+      "sentiment": 0,
+      "intensity": 0.6
+    }
+  ],
+  "commitments": [
+    "Recommend that Congress pass a law authorizing reprisals upon French property if France fails to appropriate funds for treaty payment at the next session of the Chambers",
+    "Continue diplomatic efforts to resolve the Northeast Boundary dispute with Great Britain on the basis of the 1783 treaty",
+    "Renew the U.S. treaty with Morocco before its 50-year term expires in 1786+50 years",
+    "Appoint a diplomatic agent to Venezuela given the importance of commerce and citizen claims",
+    "Recommend legislation authorizing the sale of the Bank's public stock and severing all government connections with the institution",
+    "Recommend that Congress regulate by law the deposits of public funds in state banks",
+    "Recommend an actual personal inspection of every current pension recipient to detect fraudulent claims, with all payments suspended pending the review",
+    "Recommend reorganization of the Post Office Department with an auditor and treasurer appointed by the President and Senate",
+    "Recommend expansion of federal circuit courts to include states currently without them",
+    "Recommend a constitutional amendment for direct popular election of the President and Vice President, with a single term of four or six years",
+    "Recommend construction of an additional naval dry dock and steam batteries as described by the Secretary of the Navy",
+    "Apply executive limitation restricting harbor improvement appropriations to locations below established ports of entry",
+    "Withhold approval of the Wabash River Navigation Bill as unconstitutional internal improvement",
+    "Continue efforts to complete removal arrangements for Creek and Seminole nations",
+    "Order Florida archives returned from Havana in time for pending Supreme Court cases"
+  ],
+  "problemsIdentified": [
+    "France's repeated failure across five legislative sessions to appropriate funds for the 25-million-franc indemnity owed under the 1831 treaty, constituting bad faith and dishonor of a solemn national obligation",
+    "The Second Bank of the United States deliberately contracting credit from August 1833 to June 1834 to manufacture economic distress and coerce Congress into renewing its charter",
+    "The Bank's unconstitutional seizure of $170,041 in public dividend payments as self-help remedy for its French bill claim, bypassing congressional appropriations authority",
+    "The Bank excluding public directors from knowledge of its most important proceedings, violating its charter obligations",
+    "The Northeast Boundary dispute with Great Britain remaining unresolved despite the Senate's 1783 treaty proposal",
+    "The Belgium treaty disavowal leaving U.S.-Belgian commercial relations without a liberal framework",
+    "The ongoing refusal of Cherokee nation east of the Mississippi to remove, which Jackson frames as detrimental to Cherokee welfare",
+    "Widespread fraud in Revolutionary War pension claims, including fabricated judicial certificates and improperly applied court seals",
+    "The Post Office Department operating with a deficit and the franking privilege being extended and abused, reducing revenue",
+    "One quarter of U.S. states lacking federal circuit courts, creating unequal access to federal justice",
+    "The danger of federal internal improvement spending without constitutional authorization, risking jurisdictional conflicts between state and federal governments",
+    "The concentration of monetary power in a single national bank, regardless of its form, as a threat to republican self-governance",
+    "Political instability across Latin American republics threatening U.S. commercial interests and citizen claims",
+    "Inadequate organization of the Engineer Department requiring legislative restructuring",
+    "The Treasury building's destruction by fire and need for a replacement that better secures public documents"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "territory"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "territory"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Two Sicilies",
+      "type": "country"
+    },
+    {
+      "name": "Algiers",
+      "type": "country"
+    },
+    {
+      "name": "Morocco",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "New Granada",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "city"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "Mexican boundary",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Wabash River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Maysville",
+      "type": "city"
+    },
+    {
+      "name": "Lexington",
+      "type": "city"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Northeast boundary",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "this hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "Brussels",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    }
+  ]
+}

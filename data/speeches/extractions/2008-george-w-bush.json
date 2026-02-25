@@ -1,0 +1,773 @@
+{
+  "speechId": "2008-george-w-bush",
+  "summary": "George W. Bush's final State of the Union address, delivered January 28, 2008, arrives at a pivotal moment of transition and reckoning. The speech operates on two registers simultaneously: a domestic agenda confronting nascent economic anxiety — a slowing housing market, rising prices, stagnant job growth foreshadowing the 2008 financial crisis — and an assertive defense of the Iraq War surge, which Bush presents as a transformative success. With one year left in his presidency and a Democratic Congress, Bush frames his entire worldview through the organizing philosophy of 'trusting the people,' invoking it as a rhetorical spine connecting tax cuts, health care consumer choice, education vouchers, free trade, stem cell ethics, and foreign policy democratization. The speech is notably defensive in posture — rehearsing accomplishments, justifying the Iraq mission, demanding credit for the surge — while simultaneously forward-looking in its policy asks. Bush closes with a meditation on the Founders and the phrase 'We the People,' seeking to anchor his presidency in the deepest currents of American constitutional tradition. Historically, the speech represents the culmination of post-9/11 Bush doctrine while standing on the precipice of an economic catastrophe that would redefine his legacy.",
+  "analysis": "Bush's 2008 SOTU is one of the most historically freighted farewell addresses in the modern era, though it does not present itself as such. The speech's deepest tension is between a president who senses the ground shifting beneath him and one who refuses to acknowledge the full magnitude of that shift. The economic language is carefully calibrated — 'a period of uncertainty,' 'growth is slowing' — phrases that in retrospect read as gross understatements of what was already a metastasizing financial crisis. By January 2008, the subprime mortgage collapse was well underway, Bear Stearns hedge funds had failed, and the Federal Reserve had made emergency rate cuts. Yet Bush's treatment of the economy is strikingly brief and optimistic in long-run framing. This gap between presidential reassurance and impending catastrophe will become one of history's sharpest ironies.\n\nThe rhetorical architecture of 'trusting the people' is Bush's most ambitious organizational device in any of his SOTUs. It functions as both a governing philosophy and a political weapon — framing every Democratic alternative as government overreach, paternalism, or distrust of ordinary Americans. The formula appears across domains (taxes, health care, education, trade, science, foreign policy) with mechanical regularity, suggesting a speech designed as much for ideological legacy-setting as immediate legislative persuasion. This is the rhetoric of a president writing for history.\n\nThe Iraq section is the emotional and argumentative core of the address, occupying a disproportionate share of the speech's length and intensity. Bush's presentation of the surge is structured as a dramatic before-and-after narrative — 'when we met last year' repeated as a rhetorical device to contrast past failure with present success. The invocation of General Petraeus, the Anbar Awakening, and specific statistical claims about declining violence reflect a president who has staked his entire historical reputation on this gambit. The warning against 'too fast a drawdown' is simultaneously a plea to Congress and a message to his successor, whoever that would be.\n\nWhat is striking in comparative perspective is how this speech bridges the post-9/11 security state with emerging 21st century concerns. Bush's treatment of climate change is notably more substantive than in earlier addresses — he calls for an international agreement and a clean technology fund — while stopping well short of the urgency environmentalists demanded. His embrace of adult stem cell research as a technological escape from the embryonic stem cell debate is a fascinating moment of scientific optimism deployed in service of cultural conservatism.\n\nThe immigration and entitlement passages carry an air of resignation — 'this body has failed to address' — revealing a president who has grown weary of legislative intransigence. His final peroration on the Constitution and Gouverneur Morris is characteristic Bush: earnest, historically grounded, and reaching for a dignity that his administration's controversies had complicated. The speech ends not on the commanding note of earlier Bush addresses but on a note of appeal — to history, to the people, to the enduring promise that outlasts any single presidency.",
+  "topics": [
+    {
+      "name": "Iraq War Surge and Military Drawdown Strategy",
+      "relevance": 0.28
+    },
+    {
+      "name": "Economic Stimulus, Tax Relief, and Fiscal Policy",
+      "relevance": 0.14
+    },
+    {
+      "name": "War on Terror and Homeland Security",
+      "relevance": 0.1
+    },
+    {
+      "name": "Housing Market Crisis and Mortgage Reform",
+      "relevance": 0.06
+    },
+    {
+      "name": "Free Trade Agreements and Global Market Access",
+      "relevance": 0.06
+    },
+    {
+      "name": "Energy Security and Climate Change Technology",
+      "relevance": 0.06
+    },
+    {
+      "name": "Health Care Consumer Choice and Insurance Reform",
+      "relevance": 0.05
+    },
+    {
+      "name": "Education Reform and No Child Left Behind",
+      "relevance": 0.05
+    },
+    {
+      "name": "Iran Nuclear Threat and Regional Extremism",
+      "relevance": 0.05
+    },
+    {
+      "name": "Immigration Enforcement and Border Security",
+      "relevance": 0.04
+    },
+    {
+      "name": "Entitlement Program Sustainability and Reform",
+      "relevance": 0.03
+    },
+    {
+      "name": "Global Aid, Disease, and Humanitarian Leadership",
+      "relevance": 0.03
+    },
+    {
+      "name": "Bioethics and Stem Cell Research Policy",
+      "relevance": 0.02
+    },
+    {
+      "name": "Veterans Care and Military Family Support",
+      "relevance": 0.02
+    },
+    {
+      "name": "Israeli-Palestinian Peace Process",
+      "relevance": 0.02
+    },
+    {
+      "name": "Congressional Earmarks and Budget Discipline",
+      "relevance": 0.02
+    },
+    {
+      "name": "Scientific Competitiveness and Research Investment",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "George W. Bush",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Nancy Pelosi",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Dick Cheney",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John Boehner",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Petraeus",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Usama bin Laden",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Bob Dole",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Donna Shalala",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Gouverneur Morris",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "110th Congress",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 20
+    },
+    {
+      "name": "IRS",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fannie Mae",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Freddie Mac",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Federal Housing Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "HOPE NOW Alliance",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Al Qaida",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Taliban",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Hizballah",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Hamas",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Iranian regime",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Federal Convention of 1787",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "No Child Left Behind Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "DC Opportunity Scholarships",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "American Competitiveness Initiative",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Millennium Challenge Account",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Emergency Plan for AIDS Relief",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Pell Grants for Kids",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Trade Adjustment Assistance",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "FISA surveillance legislation",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Articles of Confederation",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "United States Constitution",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Iraq",
+      "type": "nation",
+      "mentions": 30
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Panama",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "South Korea",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Lebanon",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Pakistan",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sudan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Zimbabwe",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belarus",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Burma",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Georgia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ukraine",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Jordan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Medicaid",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Trust in the People",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "War on Terror",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The Surge",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Anbar Awakening",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Doha Round",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Greenhouse Gases",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "We the People",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Palestinian Territories",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Gulf Coast",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Middle East",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Persian Gulf",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Holy Land",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "New Orleans",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Baghdad",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Los Angeles",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "London",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Madrid",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Ramallah",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Jerusalem",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Tehran",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Washington DC",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Provincial Reconstruction Teams",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Our economy is undergoing a period of uncertainty. America has added jobs for a record 52 straight months, but jobs are now growing at a slower pace.",
+      "startIndex": 1820,
+      "endIndex": 1990,
+      "significance": "Bush's cautious acknowledgment of economic slowdown — delivered months into what would become the worst financial crisis since the Great Depression — represents one of history's most consequential understatements in a SOTU address."
+    },
+    {
+      "text": "We are engaged in the defining ideological struggle of the 21st century. The terrorists oppose every principle of humanity and decency that we hold dear.",
+      "startIndex": 9850,
+      "endIndex": 10010,
+      "significance": "Quintessential articulation of the Bush Doctrine's civilizational framing — casting the War on Terror not as a geopolitical conflict but as an ideological contest between freedom and barbarism, a defining rhetorical move of post-9/11 presidential discourse."
+    },
+    {
+      "text": "Some may deny the surge is working, but among the terrorists there is no doubt. Al Qaida is on the run in Iraq, and this enemy will be defeated.",
+      "startIndex": 12900,
+      "endIndex": 13060,
+      "significance": "The rhetorical climax of Bush's surge defense — a triumphalist declaration that directly challenged congressional Democrats and antiwar critics at a moment of genuine but fragile military improvement."
+    },
+    {
+      "text": "When Gouverneur Morris was asked to draft the preamble to our new Constitution, he offered an important revision and opened with words that changed the course of our Nation: 'We the people.'",
+      "startIndex": 22100,
+      "endIndex": 22300,
+      "significance": "Bush's peroration reaches for constitutional legitimacy, tying his governing philosophy of 'trusting the people' to the Founding moment — a legacy-conscious closing that attempts to transcend the controversies of his tenure."
+    },
+    {
+      "text": "There are two other pressing challenges that I've raised repeatedly before this body and that this body has failed to address: entitlement spending and immigration.",
+      "startIndex": 8200,
+      "endIndex": 8370,
+      "significance": "A remarkably direct indictment of congressional inaction from a president in his final year — exposing the limits of his second-term domestic agenda and foreshadowing fiscal debates that would consume future administrations."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Seven Years of Testing and Shared Purpose",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Economic Uncertainty and Stimulus Package Appeal",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Domestic Policy Agenda: Tax Cuts, Spending, Earmarks",
+      "sentiment": 0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Housing, Health Care, Education, and Trade Proposals",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Energy Security and Climate Change",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Entitlement Crisis and Immigration Deadlock — Frustration",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Foreign Policy Idealism and Terror's Human Cost",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Iraq Surge Success — Triumphalist Defense",
+      "sentiment": 0.6,
+      "intensity": 0.9
+    },
+    {
+      "section": "Iran Warning, Israel-Palestine Hope, Global Compassion",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Veterans, Military Families, and Constitutional Peroration",
+      "sentiment": 0.8,
+      "intensity": 0.8
+    }
+  ],
+  "commitments": [
+    "Submit a budget that terminates or substantially reduces 151 wasteful or bloated programs totaling more than $18 billion",
+    "Veto any appropriations bill that does not cut the number and cost of earmarks in half",
+    "Issue an Executive Order directing federal agencies to ignore any future earmark not voted on by Congress",
+    "Work to pass a bipartisan economic growth package including tax relief for individuals and business investment incentives",
+    "Veto any bill that raises taxes",
+    "Submit a budget keeping America on track for a surplus in 2012",
+    "Add 3,200 Marines to forces in Afghanistan",
+    "Implement a policy of return on success, withdrawing more than 20,000 surge troops from Iraq",
+    "Work to help both Israelis and Palestinians achieve a peace agreement defining a Palestinian state by end of year",
+    "Double the U.S. commitment to fighting HIV/AIDS with an additional $30 billion over the next five years",
+    "Convene a White House summit to strengthen faith-based and nonpublic schools",
+    "Support a new $300 million Pell Grants for Kids program",
+    "Host the North American Summit of Canada, Mexico, and the United States in New Orleans in April",
+    "Pursue completion of the Doha Round trade agreement",
+    "Create a new international clean technology fund for developing nations",
+    "Double federal support for critical basic research in the physical sciences",
+    "Expand funding for ethical adult stem cell research",
+    "Increase access to child care for military families and create new federal hiring preferences for military spouses"
+  ],
+  "problemsIdentified": [
+    "Economic slowdown with slowing job growth, rising food and gas prices, and a declining housing market threatening household financial security",
+    "Impending expiration of Bush-era tax cuts that would raise taxes on 116 million Americans",
+    "Rampant congressional earmarking undermining fiscal discipline and public trust",
+    "Widespread mortgage foreclosures threatening homeownership for millions of Americans",
+    "Lack of affordable and accessible health care due to bias in the tax code and excessive government control",
+    "High school dropout rates and failing public schools trapping poor children without alternatives",
+    "Disappearing faith-based and nonpublic schools in inner cities",
+    "Unfair tariffs on U.S. goods in Colombian, Panamanian, and South Korean markets",
+    "American dependence on oil threatening national security, prosperity, and the environment",
+    "Global climate change requiring international agreement with commitments from all major economies",
+    "Entitlement spending on Social Security, Medicare, and Medicaid growing faster than sustainable, risking massive tax increases or benefit cuts",
+    "Failure to achieve comprehensive immigration reform, with unsecured borders and no lawful path for foreign workers",
+    "Al Qaida and Taliban insurgency threatening Afghan democracy and regional stability",
+    "Iran funding militia groups in Iraq, supporting Hezbollah and Hamas, and developing nuclear enrichment capability",
+    "Terrorism infrastructure in the Middle East and Central Asia enabling attacks on the United States and allies",
+    "Congressional failure to reauthorize surveillance legislation, threatening intelligence gathering capabilities before February 1 deadline",
+    "Genocide in Sudan and repression of freedom in Cuba, Zimbabwe, Belarus, and Burma",
+    "Global poverty, hunger, and disease — particularly malaria and HIV/AIDS in Africa",
+    "Inadequate veterans care system ill-suited to the needs of post-9/11 wounded warriors"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.45,
+    "international": 0.55
+  },
+  "geographicReferences": [
+    {
+      "name": "Iraq",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "South Korea",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Lebanon",
+      "type": "country"
+    },
+    {
+      "name": "Pakistan",
+      "type": "country"
+    },
+    {
+      "name": "Israel",
+      "type": "country"
+    },
+    {
+      "name": "Sudan",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Zimbabwe",
+      "type": "country"
+    },
+    {
+      "name": "Belarus",
+      "type": "country"
+    },
+    {
+      "name": "Burma",
+      "type": "country"
+    },
+    {
+      "name": "Georgia",
+      "type": "country"
+    },
+    {
+      "name": "Ukraine",
+      "type": "country"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Jordan",
+      "type": "country"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Los Angeles",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Ramallah",
+      "type": "city"
+    },
+    {
+      "name": "Jerusalem",
+      "type": "city"
+    },
+    {
+      "name": "Tehran",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Baghdad",
+      "type": "city"
+    },
+    {
+      "name": "Gulf Coast",
+      "type": "region"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Persian Gulf",
+      "type": "region"
+    },
+    {
+      "name": "Holy Land",
+      "type": "region"
+    },
+    {
+      "name": "Palestinian Territories",
+      "type": "region"
+    },
+    {
+      "name": "Anbar",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "our hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "the border",
+      "type": "region"
+    }
+  ]
+}

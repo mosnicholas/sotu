@@ -1,0 +1,324 @@
+{
+  "speechId": "1790-george-washington-02",
+  "summary": "Washington's Second Annual Address to Congress, delivered in December 1790, is a compact but substantive state-of-the-union that surveys the young republic's early achievements and pressing challenges. Delivered barely two years into constitutional government, it reflects a nation simultaneously celebrating its institutional birth and navigating formidable crises. Washington reports flourishing public credit, successful foreign borrowing in Holland, and surplus revenues — early vindication of Hamilton's financial program. He brings before Congress Kentucky's petition for statehood, framing it as a model of Union-building through consent. Most urgently, he reports ongoing warfare on the Northwestern frontier, where Indigenous nations along the Wabash and Ohio have resisted American settler expansion, and announces a military expedition combining regulars and militia. He also addresses European instability — particularly maritime powers' war preparations — and their implications for American commerce and navigation. The speech is notable for its institutional tone: Washington consistently defers technical details to Cabinet secretaries (Hamilton, Knox), models the executive-legislative relationship as cooperative and complementary, and frames virtually every problem as solvable through prudent legislation. The speech is foundational for establishing the SOTU genre itself — reportorial, programmatic, and deferential to Congress while asserting clear executive leadership.",
+  "analysis": "Washington's 1790 address is deceptively modest in tone but historically momentous in context. It arrives at a precise hinge point: the Constitution has been ratified and the new government is proving its critics wrong by actually functioning — revenues exceed projections, credit is rising in Amsterdam, and Kentucky is seeking statehood through orderly constitutional process rather than separatist violence. Washington deploys this string of early successes as a deliberate argument: the experiment is working. This is not idle congratulation but a political intervention in an ongoing debate about whether republican government at continental scale was even possible.\n\nThe treatment of the Northwestern frontier conflict is the speech's most historically charged section, and its language repays close attention. Washington describes Indigenous resistance as 'banditti' committing 'depredations' and 'crimes' — a rhetorical framework that renders Indigenous nations as criminals rather than sovereign peoples with territorial claims. Yet the speech also asserts that the U.S. government is 'disposed to respect their rights and reward their attachments,' gesturing toward a paternalistic treaty relationship that Washington genuinely believed in even as he authorized military force. This tension — between a stated commitment to Indigenous rights and the structural imperatives of settler expansion — runs through American political discourse for the next century and is visible here in embryonic form. The Harmar Expedition referenced obliquely in this speech had in fact just suffered a significant defeat at the hands of the Miami and Shawnee confederacy, a fact Washington carefully occludes by noting the 'event of the measure is yet unknown to me.'\n\nThe European section is equally significant. Washington identifies the risk that great-power wars will disrupt American commerce and argues — presciently — for developing domestic navigation and fisheries to reduce dependence on foreign shipping. This is an early iteration of what will become a persistent American discourse about economic independence from European entanglement. The mention of Mediterranean trade introduces the emerging problem of the Barbary States and American vessels' vulnerability without British naval protection — a problem that will grow into a full crisis and recur in multiple future addresses.\n\nWhat is structurally fascinating about this speech is its institutional design. Washington repeatedly notes that details will be provided by the Secretary of the Treasury or Secretary of War, establishing a Cabinet-as-executive-apparatus model that normalizes the new administrative state. He also carefully addresses the Senate and House separately at points — acknowledging that different constitutional roles require differentiated communication. These procedural innovations would become templates.\n\nThe closing appeal for cooperative government between executive and legislature, framed as a shared project of earning public 'attachment and confidence,' reflects Washington's deep anxiety about republican legitimacy. The government had no proven track record and no inherited authority; it had to be earned. This speech is partly a performance of that earning.",
+  "topics": [
+    {
+      "name": "Public Credit, Revenue Surpluses, and National Fiscal Health",
+      "relevance": 0.2
+    },
+    {
+      "name": "Foreign Borrowing and Dutch Loan Negotiations",
+      "relevance": 0.1
+    },
+    {
+      "name": "Northwestern Frontier Conflict and Military Expedition Against Indigenous Nations",
+      "relevance": 0.22
+    },
+    {
+      "name": "Kentucky Statehood and Westward Union Expansion",
+      "relevance": 0.1
+    },
+    {
+      "name": "European War Preparations and Their Impact on American Commerce",
+      "relevance": 0.1
+    },
+    {
+      "name": "Promotion of American Navigation, Fisheries, and Maritime Independence",
+      "relevance": 0.09
+    },
+    {
+      "name": "Mediterranean Trade and Protection of American Commercial Interests",
+      "relevance": 0.06
+    },
+    {
+      "name": "Judiciary System Reform and Uniform Federal Legal Process",
+      "relevance": 0.04
+    },
+    {
+      "name": "Consular Appointments, Foreign Conventions, and Commercial Diplomacy",
+      "relevance": 0.04
+    },
+    {
+      "name": "Reduction of the Public Debt and Appropriation of Western Lands",
+      "relevance": 0.06
+    },
+    {
+      "name": "Institutional Development — Militia, Mint, Weights and Measures, Post Office",
+      "relevance": 0.05
+    }
+  ],
+  "entities": [
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Kentucky",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Virginia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Holland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "the United States",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "the Ohio River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "the Wabash",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Northwestern Indian Tribes / Banditti of Indians",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "the militia",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "the Mediterranean",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "His Most Christian Majesty (France / French King)",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "the Federal courts",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "the public debt",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "American stock (government securities)",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "the post office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "the mint",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Western lands",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "consular convention with France",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "public credit",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "republican government / the established Government",
+      "type": "concept",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "frequent incursions have been made on our frontier settlements by certain banditti of Indians from the northwest side of the Ohio",
+      "startIndex": 2140,
+      "endIndex": 2270,
+      "significance": "Frames Indigenous resistance as criminal banditry rather than sovereign warfare — a rhetorical move that delegitimizes Indigenous land claims and justifies military force. Establishes the discursive template used for decades of U.S.-Indigenous conflict."
+    },
+    {
+      "text": "the aggressors should be made sensible that the Government of the Union is not less capable of punishing their crimes than it is disposed to respect their rights",
+      "startIndex": 2780,
+      "endIndex": 2940,
+      "significance": "Encapsulates the central tension of U.S. Indigenous policy: simultaneous assertion of rights and punitive military force. The paternalistic framing of 'respect their rights' alongside military expedition reveals the contradictions in early federal Indian policy."
+    },
+    {
+      "text": "how far and in what mode it may be expedient to guard against embarrassments from these contingencies by such encouragements to our own navigation as will render our commerce and agriculture less dependent on foreign bottoms",
+      "startIndex": 3580,
+      "endIndex": 3800,
+      "significance": "Early articulation of American economic nationalism — the argument that domestic navigation and shipping capacity is a strategic necessity. Prefigures debates that run through Clay's American System, tariff controversies, and 20th-century merchant marine policy."
+    },
+    {
+      "text": "it will be a favorite policy with you, not merely to secure a payment of the interest of the debt funded, but as far and as fast as the growing resources of the country will permit to exonerate it of the principal itself",
+      "startIndex": 4680,
+      "endIndex": 4900,
+      "significance": "Washington explicitly champions principal reduction of the national debt — aligning with Hamilton's fiscal program. Establishes debt retirement as a moral and political obligation, a framing that recurs across centuries of American fiscal rhetoric."
+    },
+    {
+      "text": "if, by a successful administration of our respective trusts, we can make the established Government more and more instrumental in promoting the good of our fellow citizens, and more and more the object of their attachment and confidence",
+      "startIndex": 5200,
+      "endIndex": 5430,
+      "significance": "The closing invocation reveals Washington's deepest anxiety: that republican government must earn popular legitimacy through demonstrated success. The phrase 'attachment and confidence' points to the fragility of the new constitutional order and the president's awareness of it."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening congratulations — prosperity, credit, and surplus revenues",
+      "sentiment": 0.85,
+      "intensity": 0.35
+    },
+    {
+      "section": "Dutch loan and foreign borrowing success",
+      "sentiment": 0.7,
+      "intensity": 0.3
+    },
+    {
+      "section": "Kentucky statehood — orderly expansion and Union attachment",
+      "sentiment": 0.75,
+      "intensity": 0.4
+    },
+    {
+      "section": "Northwestern frontier violence — urgent threat and military response",
+      "sentiment": -0.4,
+      "intensity": 0.7
+    },
+    {
+      "section": "European instability and its commercial dangers",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Legislative agenda — navigation, Mediterranean trade, judiciary, consuls, institutions",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Address to House — debt reduction and fiscal responsibility",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing appeal for cooperative governance and public trust",
+      "sentiment": 0.8,
+      "intensity": 0.55
+    }
+  ],
+  "commitments": [
+    "Cause papers on Kentucky statehood to be laid before Congress for their sanction",
+    "Direct the Secretary of the Treasury to communicate further particulars on the Dutch loan",
+    "Direct the Secretary of War to lay before Congress a statement of information on the frontier expedition and its estimated expense",
+    "Authorize a military expedition combining regular troops and militia drafts to protect Western settlements from Indigenous raids",
+    "Recommend legislative encouragement of domestic navigation to reduce dependence on foreign shipping",
+    "Support legislation regulating the jurisdiction and functions of U.S. consuls abroad",
+    "Support legislative implementation of the consular convention with France",
+    "Endorse as fast reduction of the principal of the public debt as growing resources permit"
+  ],
+  "problemsIdentified": [
+    "Ongoing violent raids by Indigenous nations along the Ohio and Wabash on frontier settlements, resulting in deaths and captivity of American citizens",
+    "European great-power war preparations threatening disruption of American commerce and access to shipping",
+    "American vulnerability in Mediterranean trade, with commerce in a 'distressful' state requiring protection",
+    "Excessive dependence of American commerce and agriculture on foreign shipping ('foreign bottoms')",
+    "Incomplete legislative framework for consular jurisdiction in foreign countries",
+    "Need for uniform process of execution on Federal court sentences across all states",
+    "Outstanding establishment of key national institutions — militia, mint, weights and measures standards, post office and post roads",
+    "Outstanding principal of the national debt requiring active reduction beyond interest payments"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.65,
+    "international": 0.35
+  },
+  "geographicReferences": [
+    {
+      "name": "Kentucky",
+      "type": "region"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "the Ohio (River)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Wabash",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Western settlements / the frontier",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "the Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Western lands",
+      "type": "region"
+    }
+  ]
+}

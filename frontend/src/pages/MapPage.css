@@ -193,6 +193,33 @@
   margin-bottom: var(--space-2);
 }
 
+.map-page-detail-names {
+  margin-bottom: var(--space-3);
+}
+
+.map-page-detail-name-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.map-page-detail-name-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.map-page-detail-name-text {
+  color: var(--color-text-secondary);
+}
+
+.map-page-detail-name-count {
+  font-family: var(--font-mono);
+  color: var(--color-text-tertiary);
+}
+
 .map-page-detail-speech-list {
   display: flex;
   flex-direction: column;

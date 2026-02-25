@@ -172,6 +172,31 @@ export interface EntityGraph {
   edges: EntityGraphEdge[];
 }
 
+// ---- Map Country Attention ------------------------------------------------
+
+export interface CountryAttention {
+  /** ISO 3166-1 numeric code as string (e.g., "840") */
+  countryCode: string;
+  /** Display name for the country */
+  name: string;
+  /** Total weighted mentions across all contributing references */
+  mentions: number;
+  /** Normalized intensity 0-1 */
+  intensity: number;
+  /** Contributing place names and their individual counts */
+  contributingNames: { name: string; count: number }[];
+  /** Speeches that reference this country (directly or indirectly) */
+  speeches: { id: string; president: string; year: number }[];
+}
+
+export interface FallbackPoint {
+  name: string;
+  lat: number;
+  lng: number;
+  mentions: number;
+  speeches: { id: string; president: string; year: number }[];
+}
+
 // ---- Top-level Dataset bundle ---------------------------------------------
 
 /**

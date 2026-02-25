@@ -1,0 +1,755 @@
+{
+  "speechId": "1897-william-mckinley",
+  "summary": "McKinley's first Annual Message to Congress arrives at a pivotal transitional moment in American history — the nation emerging from the depression years of 1893-1897, standing on the threshold of overseas expansion, and grappling with the approaching crisis over Cuba that would soon produce the Spanish-American War. The speech is architecturally ambitious, ranging from detailed technical arguments about currency and gold reserves to extended diplomatic analysis of the Cuban insurrection, and from the proposed annexation of Hawaii to the governance of Alaska's gold rush territory. McKinley deploys a characteristically cautious, legalistic rhetoric — building careful hedges around every potential commitment, especially regarding Cuba, where he explicitly rejects immediate belligerent recognition or intervention while reserving future options. The speech is fundamentally an exercise in management: of expectations, of fiscal systems, of imperial ambitions, and of an impatient public increasingly agitated over Spain's conduct in Cuba. Its distinctiveness lies in how much it reveals about a president navigating between continental consolidation and nascent empire, between gold-standard conservatism and currency reform pressure, and between non-interventionist tradition and emerging humanitarian internationalism.",
+  "analysis": "McKinley's 1897 First Annual Message is a document that rewards careful reading precisely because its cautious, lawyerly surface conceals the tectonic forces it is trying to manage. This is a speech poised at a genuine historical inflection point — between the old continental republic and the emerging American empire — and McKinley's rhetorical strategy throughout is to acknowledge pressures without committing, to open doors without walking through them.\n\nThe currency section, which McKinley places first after a brief overture about the Dingley Tariff, reveals the political complexity of his position. He is a hard-money man, committed to gold, yet politically indebted to silver-state constituencies and operating in the wake of populist agitation. His solution is technical rather than ideological — he attacks the structural mechanics of the redemption cycle, the 'endless chain' problem where redeemed greenbacks re-enter circulation and drain gold reserves again, rather than engaging the broader bimetallist controversy directly. The simultaneous dispatch of envoys to Europe to explore international bimetallism (Wolcott, Stevenson, and Paine) allowed him to gesture toward silver without embracing it. The currency analysis is remarkably detailed for a State of the Union — full of specific dollar figures and bond statistics — signaling both McKinley's genuine engagement with fiscal policy and his desire to establish credibility with the business community that had secured his election.\n\nThe Cuban section is the speech's dramatic center and its most historically consequential passage. McKinley devotes enormous textual real estate to analyzing the various policy options — belligerent recognition, independence recognition, humanitarian intervention, annexation — and systematically rejects or defers each one. His extended quotation of Grant's 1875 message is a striking rhetorical move: by letting Grant speak at such length, McKinley simultaneously invokes presidential precedent and distances himself from personal commitment. The effect is to make inaction appear principled rather than merely cautious. Yet the speech also contains a barely-veiled ultimatum to Spain — the new Sagasta government is given a 'reasonable chance' to produce results, but McKinley explicitly reserves the right to intervene if they fail. The phrase 'If it shall hereafter appear to be a duty imposed by our obligations to ourselves, to civilization and humanity to intervene with force' — delivered in the conditional — is one of the most consequential conditional sentences in American presidential history, since within a year it would be invoked as justification for war.\n\nThe Hawaii annexation section signals something the Cuban section tries to disguise: McKinley's expansionist orientation. His treatment of Hawaii as the 'natural result of strengthening ties' and 'the free will of the Hawaiian State' is historically tendentious — the 1893 overthrow of Queen Liliuokalani and the subsequent American machinations are entirely elided. The speech's language about Hawaiians being 'perhaps not yet fitted for the highest franchises of citizenship' reveals the racial hierarchies embedded in McKinley's expansionism.\n\nThe Alaska and Indian Territory sections illuminate domestic dimensions of empire. The Alaska gold rush passages show a government scrambling to extend legal infrastructure to territory suddenly flooded with citizens. The Five Civilized Tribes section is revealing in a different way — McKinley's matter-of-fact description of white population flooding Indian Territory by 'invitation' of tribal governments, and his endorsement of the Dawes Commission's allotment agenda, demonstrates how thoroughly the logic of dispossession had been normalized in presidential discourse. Henry Dawes's conclusion that 'individual ownership is absolutely essential' becomes McKinley's own conclusion, framed as beneficence toward the Indians.\n\nRhetorically, the speech is characteristic of late-19th-century presidential communication — discursive, technically dense, more administrative memorandum than political manifesto. It lacks the soaring set-pieces of Lincoln or the combative directness that would characterize TR. Yet its very proceduralism is part of its politics: McKinley governs by process and consultation, buying time with commissions and negotiations. This speech is, in many ways, the last calm before the Spanish-American War storm — and reading it with that knowledge gives every hedged sentence about Cuba an eerie quality of a man walking toward a cliff while carefully describing the path.",
+  "topics": [
+    {
+      "name": "Currency Reform and Gold Reserve Crisis",
+      "relevance": 0.2
+    },
+    {
+      "name": "Cuba Insurrection and U.S. Policy Toward Spain",
+      "relevance": 0.25
+    },
+    {
+      "name": "Hawaiian Annexation and Pacific Expansion",
+      "relevance": 0.1
+    },
+    {
+      "name": "International Bimetallism and Silver-Gold Negotiations",
+      "relevance": 0.07
+    },
+    {
+      "name": "Tariff Legislation and Trade Reciprocity",
+      "relevance": 0.04
+    },
+    {
+      "name": "Merchant Marine and Foreign Commerce Expansion",
+      "relevance": 0.03
+    },
+    {
+      "name": "Naval Expansion and Coastal Defense Infrastructure",
+      "relevance": 0.06
+    },
+    {
+      "name": "Alaska Governance, Settlement, and Gold Rush",
+      "relevance": 0.06
+    },
+    {
+      "name": "Five Civilized Tribes, Indian Territory, and Allotment Policy",
+      "relevance": 0.07
+    },
+    {
+      "name": "Nicaragua Canal and Central American Diplomacy",
+      "relevance": 0.03
+    },
+    {
+      "name": "Yellow Fever Quarantine and Public Health Legislation",
+      "relevance": 0.03
+    },
+    {
+      "name": "Union Pacific and Kansas Pacific Railroad Debt Resolution",
+      "relevance": 0.03
+    },
+    {
+      "name": "Civil Service Reform and Merit-Based Government",
+      "relevance": 0.02
+    },
+    {
+      "name": "Fur Seal Conservation and North Pacific International Agreement",
+      "relevance": 0.02
+    },
+    {
+      "name": "International Arbitration and Peaceful Settlement of Disputes",
+      "relevance": 0.02
+    },
+    {
+      "name": "National Library and Federal Support for Education",
+      "relevance": 0.01
+    },
+    {
+      "name": "Paris Universal Exposition of 1900 and American Industrial Exhibition",
+      "relevance": 0.01
+    },
+    {
+      "name": "National Fiscal Discipline and Avoidance of Budget Deficits",
+      "relevance": 0.03
+    }
+  ],
+  "entities": [
+    {
+      "name": "William McKinley",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Fifty-fifth Congress",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 28
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 38
+    },
+    {
+      "name": "Cuban insurgents",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Hawaii",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "Republic of Hawaii",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "United States notes (greenbacks)",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Treasury notes",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Gold reserve",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "National banks",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Sagasta",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Weyler",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Woodford",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Martinez de Campos",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "President Grant",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Grover Cleveland",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Dingley Tariff Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Revenue Act of July 24, 1897",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Truce of Zanjon",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Hawaiian-Japanese convention of 1888",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Nicaragua Canal",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Five Civilized Tribes",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Choctaw Nation",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Chickasaw Nation",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Creek Nation (Muscogee)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Seminole Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Dawes Commission",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Henry L. Dawes",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 10
+    },
+    {
+      "name": "Union Pacific Railway",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Kansas Pacific Line",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Marine Hospital Service",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Salvador",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Honduras",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Greater Republic of Central America",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Edward O. Wolcott",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Adlai E. Stevenson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Charles J. Paine",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John A. Kasson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "William L. Merry",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "W. Godfrey Hunter",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Library of Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Bering Sea",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Pribilof Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Concentration policy (reconcentrado)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Spanish Cortes",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Universal Exposition of 1900",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Yellow fever",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "International arbitration",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Sovereignty",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Lieutenant-Colonel Randall",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Competitor prisoners",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Act of March 3, 1887",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of March 3, 1893 (Dawes Commission authorization)",
+      "type": "legislation",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Of the untried measures there remain only: Recognition of the insurgents as belligerents; recognition of the independence of Cuba; neutral intervention to end the war by imposing a rational compromise between the contestants, and intervention in favor of one or the other party. I speak not of forcible annexation, for that can not be thought of. That, by our code of morality, would be criminal aggression.",
+      "startIndex": 14800,
+      "endIndex": 15120,
+      "significance": "McKinley's systematic enumeration and rejection of Cuba policy options is the speech's most consequential passage. His explicit renunciation of annexation as 'criminal aggression' would prove historically ironic given subsequent events. This is the closest he comes to a policy declaration on Cuba — ruling out options rather than choosing one."
+    },
+    {
+      "text": "If it shall hereafter appear to be a duty imposed by our obligations to ourselves, to civilization and humanity to intervene with force, it shall be without fault on our part and only because the necessity for such action will be so clear as to command the support and approval of the civilized world.",
+      "startIndex": 19800,
+      "endIndex": 20090,
+      "significance": "This conditional statement is among the most consequential in pre-war presidential rhetoric. McKinley reserves the right to intervene militarily while framing it as reluctant duty. Within a year, this logic would be invoked to justify war with Spain. The humanitarian framing ('civilization and humanity') anticipates how the war would be sold to the public."
+    },
+    {
+      "text": "The cruel policy of concentration was initiated February 16, 1896. The productive districts controlled by the Spanish armies were depopulated. The agricultural inhabitants were herded in and about the garrison towns, their lands laid waste and their dwellings destroyed... It has utterly failed as a war measure. It was not civilized warfare. It was extermination.",
+      "startIndex": 12100,
+      "endIndex": 12450,
+      "significance": "McKinley's stark three-word verdict — 'It was extermination' — is the speech's most emotionally charged declaration. This condemnation of Weyler's reconcentrado policy gives moral grounding to potential future intervention and reflects the American public's outrage that was driving war pressure."
+    },
+    {
+      "text": "The evil of the present system is found in the great cost to the Government of maintaining the parity of our different forms of money, that is, keeping all of them at par with gold.",
+      "startIndex": 3800,
+      "endIndex": 3980,
+      "significance": "McKinley here frames the currency problem technically rather than ideologically — avoiding the explosive silver-vs-gold debate by recasting it as a structural inefficiency problem. This rhetorical strategy is characteristic of his approach throughout: defusing political controversies by translating them into administrative problems."
+    },
+    {
+      "text": "The present area of the Indian Territory contains 25,694,564 acres, much of which is very fertile land... these people, who have invested their capital in the development of the productive resources of the country, are without title to the land they occupy, and have no voice whatever in the government either of the Nations or Tribes.",
+      "startIndex": 27900,
+      "endIndex": 28200,
+      "significance": "This passage reveals McKinley's framing of the Indian Territory question: white settlers' grievances are foregrounded, and their presence — described as invited — is treated as the governing reality to which policy must adapt. The tribal governments' prior sovereignty is effectively dissolved by demographic and economic facts on the ground."
+    },
+    {
+      "text": "Most desirable from every standpoint of national interest and patriotism is the effort to extend our foreign commerce. To this end our merchant marine should be improved and enlarged. We should do our full share of the carrying trade of the world. We do not do it now. We should be the laggard no longer.",
+      "startIndex": 23400,
+      "endIndex": 23690,
+      "significance": "This passage captures McKinley's commercial expansionism — distinct from but related to territorial expansion. The blunt acknowledgment of American inadequacy ('We do not do it now') and the call to competitive action reflects the Mahanian sea-power thinking that was reshaping American strategic culture in the 1890s."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening fraternal greeting and post-sectional optimism",
+      "sentiment": 0.7,
+      "intensity": 0.3
+    },
+    {
+      "section": "Tariff settlement acknowledged; currency crisis introduced",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Extended technical analysis of gold reserve and currency mechanics",
+      "sentiment": -0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Cuba introduced: historical background and mounting crisis",
+      "sentiment": -0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Condemnation of Spanish concentration policy and American suffering",
+      "sentiment": -0.7,
+      "intensity": 0.75
+    },
+    {
+      "section": "Cautious optimism about new Sagasta government reforms",
+      "sentiment": 0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Extended legal analysis of belligerency recognition (quoting Grant)",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Reserved ultimatum: intervention remains possible if Spain fails",
+      "sentiment": -0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Hawaii annexation and Pacific expansion: optimistic and expansionist",
+      "sentiment": 0.6,
+      "intensity": 0.45
+    },
+    {
+      "section": "Administrative matters: Nicaragua, bimetallism, commerce, Navy",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Alaska, Indian Territory, yellow fever, railroad debt: domestic governance",
+      "sentiment": 0,
+      "intensity": 0.3
+    },
+    {
+      "section": "Closing administrative summary and fiscal discipline appeal",
+      "sentiment": 0.2,
+      "intensity": 0.2
+    }
+  ],
+  "commitments": [
+    "Recommend that United States notes redeemed in gold be set apart and only paid out in exchange for gold, to break the redemption cycle",
+    "Support allowing National banks to issue notes to the face value of bonds deposited, at reduced tax of one-half of one percent per annum",
+    "Recommend authorization for National banks with minimum capital of $25,000 to serve smaller villages and agricultural regions",
+    "Recommend restricting National bank note issue to denominations of ten dollars and upward",
+    "Continue diplomatic pressure on Spain to produce peaceful settlement in Cuba within a reasonable time",
+    "Reserve the executive right to intervene in Cuba with force if the situation so demands",
+    "Support ratification of the Hawaii annexation treaty and enactment of implementing legislation",
+    "Continue fur seal conservation negotiations with Great Britain, Japan, Russia, and Canada",
+    "Transmit Nicaragua Canal Commission report to Congress when completed",
+    "Continue international bimetallism negotiations through special envoys Wolcott, Stevenson, and Paine",
+    "Pursue trade reciprocity negotiations with European and American governments under the Revenue Act of 1897",
+    "Improve and enlarge the merchant marine to expand foreign commerce",
+    "Provide naval armor for three battle ships currently unable to enter service",
+    "Construct three or four additional dry docks on the Atlantic Coast, one on the Pacific Coast, and a floating dock in the Gulf",
+    "Recommend authorization of one additional battle ship for the Pacific Coast",
+    "Establish a more thorough civil government for Alaska, including land districts and legal infrastructure",
+    "Recommend congressional legislation to address the Indian Territory situation equitably for both tribes and white settlers",
+    "Ratify the Choctaw-Chickasaw agreement negotiated by the Dawes Commission",
+    "Recommend a presidential commission of four bacteriologists to investigate the cause of yellow fever",
+    "Direct the Secretary of the Treasury to qualify as a bidder at the Kansas Pacific Railway sale to protect government debt interests",
+    "Continue and expand Civil Service reform on merit principles",
+    "Provide an adequate federal appropriation for American participation in the Paris Universal Exposition of 1900",
+    "Provide relief to Americans stranded in the Yukon without food if reports of shortage are verified"
+  ],
+  "problemsIdentified": [
+    "The gold reserve drainage problem: the 'endless chain' by which redeemed greenbacks re-enter circulation and force repeated bond issuances to replenish gold reserves",
+    "Ambiguity and inconsistency in currency law creating financial instability and risk to national credit",
+    "Silver certificates and United States notes creating demand obligations the government must maintain at par with gold at great cost",
+    "The Cuban insurrection and Spain's failure to pacify the island, causing humanitarian atrocity and threatening American interests",
+    "Spain's concentration policy (reconcentrado) causing mass civilian suffering amounting to 'extermination'",
+    "American citizens imprisoned in Cuba without trial",
+    "The indefinite prolongation of the Cuban war with no clear path to settlement",
+    "Spain's charge that the United States has failed its neutrality obligations (which McKinley denies)",
+    "Japan's concerns about treatment of Japanese laborers in Hawaii and potential impairment of treaty rights upon annexation",
+    "Nicaragua: the diplomatic gridlock between US accreditation rules and the Greater Republic of Central America's Diet structure",
+    "The United States' inadequate share of global carrying trade and inferior merchant marine",
+    "Fur seal species threatened with extinction due to inadequate international conservation regulation",
+    "Insufficient dry-dock capacity on both Atlantic and Pacific coasts for the enlarged Navy",
+    "Missing armor for three first-class battle ships, rendering them non-operational",
+    "Alaska's lack of civil government infrastructure despite large population influx from the gold rush",
+    "Possible food shortage for Americans wintering in the Yukon River country",
+    "The collapse of the Five Civilized Tribes' self-governance system under pressure of massive white settlement in Indian Territory",
+    "Indian Territory tribal governments failing to protect white residents' property or provide their children with education",
+    "Indian aristocracy monopolizing land to the detriment of common tribal members",
+    "Government's near-certain loss on the Kansas Pacific Railway debt — potentially receiving only one-fifth of principal and interest",
+    "Yellow fever epidemic disrupting commerce and requiring stronger national quarantine authority",
+    "The unknown bacteriological cause of yellow fever preventing effective prevention",
+    "Budget deficits and tendency toward excessive government expenditure"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Hawaii",
+      "type": "country"
+    },
+    {
+      "name": "Hawaiian Islands",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Salvador",
+      "type": "country"
+    },
+    {
+      "name": "Honduras",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "North Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pribilof Islands",
+      "type": "region"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region"
+    },
+    {
+      "name": "Yukon River country",
+      "type": "region"
+    },
+    {
+      "name": "Yukon Valley",
+      "type": "region"
+    },
+    {
+      "name": "Dyea",
+      "type": "region"
+    },
+    {
+      "name": "Sitka",
+      "type": "city"
+    },
+    {
+      "name": "St. Michael",
+      "type": "city"
+    },
+    {
+      "name": "Atlantic Coast",
+      "type": "region"
+    },
+    {
+      "name": "Pacific Coast",
+      "type": "region"
+    },
+    {
+      "name": "Gulf (of Mexico)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Western Continent",
+      "type": "continent"
+    },
+    {
+      "name": "Managua",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "country"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "Iowa",
+      "type": "state"
+    },
+    {
+      "name": "The South",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic States",
+      "type": "region"
+    },
+    {
+      "name": "Gulf States",
+      "type": "region"
+    },
+    {
+      "name": "Pacific States",
+      "type": "region"
+    },
+    {
+      "name": "Washington (D.C.)",
+      "type": "city"
+    },
+    {
+      "name": "Nebraska",
+      "type": "state"
+    }
+  ]
+}

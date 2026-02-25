@@ -1,0 +1,637 @@
+{
+  "speechId": "1846-james-k-polk",
+  "summary": "Polk's Second Annual Message, delivered in December 1846, is dominated by an exhaustive justification of the Mexican-American War and an account of its early military successes. The speech represents a president engaged in an elaborate act of retrospective legitimation: Polk marshals decade-old diplomatic grievances, disputed boundary claims, Congressional testimony, and the precedents of earlier presidents — Jackson and Van Buren — to construct a case that Mexico, not the United States, bears responsibility for the conflict. Beyond war, Polk addresses a sweeping domestic agenda: the newly enacted Walker Tariff of 1846 and its free-trade principles, the need for war financing through a $23 million loan, land policy reform including graduation of prices for unsold public lands, the establishment of a Territorial government for Oregon, Treasury reorganization, and the expansion of the postal system. The speech is historically significant as a primary document of Manifest Destiny ideology, presenting the conquest of New Mexico and California as defensive necessity rather than imperial ambition, while simultaneously celebrating those conquests in triumphant terms. The tension between Polk's disclaimers — 'the war has not been waged with a view to conquest' — and his detailed cataloguing of territorial gains gives the speech a revealing internal contradiction that historians have long noted.",
+  "analysis": "Polk's 1846 Annual Message is one of the most lawyerly documents in the history of the State of the Union. It reads less like a presidential address than a legal brief — an accumulation of evidence, precedent, and argument designed to defeat a specific charge: that the United States was the aggressor in a war of conquest against Mexico. The charge was not hypothetical. Henry David Thoreau would soon go to jail rather than pay taxes supporting the war; a freshman Illinois congressman named Abraham Lincoln was already preparing his 'Spot Resolutions' demanding to know the precise spot where American blood had been shed on 'American soil.' Polk knew the war's legitimacy was contested, and this speech is his answer.\n\nWhat is striking is how much of the speech is backward-looking. Polk traces Mexican grievances against American citizens to the 1820s and 1830s, quoting President Jackson's 1837 message and President Van Buren's frustrations with Mexico at length. This genealogy serves a rhetorical purpose: it makes the war seem not like a sudden seizure prompted by territorial ambition, but the inevitable culmination of twenty years of American patience exhausted. The technique transforms a war of opportunity into a war of necessity.\n\nThe boundary argument — that Texas extended to the Rio Grande, not the Nueces — is presented with remarkable thoroughness, citing diplomatic dispatches from Monroe's administration, Texas's own legislative acts, Congressional votes, and Santa Anna's treaty. Polk was clearly aware this was the most legally vulnerable point, since it was the Army's advance to the Rio Grande that triggered the opening skirmish. The sheer volume of evidence adduced here reflects the president's anxiety about this precise argument.\n\nEqually revealing is Polk's treatment of Santa Anna. He acknowledges explicitly that the United States deliberately allowed Santa Anna to return from exile to Mexico, calculating that his rivalry with Paredes might produce political chaos favorable to peace negotiations. This is an extraordinary admission of covert foreign policy manipulation, stated matter-of-factly in a public document — reflecting the era's different norms about executive candor regarding foreign intrigues.\n\nOn the domestic side, the tariff discussion is a tour de force of Democratic free-trade ideology. Polk frames the old protective tariff not merely as economically inefficient but as morally unjust — a wealth transfer from 'the many' (farmers, laborers, merchants) to 'the few' (manufacturers). He invokes the British repeal of the Corn Laws as validating evidence, turning a British parliamentary decision into an argument for American trade liberalization. The farmer is centered as the archetypal American citizen whose interests define the national good.\n\nPerhaps most striking to later readers is Polk's celebration of the conquest of New Mexico and California as almost incidental to the defensive war he describes. A territory 'larger in extent than that embraced in the original thirteen States' has been acquired, and Polk treats this as a natural byproduct of self-defense. The cognitive dissonance between 'not waged with a view to conquest' and the proud enumeration of conquered provinces is the ideological heart of Manifest Destiny — the belief that American expansion was not imperialism because American institutions were uniquely beneficial to humanity.",
+  "topics": [
+    {
+      "name": "Justification and Origins of the Mexican-American War",
+      "relevance": 0.35
+    },
+    {
+      "name": "Military Operations and Territorial Conquests in Mexico",
+      "relevance": 0.12
+    },
+    {
+      "name": "Texas Annexation and Boundary Disputes (Nueces vs. Rio Grande)",
+      "relevance": 0.1
+    },
+    {
+      "name": "Tariff Reform and Free Trade Policy",
+      "relevance": 0.1
+    },
+    {
+      "name": "War Financing and Public Debt",
+      "relevance": 0.07
+    },
+    {
+      "name": "Mexican Diplomatic Grievances and Failed Negotiations",
+      "relevance": 0.07
+    },
+    {
+      "name": "Oregon Territory Government and Western Settlement",
+      "relevance": 0.04
+    },
+    {
+      "name": "Public Land Policy and Graduation of Land Prices",
+      "relevance": 0.04
+    },
+    {
+      "name": "Treasury Reorganization and Independent Sub-Treasury System",
+      "relevance": 0.03
+    },
+    {
+      "name": "Naval Operations and Anti-Privateering Measures",
+      "relevance": 0.03
+    },
+    {
+      "name": "Indian Removal and Tribal Relations",
+      "relevance": 0.02
+    },
+    {
+      "name": "Postal Service Reform and Revenue",
+      "relevance": 0.02
+    },
+    {
+      "name": "National Prosperity and American Exceptionalism",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 98
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 85
+    },
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 72
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "General Paredes",
+      "type": "person",
+      "mentions": 18
+    },
+    {
+      "name": "Santa Anna",
+      "type": "person",
+      "mentions": 14
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water",
+      "mentions": 22
+    },
+    {
+      "name": "New Mexico",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "California",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Oregon",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "General Taylor",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "President Jackson",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "President Van Buren",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "President Jefferson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water",
+      "mentions": 12
+    },
+    {
+      "name": "Louisiana Purchase",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Florida Treaty of 1819",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Convention of April 11 1839",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Convention of January 30 1843",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Walker Tariff Act of 1846",
+      "type": "legislation",
+      "mentions": 7
+    },
+    {
+      "name": "Act of August 6 Independent Treasury",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Tariff Act of 1842",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Battle of Palo Alto",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Battle of Resaca de la Palma",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Battle of Monterey",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Manifest Destiny",
+      "type": "concept",
+      "mentions": 0
+    },
+    {
+      "name": "American honor",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Republic of Texas",
+      "type": "nation",
+      "mentions": 15
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Puerto Rico (Porto Rico)",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Havana",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Chickasaw tribe",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "General Herrera",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Mr. De Bocanegra",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Monroe and Pinckney",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Salas",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Corpus Christi",
+      "type": "city",
+      "mentions": 4
+    },
+    {
+      "name": "Vera Cruz",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "Santa Fe",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Matamoras",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Pensacola",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 4
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water",
+      "mentions": 4
+    },
+    {
+      "name": "Mint of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "British Corn Laws",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Europe",
+      "type": "continent",
+      "mentions": 5
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The existing war with Mexico was neither desired nor provoked by the United States. On the contrary, all honorable means were resorted to to avert it.",
+      "startIndex": 2100,
+      "endIndex": 2270,
+      "significance": "The foundational claim of the entire speech — Polk's assertion of American innocence in starting the war. This was the most contested political claim of 1846, challenged by Whig opponents including the young Lincoln, and remains historically disputed."
+    },
+    {
+      "text": "A more effectual means could not have been devised to encourage the enemy and protract the war than to advocate and adhere to their cause, and thus give them 'aid and comfort.'",
+      "startIndex": 2900,
+      "endIndex": 3080,
+      "significance": "Polk deliberately invokes the Constitutional language of treason ('aid and comfort') to delegitimize domestic war critics. This is a remarkably aggressive rhetorical move against political opposition, anticipating modern debates about dissent in wartime."
+    },
+    {
+      "text": "The war has not been waged with a view to conquest, but, having been commenced by Mexico, it has been carried into the enemy's country and will be vigorously prosecuted there with a view to obtain an honorable peace.",
+      "startIndex": 24800,
+      "endIndex": 25020,
+      "significance": "The central paradox of the speech: Polk denies conquest while simultaneously celebrating the seizure of a territory larger than the original thirteen states. This formulation epitomizes Manifest Destiny's ideological sleight of hand."
+    },
+    {
+      "text": "By it the taxes were imposed not for the legitimate purpose of raising revenue, but to afford advantages to favored classes at the expense of a large majority of their fellow-citizens.",
+      "startIndex": 36500,
+      "endIndex": 36690,
+      "significance": "Core Jacksonian Democratic argument against protectionism — framing tariff policy as class warfare. This passage reflects the era's populist political language and the Democratic coalition's ideological commitments."
+    },
+    {
+      "text": "It will be important during your present session to establish a Territorial government and to extend the jurisdiction and laws of the United States over the Territory of Oregon.",
+      "startIndex": 42100,
+      "endIndex": 42280,
+      "significance": "First direct call for Oregon territorial governance, signaling the institutional consolidation of the Pacific Northwest after the 1846 boundary settlement with Britain — a separate but related act of continental expansion."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: National Prosperity and Peaceful Disposition",
+      "sentiment": 0.75,
+      "intensity": 0.3
+    },
+    {
+      "section": "War Justification: Mexican Aggressions and American Forbearance",
+      "sentiment": -0.4,
+      "intensity": 0.7
+    },
+    {
+      "section": "Historical Grievances: Two Decades of Unpaid Claims and Broken Treaties",
+      "sentiment": -0.5,
+      "intensity": 0.6
+    },
+    {
+      "section": "Texas Independence and Annexation Legitimacy",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Rio Grande Boundary Argument and Military Orders",
+      "sentiment": -0.2,
+      "intensity": 0.55
+    },
+    {
+      "section": "Military Triumphs and Conquest of Mexican Provinces",
+      "sentiment": 0.8,
+      "intensity": 0.75
+    },
+    {
+      "section": "Peace Overtures and Ongoing War Strategy",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "War Finance: Loans and Fiscal Policy",
+      "sentiment": -0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Tariff Reform and Free Trade Defense",
+      "sentiment": 0.5,
+      "intensity": 0.55
+    },
+    {
+      "section": "Land Policy, Oregon, Indian Affairs, and Administrative Reports",
+      "sentiment": 0.4,
+      "intensity": 0.25
+    }
+  ],
+  "commitments": [
+    "Prosecute the war with Mexico with the utmost vigor until an honorable peace is secured",
+    "Seek a $23 million war loan from Congress to fund military operations through June 1848",
+    "Request Congress appropriate $2 million to place at executive disposal for peace negotiations with Mexico",
+    "Maintain military possession of all conquered Mexican provinces until a definitive peace treaty is ratified",
+    "Establish a Territorial government for Oregon and extend U.S. laws to the Pacific Ocean",
+    "Recommend legislation authorizing letters of marque and reprisal against Mexican-flagged vessels",
+    "Support legislation to try Mexican privateers and Spanish subjects who engage in privateering as pirates",
+    "Maintain the Walker Tariff of 1846 as permanent policy without modification",
+    "Recommend graduation and reduction of prices for unsold public lands",
+    "Establish a branch of the U.S. Mint at New York City",
+    "Pursue economy in all public expenditures and postpone non-essential appropriations during wartime",
+    "Consider imposing revenue duties on free-list articles as a war revenue measure",
+    "Provide compensation for agents distributing Revolutionary War pensions",
+    "Recommend adding steam vessels to foreign naval squadrons and establishing repair facilities at Pensacola"
+  ],
+  "problemsIdentified": [
+    "Mexico commenced hostilities and invaded U.S. territory, shedding American blood on American soil",
+    "Mexico's repeated refusal to receive U.S. diplomatic ministers, violating solemn agreements",
+    "Unpaid Mexican debts to American citizens totaling millions of dollars under multiple treaty conventions",
+    "Mexico issuing blank privateering commissions from Havana to freebooters of all nations to prey on U.S. commerce",
+    "Risk of European monarchical interference in Mexican affairs, threatening the North American continent",
+    "General Paredes's ambition to convert Mexico into a monarchy with a European prince",
+    "Domestic critics providing 'aid and comfort' to the enemy by characterizing the war as unjust aggression",
+    "The need for a $23 million loan creating new public debt that would not exist but for Mexico's aggression",
+    "Legal defects in the Independent Treasury Act impairing government financial operations during wartime",
+    "Absence of a U.S. Mint branch at New York creating difficulties for customs revenue collection in specie",
+    "Millions of acres of public land remaining unsold because minimum prices exceed their actual value",
+    "Lack of legal framework for governing the Oregon Territory and protecting settlers there",
+    "Postal Department running a deficit of nearly $600,000, drawn from the general Treasury",
+    "Want of legal provision for compensating pension payment agents in the states and territories",
+    "Uncertainty about whether Santa Anna's return to Mexico will yield a negotiated peace"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.4,
+    "international": 0.6
+  },
+  "geographicReferences": [
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "region"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New Mexico",
+      "type": "territory"
+    },
+    {
+      "name": "California",
+      "type": "region"
+    },
+    {
+      "name": "Oregon",
+      "type": "territory"
+    },
+    {
+      "name": "Corpus Christi",
+      "type": "city"
+    },
+    {
+      "name": "Vera Cruz",
+      "type": "city"
+    },
+    {
+      "name": "Santa Fe",
+      "type": "city"
+    },
+    {
+      "name": "Matamoras",
+      "type": "city"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pensacola",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Louisiana",
+      "type": "region"
+    },
+    {
+      "name": "Florida",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Wisconsin",
+      "type": "territory"
+    },
+    {
+      "name": "Iowa",
+      "type": "territory"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Galveston",
+      "type": "city"
+    },
+    {
+      "name": "Sabine River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Coahuila",
+      "type": "region"
+    },
+    {
+      "name": "New Leon",
+      "type": "region"
+    },
+    {
+      "name": "Tamaulipas",
+      "type": "region"
+    },
+    {
+      "name": "North American continent",
+      "type": "continent"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ import { SPEECH_SUBSET } from "./speech-subset.js";
 // ---------------------------------------------------------------------------
 
 const MODEL = process.env.LLM_MODEL || "claude-sonnet-4-6";
-const CONCURRENCY = 5;
+const CONCURRENCY = 20;
 const MAX_RETRIES = 3;
 const MAX_OUTPUT_TOKENS = 32768;
 

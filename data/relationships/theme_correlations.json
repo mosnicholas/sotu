@@ -1,1028 +1,1520 @@
 [
   {
-    "themeIdA": "national-defense",
-    "themeIdB": "foreign-policy",
-    "correlation": 0.455,
-    "coOccurrenceCount": 18
+    "themeIdA": "foreign-policy",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.659,
+    "coOccurrenceCount": 20
   },
   {
     "themeIdA": "foreign-policy",
-    "themeIdB": "immigration-citizenship",
-    "correlation": -0.394,
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.475,
+    "coOccurrenceCount": 71
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.459,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "national-defense",
-    "themeIdB": "law-order-crime",
-    "correlation": -0.263,
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.455,
     "coOccurrenceCount": 1
   },
   {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "economic-development",
-    "correlation": -0.262,
-    "coOccurrenceCount": 15
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "immigration-citizenship",
-    "correlation": -0.186,
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.448,
     "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0.178,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "economic-development",
-    "correlation": -0.157,
-    "coOccurrenceCount": 17
   },
   {
     "themeIdA": "national-defense",
-    "themeIdB": "economic-development",
-    "correlation": -0.149,
+    "themeIdB": "war-conflict",
+    "correlation": 0.445,
+    "coOccurrenceCount": 37
+  },
+  {
+    "themeIdA": "education-culture",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.428,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "civil-rights-equality",
+    "correlation": 0.413,
+    "coOccurrenceCount": 24
+  },
+  {
+    "themeIdA": "international-peace",
+    "themeIdB": "global-engagement",
+    "correlation": 0.406,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "education-culture",
+    "correlation": 0.402,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "education-culture",
+    "correlation": 0.396,
     "coOccurrenceCount": 14
   },
   {
     "themeIdA": "national-defense",
-    "themeIdB": "immigration-citizenship",
-    "correlation": -0.132,
+    "themeIdB": "foreign-policy",
+    "correlation": 0.393,
+    "coOccurrenceCount": 141
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.383,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "law-order-crime",
-    "correlation": -0.114,
+    "themeIdA": "native-american-policy",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.379,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.378,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.371,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.364,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.355,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "native-american-policy",
+    "correlation": 0.354,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.349,
+    "coOccurrenceCount": 19
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "global-engagement",
+    "correlation": -0.34,
+    "coOccurrenceCount": 25
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.335,
+    "coOccurrenceCount": 64
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "global-engagement",
+    "correlation": -0.333,
     "coOccurrenceCount": 1
   },
   {
     "themeIdA": "foreign-policy",
+    "themeIdB": "global-engagement",
+    "correlation": 0.328,
+    "coOccurrenceCount": 60
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.325,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.323,
+    "coOccurrenceCount": 71
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "territorial-expansion",
+    "correlation": 0.318,
+    "coOccurrenceCount": 37
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "labor-social-welfare",
+    "correlation": 0.318,
+    "coOccurrenceCount": 84
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.317,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "native-american-policy",
+    "correlation": -0.313,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.309,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "civil-rights-equality",
+    "correlation": -0.308,
+    "coOccurrenceCount": 29
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "territorial-expansion",
+    "correlation": -0.303,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.302,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "infrastructure-technology",
+    "correlation": -0.295,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "civil-rights-equality",
+    "correlation": -0.295,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "native-american-policy",
     "themeIdB": "fiscal-policy",
-    "correlation": 0.112,
+    "correlation": 0.287,
+    "coOccurrenceCount": 32
+  },
+  {
+    "themeIdA": "democratic-ideology",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.285,
+    "coOccurrenceCount": 80
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "education-culture",
+    "correlation": -0.284,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "economic-development",
+    "correlation": -0.28,
     "coOccurrenceCount": 19
   },
   {
     "themeIdA": "national-defense",
-    "themeIdB": "fiscal-policy",
-    "correlation": 0.043,
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.278,
+    "coOccurrenceCount": 48
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "international-peace",
+    "correlation": -0.278,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.276,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.259,
+    "coOccurrenceCount": 109
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "global-engagement",
+    "correlation": 0.258,
+    "coOccurrenceCount": 17
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "cold-war",
+    "correlation": 0.256,
+    "coOccurrenceCount": 36
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.255,
+    "coOccurrenceCount": 54
+  },
+  {
+    "themeIdA": "education-culture",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.238,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "civil-rights-equality",
+    "correlation": -0.237,
     "coOccurrenceCount": 16
   },
   {
     "themeIdA": "foreign-policy",
-    "themeIdB": "law-order-crime",
-    "correlation": -0.02,
+    "themeIdB": "education-culture",
+    "correlation": -0.236,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": 0.236,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "governance-institutions",
+    "correlation": 0.233,
+    "coOccurrenceCount": 27
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.233,
     "coOccurrenceCount": 1
   },
   {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "immigration-citizenship",
-    "correlation": -0.002,
-    "coOccurrenceCount": 0
+    "themeIdA": "national-defense",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.232,
+    "coOccurrenceCount": 53
   },
   {
     "themeIdA": "economic-development",
-    "themeIdB": "law-order-crime",
-    "correlation": 0.001,
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.23,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.228,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.226,
+    "coOccurrenceCount": 19
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "international-peace",
+    "correlation": 0.225,
     "coOccurrenceCount": 1
   },
   {
-    "themeIdA": "national-defense",
-    "themeIdB": "war-and-armed-conflict",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.223,
+    "coOccurrenceCount": 37
   },
   {
-    "themeIdA": "national-defense",
-    "themeIdB": "labor-and-workers",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
+    "themeIdA": "social-policy-culture-wars",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.222,
     "coOccurrenceCount": 0
   },
   {
     "themeIdA": "national-defense",
     "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.221,
+    "coOccurrenceCount": 4
   },
   {
-    "themeIdA": "national-defense",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "national-defense",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "foreign-policy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "fiscal-policy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
+    "themeIdA": "war-conflict",
     "themeIdB": "economic-development",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.219,
+    "coOccurrenceCount": 27
   },
   {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "labor-and-workers",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
+    "themeIdA": "native-american-policy",
     "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.219,
+    "coOccurrenceCount": 4
   },
   {
-    "themeIdA": "war-and-armed-conflict",
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": 0.218,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "fiscal-policy",
     "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": 0.218,
+    "coOccurrenceCount": 121
   },
   {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "law-order-crime",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
+    "themeIdA": "national-defense",
     "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.217,
+    "coOccurrenceCount": 36
   },
   {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "economic-development",
+    "correlation": 0.216,
+    "coOccurrenceCount": 172
   },
   {
-    "themeIdA": "war-and-armed-conflict",
+    "themeIdA": "foreign-policy",
+    "themeIdB": "native-american-policy",
+    "correlation": 0.213,
+    "coOccurrenceCount": 30
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.212,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "economic-development",
+    "correlation": -0.21,
+    "coOccurrenceCount": 118
+  },
+  {
+    "themeIdA": "native-american-policy",
     "themeIdB": "education-culture",
-    "correlation": 0,
+    "correlation": -0.209,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "cold-war",
+    "themeIdB": "education-culture",
+    "correlation": 0.203,
+    "coOccurrenceCount": 2
   },
   {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "war-and-armed-conflict",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdA": "international-peace",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.203,
     "coOccurrenceCount": 0
   },
   {
     "themeIdA": "foreign-policy",
-    "themeIdB": "labor-and-workers",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.202,
+    "coOccurrenceCount": 138
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "global-engagement",
+    "correlation": -0.202,
+    "coOccurrenceCount": 49
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.202,
+    "coOccurrenceCount": 43
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "fiscal-policy",
+    "correlation": -0.198,
+    "coOccurrenceCount": 37
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.198,
+    "coOccurrenceCount": 18
   },
   {
     "themeIdA": "foreign-policy",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdB": "environment-conservation",
+    "correlation": -0.197,
+    "coOccurrenceCount": 6
   },
   {
-    "themeIdA": "foreign-policy",
+    "themeIdA": "cold-war",
     "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "foreign-policy",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": 0.196,
+    "coOccurrenceCount": 11
   },
   {
     "themeIdA": "fiscal-policy",
-    "themeIdB": "labor-and-workers",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "fiscal-policy",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "labor-and-workers",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "economic-development",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "social-welfare",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "law-order-crime",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "labor-and-workers",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "civil-rights-equality",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "law-order-crime",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "social-welfare",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "governance-institutions",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "law-order-crime",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "civil-rights-equality",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "law-order-crime",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "immigration-citizenship",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "governance-institutions",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "law-order-crime",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "territorial-expansion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "immigration-citizenship",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.195,
+    "coOccurrenceCount": 149
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "fiscal-policy",
+    "correlation": -0.188,
+    "coOccurrenceCount": 132
   },
   {
     "themeIdA": "territorial-expansion",
-    "themeIdB": "infrastructure-technology",
-    "correlation": 0,
+    "themeIdB": "international-peace",
+    "correlation": -0.188,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "territorial-expansion",
+    "themeIdA": "fiscal-policy",
     "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.188,
+    "coOccurrenceCount": 5
   },
   {
-    "themeIdA": "territorial-expansion",
-    "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "foreign-policy",
+    "themeIdB": "economic-development",
+    "correlation": -0.184,
+    "coOccurrenceCount": 166
   },
   {
-    "themeIdA": "territorial-expansion",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "territorial-expansion",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "territorial-expansion",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "territorial-expansion",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "infrastructure-technology",
-    "themeIdB": "environment-conservation",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "governance-institutions",
+    "themeIdB": "international-peace",
+    "correlation": -0.183,
+    "coOccurrenceCount": 8
   },
   {
     "themeIdA": "infrastructure-technology",
     "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": 0.183,
+    "coOccurrenceCount": 7
   },
   {
-    "themeIdA": "infrastructure-technology",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "cold-war",
+    "themeIdB": "labor-social-welfare",
+    "correlation": 0.182,
+    "coOccurrenceCount": 30
   },
   {
-    "themeIdA": "infrastructure-technology",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "economic-development",
+    "correlation": -0.179,
+    "coOccurrenceCount": 32
   },
   {
-    "themeIdA": "infrastructure-technology",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "national-defense",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.176,
+    "coOccurrenceCount": 6
   },
   {
-    "themeIdA": "infrastructure-technology",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "themeIdA": "foreign-policy",
+    "themeIdB": "law-order",
+    "correlation": -0.175,
+    "coOccurrenceCount": 12
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "law-order",
+    "correlation": -0.173,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "law-order",
+    "correlation": -0.172,
+    "coOccurrenceCount": 9
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.171,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.17,
+    "coOccurrenceCount": 84
+  },
+  {
+    "themeIdA": "global-engagement",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.17,
+    "coOccurrenceCount": 19
   },
   {
     "themeIdA": "environment-conservation",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.169,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.168,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "international-peace",
+    "correlation": 0.167,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "civil-rights-equality",
+    "correlation": -0.165,
+    "coOccurrenceCount": 34
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.165,
+    "coOccurrenceCount": 73
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "environment-conservation",
+    "correlation": -0.162,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "law-order",
+    "correlation": -0.161,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.159,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.158,
+    "coOccurrenceCount": 21
+  },
+  {
+    "themeIdA": "fiscal-policy",
     "themeIdB": "education-culture",
-    "correlation": 0,
-    "coOccurrenceCount": 0
+    "correlation": -0.158,
+    "coOccurrenceCount": 17
   },
   {
-    "themeIdA": "environment-conservation",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "environment-conservation",
-    "themeIdB": "international-economy",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "environment-conservation",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
-    "coOccurrenceCount": 0
-  },
-  {
-    "themeIdA": "environment-conservation",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.154,
     "coOccurrenceCount": 0
   },
   {
     "themeIdA": "education-culture",
-    "themeIdB": "reconstruction-reunion",
-    "correlation": 0,
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.154,
     "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "global-engagement",
+    "correlation": -0.15,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.146,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.145,
+    "coOccurrenceCount": 81
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "education-culture",
+    "correlation": -0.143,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "fiscal-policy",
+    "correlation": -0.143,
+    "coOccurrenceCount": 40
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "infrastructure-technology",
+    "correlation": -0.142,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "global-engagement",
+    "correlation": 0.14,
+    "coOccurrenceCount": 42
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.139,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "international-peace",
+    "correlation": -0.139,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "civil-rights-equality",
+    "correlation": -0.138,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.137,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "global-engagement",
+    "correlation": -0.136,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.131,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "international-peace",
+    "correlation": 0.129,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "international-peace",
+    "correlation": -0.128,
+    "coOccurrenceCount": 9
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "infrastructure-technology",
+    "correlation": -0.126,
+    "coOccurrenceCount": 52
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "environment-conservation",
+    "correlation": -0.126,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.124,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.119,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "law-order",
+    "correlation": -0.118,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.118,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.117,
+    "coOccurrenceCount": 33
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "international-peace",
+    "correlation": 0.117,
+    "coOccurrenceCount": 13
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.116,
+    "coOccurrenceCount": 22
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.112,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "slave-trade-abolition",
+    "themeIdB": "global-engagement",
+    "correlation": -0.112,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.111,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.111,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "environment-conservation",
+    "correlation": -0.11,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "international-peace",
+    "correlation": -0.11,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "law-order",
+    "correlation": -0.109,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "education-culture",
+    "correlation": -0.108,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.107,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "global-engagement",
+    "correlation": 0.106,
+    "coOccurrenceCount": 52
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "international-peace",
+    "correlation": -0.104,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "global-engagement",
+    "correlation": -0.104,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "international-peace",
+    "correlation": 0.1,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": 0.099,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "native-american-policy",
+    "correlation": 0.098,
+    "coOccurrenceCount": 21
+  },
+  {
+    "themeIdA": "maritime-neutral-rights",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.097,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.096,
+    "coOccurrenceCount": 12
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": 0.096,
+    "coOccurrenceCount": 13
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "labor-social-welfare",
+    "correlation": -0.095,
+    "coOccurrenceCount": 17
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "law-order",
+    "correlation": 0.095,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.094,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "democratic-ideology",
+    "themeIdB": "global-engagement",
+    "correlation": -0.093,
+    "coOccurrenceCount": 35
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "law-order",
+    "correlation": -0.091,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.09,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "fiscal-policy",
+    "correlation": 0.089,
+    "coOccurrenceCount": 37
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.089,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.087,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.087,
+    "coOccurrenceCount": 13
+  },
+  {
+    "themeIdA": "social-policy-culture-wars",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.084,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.083,
+    "coOccurrenceCount": 9
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "environment-conservation",
+    "correlation": 0.083,
+    "coOccurrenceCount": 5
   },
   {
     "themeIdA": "education-culture",
-    "themeIdB": "international-economy",
-    "correlation": 0,
+    "themeIdB": "presidential-governance",
+    "correlation": -0.081,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "territorial-expansion",
+    "correlation": 0.079,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "law-order",
+    "correlation": -0.078,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "law-order",
+    "correlation": -0.072,
     "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "democratic-ideology",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.07,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "global-engagement",
+    "correlation": 0.069,
+    "coOccurrenceCount": 7
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "education-culture",
+    "correlation": -0.069,
+    "coOccurrenceCount": 9
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.068,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": 0.068,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": 0.068,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.068,
+    "coOccurrenceCount": 124
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.068,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "international-peace",
+    "correlation": 0.066,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "economic-development",
+    "correlation": -0.066,
+    "coOccurrenceCount": 38
+  },
+  {
+    "themeIdA": "democratic-ideology",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.066,
+    "coOccurrenceCount": 10
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.065,
+    "coOccurrenceCount": 103
+  },
+  {
+    "themeIdA": "international-peace",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.065,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "international-peace",
+    "correlation": 0.063,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.062,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.06,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "foreign-policy",
+    "correlation": -0.058,
+    "coOccurrenceCount": 37
   },
   {
     "themeIdA": "education-culture",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.057,
     "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "international-peace",
+    "correlation": 0.056,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.055,
+    "coOccurrenceCount": 12
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.055,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.055,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.053,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.052,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "environment-conservation",
+    "correlation": 0.051,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": 0.05,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "education-culture",
+    "correlation": 0.05,
+    "coOccurrenceCount": 16
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.049,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "global-engagement",
+    "correlation": 0.048,
+    "coOccurrenceCount": 12
+  },
+  {
+    "themeIdA": "international-peace",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.048,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.047,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.046,
+    "coOccurrenceCount": 15
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "global-engagement",
+    "correlation": -0.045,
+    "coOccurrenceCount": 24
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.045,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.044,
+    "coOccurrenceCount": 91
+  },
+  {
+    "themeIdA": "slave-trade-abolition",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.042,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "civil-rights-equality",
+    "correlation": 0.041,
+    "coOccurrenceCount": 29
+  },
+  {
+    "themeIdA": "economic-development",
+    "themeIdB": "environment-conservation",
+    "correlation": 0.041,
+    "coOccurrenceCount": 9
   },
   {
     "themeIdA": "education-culture",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.04,
+    "coOccurrenceCount": 17
+  },
+  {
+    "themeIdA": "social-policy-culture-wars",
+    "themeIdB": "global-engagement",
+    "correlation": -0.04,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "reconstruction-reunion",
-    "themeIdB": "international-economy",
-    "correlation": 0,
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": 0.037,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "governance-institutions",
+    "correlation": -0.036,
+    "coOccurrenceCount": 21
+  },
+  {
+    "themeIdA": "national-defense",
+    "themeIdB": "territorial-expansion",
+    "correlation": 0.035,
+    "coOccurrenceCount": 32
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": 0.034,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "reconstruction-reunion",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
+    "themeIdA": "economic-development",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.034,
+    "coOccurrenceCount": 74
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "education-culture",
+    "correlation": 0.034,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "reconstruction-reunion",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdA": "national-defense",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.033,
+    "coOccurrenceCount": 100
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.032,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "law-order",
+    "correlation": -0.032,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.031,
+    "coOccurrenceCount": 32
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": 0.031,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.03,
+    "coOccurrenceCount": 6
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "law-order",
+    "correlation": -0.03,
+    "coOccurrenceCount": 9
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "democratic-ideology",
+    "correlation": 0.03,
+    "coOccurrenceCount": 85
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "fiscal-policy",
+    "correlation": -0.029,
+    "coOccurrenceCount": 189
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "infrastructure-technology",
+    "correlation": -0.029,
+    "coOccurrenceCount": 54
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "environment-conservation",
+    "correlation": 0.029,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "international-economy",
-    "themeIdB": "public-order-reform",
-    "correlation": 0,
+    "themeIdA": "war-conflict",
+    "themeIdB": "cold-war",
+    "correlation": -0.028,
+    "coOccurrenceCount": 8
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.028,
+    "coOccurrenceCount": 11
+  },
+  {
+    "themeIdA": "education-culture",
+    "themeIdB": "global-engagement",
+    "correlation": -0.028,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": -0.028,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "slave-trade-abolition",
+    "correlation": -0.027,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "foreign-policy",
+    "themeIdB": "cold-war",
+    "correlation": -0.026,
+    "coOccurrenceCount": 43
+  },
+  {
+    "themeIdA": "international-peace",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.026,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "international-economy",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.025,
+    "coOccurrenceCount": 5
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.024,
+    "coOccurrenceCount": 19
+  },
+  {
+    "themeIdA": "territorial-expansion",
+    "themeIdB": "global-engagement",
+    "correlation": 0.02,
+    "coOccurrenceCount": 13
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": 0.019,
+    "coOccurrenceCount": 20
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "international-peace",
+    "correlation": -0.019,
     "coOccurrenceCount": 0
   },
   {
-    "themeIdA": "public-order-reform",
-    "themeIdB": "global-order-peace",
-    "correlation": 0,
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.017,
+    "coOccurrenceCount": 39
+  },
+  {
+    "themeIdA": "reconstruction-racial-reconciliation",
+    "themeIdB": "maritime-neutral-rights",
+    "correlation": -0.017,
     "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "presidential-governance",
+    "correlation": -0.015,
+    "coOccurrenceCount": 24
+  },
+  {
+    "themeIdA": "environment-conservation",
+    "themeIdB": "global-engagement",
+    "correlation": -0.015,
+    "coOccurrenceCount": 2
+  },
+  {
+    "themeIdA": "native-american-policy",
+    "themeIdB": "presidential-governance",
+    "correlation": 0.013,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "war-conflict",
+    "themeIdB": "native-american-policy",
+    "correlation": -0.012,
+    "coOccurrenceCount": 4
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "infrastructure-technology",
+    "correlation": 0.012,
+    "coOccurrenceCount": 16
+  },
+  {
+    "themeIdA": "law-order",
+    "themeIdB": "democratic-ideology",
+    "correlation": -0.012,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "fiscal-policy",
+    "themeIdB": "reconstruction-racial-reconciliation",
+    "correlation": 0.011,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "cold-war",
+    "themeIdB": "environment-conservation",
+    "correlation": -0.007,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "education-culture",
+    "themeIdB": "law-order",
+    "correlation": -0.007,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "labor-social-welfare",
+    "themeIdB": "governance-institutions",
+    "correlation": 0.005,
+    "coOccurrenceCount": 43
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "social-policy-culture-wars",
+    "correlation": -0.005,
+    "coOccurrenceCount": 1
+  },
+  {
+    "themeIdA": "infrastructure-technology",
+    "themeIdB": "global-engagement",
+    "correlation": 0.004,
+    "coOccurrenceCount": 14
+  },
+  {
+    "themeIdA": "education-culture",
+    "themeIdB": "international-peace",
+    "correlation": -0.004,
+    "coOccurrenceCount": 0
+  },
+  {
+    "themeIdA": "civil-rights-equality",
+    "themeIdB": "law-order",
+    "correlation": 0.002,
+    "coOccurrenceCount": 3
+  },
+  {
+    "themeIdA": "governance-institutions",
+    "themeIdB": "environment-conservation",
+    "correlation": -0.002,
+    "coOccurrenceCount": 8
   }
 ]

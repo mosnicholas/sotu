@@ -1,0 +1,407 @@
+{
+  "speechId": "1797-john-adams",
+  "summary": "John Adams's first Annual Address to Congress, delivered in November 1797, is a speech defined by the twin pressures of European revolutionary upheaval and the fragility of a newly independent republic still constructing its identity as a commercial and naval power. Delivered against the backdrop of the quasi-war crisis with France, ongoing negotiations with the French Republic, Spanish non-compliance with treaty obligations on the western frontier, and the contested Jay Treaty machinery with Britain, Adams presents a methodical survey of foreign dangers and domestic preparedness. The speech is notable for its remarkably sustained argument that commerce is the existential foundation of American civilization — not merely an economic sector but the very substance of national life. Adams also addresses the Philadelphia yellow fever epidemic that nearly required relocation of Congress, Native American diplomacy and foreign subversion of tribal loyalties, the consular system's inadequacies, and the dangers of public debt accumulation. Where Washington's farewell warned against entangling alliances in the abstract, Adams here confronts the operational reality of those entanglements. The speech reflects an Enlightenment-era statesman's rationalism — careful, unsentimental, procedural — while conveying genuine urgency about American vulnerability at sea and on its western borders.",
+  "analysis": "Adams's first SOTU is a document that rewards careful reading precisely because it is not a speech of soaring rhetoric — it is a speech of sustained argument, and the argument it makes is historically significant. At its center is a claim about commerce that goes far beyond mere policy advocacy: 'Commerce has made this country what it is.' This is a founding-era statement of what we might call commercial republicanism, a vision of America as a nation whose identity, prosperity, and very survival are inseparable from its mercantile and maritime character. This framing would recur through decades of American political discourse, but rarely stated so baldly and philosophically. Adams is not merely asking Congress to fund a navy — he is articulating a theory of national existence.\n\nThe speech sits at a pivotal historiographical moment: the collapse of the Franco-American alliance that had won independence, the dawning of what historians would call the Quasi-War. Adams navigates this with notable rhetorical care. He neither declares France an enemy nor exonerates her; he dispatches envoys while simultaneously urging military preparedness, threading a needle between Federalist hawks and Jeffersonian Francophiles. The phrase 'energy and unanimity' is doing enormous political work — it is a call for partisan unity in a moment when partisan division was becoming the defining feature of American politics.\n\nEqually striking is Adams's treatment of the western frontier and Native American relations. His characterization of foreign agents — almost certainly Spanish and British operatives — attempting to 'alienate the affections of the Indian nations' reflects the geopolitical reality that Indigenous peoples remained contested political actors whose allegiances multiple powers sought to control. Adams frames this as a violation of American sovereignty rather than as an Indigenous rights question, which is historically unsurprising but analytically important: the speech treats Native peoples primarily as strategic objects rather than subjects.\n\nThe debt discussion directed specifically at the House is a window into early constitutional practice — Adams is self-consciously observing the constitutional architecture of fiscal authority. His warning about debt accumulation, citing 'other countries' as cautionary examples, anticipates a theme that would echo through American political history: the republican anxiety about finance capitalism and the corrupting effects of funded debt on civic virtue, inherited directly from English opposition thought and Country party ideology.\n\nThe opening passage about the Philadelphia yellow fever epidemic is historically poignant. The nation's capital was repeatedly threatened by epidemic disease in this era, and the near-dislocation of Congress reminds us how precarious the physical apparatus of republican government was. That Adams begins here — with public health and the pragmatics of governance — before pivoting to global crisis reflects a kind of executive practicality that would become characteristic of his presidency.\n\nFinally, the speech's tone is distinctly Adamsian: learned, somewhat stiff, dense with subordinate clauses, lacking the warmth of Washington or the eloquence of Jefferson. This is the voice of a man who believes in reason, law, and procedure — and who is temperamentally ill-suited to the emerging age of democratic charisma. Read across the SOTU corpus, this speech marks the last gasp of the Federalist vision: a strong, commercially oriented, legally rigorous republic navigating a dangerous world through prudence rather than passion.",
+  "topics": [
+    {
+      "name": "French Republic Diplomatic Crisis and Quasi-War Threat",
+      "relevance": 0.82
+    },
+    {
+      "name": "Commerce as National Foundation and Maritime Defense",
+      "relevance": 0.78
+    },
+    {
+      "name": "Naval and Military Preparedness",
+      "relevance": 0.65
+    },
+    {
+      "name": "Jay Treaty Implementation and Anglo-American Claims Commissions",
+      "relevance": 0.52
+    },
+    {
+      "name": "Spanish Treaty Non-Compliance and Western Frontier Boundary Disputes",
+      "relevance": 0.48
+    },
+    {
+      "name": "Foreign Subversion of Native American Allegiances",
+      "relevance": 0.42
+    },
+    {
+      "name": "Public Debt, Taxation, and Fiscal Responsibility",
+      "relevance": 0.38
+    },
+    {
+      "name": "Consular System Reform and Protection of American Seamen Abroad",
+      "relevance": 0.32
+    },
+    {
+      "name": "Philadelphia Yellow Fever Epidemic and Congressional Session",
+      "relevance": 0.18
+    },
+    {
+      "name": "European Revolutionary Instability and Its Effects on International Order",
+      "relevance": 0.35
+    },
+    {
+      "name": "Treaty of San Lorenzo (Pinckney's Treaty) Execution",
+      "relevance": 0.3
+    },
+    {
+      "name": "National Unity and Bipartisan Support for Foreign Policy",
+      "relevance": 0.28
+    }
+  ],
+  "entities": [
+    {
+      "name": "John Adams",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "French Republic",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "United States House of Representatives",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Envoys Extraordinary to the French Republic",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Jay Treaty",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Treaty of San Lorenzo (Pinckney's Treaty)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of Peace (1783)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "His Catholic Majesty (King of Spain)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Indian Nations",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "River St. Croix",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Passamaquoddy Bay",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city",
+      "mentions": 4
+    },
+    {
+      "name": "Holland",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Paris",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Boston",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Providence, Rhode Island",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Law of 1794",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Consular Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Providence (Divine)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "National Honor",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Commerce",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Law of Nations",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "National Defense",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Public Debt",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "American Seamen",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "United States Consuls",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "London Claims Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Western Frontier",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Yellow Fever",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Commerce has made this country what it is, and it can not be destroyed or neglected without involving the people in poverty and distress.",
+      "startIndex": 3180,
+      "endIndex": 3310,
+      "significance": "Adams's most philosophically significant claim: commerce is not merely economic policy but the constitutive foundation of American national existence. This is a definitive statement of Federalist commercial republicanism and anticipates decades of debate over the relationship between trade, national power, and civic identity."
+    },
+    {
+      "text": "Nothing will contribute so much to the preservation of peace and the attainment of justice as manifestation of that energy and unanimity of which on many former occasions the people of the United States have given such memorable proofs",
+      "startIndex": 1540,
+      "endIndex": 1760,
+      "significance": "A politically charged call for bipartisan unity during the French crisis, implicitly rebuking the pro-French Jeffersonian opposition. 'Energy and unanimity' encapsulates the Federalist belief that republican vigor and civic solidarity are the foundations of foreign policy credibility."
+    },
+    {
+      "text": "The consequences arising from the continual accumulation of public debts in other countries ought to admonish us to be careful to prevent their growth in our own.",
+      "startIndex": 6820,
+      "endIndex": 6985,
+      "significance": "An early articulation of the republican anxiety about national debt, rooted in Country party ideology. This warning would echo through American political discourse for centuries, from Jefferson through Jackson to the present day."
+    },
+    {
+      "text": "Great activity has been exerted by those persons who have insinuated themselves among the Indian tribes residing within the territory of the United States to influence them to transfer their affections and force to a foreign nation",
+      "startIndex": 4810,
+      "endIndex": 5040,
+      "significance": "Reveals the geopolitical dimension of the western frontier: Indigenous peoples as contested actors in great-power competition, with foreign agents (Spanish and British) actively cultivating Native alliances against the United States. This frames Native policy as a national security issue."
+    },
+    {
+      "text": "The state of society has so long been disturbed, the sense of moral and religious obligations so much weakened, public faith and national honor have been so impaired",
+      "startIndex": 2190,
+      "endIndex": 2355,
+      "significance": "Adams's diagnosis of the post-revolutionary European order as morally degraded — a conservative Enlightenment reading of revolutionary chaos. This justifies American military preparedness not merely on strategic grounds but on civilizational ones."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Pragmatic Opening — Yellow Fever and Congressional Logistics",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Gratitude for Domestic Tranquility Amid European Disorder",
+      "sentiment": 0.5,
+      "intensity": 0.3
+    },
+    {
+      "section": "French Mission and the Uncertain State of Diplomacy",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Warning: Europe's Moral Collapse Makes Commerce Perpetually Vulnerable",
+      "sentiment": -0.5,
+      "intensity": 0.7
+    },
+    {
+      "section": "Commerce as National Essence — Impassioned Defense of Maritime Trade",
+      "sentiment": 0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Spanish Non-Compliance and Western Frontier Instability",
+      "sentiment": -0.3,
+      "intensity": 0.45
+    },
+    {
+      "section": "Foreign Subversion of Native Allegiances — Security Alert",
+      "sentiment": -0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Treaty Machinery with Britain — Claims Commissions and Boundary Surveys",
+      "sentiment": 0,
+      "intensity": 0.2
+    },
+    {
+      "section": "Consular Reform and Seamen's Relief — Administrative Housekeeping",
+      "sentiment": -0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Fiscal Warning on Debt and Taxes — Address to the House",
+      "sentiment": -0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing Call for Unity at a Portentous Moment",
+      "sentiment": 0.3,
+      "intensity": 0.6
+    }
+  ],
+  "commitments": [
+    "Continue the diplomatic mission of the envoys extraordinary to the French Republic and pursue negotiation on equitable terms compatible with the safety, honor, and interest of the United States",
+    "Maintain military and naval preparedness as precautionary measures regardless of the outcome of French negotiations",
+    "Continue readiness to receive Spanish-held posts and commence the boundary line survey upon Spanish compliance with Pinckney's Treaty",
+    "Seek legislation providing adequate punishment for foreign agents who subvert Native American allegiances against the United States",
+    "Pursue reimbursement for consular advances made on behalf of distressed American seamen abroad",
+    "Submit estimates for the ensuing year's government service to the House of Representatives",
+    "Recommend revision and amendment of the consular act governing the treatment and return of American seamen",
+    "Seek congressional provision for fulfilling U.S. obligations to British subjects under the Jay Treaty claims commissions",
+    "Advocate for funding government defense through immediate taxes rather than loans wherever possible"
+  ],
+  "problemsIdentified": [
+    "French Republic's seizure and condemnation of American merchant vessels, constituting ongoing depredations at sea",
+    "Breakdown of European international order — weakened respect for treaties, law of nations, and moral obligations — making unprotected commerce permanently vulnerable",
+    "Spanish garrisons remaining within American territorial limits in violation of Pinckney's Treaty, delaying boundary demarcation",
+    "Foreign agents (Spanish and British) actively subverting Native American loyalty and attempting to organize tribal confederacies hostile to the United States",
+    "Lack of adequate law to punish foreign subversion of Native American allegiances",
+    "American seamen stranded and destitute in foreign countries following vessel captures, without adequate consular support",
+    "Foreign vessels fraudulently sailing under American flags with forged papers, which consuls lack authority to detect or prevent",
+    "Inadequate consular act provisions for supporting and repatriating distressed American seamen abroad",
+    "Accumulation of public debt, with risk of following European nations into fiscal crisis through excessive reliance on loans",
+    "Ongoing uncertainty about the true course of the St. Croix River boundary between the United States and British territory",
+    "Yellow fever epidemic in Philadelphia that threatened to require relocation of Congress and lacked a legal mechanism for the president to postpone sessions without constitutional conflict",
+    "Considerable expenses incurred by the United States government for claims proceedings against French and Spanish seizures, requiring appropriation"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.22,
+    "international": 0.78
+  },
+  "geographicReferences": [
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "River St. Croix",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Passamaquoddy Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "Providence",
+      "type": "city"
+    },
+    {
+      "name": "Rhode Island",
+      "type": "state"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "United States territory",
+      "type": "region"
+    }
+  ]
+}

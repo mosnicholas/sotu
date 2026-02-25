@@ -1,0 +1,955 @@
+{
+  "speechId": "1899-william-mckinley",
+  "summary": "McKinley's Third Annual Message arrives at a pivotal juncture in American imperial history — a moment the president himself frames as a convergence of unprecedented prosperity and unprecedented global responsibility. Delivered in December 1899, the speech confronts the full weight of the Spanish-American War's aftermath: the ongoing Philippine Insurrection, the governance of newly acquired territories (Philippines, Puerto Rico, Hawaii), the pacification of Cuba, and the partition of Samoa. Yet it is equally consumed with domestic concerns: trust regulation, currency reform and the gold standard, merchant marine development, railroad debt settlements, forest reserves, and pension reform. What makes this speech distinctive is the tension it embodies — McKinley must simultaneously celebrate American economic triumph, justify a colonial enterprise against armed Filipino resistance, and negotiate the constitutional and moral ambiguities of governing peoples 'not yet ready' for self-rule. The speech is also notable for its extensive engagement with the Hague Peace Conference even as the Army escalates in the Pacific, and for McKinley's frank acknowledgment that the Philippine question — its governance, its moral standing, its future — is among 'the gravest responsibilities ever confided' to Congress. It stands as a defining document of American imperialism at the turn of the twentieth century.",
+  "analysis": "McKinley's 1899 message is a document in profound tension with itself, and that tension is historically illuminating. On one hand, it opens with extraordinary commercial triumphalism — exports exceeding imports by over a billion dollars, unprecedented manufacturing output, gold flooding the Treasury — language that echoes the confident nationalism of the Gilded Age. On the other hand, it is saturated with the anxious language of obligation, trusteeship, and civilizational responsibility that marks the emergence of American imperialism as a coherent ideology rather than a mere policy.\n\nThe Philippine sections are the rhetorical and historical heart of the speech. McKinley's framing is revealing: he consistently depicts American intervention as reluctant, beneficent, and historically inevitable. The insurgents are 'misguided,' their leader's ambitions 'perverted by insidious suggestions,' their uprising 'unprovoked.' The Filipino people are divided into a peaceable loyal majority and a dangerous armed minority — a rhetorical move that allows McKinley to claim popular Filipino support while waging war against Filipino resistance. The quoted insurgent order calling for 'extermination' of non-Filipinos is deployed to delegitimize the entire independence movement. This is sophisticated imperial apologetics: the colonized are simultaneously noble (capable of loyalty and gratitude) and savage (requiring external governance), a contradiction the speech never resolves.\n\nPerhaps most historically significant is McKinley's bottom-up theory of colonial governance — build municipalities first, then provinces, then a central government — which anticipates twentieth-century American nation-building doctrine by decades. His explicit rejection of a protectorate model (dismissing it as a 'cruel breach of faith' that would vest war-making power in a 'Tagal leader of the hour') reveals how seriously he took the constitutional implications of empire.\n\nThe trust regulation section is equally revealing of the era's intellectual landscape. McKinley quotes both Harrison and Cleveland on the inadequacy of the Sherman Antitrust Act, effectively acknowledging that no administration has solved the problem. His solution — calling for Congressional study — reflects the cautious approach of a president who understood trusts as politically explosive but constitutionally thorny. The speech anticipates the Progressive Era's central domestic conflict without resolving it.\n\nThe currency section, with its insistence on gold standard legislation and greenback reform, shows McKinley completing the political project of 1896 — institutionalizing gold monometallism against the populist silver threat. His language is notably triumphalist: the financial panics of 1893-1896 are presented as solved problems, and the surging gold balance as vindication.\n\nThe Hague Peace Conference discussion contains a fascinating irony. McKinley celebrates American participation in building an international arbitration framework while simultaneously directing an escalating military campaign in the Philippines. The declaration the American delegation attached — refusing to let the convention require 'entangling alliances' or abandon the Monroe Doctrine — reveals the limits of McKinley's internationalism: multilateral institutions are welcome so long as they do not constrain American freedom of action in its own hemisphere or its new Pacific empire.\n\nFinally, the speech's treatment of lynching and Italian-American relations shows the domestic racial politics of empire in miniature. McKinley condemns mob violence and proposes federal jurisdiction over hate crimes against treaty aliens — a genuinely progressive legal proposal — while elsewhere describing Puerto Ricans as not yet ready for self-government and Filipinos as requiring benevolent tutelage. The civilizational hierarchy that justifies empire abroad structures the domestic racial order as well.",
+  "topics": [
+    {
+      "name": "Philippine Insurrection and Colonial Governance",
+      "relevance": 0.92
+    },
+    {
+      "name": "Gold Standard and Currency Reform",
+      "relevance": 0.72
+    },
+    {
+      "name": "Trade Expansion and Export Commerce",
+      "relevance": 0.68
+    },
+    {
+      "name": "Trust and Monopoly Regulation",
+      "relevance": 0.6
+    },
+    {
+      "name": "Cuba: Occupation, Pacification, and Self-Government",
+      "relevance": 0.58
+    },
+    {
+      "name": "Puerto Rico: Territorial Status and Governance",
+      "relevance": 0.52
+    },
+    {
+      "name": "Merchant Marine Revival and Naval Expansion",
+      "relevance": 0.48
+    },
+    {
+      "name": "Samoan Partition and Pacific Territorial Acquisition",
+      "relevance": 0.44
+    },
+    {
+      "name": "Hague Peace Conference and International Arbitration",
+      "relevance": 0.42
+    },
+    {
+      "name": "Hawaii Territorial Organization",
+      "relevance": 0.38
+    },
+    {
+      "name": "Diplomatic Relations with Latin American Republics",
+      "relevance": 0.36
+    },
+    {
+      "name": "Alaska Territorial Governance and Gold Rush Growth",
+      "relevance": 0.34
+    },
+    {
+      "name": "Isthmian Canal Survey and Nicaraguan Route",
+      "relevance": 0.32
+    },
+    {
+      "name": "Lynching, Mob Violence, and Federal Jurisdiction over Treaty Aliens",
+      "relevance": 0.3
+    },
+    {
+      "name": "Forest Reserves and Conservation Policy",
+      "relevance": 0.25
+    },
+    {
+      "name": "Civil Service Reform and Merit System",
+      "relevance": 0.22
+    },
+    {
+      "name": "Veterans' Pensions and GAR Reform",
+      "relevance": 0.2
+    },
+    {
+      "name": "Paris World's Exposition and American Industrial Display",
+      "relevance": 0.2
+    },
+    {
+      "name": "Pan-American Union and Inter-American Relations",
+      "relevance": 0.18
+    },
+    {
+      "name": "Pacific Railroad Debt Settlement",
+      "relevance": 0.15
+    }
+  ],
+  "entities": [
+    {
+      "name": "Vice-President Hobart",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Philippines",
+      "type": "region",
+      "mentions": 47
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 28
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region",
+      "mentions": 22
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 55
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "Sherman Antitrust Act",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Treaty of Peace with Spain",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "Gold Standard",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "German Empire",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Hawaii",
+      "type": "region",
+      "mentions": 9
+    },
+    {
+      "name": "Samoa",
+      "type": "region",
+      "mentions": 10
+    },
+    {
+      "name": "Pago Pago",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Admiral Dewey",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "General Otis",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Jacob Gould Schurman",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Charles Denby",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Dean C. Worcester",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Philippine Commission (Schurman Commission)",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "President Harrison",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "President Cleveland",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "National Banking Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Industrial Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Isthmian Canal Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Rear-Admiral John G. Walker",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Hague Peace Conference",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Convention for the Pacific Settlement of International Conflicts",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Andrew D. White",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain Alfred T. Mahan",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Austro-Hungarian Government",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ottoman Empire (Turkey)",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Argentina",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Bureau of American Republics",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Pan-American Exposition (Buffalo 1901)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Paris World's Exposition",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Tagalo insurgents (Emilio Aguinaldo's forces)",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 9
+    },
+    {
+      "name": "Dawes Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Sulu Islands (Jolo)",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Sultan of Sulu",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Island of Negros",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Central Pacific Railroad",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Union Pacific Railroad",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "American Sovereignty",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Manifest Destiny / Benevolent Imperialism",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Self-Government",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "George Washington (centenary of death)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Bellamy Storer",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Brig. Gen. J. C. Bates",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Manila",
+      "type": "city",
+      "mentions": 12
+    },
+    {
+      "name": "Philippine-American War",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Spanish-American War",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Grand Army of the Republic",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Twelfth Census",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Boer States of South Africa",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Second Boer War",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Postal Service (domestic and colonial)",
+      "type": "institution",
+      "mentions": 6
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The future government of the Philippines rests with the Congress of the United States. Few graver responsibilities have ever been confided to us.",
+      "startIndex": 42800,
+      "endIndex": 42940,
+      "significance": "McKinley's clearest articulation of the constitutional and moral stakes of colonial governance — framing empire as burden rather than conquest, a rhetorical move central to American imperial ideology at the turn of the century."
+    },
+    {
+      "text": "If we desert them we leave them at once to anarchy and finally to barbarism. We fling them, a golden apple of discord, among the rival powers.",
+      "startIndex": 43100,
+      "endIndex": 43245,
+      "significance": "The 'golden apple of discord' metaphor is one of McKinley's most vivid rhetorical constructions, encapsulating the geopolitical rationale for retention — abandon the Philippines and great power rivalry will destroy them. Reveals Social Darwinist assumptions underlying imperial logic."
+    },
+    {
+      "text": "Our flag has never waved over any community but in blessing. I believe the Filipinos will soon recognize the fact that it has not lost its gift of benediction in its world-wide journey to their shores.",
+      "startIndex": 47500,
+      "endIndex": 47700,
+      "significance": "The speech's most nakedly ideological claim — American exceptionalism deployed to sanctify colonial warfare. This passage encapsulates the 'benevolent assimilation' doctrine and was widely quoted and contested at the time."
+    },
+    {
+      "text": "The pledge contained in this resolution is of the highest honorable obligation and must be sacredly kept.",
+      "startIndex": 33200,
+      "endIndex": 33310,
+      "significance": "McKinley reaffirming the Teller Amendment's promise not to annex Cuba — a pointed contrast with his Philippine policy, revealing the strategic distinctions in American imperial practice between Cuba and the Pacific territories."
+    },
+    {
+      "text": "Combinations of capital organized into trusts to control the conditions of trade among our citizens, to stifle competition, limit production, and determine the prices of products used and consumed by the people, are justly provoking public discussion.",
+      "startIndex": 9800,
+      "endIndex": 10050,
+      "significance": "McKinley's most direct acknowledgment of the trust problem — a rare moment where the pro-business president validates popular anti-monopoly sentiment, foreshadowing the Progressive Era regulation battles that will define the next decade."
+    },
+    {
+      "text": "Nothing contained in this convention shall be so construed as to require the United States of America to depart from its traditional policy of not intruding upon, interfering with, or entangling itself in the political questions or policy or internal administration of any foreign state.",
+      "startIndex": 39600,
+      "endIndex": 39890,
+      "significance": "The American reservation to the Hague Convention — a document within a document — reveals the limits of McKinley's internationalism. The Monroe Doctrine and American freedom of action in its hemisphere are explicitly preserved even while signing onto multilateral peace machinery."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Mourning of Vice-President Hobart and Opening Invocation",
+      "sentiment": -0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Economic Triumphalism: Trade Surpluses, Treasury Strength, and Prosperity",
+      "sentiment": 0.85,
+      "intensity": 0.6
+    },
+    {
+      "section": "Currency Reform and Gold Standard Advocacy",
+      "sentiment": 0.5,
+      "intensity": 0.5
+    },
+    {
+      "section": "Merchant Marine and Commercial Power Projection",
+      "sentiment": 0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Trust Problem and Antitrust Law — Cautious Warning",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Foreign Relations Survey: Latin America, Europe, Asia (diplomatic overview)",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Philippines: Justifying the Insurrection Campaign and Colonial Vision",
+      "sentiment": -0.1,
+      "intensity": 0.85
+    },
+    {
+      "section": "Cuba, Puerto Rico, and Hawaii: Territorial Governance Proposals",
+      "sentiment": 0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Alaska, Domestic Administration, Pensions, and Forests",
+      "sentiment": 0.35,
+      "intensity": 0.3
+    },
+    {
+      "section": "Closing: Washington Centenary, National Duty, and Divine Providence",
+      "sentiment": 0.7,
+      "intensity": 0.65
+    }
+  ],
+  "commitments": [
+    "Recommend legislation giving the Secretary of the Treasury additional power and duty to sell bonds and employ other means to support the gold standard and maintain parity of gold and silver coins",
+    "Advocate for national banks to be authorized to organize with a capital of $25,000",
+    "Urge Congress to take action to revitalize the American merchant marine through aid legislation",
+    "Recommend that Congress pass legislation giving federal courts jurisdiction over crimes against treaty-protected aliens (anti-lynching federal jurisdiction)",
+    "Support the Hague Convention for the Pacific Settlement of International Conflicts and urge Senate ratification",
+    "Recommend special medal of honor for volunteers, regulars, sailors, and marines who voluntarily remained in service beyond their enlistment in the Philippines",
+    "Provide a temporary civil government for Puerto Rico by act of Congress",
+    "Recommend legislation providing more complete territorial governance for Hawaii",
+    "Support dividing Alaska into at least two judicial districts with additional judges and officers",
+    "Recommend Congress enact legislation to carry into execution Article VII of the Treaty of Peace with Spain regarding indemnity claims",
+    "Recommend a commercial commission to study trade opportunities in China",
+    "Recommend legislation authorizing the Postmaster General to invite competitive bids for a cable to Manila",
+    "Recommend Congress authorize construction of a memorial bridge from Naval Observatory grounds across the Potomac to Arlington",
+    "Recommend liberal appropriation for educational purposes in Indian Territory",
+    "Recommend amendment to pension act allowing widows income of up to $250/year and still qualify for pension",
+    "Recommend removal of the $300/ton armor plate price cap for naval vessels",
+    "Recommend legislation for the continued construction of naval vessels including armor for the Maine, Ohio, and Missouri",
+    "Recommend that Puerto Rican products be given free access to United States markets",
+    "Recommend authorization for chaplains for new volunteer regiments in the Philippines"
+  ],
+  "problemsIdentified": [
+    "Philippine Insurrection: armed Filipino resistance to American sovereignty threatening the pacification and governance of the archipelago",
+    "Instability of the gold standard mechanism: current statutory tools for maintaining gold parity are neither direct nor economical",
+    "American merchant marine decline: US vessels transporting a smaller share of American trade than ever before in history, creating dangerous dependence on foreign shipping for military and commercial purposes",
+    "Trust and monopoly combinations stifling competition and raising prices for consumers, with inadequate federal and state legal tools to address them",
+    "Absence of adequate territorial governance for Hawaii, Puerto Rico, and Alaska — populations without full legal protections or functioning federal court systems",
+    "Repeated lynching of Italian nationals in the American South with inadequate state prosecution and no federal jurisdiction to remedy international treaty obligations",
+    "National Banking Act no longer functioning to expand currency supply during crop-moving seasons due to high bond premiums",
+    "Alaskan judicial system overwhelmed by gold rush population growth, with only one judge for the entire territory",
+    "Puerto Rico denied access to Spanish and Cuban markets after cession without compensating access to US markets, creating economic hardship",
+    "Samoa: tripartite control arrangement between US, Germany, and Britain proved unworkable and threatening to American interests in Pago Pago",
+    "Postal service deficit caused by misclassification of certain mail matter improperly benefiting from pound rates",
+    "Status of Chinese immigrants and other legal ambiguities created by annexation of Hawaii without complete governing legislation",
+    "Alaskan boundary dispute with Canada blocking resolution of broader US-Canadian issues through the joint High Commission",
+    "Slavery still practiced in the Sulu Archipelago under the Bates Agreement, requiring formal disavowal by the US government",
+    "Destitution in Puerto Rico following the August 1899 hurricane reducing over 100,000 to absolute poverty",
+    "Ottoman Empire's refusal to recognize naturalization of Turkish-born American citizens, creating persistent diplomatic friction",
+    "Inadequate armor plate legislation limiting the Navy's ability to maintain competitive warship construction"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.38,
+    "international": 0.62
+  },
+  "geographicReferences": [
+    {
+      "name": "Philippines",
+      "type": "region"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Hawaii",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "region"
+    },
+    {
+      "name": "Samoa",
+      "type": "region"
+    },
+    {
+      "name": "Tutuila",
+      "type": "region"
+    },
+    {
+      "name": "Manila",
+      "type": "city"
+    },
+    {
+      "name": "Pago Pago",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "country"
+    },
+    {
+      "name": "Honduras",
+      "type": "country"
+    },
+    {
+      "name": "Salvador",
+      "type": "country"
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Austria-Hungary",
+      "type": "country"
+    },
+    {
+      "name": "South Africa (Boer States)",
+      "type": "region"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "city"
+    },
+    {
+      "name": "Shanghai",
+      "type": "city"
+    },
+    {
+      "name": "Peking",
+      "type": "city"
+    },
+    {
+      "name": "Kobe",
+      "type": "city"
+    },
+    {
+      "name": "Bluefields (Nicaragua)",
+      "type": "city"
+    },
+    {
+      "name": "Pretoria",
+      "type": "city"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lynn Canal",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Amazon River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Orinoco River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Isthmus of Darien (Panama)",
+      "type": "region"
+    },
+    {
+      "name": "Nicaragua Canal route",
+      "type": "region"
+    },
+    {
+      "name": "Sulu Archipelago (Jolo)",
+      "type": "region"
+    },
+    {
+      "name": "Island of Negros",
+      "type": "region"
+    },
+    {
+      "name": "Iloilo",
+      "type": "city"
+    },
+    {
+      "name": "Louisiana (Territory, historical reference)",
+      "type": "state"
+    },
+    {
+      "name": "Tallulah, Louisiana",
+      "type": "city"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Lattimer, Pennsylvania",
+      "type": "city"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Black Hills (South Dakota and Wyoming)",
+      "type": "region"
+    },
+    {
+      "name": "Mount Rainier (Washington State)",
+      "type": "region"
+    },
+    {
+      "name": "San Francisco Mountains (Arizona)",
+      "type": "region"
+    },
+    {
+      "name": "Lake Tahoe (California)",
+      "type": "region"
+    },
+    {
+      "name": "Gila River (New Mexico)",
+      "type": "region"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Arlington",
+      "type": "region"
+    },
+    {
+      "name": "Buffalo, New York",
+      "type": "city"
+    },
+    {
+      "name": "Niagara Falls",
+      "type": "region"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Washington, D.C.",
+      "type": "city"
+    },
+    {
+      "name": "Mosquito Territory (Nicaragua)",
+      "type": "region"
+    },
+    {
+      "name": "British Guiana",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Azores",
+      "type": "region"
+    },
+    {
+      "name": "Caroline Islands",
+      "type": "region"
+    },
+    {
+      "name": "Guam",
+      "type": "region"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "East Indies",
+      "type": "region"
+    },
+    {
+      "name": "Brussels",
+      "type": "city"
+    },
+    {
+      "name": "Prussia",
+      "type": "region"
+    },
+    {
+      "name": "New York (state)",
+      "type": "state"
+    },
+    {
+      "name": "Barbados",
+      "type": "region"
+    },
+    {
+      "name": "Jamaica",
+      "type": "region"
+    },
+    {
+      "name": "Bermuda",
+      "type": "region"
+    },
+    {
+      "name": "Turks and Caicos Islands",
+      "type": "region"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    }
+  ]
+}

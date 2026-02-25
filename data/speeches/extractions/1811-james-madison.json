@@ -1,0 +1,368 @@
+{
+  "speechId": "1811-james-madison",
+  "summary": "Madison's Third Annual Message, delivered in November 1811, is a pre-war address that functions as a sustained argument for military preparedness and a frank accounting of diplomatic failure with Great Britain. Delivered amid the mounting tensions that would culminate in the War of 1812, the speech documents British intransigence on the Orders in Council — trade restrictions that throttled American neutral commerce — and the naval provocations of British warships on American coasts, including the clash involving Captain Rodgers and the American frigate. Madison simultaneously registers grievances against France for failing to restore seized American property, though Britain remains the primary antagonist. The address is distinctive in its deliberate, legalistic accumulation of diplomatic evidence — reading almost as a prosecutor's brief — before pivoting to an explicit call to arm the nation. Domestically, Madison signals concern about the Battle of Tippecanoe's context, characterizing Tecumseh's confederacy on the Wabash as a British-influenced threat. He also calls for protecting American manufactures, suppressing smuggling, and ensuring fiscal solvency. The speech marks a pivotal moment in early American foreign policy: the exhaustion of commercial coercion as a diplomatic tool and the reluctant turn toward war.",
+  "analysis": "Madison's Third Annual Message stands as one of the most consequential pre-war addresses in American history, and its analytical richness lies precisely in what it reveals about the rhetorical and conceptual constraints within which the early republic operated. The speech is structured as an extended exercise in justification — Madison must demonstrate, to both Congress and posterity, that war (or its preparation) is not aggression but the exhausted response of a patient, law-abiding republic. This is the jurisprudential idiom of early American statecraft: the president accumulates evidence, cites correspondences, references envoys and plenipotentiaries, and builds toward his conclusion with the measured cadence of a brief rather than a manifesto.\n\nThe tensions within the speech are revealing. Madison is caught between two belligerent European powers — Britain and France — both of which are trampling on American neutral rights, yet the address must preserve the political fiction (and diplomatic reality) that the United States is not choosing sides but merely responding to provocation. France receives pointed criticism — seized property, restrictive trade regulations — but the rhetorical weight is unambiguously loaded against Britain. The language deployed against Britain escalates from 'unfriendly spirit' to 'hostile inflexibility' to the loaded phrase 'the character as well as the effect of war on our lawful commerce' — a rhetorical step that essentially pre-emptively frames British commercial policy as an act of war, making an American military response merely reciprocal.\n\nThe Tecumseh/Wabash passage is historically charged in ways Madison could not fully articulate. By calling the Shawnee leader a 'fanatic' and suggesting British 'influence and direction,' Madison participates in a well-worn colonial narrative: Indigenous resistance is never autonomous but always the instrument of European manipulation. This framing serves dual purposes — it links the northwestern frontier threat to British hostility, reinforcing the case for war, and it delegitimizes Native political agency entirely.\n\nMadison's call for military buildup is rhetorically careful. He does not declare war; he calls for 'armor and an attitude demanded by the crisis.' The language of 'national spirit and expectations' is significant — Madison is appealing to a public mood he understands to be shifting, particularly in the War Hawk-dominated Congress just seated. His recommendations are comprehensive: regular troops, auxiliary forces, volunteer corps, militia detachments, naval augmentation, cannon manufacturing, military seminaries. This is not the language of a man seeking to avoid war; it is the language of a man preparing for it while maintaining the posture of reluctance.\n\nThe turn toward domestic manufactures and navigation at the speech's end reflects an emerging economic nationalism that will characterize the post-war era. The argument that American manufacturing must be protected from 'unnecessary dependence on external supplies' — particularly for defense articles — foreshadows the protectionist philosophy that Henry Clay would systematize as the American System. Madison is glimpsing, through the crisis, a model of national economic self-sufficiency.\n\nFinally, the brief but significant reference to Latin American independence movements — 'great communities which occupy the southern portion of our own hemisphere' — is a harbinger of what will become the Monroe Doctrine twelve years later. Madison frames it cautiously, speaking of 'enlarged philanthropy' and 'enlightened forecast,' but the hemispheric consciousness it reflects is a genuinely new element in American strategic thinking, one that this speech helps inaugurate.",
+  "topics": [
+    {
+      "name": "British Orders in Council and Neutral Commerce Violations",
+      "relevance": 0.35
+    },
+    {
+      "name": "Military Preparedness and Army Expansion",
+      "relevance": 0.2
+    },
+    {
+      "name": "Anglo-American Diplomatic Breakdown and Pre-War Tensions",
+      "relevance": 0.25
+    },
+    {
+      "name": "French Seizure of American Property and Trade Restrictions",
+      "relevance": 0.1
+    },
+    {
+      "name": "Northwestern Frontier and Indigenous Resistance (Tecumseh's Confederacy)",
+      "relevance": 0.08
+    },
+    {
+      "name": "Naval Force and Maritime Defense",
+      "relevance": 0.07
+    },
+    {
+      "name": "Smuggling, Commercial Law Enforcement, and Foreign Licenses",
+      "relevance": 0.06
+    },
+    {
+      "name": "Domestic Manufacturing Protection and Economic Self-Sufficiency",
+      "relevance": 0.07
+    },
+    {
+      "name": "Public Revenue, Treasury Finances, and Debt Management",
+      "relevance": 0.06
+    },
+    {
+      "name": "Latin American Independence Movements and Hemispheric Interest",
+      "relevance": 0.04
+    },
+    {
+      "name": "American Navigation Rights and Shipping Discrimination",
+      "relevance": 0.05
+    }
+  ],
+  "entities": [
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 10
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 9
+    },
+    {
+      "name": "British Orders in Council",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "French Decrees",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Captain Rodgers",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "British Cabinet",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Indiana Territory",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Wabash",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Shawnee tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Tecumseh",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "His Britannic Majesty",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "American frigate",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Neutral commerce",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "National rights",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "The Floridas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Paris",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Military seminaries",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Nonimportation Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Latin American independence movements",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Western hemisphere",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "the British cabinet perseveres not only in withholding a remedy for other wrongs, so long and so loudly calling for it, but in the execution...of measures which under existing circumstances have the character as well as the effect of war on our lawful commerce.",
+      "startIndex": 5800,
+      "endIndex": 6050,
+      "significance": "This is Madison's rhetorical pivot point — the careful framing of British commercial policy as functionally equivalent to war, which pre-emptively justifies an American military response as defensive rather than aggressive. It is as close to a war declaration as this message comes."
+    },
+    {
+      "text": "Congress will feel the duty of putting the United States into an armor and an attitude demanded by the crisis, and corresponding with the national spirit and expectations.",
+      "startIndex": 6100,
+      "endIndex": 6270,
+      "significance": "The explicit call to arms that defines this speech historically. Madison delegates to Congress the formal step while signaling unmistakably that military preparation is now national policy. The phrase 'national spirit and expectations' acknowledges the War Hawk political climate."
+    },
+    {
+      "text": "a combination of them on the Wabash, under the influence and direction of a fanatic of the Shawanese tribe",
+      "startIndex": 4700,
+      "endIndex": 4810,
+      "significance": "Madison's characterization of Tecumseh (referred to obliquely) as a 'fanatic' under British influence reflects the twin rhetorical moves of delegitimizing Indigenous agency and linking frontier conflict to British hostility, strengthening the case for war."
+    },
+    {
+      "text": "An enlarged philanthropy and an enlightened forecast concur in imposing on the national councils an obligation to take a deep interest in their destinies",
+      "startIndex": 7100,
+      "endIndex": 7260,
+      "significance": "Madison's tentative assertion of American hemispheric interest in Latin American independence movements — a precursor to the Monroe Doctrine (1823). The cautious language marks an early articulation of what would become a foundational foreign policy principle."
+    },
+    {
+      "text": "It is then that the virtuous indignation of the public should be enabled to manifest itself through the regular animadversions of the most competent laws.",
+      "startIndex": 7600,
+      "endIndex": 7760,
+      "significance": "Madison's call to criminalize smuggling and the acceptance of foreign trade licenses reveals the domestic dimension of the commercial war with Britain — American merchants trading under British licenses were effectively undermining their own country's policy."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Urgency of Early Assembly and Diplomatic Context",
+      "sentiment": -0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Prosecution of British Conduct: Orders in Council and Broken Promises",
+      "sentiment": -0.6,
+      "intensity": 0.6
+    },
+    {
+      "section": "Naval Incident and Coastal Provocations",
+      "sentiment": -0.5,
+      "intensity": 0.55
+    },
+    {
+      "section": "French Grievances: A Secondary but Real Complaint",
+      "sentiment": -0.35,
+      "intensity": 0.4
+    },
+    {
+      "section": "Friendly Relations with Russia, Sweden, Denmark",
+      "sentiment": 0.4,
+      "intensity": 0.25
+    },
+    {
+      "section": "Northwestern Frontier Threat and Military Deployment",
+      "sentiment": -0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Call to Arms: Military Preparedness Recommendations",
+      "sentiment": -0.1,
+      "intensity": 0.8
+    },
+    {
+      "section": "Domestic Policy: Manufactures, Smuggling, Navigation",
+      "sentiment": 0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Treasury Report and Fiscal Recommendations",
+      "sentiment": 0.2,
+      "intensity": 0.25
+    },
+    {
+      "section": "Closing: Confidence in Congress and Invocation of Providence",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Fill the ranks and prolong enlistments of regular troops",
+    "Establish an auxiliary military force for limited-term service",
+    "Accept volunteer corps for urgent military services",
+    "Enable militia detachments as needed for national defense",
+    "Prepare the broader militia body proportional to its capacities",
+    "Expand cannon and small arms manufacturing capacity",
+    "Augment naval force as required for maritime service",
+    "Stockpile imperishable naval and military materials",
+    "Strengthen laws against smuggling and commercial fraud",
+    "Prohibit citizens from accepting foreign trade licenses that undermine American policy",
+    "Protect domestic manufactures from disruption caused by changing external circumstances",
+    "Secure sufficient annual revenue to cover government expenses and public debt interest"
+  ],
+  "problemsIdentified": [
+    "British refusal to repeal the Orders in Council despite French revocation of anti-neutral decrees",
+    "British demands that American commerce allow British goods into markets closed by France as a precondition for repeal",
+    "British threat of retaliation against the American nonimportation act",
+    "British naval vessels conducting provocative operations on American coasts and in harbor approaches",
+    "Armed clash between a British warship and the American frigate commanded by Captain Rodgers",
+    "British interference in American proceedings regarding the Floridas",
+    "French failure to restore seized American property and pay indemnities despite diplomatic normalization",
+    "Unexpectedly restrictive French trade regulations on American commerce in French dominions",
+    "Tecumseh's confederacy on the Wabash — described as a British-influenced Indigenous military threat on the northwestern frontier",
+    "Murders and depredations committed by Indians in the Indiana Territory",
+    "Smuggling by American citizens who fraudulently trade under foreign licenses, undermining national commercial policy",
+    "Unequal foreign port regulations discriminating against American navigation",
+    "Declining public revenue due to disrupted commerce, threatening fiscal capacity during a potential military crisis",
+    "American dependence on foreign supplies for defense-critical manufactured goods"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.25,
+    "international": 0.75
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "the Floridas",
+      "type": "region"
+    },
+    {
+      "name": "Indiana Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Wabash",
+      "type": "region"
+    },
+    {
+      "name": "northwestern frontier",
+      "type": "region"
+    },
+    {
+      "name": "our coasts",
+      "type": "region"
+    },
+    {
+      "name": "our harbors",
+      "type": "region"
+    },
+    {
+      "name": "southern portion of our own hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "French dominions",
+      "type": "region"
+    }
+  ]
+}

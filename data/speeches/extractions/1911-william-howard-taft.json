@@ -1,0 +1,957 @@
+{
+  "speechId": "1911-william-howard-taft",
+  "summary": "Taft's Third Annual Message, delivered in four installments across December 1911, reflects a presidency deeply engaged in the machinery of progressive governance amid mounting political turbulence. The speech is fundamentally a comprehensive administrative and legal treatise, covering antitrust enforcement, foreign policy, tariff reform, monetary reform, and departmental administration. The centerpiece is a sophisticated legal defense of the Supreme Court's Standard Oil and American Tobacco Trust dissolution decisions, arguing that the 'rule of reason' did not weaken the Sherman Antitrust Act but clarified it. Taft advocates for supplemental legislation — federal incorporation law and a regulatory commission — rather than repeal or amendment of the antitrust statute. Internationally, the speech reveals an activist diplomacy: arbitration treaties with Britain and France, complex engagement with Mexico's revolution, dollar diplomacy in Central America and China, and a new Japanese commercial treaty. The tariff section (Part III) presents the Tariff Board's findings on Schedule K (wool), recommending downward revision. Part IV addresses monetary reform, Panama Canal governance, postal savings, parcel post, Army and Navy reorganization, and civil service reform. The speech is distinctive for its legalistic density, its confidence in expert administration, and its effort to chart a progressive-conservative middle path between laissez-faire and socialism — a path that was rapidly being outflanked by insurgent progressivism on one side and conservative resistance on the other.",
+  "analysis": "Taft's 1911 Annual Message is a remarkable document that illuminates the peculiar position of a conservative progressive at the hinge point of American political transformation. Written as the progressive movement crested and Theodore Roosevelt prepared his return to politics, the speech attempts an act of intellectual and political triangulation that ultimately satisfied almost no one — yet contains some of the most sophisticated legal and economic analysis found in any SOTU of the era.\n\nThe antitrust section is the speech's intellectual heart and its most historically significant contribution. Taft, a trained jurist and former appellate judge, engages the Standard Oil and Tobacco Trust decisions not as a politician would — with rhetorical flourishes about 'the people' versus 'the trusts' — but as a constitutional lawyer parsing precedent. His defense of the 'rule of reason' against critics who claimed it 'emasculated' the Sherman Act is genuinely sophisticated: he argues that the common law tests the Court applied had always been implicit in the statute's construction, and that no case properly prosecutable under a literal reading would escape prosecution under the new formulation. This is not mere apologetics; it represents a coherent jurisprudential position. Yet the political subtext is inescapable — Taft is defending decisions that satisfied neither the business community (which wanted a clear safe harbor) nor the progressive reformers (who wanted broader condemnation of bigness itself). His proposal for voluntary federal incorporation as a 'constructive' complement to the 'negative' antitrust statute anticipates later New Deal regulatory frameworks by two decades.\n\nThe Mexico section is extraordinary for what it reveals about executive power and its limits in 1911. Taft reproduces his own letter to the Army Chief of Staff verbatim — an unusual act of transparency — and is candid about constitutional uncertainty: 'I seriously doubt whether I have such authority under any circumstances.' This constitutional modesty stands in sharp contrast to the muscular executive power claimed by Roosevelt before him and Wilson after him. The deployment of troops to the Texas border, presented as a training exercise and diplomatic signal rather than an intervention, shows Taft navigating the treacherous early stages of the Mexican Revolution with a kind of cautious pragmatism that history has perhaps undervalued. His restraint when American citizens were being wounded at Douglas, Arizona, reflects not weakness but a clear-eyed calculation that intervention would endanger far more Americans throughout Mexico.\n\nThe dollar diplomacy sections — Central America, the Chinese railway and currency loans, Nicaragua — reveal the systematic character of Taft-Knox foreign policy in a way no summary has fully captured. Taft is quite explicit about the logic: American capital investment creates stability, stability creates markets, markets create prosperity, prosperity prevents revolution. The paternalism is evident but so is the genuine belief that this serves the interests of recipient nations as well as American commerce.\n\nThe monetary reform section shows Taft threading an impossible needle: endorsing the Aldrich Plan's National Reserve Association concept while trying to make it politically palatable to progressives suspicious of banker control. His insistence that this not become a 'party issue' and his praise for the commission's nonpartisan character anticipate the political strategy that would eventually produce the Federal Reserve Act of 1913 — under Wilson rather than Taft.\n\nPerhaps most revealing is the civil service reform passage at the speech's end, where Taft explicitly advocates removing all patronage offices from political appointment. This is a genuinely radical proposal that strikes at the foundation of the party machine system — from a Republican president nominally sustained by that machine. The tension between Taft's administrative vision of expert, nonpartisan government and the political realities of his era runs through the entire speech like an underground current. He is governing as if the administrative state he envisioned already existed, while the political system he actually inhabited was tearing apart around him.",
+  "topics": [
+    {
+      "name": "Antitrust Enforcement and Sherman Act Interpretation",
+      "relevance": 0.22
+    },
+    {
+      "name": "Federal Incorporation and Corporate Regulatory Framework",
+      "relevance": 0.1
+    },
+    {
+      "name": "Standard Oil and Tobacco Trust Dissolution Decrees",
+      "relevance": 0.1
+    },
+    {
+      "name": "Mexican Revolution and U.S. Border Security",
+      "relevance": 0.08
+    },
+    {
+      "name": "International Arbitration and Peace Treaties",
+      "relevance": 0.06
+    },
+    {
+      "name": "Dollar Diplomacy in Central America and China",
+      "relevance": 0.06
+    },
+    {
+      "name": "Tariff Reform and Wool Schedule K Revision",
+      "relevance": 0.07
+    },
+    {
+      "name": "Banking and Monetary Reform (National Reserve Association)",
+      "relevance": 0.05
+    },
+    {
+      "name": "Panama Canal Construction, Governance, and Tolls",
+      "relevance": 0.04
+    },
+    {
+      "name": "Foreign Trade Promotion and American Merchant Marine",
+      "relevance": 0.04
+    },
+    {
+      "name": "Postal Service Reform and Parcel Post",
+      "relevance": 0.03
+    },
+    {
+      "name": "Army Reorganization and Military Readiness",
+      "relevance": 0.03
+    },
+    {
+      "name": "Navy Expansion and Reorganization",
+      "relevance": 0.03
+    },
+    {
+      "name": "Civil Service Reform and Elimination of Patronage",
+      "relevance": 0.03
+    },
+    {
+      "name": "Fur Seal Conservation and International Environmental Agreements",
+      "relevance": 0.02
+    },
+    {
+      "name": "Opium and Narcotic Drug Control",
+      "relevance": 0.02
+    },
+    {
+      "name": "Workmen's Compensation and Employers' Liability Reform",
+      "relevance": 0.02
+    },
+    {
+      "name": "Philippine Islands Administration and Development",
+      "relevance": 0.02
+    },
+    {
+      "name": "Rivers, Harbors, and Internal Waterway Development",
+      "relevance": 0.02
+    },
+    {
+      "name": "Government Fiscal Condition and Treasury Efficiency",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "William Howard Taft",
+      "type": "person",
+      "mentions": 45
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Sherman Antitrust Act",
+      "type": "legislation",
+      "mentions": 22
+    },
+    {
+      "name": "Standard Oil Trust",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "American Tobacco Company",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 60
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Bureau of Corporations",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Federal Incorporation Commission (proposed)",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Interstate Commerce Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 28
+    },
+    {
+      "name": "Porfirio Diaz",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Francisco I. Madero",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Henry Lane Wilson (Ambassador to Mexico)",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Honduras",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Panama",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Dominican Republic",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Persia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Liggett and Myers Tobacco Company",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "P. Lorillard Company",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "R.J. Reynolds Tobacco Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "British-American Tobacco Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Northern Securities Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Powder Trust",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Tariff Board",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Schedule K (wool tariff)",
+      "type": "legislation",
+      "mentions": 10
+    },
+    {
+      "name": "Tariff Act of 1909 (Payne-Aldrich)",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Monetary Commission (Aldrich Commission)",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "National Reserve Association (proposed)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Panama Canal",
+      "type": "institution",
+      "mentions": 14
+    },
+    {
+      "name": "Pan American Union",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "The Hague",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "International Opium Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "North Pacific Sealing Convention",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Hukuang Railway Loan",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "King George V",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Admiral Count Togo",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Bernardo Reyes",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Friedrich von Steuben",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Comptroller of the Currency",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Postal Savings System",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Philippine Islands",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Department of Commerce and Labor",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Commission on Economy and Efficiency",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "American Bar Association",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "liberty",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "equality of opportunity",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "State socialism",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "dollar diplomacy",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "protective tariff principle",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Spooner Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Alsop and Co. claim",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Chamizal boundary dispute",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Employers Liability and Workmen's Compensation Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Court of Claims",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Council of National Defense (proposed)",
+      "type": "institution",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The anti-trust act is the expression of the effort of a freedom-loving people to preserve equality of opportunity.",
+      "startIndex": 18500,
+      "endIndex": 18610,
+      "significance": "Taft's most memorable formulation in the speech — a philosophical distillation of the antitrust statute's purpose that frames economic regulation as the defense of individual liberty rather than its limitation. This passage directly rebuts the repeal movement by connecting the Sherman Act to foundational American values."
+    },
+    {
+      "text": "Now its efficacy is seen; now its power is heavy; now its object is near achievement. Now we hear the call for its repeal on the plea that it interferes with business prosperity",
+      "startIndex": 19100,
+      "endIndex": 19290,
+      "significance": "A rhetorically charged passage deploying anaphora to dramatize the paradox that the antitrust law faced calls for repeal precisely when it was finally proving effective. This captures the political tension of the progressive moment and Taft's frustration with business opposition."
+    },
+    {
+      "text": "I seriously doubt whether I have such authority under any circumstances, and if I had I would not exercise it without express congressional approval.",
+      "startIndex": 32400,
+      "endIndex": 32560,
+      "significance": "Taft's candid statement on the limits of executive authority regarding intervention in Mexico — a striking constitutional modesty that distinguishes his presidency from Roosevelt's and anticipates ongoing debates about war powers. Unusually frank for a SOTU."
+    },
+    {
+      "text": "The extent to which it has been necessary to tear apart this combination and force it into new forms...ought to demonstrate that the Federal anti-trust statute is a drastic statute which accomplishes effective results",
+      "startIndex": 12800,
+      "endIndex": 13020,
+      "significance": "Circuit Judge Noyes's language, quoted by Taft, articulating the constructive rather than merely destructive character of antitrust enforcement. The 'not to demolish, but to re-create' formulation anticipates regulatory philosophy that will shape twentieth-century antitrust doctrine."
+    },
+    {
+      "text": "It must be enforced, unless we are to banish individualism from all business and reduce it to one common system of regulation or control of prices...which when applied to all business would be a long step toward State socialism.",
+      "startIndex": 20100,
+      "endIndex": 20330,
+      "significance": "Taft defines the ideological stakes: the antitrust act as a bulwark against both monopoly and socialism. This framing — markets protected by law as the middle path — is the governing philosophy of conservative progressivism and marks the ideological boundaries Taft would not cross."
+    },
+    {
+      "text": "I venture to say that no legislative body has ever had presented to it a more complete and exhaustive report than this on so difficult and complicated a subject as the relative costs of wool and woolens the world over.",
+      "startIndex": 58200,
+      "endIndex": 58420,
+      "significance": "Taft's praise for the Tariff Board's Schedule K report reveals his governing philosophy: scientific expertise as the basis for policy. This reflects the broader progressive faith in nonpartisan expert administration that would define early twentieth-century governance."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Legal exposition of antitrust decisions — defending Supreme Court against critics",
+      "sentiment": 0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Historical vindication of the Sherman Act — celebrating its belated effectiveness",
+      "sentiment": 0.6,
+      "intensity": 0.7
+    },
+    {
+      "section": "Warning against repeal — urgent defense of antitrust principle",
+      "sentiment": 0.1,
+      "intensity": 0.8
+    },
+    {
+      "section": "Constructive proposals — federal incorporation, regulatory commission",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Foreign relations overview — arbitration and international cooperation",
+      "sentiment": 0.6,
+      "intensity": 0.4
+    },
+    {
+      "section": "Mexico crisis — military mobilization and border restraint",
+      "sentiment": -0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Latin America and Far East — dollar diplomacy and commercial expansion",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Tariff Board findings on wool — technical and reformist",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Financial conditions and monetary reform — cautious optimism",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Departmental reviews — Panama Canal, Army, Navy, Post Office, civil service",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    }
+  ],
+  "commitments": [
+    "Recommends enactment of supplemental antitrust legislation defining and prohibiting specific unfair competitive practices such as predatory underselling",
+    "Recommends enactment of a federal incorporation law providing for voluntary formation of corporations to engage in interstate and foreign commerce",
+    "Recommends creation of a Federal Corporation Commission with supervisory powers analogous to the Comptroller of the Currency or Interstate Commerce Commission",
+    "Recommends that the Bureau of Corporations be empowered to aid courts in trust dissolution proceedings",
+    "Urges Senate ratification of arbitration treaties with Great Britain and France",
+    "Urges Senate approval of treaties with Nicaragua and Honduras",
+    "Recommends that Congress proceed immediately to revise Schedule K (wool) downward in accord with Tariff Board findings",
+    "Recommends making the Tariff Board permanent to investigate all tariff schedules",
+    "Recommends legislation to govern the Panama Canal Zone and provide statutory authority for its administration",
+    "Recommends delegating to the President the power to fix Panama Canal tolls within congressional limits",
+    "Recommends increasing the Philippine Government's indebtedness limit from $5,000,000 to $15,000,000 for public works",
+    "Recommends authorizing naturalization of Filipinos by the Philippine legislature",
+    "Recommends increasing Missouri River improvement appropriation from $600,000 to $2,000,000 annually",
+    "Recommends continuation and expansion of the waterway from Lake Michigan to the Gulf of Mexico project",
+    "Recommends prompt action on anti-narcotic legislation for federal control of interstate and foreign traffic in opium and habit-forming drugs",
+    "Recommends enactment of legislation applying civil service principles to diplomatic and consular service (Lowden bill principles)",
+    "Recommends legislation giving the President power to remove clerks of Federal courts for cause",
+    "Recommends payment of French spoliation awards by congressional appropriation",
+    "Recommends establishment of a civil service retirement system with contributory features",
+    "Recommends covering all local federal offices into the classified civil service by statute",
+    "Recommends establishment of a parcel post on rural mail routes",
+    "Recommends creation of a Council of National Defense",
+    "Recommends increasing naval enlisted strength by 2,000 men",
+    "Recommends creation of flag ranks above rear admiral in the Navy",
+    "Recommends appropriation for memorial amphitheater at Arlington",
+    "Recommends establishment of chambers of foreign commerce with official standing"
+  ],
+  "problemsIdentified": [
+    "Movement to repeal the Sherman Antitrust Act now that it has proven effective, driven by business interests claiming it obstructs progress",
+    "Lack of definiteness in antitrust statute creating uncertainty for businesses about what combinations are lawful",
+    "Courts lack administrative machinery to conduct inquiries necessary for trust reorganization and dissolution",
+    "Common stockholder ownership of dissolved trust companies may allow restoration of effective monopoly control despite court injunctions",
+    "Instability and revolution in Mexico threatening 40,000 American residents and large American property investments",
+    "Bullets from Mexican federal and insurgent forces crossing the border and wounding American citizens at Douglas, Arizona",
+    "Chamizal boundary arbitration with Mexico failed to produce binding resolution",
+    "Senate has not yet ratified arbitration treaties with Great Britain and France",
+    "Senate has not ratified conventions with Nicaragua and Honduras, leaving those republics in financial jeopardy",
+    "No statutory authority for the President to govern the Panama Canal Zone — existing implied authority insufficient for post-construction permanent administration",
+    "Wool tariff Schedule K duties are prohibitory, exclude fine and low-grade wools, and discriminate based on shrinkage differential",
+    "Many wool and woolen goods tariff rates run to 100-200% ad valorem equivalents, far exceeding differences in production costs",
+    "American banking and currency system grossly imperfect and responsible for recurring panics, most recently 1907",
+    "Foreign service lacks statutory protection of merit appointment system, leaving it vulnerable to return of patronage politics",
+    "Clerks of Federal courts difficult to remove for misconduct due to long-term confidential relationship with life-tenured judges",
+    "French spoliation awards unpaid since 1905 despite good-faith legal obligation",
+    "No systematic employers' liability or workmen's compensation system replacing negligence-based tort law for industrial injuries",
+    "American merchant marine dangerously inadequate for ocean commerce and naval reserve purposes",
+    "No legislative authority allowing American banks to establish foreign branches",
+    "Excessive slowness of promotion in Army officer corps; officers reach command rank too late",
+    "Navy deficient in torpedo destroyers, cruisers, colliers, and large battleship cruisers compared to British, German, and Japanese navies",
+    "Small and unnecessary navy yards drain resources that should be concentrated in efficient facilities",
+    "All local federal patronage offices remain subject to political appointment, corrupting administration and burdening the President",
+    "No civil service retirement system, reducing efficiency by retaining aged employees and deterring talented recruitment",
+    "China's civil war and political instability threaten American commercial and administrative interests in the Far East",
+    "Morocco question and Italo-Turkish war creating European instability with potential commercial and diplomatic repercussions",
+    "Russia's treatment of American citizens under the 1832 treaty inadequate, prompting complaints of treaty violation",
+    "Congress has failed to act on anti-narcotic legislation despite opium exclusion act and international conference obligations",
+    "Intrastate traffic in opium and habit-forming drugs not fully controlled despite some state action",
+    "Panama Canal tolls structure not yet determined, with question of whether American coastwise shipping should be exempted"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "San Antonio",
+      "type": "city"
+    },
+    {
+      "name": "Galveston",
+      "type": "city"
+    },
+    {
+      "name": "Los Angeles",
+      "type": "city"
+    },
+    {
+      "name": "Douglas, Arizona",
+      "type": "city"
+    },
+    {
+      "name": "Arizona",
+      "type": "state"
+    },
+    {
+      "name": "San Diego",
+      "type": "city"
+    },
+    {
+      "name": "Agua Prieta",
+      "type": "city"
+    },
+    {
+      "name": "Tia Juana",
+      "type": "city"
+    },
+    {
+      "name": "Lower California",
+      "type": "region"
+    },
+    {
+      "name": "Colorado River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Imperial Valley",
+      "type": "region"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Manchuria",
+      "type": "region"
+    },
+    {
+      "name": "Hunan Province",
+      "type": "region"
+    },
+    {
+      "name": "Hupeh Province",
+      "type": "region"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Honduras",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Panama Canal Zone",
+      "type": "region"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Dominican Republic",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Washington D.C.",
+      "type": "city"
+    },
+    {
+      "name": "Morocco",
+      "type": "country"
+    },
+    {
+      "name": "Albania",
+      "type": "region"
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Greece",
+      "type": "country"
+    },
+    {
+      "name": "Balkan countries",
+      "type": "region"
+    },
+    {
+      "name": "Persia",
+      "type": "country"
+    },
+    {
+      "name": "Near East",
+      "type": "region"
+    },
+    {
+      "name": "Turkey",
+      "type": "country"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Spitzbergen Islands",
+      "type": "region"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "Shanghai",
+      "type": "city"
+    },
+    {
+      "name": "Buenos Aires",
+      "type": "city"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "North Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Siam",
+      "type": "country"
+    },
+    {
+      "name": "Bangkok",
+      "type": "city"
+    },
+    {
+      "name": "Far East",
+      "type": "region"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "New York Harbor",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Philippine Islands",
+      "type": "region"
+    },
+    {
+      "name": "Arlington, Virginia",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Kansas City",
+      "type": "city"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "Lake Michigan",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Illinois River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Lockport",
+      "type": "city"
+    },
+    {
+      "name": "Utica",
+      "type": "city"
+    },
+    {
+      "name": "North Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "Australia",
+      "type": "country"
+    },
+    {
+      "name": "Suez Canal",
+      "type": "region"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

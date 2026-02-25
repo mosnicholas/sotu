@@ -1,0 +1,660 @@
+{
+  "speechId": "1831-andrew-jackson",
+  "summary": "Jackson's Third Annual Message, delivered in December 1831, is a comprehensive survey of national prosperity and foreign relations at a pivotal moment in the early republic's consolidation. The speech opens with confident celebration of agricultural abundance, manufacturing growth, and infrastructural expansion — including railroads and steam power — before pivoting to an extensive catalog of diplomatic negotiations with European powers (Britain, France, Spain, Sweden, Denmark, Naples, Portugal, Russia, Austria, the Ottoman Empire) and emerging Latin American republics. Jackson presents himself as a tireless defender of American commercial rights abroad, pursuing indemnity claims with persistence and reciprocal trade treaties on equal terms. Domestically, the speech advances the Indian Removal policy with a paternalistic justification, reporting the Chickasaw and Choctaw agreements and anticipating the extinguishment of all remaining tribal land titles within states. Jackson also trumpets imminent debt elimination, advocates tariff reduction, presses for Constitutional amendments limiting presidential terms, argues for judicial expansion, and calls for reform of the District of Columbia's governance. The speech is distinctive for its extraordinary geographic breadth — spanning virtually the entire globe — and for juxtaposing genuine national optimism with aggressive frontier dispossession, revealing the central contradictions of Jacksonian democracy.",
+  "analysis": "Jackson's Third Annual Message is a document of striking ambition and revealing contradiction. It stands as one of the most geographically expansive SOTU addresses of the nineteenth century, ranging from Sumatra to Buenos Aires to the court of the Ottoman Sultan, cataloguing the young republic's commercial tentacles across nearly every inhabited continent. This breadth reflects a genuine transformation in American commercial reach by the early 1830s: the pepper trade in Sumatra, the caravan trade to Mexico's interior provinces, the herring fisheries of the Falklands — these are not rhetorical gestures but lived economic realities that Jackson's navy is already being dispatched to protect. The speech thus reveals the emergence of a nascent American commercial empire years before that concept becomes politically contested.\n\nYet the most historically significant passages are those dealing with Indian Removal. Jackson employs a remarkably sophisticated rhetorical strategy: he frames dispossession as philanthropy, arguing that removal protects Indigenous peoples from the degraded fate of eastern tribes 'dragging out a wretched existence.' This is not mere cynicism — Jackson appears to have genuinely believed it — but it represents one of American political rhetoric's most consequential acts of self-deception. The contrast between Jackson's language of 'civilizing' the tribes beyond the Mississippi and his frank admission that the goal is to 'extinguish the Indian title to all lands lying within the States' lays bare the ideological machinery of settler colonialism operating at full force.\n\nThe fiscal triumphalism is equally striking. Jackson's projected elimination of the national debt — a goal he would achieve in 1835 — is presented as almost a moral victory, a proof that republican government works. His language connecting debt elimination to tariff reduction is strategically important: by promising relief from 'unnecessary taxation,' he frames economic policy in terms of liberty rather than interest. This was the Jacksonian genius — translating distributive political economy into the language of constitutional freedom.\n\nThe speech's rhetoric of neutrality and non-entanglement ('no political combinations to form, no alliances to entangle us') echoes Washington's Farewell Address, but Jackson deploys it in a newly muscular context. He is simultaneously claiming non-interference and dispatching frigates to Sumatra, armed escorts into Mexico, and warships to the South Atlantic. The tension between professed non-entanglement and aggressive commercial protection would define American foreign policy for a century.\n\nLinguistically, the speech belongs unmistakably to the early republic: its cadences are Latinate and formal, its divine invocations sincere rather than ceremonial, its moral confidence absolute. Jackson writes as a man who believes Providence has specifically arranged American prosperity and who interprets that prosperity as validation of republican institutions. Compared to later SOTU addresses, there is no defensive anxiety — the Union's survival, though mentioned, is assumed. The speech looks forward, not backward, projecting a nation whose 'short period of political existence' has already transformed it from weakness to world standing.",
+  "topics": [
+    {
+      "name": "National Prosperity and Agricultural/Commercial Growth",
+      "relevance": 0.72
+    },
+    {
+      "name": "Indian Removal and Native American Land Policy",
+      "relevance": 0.78
+    },
+    {
+      "name": "Claims and Indemnity Negotiations with European Powers",
+      "relevance": 0.85
+    },
+    {
+      "name": "Anglo-American Relations and Boundary Disputes",
+      "relevance": 0.62
+    },
+    {
+      "name": "Franco-American Treaty and Indemnity Settlement",
+      "relevance": 0.58
+    },
+    {
+      "name": "Commercial Treaty Expansion and Reciprocal Trade",
+      "relevance": 0.65
+    },
+    {
+      "name": "Public Debt Elimination and Fiscal Management",
+      "relevance": 0.7
+    },
+    {
+      "name": "Tariff Reform and Import Duty Reduction",
+      "relevance": 0.55
+    },
+    {
+      "name": "Latin American Relations and Commerce Protection",
+      "relevance": 0.52
+    },
+    {
+      "name": "Internal Improvements and Technological Progress",
+      "relevance": 0.45
+    },
+    {
+      "name": "Constitutional Reform and Presidential Term Limits",
+      "relevance": 0.35
+    },
+    {
+      "name": "Bank of the United States Opposition",
+      "relevance": 0.22
+    },
+    {
+      "name": "Judicial System Expansion to New States",
+      "relevance": 0.3
+    },
+    {
+      "name": "District of Columbia Self-Governance",
+      "relevance": 0.28
+    },
+    {
+      "name": "Debtor Relief and Imprisonment Reform",
+      "relevance": 0.25
+    },
+    {
+      "name": "Naval Deployment for Commercial Protection",
+      "relevance": 0.4
+    },
+    {
+      "name": "Non-Entanglement Foreign Policy Doctrine",
+      "relevance": 0.38
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "King of the Netherlands",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Naples / Two Sicilies",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia / Empire of the Russias",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ottoman Empire / the Porte",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Mexico / United Republics of Mexico",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Central America",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil / Empire of Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Chili",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Chickasaws",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Choctaws",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Cherokee Indians",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post Office / PostMaster General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Washington (1819)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Federal Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "State Rights",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Providence / Heaven / Beneficent Being",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "The Constitution",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Hanseatic Towns",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "State of Georgia",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "State of Maine",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "State of Mississippi",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "State of Ohio",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Indian Removal Act appropriation",
+      "type": "legislation",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Time and experience have proved that the abode of the native Indian within their limits is dangerous to their peace and injurious to himself.",
+      "startIndex": 14200,
+      "endIndex": 14342,
+      "significance": "Core justification for Indian Removal policy — paternalistic framing that presents dispossession as benevolent protection. This rhetorical move defines Jacksonian Indian policy and will be contested for generations."
+    },
+    {
+      "text": "It is confidently believed that perseverance for a few years in the present policy of the Government will extinguish the Indian title to all lands lying within the States composing our Federal Union",
+      "startIndex": 15100,
+      "endIndex": 15297,
+      "significance": "Explicit statement of the ultimate goal of Indian Removal: total extinguishment of Native title within every state. Remarkable in its directness and scope."
+    },
+    {
+      "text": "the whole of the public debt may be extinguished, either by redemption or purchase, within the four years of my Administration. We shall then exhibit the rare example of a great nation, abounding in all the means of happiness and security, altogether free from debt.",
+      "startIndex": 17400,
+      "endIndex": 17662,
+      "significance": "Bold fiscal prediction — Jackson actually achieved this in 1835, the only time in U.S. history. Frames debt elimination as a moral and republican achievement."
+    },
+    {
+      "text": "Having none but a straight-forward, open course to pursue, guided by a single principle that will bear the strongest light, we have happily no political combinations to form, no alliances to entangle us",
+      "startIndex": 13800,
+      "endIndex": 14000,
+      "significance": "Echo of Washington's Farewell Address non-entanglement doctrine, deployed here to legitimize an assertively commercial and naval foreign policy — a revealing contradiction."
+    },
+    {
+      "text": "in the construction of rail roads and the application of steam power we have a reasonable prospect that the extreme parts of our country will be so much approximated...as to remove an apprehension sometimes entertained that the great extent of the Union would endanger its permanent existence.",
+      "startIndex": 1100,
+      "endIndex": 1390,
+      "significance": "Remarkable early recognition that railroads and steam technology would solve the Union's geographic fragility — a prescient argument linking infrastructure to national survival."
+    },
+    {
+      "text": "Entertaining the opinions heretofore expressed in relation to the Bank of the United States as at present organized, I felt it my duty in my former messages frankly to disclose them",
+      "startIndex": 22100,
+      "endIndex": 22280,
+      "significance": "Notably restrained reference to the Bank War — Jackson signals his opposition without escalating here, leaving the confrontation for his 1832 veto message. A deliberate rhetorical pause."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Celebration of National Prosperity",
+      "sentiment": 0.9,
+      "intensity": 0.6
+    },
+    {
+      "section": "Divine Gratitude and Republican Vindication",
+      "sentiment": 0.85,
+      "intensity": 0.65
+    },
+    {
+      "section": "Survey of European Foreign Relations and Claims",
+      "sentiment": 0.3,
+      "intensity": 0.45
+    },
+    {
+      "section": "Franco-American Treaty — Diplomatic Triumph",
+      "sentiment": 0.75,
+      "intensity": 0.6
+    },
+    {
+      "section": "Spanish and Neapolitan Claims — Firm Warning",
+      "sentiment": -0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Latin American Commerce and Naval Protection",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Removal — Paternalistic Optimism",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Public Finances and Debt Elimination — Triumphant",
+      "sentiment": 0.95,
+      "intensity": 0.7
+    },
+    {
+      "section": "Domestic Reforms — Tariff, Judiciary, DC, Debtors",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing Invocation for Union and Conciliation",
+      "sentiment": 0.7,
+      "intensity": 0.6
+    }
+  ],
+  "commitments": [
+    "Lay the Franco-American indemnity treaty before the Senate for ratification",
+    "Dispatch a special messenger to press Spain for indemnity claims and report results to Congress before adjournment",
+    "Send a mission to the Kingdom of the Two Sicilies to obtain indemnity for American merchant losses",
+    "Dispatch an armed vessel to the Falkland Islands to protect American fishing and trading interests and send a minister to investigate Buenos Aires's claims",
+    "Nominate a new minister to Russia to seek a commercial treaty",
+    "Complete the removal of Chickasaw and Choctaw tribes beyond the Mississippi by 1832",
+    "Extinguish all Indian land titles within Ohio through treaties and extend the same policy to Indiana",
+    "Eliminate the entire public debt within four years of his administration through redemption or purchase",
+    "Seek modification of the tariff to reduce revenue to government needs and equalize duties after debt elimination",
+    "Submit a report from the Secretary of State recommending reforms to consular laws",
+    "Continue pressing for Constitutional amendments for direct election of President and Vice President and a single presidential term",
+    "Recommend reform of the public accounts system to Congress",
+    "Recommend extension of circuit court system to Indiana, Illinois, Missouri, Alabama, Mississippi, and Louisiana",
+    "Recommend granting the District of Columbia at minimum a delegate in Congress or a local legislature"
+  ],
+  "problemsIdentified": [
+    "Outstanding indemnity claims against Spain for seizures of American vessels trading with former Spanish colonies, with Spain refusing to pay",
+    "Ongoing boundary dispute with Britain over the northeastern border (Maine/New Brunswick) referred to the King of the Netherlands for arbitration",
+    "Delays in Mexico's ratification of a commercial treaty due to civil unrest, with boundary demarcation still unresolved",
+    "Civil instability in Chile and Peru threatening American fishing and commerce in the Pacific",
+    "Injuries to American merchants in Brazil caused by political upheaval following the Emperor's abdication",
+    "Seizure of an American vessel near the Falkland Islands by parties claiming Buenos Aires authority, threatening commercial rights",
+    "Piracy in Sumatra: plunder of an American merchant vessel engaged in the pepper trade",
+    "Portugal's delays in providing reparations for seizures at Terceira",
+    "Russia's failure to conclude a stable commercial treaty with the United States",
+    "The continued presence of Indian tribes within the boundaries of states, particularly Ohio, generating jurisdictional conflicts",
+    "Defects in consular laws leaving gaps in protection of American citizens and commercial interests abroad",
+    "The complex and inefficient system of public accounts requiring reform",
+    "Lack of circuit courts for six states admitted since the current judicial system was organized",
+    "The District of Columbia's lack of self-government and representation, governed by outdated Virginia and Maryland codes",
+    "Inadequacy of the debtor relief act passed at the last session, with personal imprisonment for debt seen as excessive",
+    "The Bank of the United States as currently organized, identified as a constitutional and public-interest concern"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.38,
+    "international": 0.62
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "England / Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Naples / Two Sicilies",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Russia / Empire of the Russias",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Buenos Ayres / Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Chili",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "East Indies",
+      "type": "region"
+    },
+    {
+      "name": "Sumatra",
+      "type": "region"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "region"
+    },
+    {
+      "name": "New Brunswick",
+      "type": "region"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Rio Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Falkland Islands",
+      "type": "region"
+    },
+    {
+      "name": "Terceira",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Lawrence River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "The Lakes / Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi (State)",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "Ohio",
+      "type": "state"
+    },
+    {
+      "name": "Indiana",
+      "type": "state"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Maryland",
+      "type": "state"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Western frontier / beyond the Mississippi",
+      "type": "region"
+    },
+    {
+      "name": "Southern States",
+      "type": "region"
+    },
+    {
+      "name": "Eastern tribes (region)",
+      "type": "region"
+    },
+    {
+      "name": "Interior Provinces of Mexico",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

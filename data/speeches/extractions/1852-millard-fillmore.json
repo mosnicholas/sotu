@@ -1,0 +1,711 @@
+{
+  "speechId": "1852-millard-fillmore",
+  "summary": "Fillmore's third and final annual message, delivered in December 1852 as a lame-duck address following Franklin Pierce's electoral victory, serves simultaneously as a comprehensive policy review and a valedictory. The speech spans an exceptionally wide terrain: Anglo-American fisheries disputes, Cuba's contested status, the proposed Japan expedition under Commodore Perry, canal and transit routes across Central America, protective tariff reform, Indian removal policy, military fortifications, postal rates, and federal infrastructure. Historically, the speech occupies a peculiar interstitial moment — the Compromise of 1850 has temporarily quieted sectional conflict, California gold is reshaping the nation's commercial geography, and American power is beginning to project into the Pacific. Most strikingly, Fillmore devotes an extended philosophical passage to defending American non-interventionism against those urging the United States to support European republican revolutions, offering one of the era's most articulate defenses of Washington's Farewell Address tradition. He closes with a self-consciously retrospective tone, framing his stewardship as one of consolidation during a period of 'embarrassment and alarm' — an implicit reference to the crisis surrounding the Compromise of 1850.",
+  "analysis": "What makes Fillmore's 1852 address genuinely fascinating is the simultaneity of its backward and forward gazes. Fillmore knows he is a caretaker president completing a term he never sought, yet the speech is animated by a surprising intellectual ambition — particularly in its extended meditation on American foreign policy philosophy. The passage defending non-interventionism is remarkable for its historical sophistication. Fillmore invokes the French Revolutionary experience not merely as cautionary tale but as a systematic argument: France's declaration that it would 'afford succor and fraternity to all nations who wished to recover their liberty' led directly to continental war and ultimately to Napoleon's empire. The implication — that ideological crusading abroad destroys republican liberty at home — anticipates arguments that would echo through American foreign policy debates for the next 170 years. This is Fillmore at his most intellectually serious, and the passage deserves more attention than historians typically give it.\n\nThe Cuba section reveals the deepest tensions in antebellum American statecraft. Fillmore's rejection of the Anglo-French tripartite convention (which would have pledged the three powers to disclaim any intention to acquire Cuba) rests partly on constitutional grounds and partly on something far more revealing: he acknowledges that Cuba, if 'voluntarily ceded by Spain' and 'comparatively destitute of inhabitants or occupied by a kindred race,' would be 'a most desirable acquisition.' But under existing circumstances — meaning its mixed-race population and the explosive sectional implications of adding a slave island to the Union — annexation would be 'hazardous.' This passage is a window into the paralyzing logic of the slavery question: the nation's expansionist appetite is checked not by principle but by the impossibility of managing what expansion would bring.\n\nThe Japan expedition announcement is historically momentous. Fillmore is quietly informing Congress that he has ordered what will become Commodore Perry's famous mission — one of the most consequential acts of American foreign policy in the nineteenth century. The language is notably restrained and pragmatic: commercial access, protection of shipwrecked sailors, coaling stations for steam navigation. There is no rhetoric of civilizational mission here — just the logic of a Pacific commercial empire being assembled piece by piece.\n\nThe tariff sections reveal Fillmore as a committed economic nationalist in the Whig tradition. His argument for protective duties has a sophisticated three-part structure: gold drains to Europe in payment for imports, domestic manufacturing collapses, and the eliminated domestic competition then allows foreign producers to raise prices — making consumers worse off than if they had simply protected the industry initially. The added argument for specific over ad valorem duties, grounded in the concrete problem of invoice fraud, shows a president who has clearly engaged seriously with Treasury reports.\n\nFinally, the speech's language reflects a mid-Victorian confidence in 'progress' that sits uneasily with its defensive political posture. Fillmore celebrates railroads, canals, patents, the telegraph, and common schools — all the infrastructure of modernity — while warning against 'mistake[ing] change for progress.' This tension between material dynamism and political conservatism is the defining tension of Whig ideology at its twilight moment.",
+  "topics": [
+    {
+      "name": "American Non-Interventionism and Foreign Policy Philosophy",
+      "relevance": 0.85
+    },
+    {
+      "name": "Japan Expedition and Pacific Commercial Expansion",
+      "relevance": 0.75
+    },
+    {
+      "name": "Cuba's Status and Caribbean Diplomacy",
+      "relevance": 0.7
+    },
+    {
+      "name": "Protective Tariff Reform and Domestic Manufacturing",
+      "relevance": 0.65
+    },
+    {
+      "name": "Anglo-American Fisheries Dispute and Maritime Rights",
+      "relevance": 0.55
+    },
+    {
+      "name": "Indian Removal, Land Policy, and Indigenous Relations",
+      "relevance": 0.55
+    },
+    {
+      "name": "Central American Canal Routes and Transit Treaties",
+      "relevance": 0.5
+    },
+    {
+      "name": "Public Land Sales, Surveys, and Western Settlement",
+      "relevance": 0.45
+    },
+    {
+      "name": "Federal Treasury Finances and Debt Reduction",
+      "relevance": 0.4
+    },
+    {
+      "name": "Naval Reorganization and Seaman Discipline",
+      "relevance": 0.4
+    },
+    {
+      "name": "National Progress, Infrastructure, and Technological Advancement",
+      "relevance": 0.4
+    },
+    {
+      "name": "Mexican Boundary Survey and Treaty Obligations",
+      "relevance": 0.35
+    },
+    {
+      "name": "South American Commerce and River Navigation",
+      "relevance": 0.3
+    },
+    {
+      "name": "Postal Rate Reform and Federal Communications",
+      "relevance": 0.25
+    },
+    {
+      "name": "Military Fortifications and Coastal Defense",
+      "relevance": 0.25
+    },
+    {
+      "name": "Specific vs. Ad Valorem Duties and Customs Fraud",
+      "relevance": 0.35
+    },
+    {
+      "name": "District of Columbia Infrastructure and Governance",
+      "relevance": 0.2
+    },
+    {
+      "name": "Constitutional Conservatism and Resistance to Filibustering",
+      "relevance": 0.35
+    }
+  ],
+  "entities": [
+    {
+      "name": "Daniel Webster",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 10
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 20
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of the Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Convention of 1818",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Clayton-Bulwer Treaty (convention of April 19, 1850)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Guadalupe Hidalgo",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Revenue Law of 1846",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Tripartite Convention (proposed Anglo-French-American)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mosquito Indians",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Buenos Aires / Argentine Confederation",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Uruguay (Oriental Republic of Uruguay)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Lobos Islands",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Netherlands (King of the Netherlands)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sioux Indians of Minnesota",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Seminole Indians",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Texas",
+      "type": "state",
+      "mentions": 5
+    },
+    {
+      "name": "California",
+      "type": "state",
+      "mentions": 6
+    },
+    {
+      "name": "Oregon",
+      "type": "state",
+      "mentions": 4
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Naval Academy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office / Postmaster General",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Washington (George Washington)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Jefferson (Thomas Jefferson)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Hamilton (Alexander Hamilton)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Madison (James Madison)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Monroe (James Monroe)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "non-interventionism / neutrality",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "the Constitution",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Republican liberty / free institutions",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Compromise of 1850 (implied)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Amazon River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "La Plata River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "San Juan de Nicaragua (port)",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Bay of Fundy",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Act of March 3, 1851 (postal rate reduction)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of September 1850 (abolishing corporal punishment in Navy)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Disturnell's Map",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Convention (French Revolutionary)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Liberia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Africa",
+      "type": "continent",
+      "mentions": 1
+    },
+    {
+      "name": "Rio Grande",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Potomac River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Bering Straits",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "I have accordingly been led to order an appropriate naval force to Japan, under the command of a discreet and intelligent officer of the highest rank known to our service.",
+      "startIndex": 8200,
+      "endIndex": 8380,
+      "significance": "The first public presidential announcement of what will become Commodore Perry's 1853 expedition to Japan — one of the most consequential acts of 19th-century American foreign policy, opening Japan to Western commerce after two centuries of isolation."
+    },
+    {
+      "text": "Were this island comparatively destitute of inhabitants or occupied by a kindred race, I should regard it, if voluntarily ceded by Spain, as a most desirable acquisition.",
+      "startIndex": 5900,
+      "endIndex": 6070,
+      "significance": "Fillmore's frank acknowledgment that Cuban annexation would be desirable but for its racially mixed population and the sectional crisis it would reignite — a revealing window into how slavery constrained antebellum expansionism."
+    },
+    {
+      "text": "France had no sooner established a republican form of government than she manifested a desire to force its blessings on all the world.",
+      "startIndex": 19800,
+      "endIndex": 19940,
+      "significance": "The intellectual core of Fillmore's non-interventionism argument — using the French Revolutionary example to warn that ideological crusading abroad destroys republican government, anticipating debates that would persist throughout American history."
+    },
+    {
+      "text": "It is not strange, however much it may be regretted, that such an exuberance of enterprise should cause some individuals to mistake change for progress and the invasion of the rights of others for national prowess and glory.",
+      "startIndex": 22100,
+      "endIndex": 22320,
+      "significance": "A pointed condemnation of filibustering expeditions (particularly those aimed at Cuba) dressed in the language of philosophical conservatism — Fillmore distinguishing genuine progress from violent adventurism."
+    },
+    {
+      "text": "Called by an unexpected dispensation to its highest trust at a season of embarrassment and alarm, I entered upon its arduous duties with extreme diffidence.",
+      "startIndex": 24800,
+      "endIndex": 24960,
+      "significance": "Fillmore's valedictory acknowledgment of his accidental presidency (succeeding the deceased Zachary Taylor), the 'embarrassment and alarm' being the sectional crisis that produced the Compromise of 1850."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Electoral Transition and National Gratitude",
+      "sentiment": 0.5,
+      "intensity": 0.3
+    },
+    {
+      "section": "Tribute to Daniel Webster and British Fisheries Dispute",
+      "sentiment": 0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Cuba: Diplomatic Friction and Rejection of Tripartite Convention",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Pacific and Asian Commerce: Japan, Canal Routes, South America",
+      "sentiment": 0.6,
+      "intensity": 0.55
+    },
+    {
+      "section": "Treasury, Tariff Policy, and Customs Fraud",
+      "sentiment": 0.1,
+      "intensity": 0.45
+    },
+    {
+      "section": "Indian Affairs, Land Policy, and Western Governance",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Military, Navy, and Infrastructure Recommendations",
+      "sentiment": 0.3,
+      "intensity": 0.35
+    },
+    {
+      "section": "Non-Interventionism: Extended Defense of Washington's Tradition",
+      "sentiment": 0.2,
+      "intensity": 0.75
+    },
+    {
+      "section": "Progress, Enterprise, and Constitutional Conservatism",
+      "sentiment": 0.7,
+      "intensity": 0.65
+    },
+    {
+      "section": "Valedictory: Peace, Prosperity, and Departure from Office",
+      "sentiment": 0.8,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Order a naval expedition to Japan under a senior officer to seek relaxation of Japan's exclusionary trade policies and humane treatment of shipwrecked American mariners",
+    "Pursue separate diplomatic conventions with Great Britain on fisheries rights and commercial intercourse with British North American provinces",
+    "Seek amicable resolution of the Tehuantepec transit route dispute with Mexico",
+    "Authorize American ministers to negotiate treaties opening Argentine Confederation rivers to commerce",
+    "Acknowledge Peru's sovereignty over the Lobos Islands and repair the unintentional wrong done to that nation",
+    "Recommend modification of the congressional proviso obstructing the Mexican boundary survey to allow completion of the Rio Grande survey",
+    "Continue application of Treasury surplus to reduction of the public debt",
+    "Recommend adoption of specific duties (rather than ad valorem) to prevent customs invoice fraud",
+    "Recommend introduction of a copious water supply for Washington, D.C. and replacement of Potomac bridges",
+    "Recommend establishment of a permanent corps of naval seamen and reorganization of the Naval Academy",
+    "Reiterate prior recommendations for a road from the Mississippi Valley to the Pacific, a bureau of agriculture, land offices in California and Oregon, and revision of public statutes"
+  ],
+  "problemsIdentified": [
+    "Anglo-American disagreement over interpretation of the Convention of 1818 excluding American fishing vessels from waters they had accessed for 25 years",
+    "Cuban Captain-General's interference with U.S. mail and passenger landings, creating commercial disruption",
+    "Pressure from France and England to join a tripartite convention disclaiming any interest in Cuba — rejected as unconstitutional and impolitic",
+    "Sectional dangers of Cuban annexation given its racially mixed population and potential to revive slavery-related sectional conflict",
+    "Mexican Congress's rejection of the Tehuantepec transit convention, blocking a key commercial route",
+    "Nicaragua's refusal to accept the proposed settlement on the San Juan de Nicaragua port, threatening the canal project",
+    "California and Oregon Indian tribes left as 'tenants at sufferance' without treaty protection after Senate rejection of negotiated treaties",
+    "Texas's refusal to set aside land for Indian tribes, forcing them toward depredations and threatening U.S.-Mexico treaty obligations",
+    "Fraud in ad valorem customs duties through falsified invoices, defrauding government revenue and disadvantaging honest importers",
+    "Tariff structure that in some cases imposes higher duties on raw materials than on finished goods, discouraging domestic manufacturing",
+    "California gold flowing directly to Europe in payment for imports, draining American currency",
+    "Suspension of Mexican boundary survey due to congressional proviso, leaving officers stranded without funds",
+    "State Department archives, including manuscript papers of Washington, Jefferson, Hamilton, Madison, and Monroe, at risk from non-fireproof buildings",
+    "Growing calls for American intervention in European revolutionary struggles, threatening traditional policy of non-interventionism",
+    "Filibustering expeditions against neighboring states organized by 'irresponsible foreigners' exploiting American hospitality",
+    "Naval discipline undermined by the 1850 abolition of corporal punishment without an adequate substitute system",
+    "Postal revenues reduced by 23% following 1851 rate reductions, creating departmental deficit",
+    "No appropriations for fortifications in two consecutive congressional sessions, leaving coastal defenses incomplete"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.42,
+    "international": 0.58
+  },
+  "geographicReferences": [
+    {
+      "name": "British Provinces in North America",
+      "type": "region"
+    },
+    {
+      "name": "Bay of Fundy",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Vera Cruz",
+      "type": "city"
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region"
+    },
+    {
+      "name": "San Juan de Nicaragua",
+      "type": "city"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Buenos Aires",
+      "type": "city"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "La Plata River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Uruguay",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Lima",
+      "type": "city"
+    },
+    {
+      "name": "Lobos Islands",
+      "type": "region"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Arctic Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Northern Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bering Straits",
+      "type": "body-of-water"
+    },
+    {
+      "name": "China Seas",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Amazon River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Oregon",
+      "type": "region"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "Iowa",
+      "type": "state"
+    },
+    {
+      "name": "New Mexico",
+      "type": "territory"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gila River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Colorado River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Eagle Pass",
+      "type": "city"
+    },
+    {
+      "name": "Washington, D.C.",
+      "type": "city"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Mississippi (state)",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "England",
+      "type": "country"
+    },
+    {
+      "name": "the Western frontier",
+      "type": "region"
+    }
+  ]
+}

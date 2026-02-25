@@ -1,0 +1,956 @@
+{
+  "speechId": "1886-grover-cleveland",
+  "summary": "Cleveland's Second Annual Message of 1886 is a sweeping administrative survey delivered at a moment of post-Reconstruction consolidation and Gilded Age economic tension. The speech is fundamentally about governance reform — fiscal, judicial, military, diplomatic, and administrative — delivered by a president who sees himself as a steward of efficiency and constitutional restraint. Most distinctively, Cleveland devotes sustained, passionate attention to the problem of surplus federal revenue, arguing that the government is overtaxing citizens by collecting far more than it needs, and calling this excess 'ruthless extortion.' This proto-progressive critique of protective tariffs, embedded within an otherwise conventional departmental review, makes the speech a harbinger of the great tariff debates that would define the next decade. The speech also addresses Chinese immigrant persecution, the Geronimo campaign's conclusion, Indian policy reform, pension equity, civil service reform, and a range of diplomatic matters from Hawaiian commercial relations to the Cutting Affair with Mexico. Cleveland's tone is characteristically legalistic and moralistic — he is a lawyer-president who frames policy choices as questions of justice and constitutional propriety.",
+  "analysis": "Cleveland's 1886 message is a document of fascinating historical layering: on the surface a routine departmental survey, beneath it a manifesto on the proper relationship between the state and the economy. The surplus revenue section stands out as genuinely remarkable rhetoric for its era. Cleveland uses the language of classical liberal political economy — the idea that government exists to protect liberty with minimal intrusion — but deploys it against the high-tariff Republican orthodoxy that had dominated since the Civil War. His assertion that 'when more of the people's substance is exacted through the form of taxation than is necessary to meet the just obligations of the Government... such exaction becomes ruthless extortion' is extraordinary for a sitting president in 1886. He is essentially accusing the federal government of systematic theft from its citizens. This framing would set up the great tariff battle of his 1888 campaign and eventual defeat.\n\nEqually striking is the speech's treatment of labor and capital. Cleveland's analysis anticipates Progressive Era language in its acknowledgment that the surplus enriches 'the vast accumulations of a few among our citizens, whose fortunes, rivaling the wealth of the most favored in antidemocratic nations, are not the natural growth of a steady, plain, and industrious republic.' This is Cleveland — supposedly a Bourbon Democrat hostile to economic radicalism — gesturing toward the critique that would animate Populism and Progressivism within a decade.\n\nThe Indian policy section reveals the contradictions of the era with painful clarity. Cleveland speaks of 'civilizing' Native Americans with genuine paternalistic concern, expressing anxiety about their welfare under the reservation system, while simultaneously celebrating the imprisonment of Geronimo and his followers at Fort Pickens. The phrase 'barbarism and civilization can not live together' encapsulates the era's assimilationist ideology — it is simultaneously a statement of concern and a justification for cultural destruction. Cleveland's call for Indian land allotment in severalty foreshadows the Dawes Act of 1887, passed just months after this speech.\n\nThe diplomatic sections reveal an expansionist continental awareness not yet hardened into imperial ideology. Cleveland's treatment of Hawaii is particularly prescient — he argues that American commercial dominance of the islands must be maintained lest competitors fill the vacuum, articulating the commercial-strategic logic that would lead to annexation a decade later. His handling of the Chinese immigration question walks a careful line: condemning race-motivated violence while endorsing further restriction of immigration — a combination that would characterize American policy for decades.\n\nThe pension controversy section is Cleveland's most politically courageous passage. His insistence on equal, merit-based pension distribution over special Congressional acts — issued by a president who would veto hundreds of private pension bills — reflects his conception of government as an instrument of uniform justice rather than political patronage. The contrast with the culture of pension inflation that had characterized the post-Civil War Republican era is stark and deliberate.",
+  "topics": [
+    {
+      "name": "Federal Surplus Revenue and Tariff Reform",
+      "relevance": 0.85
+    },
+    {
+      "name": "Indian Policy and Assimilationist Reform",
+      "relevance": 0.72
+    },
+    {
+      "name": "Civil War Veterans Pensions and Pension System Reform",
+      "relevance": 0.65
+    },
+    {
+      "name": "Chinese Immigration Restriction and Anti-Chinese Violence",
+      "relevance": 0.55
+    },
+    {
+      "name": "Naval Modernization and Coastal Defense",
+      "relevance": 0.52
+    },
+    {
+      "name": "Public Land Policy and Anti-Speculation Reform",
+      "relevance": 0.5
+    },
+    {
+      "name": "Labor-Capital Relations and Federal Arbitration",
+      "relevance": 0.48
+    },
+    {
+      "name": "Anglo-American Fisheries Dispute and Canadian Relations",
+      "relevance": 0.45
+    },
+    {
+      "name": "Civil Service Reform and Merit-Based Government",
+      "relevance": 0.4
+    },
+    {
+      "name": "Hawaii and Pacific Commercial Strategy",
+      "relevance": 0.38
+    },
+    {
+      "name": "Mexican Extraterritorial Jurisdiction (Cutting Affair)",
+      "relevance": 0.35
+    },
+    {
+      "name": "Silver Coinage and Monetary Policy",
+      "relevance": 0.33
+    },
+    {
+      "name": "Federal Judicial System Reform and Court Congestion",
+      "relevance": 0.3
+    },
+    {
+      "name": "Consular Service Reform and Diplomatic Administration",
+      "relevance": 0.28
+    },
+    {
+      "name": "Geronimo Campaign and Apache Pacification",
+      "relevance": 0.25
+    },
+    {
+      "name": "International Copyright and Intellectual Property",
+      "relevance": 0.2
+    },
+    {
+      "name": "Postal Service Reform and Rate Management",
+      "relevance": 0.2
+    },
+    {
+      "name": "Freedman's Savings Bank Depositor Relief",
+      "relevance": 0.15
+    },
+    {
+      "name": "Samoan Islands and Pacific Power Competition",
+      "relevance": 0.15
+    },
+    {
+      "name": "Panama Canal Zone and Colombian Relations",
+      "relevance": 0.12
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grover Cleveland",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Panama",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Statue of Liberty",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Canada",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "British North America",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "British Columbia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Hawaii",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Dutch East Indies",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Persia (Teheran)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Siberia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Samoa",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "King Malietoa",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Ottoman Empire (Sublime Porte)",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Turkey",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Caracas Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of the Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "United States Army",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "United States Navy",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Attorney-General",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Pension Bureau",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Commissioner of the General Land Office",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "General Geronimo",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Miles",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Crook",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Apache",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Fort Pickens",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Fort Marion",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Arizona",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "A. K. Cutting",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Jeannette expedition survivors",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Berne Copyright Convention",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Dawes-era Indian policy (allotment in severalty)",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Convention of 1818 (fisheries)",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Treaty of 1871 (fisheries)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Chinese Exclusion Convention of 1880",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Reciprocity Treaty of 1875 (Hawaii)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Compulsory Silver Coinage Act of 1878",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Homestead Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Preemption Act of 1841",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Desert Land Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Timber Culture Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Freedman's Savings and Trust Company",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Pacific Railroad subsidized roads",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Labor Bureau",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "American citizenship",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Free trade and tariff reform",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Civil service reform",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Indian reservations",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Public domain / public lands",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Bogota",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Madrid",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Havana",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Santiago",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Tokyo",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "New York Harbor",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region",
+      "mentions": 0
+    },
+    {
+      "name": "Gun Foundry Board",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Board on Fortifications",
+      "type": "institution",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "when more of the people's substance is exacted through the form of taxation than is necessary to meet the just obligations of the Government...such exaction becomes ruthless extortion and a violation of the fundamental principles of a free government.",
+      "startIndex": 14200,
+      "endIndex": 14420,
+      "significance": "The rhetorical centerpiece of the speech and of Cleveland's first-term economic philosophy. Labeling excess taxation 'ruthless extortion' is strikingly radical language for a Democratic president, foreshadowing his defining 1888 tariff reform campaign."
+    },
+    {
+      "text": "I express my unhesitating conviction that the intimacy of our relations with Hawaii should be emphasized...a stepping-stone to the growing trade of the Pacific...once relinquished, could only with difficulty be regained.",
+      "startIndex": 6800,
+      "endIndex": 7020,
+      "significance": "Articulates the commercial-strategic rationale for Hawaiian dominance that would lead to annexation in 1898, revealing the continuity of expansionist logic across administrations regardless of anti-imperialist rhetoric."
+    },
+    {
+      "text": "Barbarism and civilization can not live together. It is impossible that such incongruous conditions should coexist on the same soil.",
+      "startIndex": 28400,
+      "endIndex": 28540,
+      "significance": "Encapsulates the assimilationist ideology undergirding late 19th-century Indian policy, foreshadowing the Dawes Act of 1887. Reveals the era's confident Social Darwinist framework applied to indigenous peoples."
+    },
+    {
+      "text": "The men who fought side by side should stand side by side when they participate in a grateful nation's kind remembrance.",
+      "startIndex": 35800,
+      "endIndex": 35930,
+      "significance": "Articulates Cleveland's principle of pension equity against political favoritism — the moral basis for his controversial pension vetoes that made him both principled and politically vulnerable."
+    },
+    {
+      "text": "There is also a suspicion abroad that the surplus of our revenues indicates abnormal and exceptional business profits, which...increase without corresponding benefit to the people at large the vast accumulations of a few among our citizens.",
+      "startIndex": 14800,
+      "endIndex": 15040,
+      "significance": "Remarkably proto-Progressive language from a supposed Bourbon Democrat, directly linking the tariff system to wealth concentration — anticipating arguments that would not become mainstream for another generation."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Diplomatic Overview: Relations with Foreign Powers",
+      "sentiment": 0.2,
+      "intensity": 0.2
+    },
+    {
+      "section": "Chinese Persecution and Immigration Policy",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Fisheries Dispute with Canada and British Relations",
+      "sentiment": -0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Hawaii, Pacific Trade, and Hemispheric Relations",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Cutting Affair and Extraterritorial Jurisdiction Protest",
+      "sentiment": -0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Revenue Surplus and Tariff Reform — Core Economic Argument",
+      "sentiment": -0.4,
+      "intensity": 0.85
+    },
+    {
+      "section": "Public Debt, Silver Coinage, and Treasury Management",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Army, Navy, and Coastal Defense Deficiencies",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Indian Policy Reform and Assimilationist Vision",
+      "sentiment": 0,
+      "intensity": 0.6
+    },
+    {
+      "section": "Public Land Abuses and Homestead Reform",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Veterans Pensions and the Call for Equal Justice",
+      "sentiment": 0.1,
+      "intensity": 0.65
+    },
+    {
+      "section": "Civil Service Reform and Administrative Housekeeping",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing Appeal for Wise Legislative Action",
+      "sentiment": 0.4,
+      "intensity": 0.45
+    }
+  ],
+  "commitments": [
+    "Recommend extension of the Hawaii reciprocity treaty for a further seven years",
+    "Seek legislation to execute the Chinese convention of 1880 regarding the opium traffic",
+    "Pursue negotiations with Mexico for a new and enlarged treaty of commerce and navigation",
+    "Deny Mexico's claim to extraterritorial criminal jurisdiction over American citizens for acts committed on American soil",
+    "Recommend suspension of compulsory silver coinage under the Act of 1878",
+    "Recommend repeal of the preemption and timber-culture acts",
+    "Recommend amendment of homestead laws to prevent speculative commutation",
+    "Recommend repeal or amendment of the desert-land laws",
+    "Advocate reduction of tariff revenues to eliminate the unnecessary surplus",
+    "Recommend legislation authorizing an additional federal judge in the New York customs litigation district",
+    "Recommend erection of a federal penitentiary for United States prisoners",
+    "Propose reform of the federal judicial system to relieve court congestion",
+    "Recommend reorganization of Indian service to accelerate assimilation and allotment in severalty",
+    "Recommend payment by the Government of remaining 38% of Freedman's Savings Bank deposits",
+    "Recommend enactment of submarine cable convention legislation",
+    "Recommend establishment of a commission to supplement the Indian agency system",
+    "Recommend that the United States present a small naval vessel to Liberia for coast defense",
+    "Recommend expansion of free-delivery postal service",
+    "Recommend establishment of postal service to Argentina and Brazil",
+    "Renew recommendation for revision of citizenship and naturalization statutes",
+    "Recommend commencement of coastal fortification construction without further delay",
+    "Enforce removal of unlawful fences enclosing public lands",
+    "Recommend congressional action on pleuro-pneumonia in cattle affecting export commerce",
+    "Support adhesion to Berne international copyright convention pending congressional action",
+    "Advocate legislation expanding Labor Bureau with arbitration powers for interstate commerce disputes"
+  ],
+  "problemsIdentified": [
+    "Federal government collecting far more in tax revenue than needed for operations, creating an unjust surplus that amounts to 'ruthless extortion' of citizens",
+    "Anti-Chinese racial violence in western states and territories beyond control of local authorities, including in Alaska",
+    "Unresolved Anglo-American fisheries dispute threatening US fishing rights and bilateral relations",
+    "Hostile Apache depredations in Arizona under Geronimo lasting eighteen months before surrender",
+    "Mexico's assertion of extraterritorial criminal jurisdiction over American citizens for acts committed in the United States (Cutting Affair)",
+    "Defenseless condition of American seacoasts and lake frontiers against modern armored naval threats",
+    "United States Navy nearly entirely composed of obsolete wooden vessels with only three expected to remain serviceable in six years",
+    "Inability to produce armor and gun steel domestically for new naval vessels",
+    "Public lands being fraudulently accumulated in large holdings by wealthy speculators and foreign investors, defeating the homestead system",
+    "Unlawful fences still enclosing public domain despite executive proclamation ordering removal",
+    "Indian population in transitional state — reservation system inadequate to accelerate assimilation or reduce dependence on government rations",
+    "Pension system producing 131 different rates of pension and rampant inequality through political favoritism and special legislation",
+    "Fraudulent pension claims allowed due to political pressure and sentimental special legislation",
+    "United States prisoners held in 30+ scattered state institutions, beyond adequate federal control or reform",
+    "2,500 customs litigation suits pending in New York courts, many over 25 years old, threatening evidence loss",
+    "Compulsory silver coinage producing dollars worth only 72-78 cents intrinsically, with excess accumulating in Treasury vaults",
+    "Surplus revenue threatening either wasteful government expenditure or improper hoarding of circulating medium",
+    "Protective tariff forcing farmers and laborers to pay artificially elevated prices for necessaries of life",
+    "Pleuro-pneumonia among American cattle causing disastrous foreign trade restrictions",
+    "Freedman's Savings Bank depositors not yet made whole — 38% of deposits unpaid",
+    "Postal service running at deficit since 1883 rate reduction, though trend improving",
+    "Stability of Samoa threatened by weak native government and competing claims of Germany, Great Britain, and United States",
+    "Claims of American citizens against Chile unresolved since War of the Pacific",
+    "Chinese opium traffic unaddressed due to lack of implementing legislation",
+    "Liberia's sovereignty threatened by encroachment due to weakness and inability to police outlying territories",
+    "Mexico-US commercial relations hampered by absence of updated treaty covering alien rights, property, and navigation",
+    "Naturalized American citizens of German birth facing sojourn difficulties in Germany",
+    "Venezuela delaying ratification of convention to reopen Caracas Commission awards",
+    "Naturalization and citizenship statutes outdated with no central registration bureau",
+    "Federal judicial system overwhelmed and unable to handle volume of cases",
+    "District of Columbia bridges in dangerous disrepair",
+    "District of Columbia laws in uncertain and unsatisfactory condition requiring codification"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.65,
+    "international": 0.35
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Western States and Territories",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "region"
+    },
+    {
+      "name": "Isthmus of Panama",
+      "type": "region"
+    },
+    {
+      "name": "Bogota",
+      "type": "city"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "New York Harbor",
+      "type": "region"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "British North America",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "British Columbia",
+      "type": "region"
+    },
+    {
+      "name": "British Provinces",
+      "type": "region"
+    },
+    {
+      "name": "Hawaii",
+      "type": "country"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Tokyo",
+      "type": "city"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Africa (Dark Continent)",
+      "type": "continent"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Dutch East Indies",
+      "type": "region"
+    },
+    {
+      "name": "Persia (Tehran)",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Siberia",
+      "type": "region"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Samoa",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Antilles",
+      "type": "region"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Ottoman Empire (Turkey)",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Santiago",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Berne",
+      "type": "city"
+    },
+    {
+      "name": "Arizona",
+      "type": "state"
+    },
+    {
+      "name": "Fort Pickens",
+      "type": "region"
+    },
+    {
+      "name": "Fort Marion",
+      "type": "region"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "territory"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Australasia",
+      "type": "region"
+    },
+    {
+      "name": "Southern frontier",
+      "type": "region"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "Great Lakes frontier",
+      "type": "region"
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "speechId": "1864-abraham-lincoln",
+  "summary": "Lincoln's Fourth Annual Message, delivered in December 1864, is a war address at a pivotal inflection point: the Union is winning but the contest is not yet finished. Delivered weeks after Lincoln's decisive reelection and amid Sherman's March through Georgia, the speech balances exhaustive administrative reporting with urgent political argument. Lincoln covers foreign relations across Latin America, Asia, and Europe; presents detailed financial statistics on war expenditures and national debt; reviews the dramatic growth of the Navy; and catalogs western territorial expansion and immigration policy. But the speech's political core lies in two extraordinary passages: Lincoln's impassioned appeal to the House to pass the Thirteenth Amendment abolishing slavery, and his analysis of the election returns as proof of the Union's inexhaustible human and material resources. Lincoln explicitly rejects negotiation with Confederate leadership as futile while holding open the door of reconciliation to ordinary Southern soldiers. He reaffirms the Emancipation Proclamation as irrevocable. The speech is distinctive for its combination of bureaucratic granularity and philosophical depth, its use of election data as empirical argument, and its tone of resolute magnanimity — projecting strength without triumphalism, firmness without vindictiveness.",
+  "analysis": "Lincoln's Fourth Annual Message occupies a singular position in the SOTU corpus: it is simultaneously the most data-dense of his four addresses and the most philosophically charged. The tension between these registers — between columns of receipts and disbursements and meditations on the will of the majority — is not accidental. Lincoln is making an argument through form as well as content: the Republic's machinery still runs, its numbers still add up, its institutions still function even under the strain of the costliest war in American history. The sheer accumulation of statistics (671 naval vessels, 4,610 guns, $1,740,690,489.49 in public debt, 4,015,773 votes cast) functions rhetorically as a refutation of Confederate claims that the Union was exhausted and collapsing.\n\nThe most historically consequential section is Lincoln's appeal for the Thirteenth Amendment. His argument is subtle and constitutionally sophisticated: he does not claim the election imposed a mandate on individual members to change their votes, but rather that the election results constitute 'the voice of the people now for the first time heard upon the question' — slavery having never been a direct referendum subject before. He then presses a pragmatic case: the next Congress will pass it anyway, so why not now? This is Lincoln at his most lawyerly and most democratic simultaneously — respecting legislative independence while applying maximum political pressure.\n\nThe rejection-of-negotiation passage is equally remarkable. Lincoln reduces the conflict to an almost geometric axiom: 'He would accept nothing short of severance of the Union, precisely what we will not and can not give.' The identification of Jefferson Davis as the irreducible obstacle — 'He can not voluntarily reaccept the Union' — while simultaneously holding open reconciliation for ordinary Confederate soldiers anticipates the 'malice toward none' framework of the Second Inaugural two months later. Lincoln is already drafting the intellectual architecture of Reconstruction.\n\nThe speech's treatment of race and empire deserves notice. The proposal to furnish Liberia with a gunboat — framed partly as an anti-slave-trade measure — reflects Lincoln's continuing, if evolving, engagement with colonization thinking, even as he simultaneously presses for permanent emancipation at home. The observations on China 'accepting' Western commercial norms and Japan's 'inconstant and capricious' treaty compliance reveal a confident civilizational hierarchy that will underpin American foreign policy for decades.\n\nThe western expansion passages are strikingly dissonant against the war's backdrop. Nevada's statehood, the Pacific Railroad's westward progress, mineral discoveries in the Sierra Nevada and Rockies — all described with an almost breezy optimism, as if a second American boom were proceeding in parallel with the slaughter. Lincoln's observation that 'the steady expansion of population, improvement, and governmental institutions over the new and unoccupied portions of our country have scarcely been checked' by the Civil War is both empirically interesting and ideologically revealing: expansion is naturalized as a force of Providence operating independently of political crisis.\n\nThe famous vote-count table embedded in the text — comparing 1860 and 1864 state-by-state totals — is unprecedented in SOTU history. Lincoln is using the address as a vehicle for statistical argument, essentially publishing an empirical brief against defeatism. The conclusion — 'The national resources, then, are unexhausted, and, as we believe, inexhaustible' — reads as both a military assessment and a theological claim about the American experiment itself.",
+  "topics": [
+    {
+      "name": "Thirteenth Amendment and Constitutional Abolition of Slavery",
+      "relevance": 0.88
+    },
+    {
+      "name": "Civil War Military Progress and Union Strategy",
+      "relevance": 0.82
+    },
+    {
+      "name": "War Finance, National Debt, and Taxation",
+      "relevance": 0.72
+    },
+    {
+      "name": "Rejection of Peace Negotiations and Terms of Reunion",
+      "relevance": 0.7
+    },
+    {
+      "name": "1864 Election Results as Democratic Mandate",
+      "relevance": 0.65
+    },
+    {
+      "name": "Naval Expansion and Blockade Operations",
+      "relevance": 0.58
+    },
+    {
+      "name": "National Banking System and Currency Reform",
+      "relevance": 0.45
+    },
+    {
+      "name": "Western Territorial Expansion, Settlement, and Statehood",
+      "relevance": 0.42
+    },
+    {
+      "name": "Transcontinental Railroad and Telegraph Infrastructure",
+      "relevance": 0.38
+    },
+    {
+      "name": "Immigration Policy and Immigrant Protection",
+      "relevance": 0.32
+    },
+    {
+      "name": "Latin American Diplomacy and Neutrality",
+      "relevance": 0.3
+    },
+    {
+      "name": "Relations with Great Britain and Canadian Border Security",
+      "relevance": 0.28
+    },
+    {
+      "name": "Emancipation Proclamation Reaffirmation and Slavery Policy",
+      "relevance": 0.55
+    },
+    {
+      "name": "Indian Affairs and Native American Policy",
+      "relevance": 0.22
+    },
+    {
+      "name": "Pension System for Soldiers, Widows, and Orphans",
+      "relevance": 0.2
+    },
+    {
+      "name": "Liberia, African Diplomacy, and the Slave Trade",
+      "relevance": 0.18
+    },
+    {
+      "name": "Commerce with Asia: China, Japan, and Treaty Relations",
+      "relevance": 0.15
+    },
+    {
+      "name": "Loyal State Government Reconstruction in the South",
+      "relevance": 0.35
+    },
+    {
+      "name": "Public Lands, Homestead Act, and Mineral Discoveries",
+      "relevance": 0.25
+    }
+  ],
+  "entities": [
+    {
+      "name": "Abraham Lincoln",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jefferson Davis",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "General Sherman",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Agricultural Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Thirteenth Amendment",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Emancipation Proclamation",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Homestead Law",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "National Banking System",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Reciprocity Treaty of 1854",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Argentina",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Paraguay",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "San Salvador",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "San Domingo",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Canada",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Nevada",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Idaho",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Montana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Arkansas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Louisiana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Missouri",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Kentucky",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Tennessee",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Maryland",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Oregon",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "California",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "slavery",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "the insurgents",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "the rebellion",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "national authority",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "amnesty and pardon",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "public debt",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Pacific Railroad",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Hudson's Bay Company",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Puget's Sound Agricultural Company",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "brig Macedonian",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "San Juan River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Aves Island",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Bering Strait",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Sierra Nevada",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Omaha City",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Sacramento",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Truckee River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Kansas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Providence",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Almighty God",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "the Barbary Powers",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Norfolk",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Fernandina",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Pensacola",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Washington Aqueduct",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "the Capitol",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "He would accept nothing short of severance of the Union, precisely what we will not and can not give. His declarations to this effect are explicit and oft repeated. He does not attempt to deceive us.",
+      "startIndex": 14200,
+      "endIndex": 14400,
+      "significance": "Lincoln's definitive rejection of peace negotiations, framing the conflict as geometrically irresolvable at the leadership level while leaving reconciliation open to ordinary Confederate soldiers. Anticipates the Second Inaugural's framework."
+    },
+    {
+      "text": "I venture to recommend the reconsideration and passage of the measure at the present session...may we not agree that the sooner the better?",
+      "startIndex": 11800,
+      "endIndex": 12000,
+      "significance": "Lincoln's appeal to the House to pass the Thirteenth Amendment, using the 1864 election result as democratic warrant — a pivotal moment in constitutional and legislative history."
+    },
+    {
+      "text": "I retract nothing heretofore said as to slavery. I repeat the declaration made a year ago, that 'while I remain in my present position I shall not attempt to retract or modify the emancipation proclamation'",
+      "startIndex": 15800,
+      "endIndex": 16000,
+      "significance": "Unequivocal reaffirmation of the Emancipation Proclamation as irrevocable, delivered with personal moral force — Lincoln making clear he will not be the instrument of re-enslavement."
+    },
+    {
+      "text": "The national resources, then, are unexhausted, and, as we believe, inexhaustible. The public purpose to reestablish and maintain the national authority is unchanged, and, as we believe, unchangeable.",
+      "startIndex": 13900,
+      "endIndex": 14100,
+      "significance": "The rhetorical climax of Lincoln's refutation of Confederate and Copperhead claims of Northern exhaustion — a declaration of infinite resolve backed by the statistical evidence of the preceding paragraphs."
+    },
+    {
+      "text": "Maryland is secure to liberty and union for all the future. The genius of rebellion will no more claim Maryland.",
+      "startIndex": 11200,
+      "endIndex": 11350,
+      "significance": "One of the speech's most vivid literary passages — Lincoln's relief at Maryland's constitutional abolition of slavery rendered in almost biblical language, signaling the beginning of the Union's reconsolidation."
+    },
+    {
+      "text": "I regard our immigrants as one of the principal replenishing streams which are appointed by Providence to repair the ravages of internal war and its wastes of national strength and health.",
+      "startIndex": 7800,
+      "endIndex": 8000,
+      "significance": "A striking formulation of immigration as providential national renewal — framing demographic replenishment as a theological argument, and notable for its explicit rejection of forced military conscription of immigrants."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening thanksgiving and survey of foreign relations",
+      "sentiment": 0.4,
+      "intensity": 0.2
+    },
+    {
+      "section": "Latin American and global diplomacy — routine, optimistic",
+      "sentiment": 0.45,
+      "intensity": 0.15
+    },
+    {
+      "section": "Canadian border tensions and Great Britain — measured concern",
+      "sentiment": -0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Immigration, financial statistics, and national banking — administrative confidence",
+      "sentiment": 0.35,
+      "intensity": 0.2
+    },
+    {
+      "section": "Navy, war expenditures, and military strength — pride and resolve",
+      "sentiment": 0.5,
+      "intensity": 0.45
+    },
+    {
+      "section": "Western expansion, statehood, and territorial growth — optimistic nation-building",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "Sherman's March and Reconstruction of loyal state governments — cautious hope",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Appeal for Thirteenth Amendment — urgent, philosophically charged",
+      "sentiment": 0.55,
+      "intensity": 0.75
+    },
+    {
+      "section": "Election results as proof of inexhaustible Union strength — triumphant empiricism",
+      "sentiment": 0.7,
+      "intensity": 0.65
+    },
+    {
+      "section": "Rejection of negotiation and terms of peace — grave, resolute, morally absolute",
+      "sentiment": -0.2,
+      "intensity": 0.85
+    },
+    {
+      "section": "Reaffirmation of emancipation and closing declaration of resolve",
+      "sentiment": 0.3,
+      "intensity": 0.9
+    }
+  ],
+  "commitments": [
+    "Recommend reconsideration and passage of the Thirteenth Amendment abolishing slavery in the current session of Congress",
+    "Furnish the Republic of Liberia with a gunboat at moderate cost, to be reimbursed by installments",
+    "Maintain neutrality in the Mexican civil war",
+    "Give six months' notice of intent to increase naval armament on the Great Lakes if border incursions from Canada continue",
+    "Propose legislation to prevent foreign slave traders from acquiring domicile in the United States",
+    "Continue administering pension payments to invalid soldiers, widows, orphans, and dependent mothers",
+    "Recommend amendment to the immigration act to prevent fraud against new immigrants",
+    "Seek further legislation to increase the proportion of war expenses met through taxation rather than borrowing",
+    "Propose that a limited amount of future public securities be held exempt from taxation to encourage broad public ownership of the national debt",
+    "Not retract or modify the Emancipation Proclamation and not return to slavery any person made free by it",
+    "Continue offering amnesty and pardon to Confederates who abandon armed resistance"
+  ],
+  "problemsIdentified": [
+    "Confederate leadership's absolute refusal to accept reunion, making negotiated peace impossible",
+    "The Thirteenth Amendment having failed the required two-thirds House vote at the prior session",
+    "Continued Confederate armed resistance despite the Union's demonstrated military superiority",
+    "Incursions and depredations by hostile actors harbored on the Canadian border threatening American life and property",
+    "Confederate disloyal emissaries attempting to entangle the United States in foreign wars through manipulation of belligerent status",
+    "Foreign slave traders seeking domicile and operations within the United States",
+    "Contraband trade through blockaded Confederate ports by foreign merchants",
+    "The rising national debt, projected to increase by approximately $500 million if the war continues another year",
+    "Insufficient taxation relative to war expenditures, requiring excessive reliance on borrowing",
+    "Fraudulent practices against immigrants on their way to and upon arrival in the United States",
+    "Incomplete organization of Idaho and Montana territories due to Indian hostilities and distance",
+    "Japan's 'inconstant and capricious' compliance with treaty obligations",
+    "Difficulties with the judicial consular establishment in China requiring legislative revision",
+    "Disruption of the interoceanic transit route through Central America",
+    "The need for a naval yard capable of constructing and repairing iron vessels",
+    "Ongoing civil war in Mexico and in the Spanish part of San Domingo without prospect of early resolution",
+    "The practical difficulty of amnesty processes being undermined by bad-faith actors among the insurgents"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.72,
+    "international": 0.28
+  },
+  "geographicReferences": [
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "San Juan River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Aves Island",
+      "type": "region"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Paraguay",
+      "type": "country"
+    },
+    {
+      "name": "San Salvador",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "San Domingo",
+      "type": "country"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Bering Strait",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "Barbary Powers",
+      "type": "region"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "inland sea of Japan",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "the Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Norfolk",
+      "type": "city"
+    },
+    {
+      "name": "Fernandina",
+      "type": "city"
+    },
+    {
+      "name": "Pensacola",
+      "type": "city"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "Nevada",
+      "type": "state"
+    },
+    {
+      "name": "Idaho",
+      "type": "territory"
+    },
+    {
+      "name": "Montana",
+      "type": "territory"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic States",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "Omaha City",
+      "type": "city"
+    },
+    {
+      "name": "Sacramento",
+      "type": "city"
+    },
+    {
+      "name": "Truckee River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Sierra Nevada",
+      "type": "region"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Kentucky",
+      "type": "state"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Maryland",
+      "type": "state"
+    },
+    {
+      "name": "Kansas",
+      "type": "state"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Connecticut",
+      "type": "state"
+    },
+    {
+      "name": "Delaware",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Indiana",
+      "type": "state"
+    },
+    {
+      "name": "Iowa",
+      "type": "state"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "Michigan",
+      "type": "state"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "New Hampshire",
+      "type": "state"
+    },
+    {
+      "name": "New Jersey",
+      "type": "state"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Ohio",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Rhode Island",
+      "type": "state"
+    },
+    {
+      "name": "Vermont",
+      "type": "state"
+    },
+    {
+      "name": "West Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Wisconsin",
+      "type": "state"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "the Southern states",
+      "type": "region"
+    },
+    {
+      "name": "the northern boundary of the United States",
+      "type": "region"
+    },
+    {
+      "name": "the western frontier",
+      "type": "region"
+    }
+  ]
+}

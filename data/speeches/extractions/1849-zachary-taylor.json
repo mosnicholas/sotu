@@ -1,0 +1,829 @@
+{
+  "speechId": "1849-zachary-taylor",
+  "summary": "Zachary Taylor's first and only Annual Message, delivered December 1849, arrives at a moment of profound national transformation. Delivered in writing to Congress (as was custom before Wilson), this speech confronts the United States' sudden emergence as a continental and Pacific power following the Mexican-American War and the California Gold Rush, while carefully sidestepping the explosive slavery question that was fracturing national politics. Taylor surveys an extraordinarily wide diplomatic canvas — from the Schleswig-Holstein war to Hungarian independence to Cuba filibustering to Central American canal routes — reflecting America's new global entanglements. Domestically, the speech's most consequential sections concern California and New Mexico statehood, where Taylor notably advocates letting territories draft their own constitutions before applying for admission, a position that implicitly avoided forcing the slavery debate into the territorial question. Taylor also addresses tariff reform, military expansion to defend new western frontiers, transcontinental railroad surveys, a Nicaragua canal treaty, postal reform, and the African slave trade. The speech is distinctive for its combination of expansive continental ambition with studied neutrality on the central crisis of the era, revealing a president trying to rise above sectionalism while the nation was careening toward it.",
+  "analysis": "Taylor's 1849 message is a remarkable document of American imperial adolescence — a speech by a nation that has just swallowed half a continent and is not yet sure what to do with it. The speech's geographic imagination alone is staggering: within a single address Taylor moves from the Schleswig-Holstein conflict to Hungarian Magyar patriots, from Cuban filibustering expeditions to Nicaragua canal concessions, from the Sandwich Islands (Hawaii) to the mineral valleys of California. This is not the America of Washington's Farewell Address warning against entangling alliances; this is an America that cannot avoid entanglement because its new Pacific coastline makes it a player in the commerce of Asia, and its citizens keep launching private military expeditions against Caribbean islands.\n\nThe speech's most historically revealing tension is between its nationalist bombast — 'the United States of America at this moment present to the world the most stable and permanent Government on earth' — and its studious silence on the slavery question that was, at that very moment, threatening to destroy that government. Taylor was a slaveholder who understood that the admission of California and New Mexico as free states (which their own constitutional conventions seemed likely to choose) would detonate the sectional crisis. His solution, stated gently here, was procedural: let the territories act for themselves, avoid 'exciting topics of a sectional character,' and quote Washington's warning against 'geographical discriminations.' This is a president governing in the shadow of a catastrophe he cannot name.\n\nThe Nicaragua canal passage is extraordinary for its proto-Monroe Doctrine expansiveness. Taylor envisions a multilateral guarantee of a neutral canal route — essentially inviting European powers to co-guarantee a waterway through Central America — while simultaneously insisting that no foreign power should 'occupy a position that would enable it hereafter to exercise so controlling an influence over the commerce of the world.' This tension between internationalism and hemispheric dominance would animate American foreign policy for the next century.\n\nTaylor's constitutional theory, articulated near the speech's end, is also worth noting: he explicitly circumscribes the veto power, promising to use it only against legislative encroachment on the executive or unconstitutional legislation — not as a policy tool. This reflects Whig constitutionalism's suspicion of executive overreach, the party doctrine Taylor nominally represented even as a military hero. The juxtaposition of this restrained constitutionalism with the closing, almost desperate paean to Union — 'its dissolution would be the greatest of calamities' — suggests a president who already senses the storm coming and can only clutch the founding documents against it.\n\nThe African slave trade passage is also revealing: Taylor calls it a 'barbarous traffic' and demands legislative remedy for American vessels' involvement, yet frames the problem narrowly as one of sea letters and registration evasion. He cannot say the word 'slavery' itself. The speech thus participates in the era's great linguistic repression — the thing that is destroying the republic cannot be spoken of directly in the republic's most important annual address.",
+  "topics": [
+    {
+      "name": "California and New Mexico Statehood and Territorial Organization",
+      "relevance": 0.18
+    },
+    {
+      "name": "Transcontinental and Interoceanic Canal and Railroad Routes",
+      "relevance": 0.14
+    },
+    {
+      "name": "Diplomatic Relations with European Powers and Neutral Posture",
+      "relevance": 0.12
+    },
+    {
+      "name": "Tariff Reform, Specific Duties, and Domestic Industry Protection",
+      "relevance": 0.08
+    },
+    {
+      "name": "African Slave Trade Suppression and Naval Enforcement",
+      "relevance": 0.07
+    },
+    {
+      "name": "Cuban Filibustering Expeditions and Neutrality Law Enforcement",
+      "relevance": 0.06
+    },
+    {
+      "name": "Western Frontier Defense and Military Expansion",
+      "relevance": 0.06
+    },
+    {
+      "name": "Mexican Boundary Survey and Treaty of Guadalupe Hidalgo Implementation",
+      "relevance": 0.06
+    },
+    {
+      "name": "Federal Treasury Deficit and Wartime Borrowing",
+      "relevance": 0.05
+    },
+    {
+      "name": "Hungarian Independence and American Sympathy for Liberal Nationalism",
+      "relevance": 0.04
+    },
+    {
+      "name": "Pacific Coast Commerce and Sandwich Islands Independence",
+      "relevance": 0.04
+    },
+    {
+      "name": "Postal Reform and Reduced Letter Rates",
+      "relevance": 0.04
+    },
+    {
+      "name": "Separation of Powers and Presidential Veto Restraint",
+      "relevance": 0.04
+    },
+    {
+      "name": "National Union, Sectionalism, and Preservation of Constitutional Government",
+      "relevance": 0.04
+    },
+    {
+      "name": "Agricultural Bureau Establishment and Federal Support for Farming",
+      "relevance": 0.03
+    },
+    {
+      "name": "California Mineral Lands, Gold Mining, and Branch Mint",
+      "relevance": 0.03
+    },
+    {
+      "name": "Seventh Census Organization and Statistical Data Collection",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Zachary Taylor",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "German Empire",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Kingdom of Prussia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Hungary",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "New Granada (Colombia)",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Republic of the Papal States",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "California",
+      "type": "region",
+      "mentions": 18
+    },
+    {
+      "name": "New Mexico",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "Oregon",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Sandwich Islands (Hawaii)",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of Guadalupe Hidalgo",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Act of Congress of April 20, 1818 (Neutrality Act)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Act of March 1, 1817 (Navigation Reciprocity)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of August 14, 1848 (California/Oregon postal provision)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of March 3, 1849 (Census Board)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of 1845 (Postal Rate Reduction)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of State",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of the Navy",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Bureau of Topographical Engineers",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "George W. Hopkins",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Donelson (Andrew Jackson Donelson)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Neutrality (American foreign policy principle)",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Magyar Patriots",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "African Slave Trade",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Isthmus of Panama",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Frankfort-on-the-Main",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Sub-treasury System",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Schleswig-Holstein War",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "New Orleans",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "San Francisco",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Panama Railroad",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua Canal",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Transcontinental Railroad",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Providence (Divine)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "Italian States",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Berlin",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Washington City (D.C.)",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Lisbon",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Caracas",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Bogota",
+      "type": "city",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "its dissolution would be the greatest of calamities, and to avert that should be the study of every American. Upon its preservation must depend our own happiness and that of countless generations to come.",
+      "startIndex": 21800,
+      "endIndex": 21998,
+      "significance": "Taylor's most direct statement on Union preservation, delivered at the outset of the decade that would end in secession. It serves as an implicit warning against sectionalism without naming slavery, reflecting the president's studied avoidance of the central controversy while acknowledging its threat."
+    },
+    {
+      "text": "we should abstain from the introduction of those exciting topics of a sectional character which have hitherto produced painful apprehensions in the public mind",
+      "startIndex": 14900,
+      "endIndex": 15060,
+      "significance": "Taylor's euphemistic but unmistakable reference to the slavery debate in the context of California and New Mexico statehood. His plea for sectional restraint encapsulates the Whig strategy of procedural avoidance that would ultimately fail, leading to the Compromise of 1850 under his successor."
+    },
+    {
+      "text": "Your attention is earnestly invited to an amendment of our existing laws relating to the African slave trade with a view to the effectual suppression of that barbarous traffic.",
+      "startIndex": 11200,
+      "endIndex": 11375,
+      "significance": "Taylor's strongest moral language in the speech, condemning the slave trade as 'barbarous' while carefully limiting discussion to the international trade rather than domestic slavery — a distinction that allowed condemnation without confronting the deeper crisis."
+    },
+    {
+      "text": "I thought it my duty, in accordance with the general sentiment of the American people, who deeply sympathized with the Magyar patriots, to stand prepared...to be the first to welcome independent Hungary into the family of nations.",
+      "startIndex": 10000,
+      "endIndex": 10228,
+      "significance": "An early articulation of American democratic solidarity with liberal nationalist movements in Europe — a posture that would recur throughout the 19th century. The Hungary episode reveals Taylor's understanding of America's ideological role as a model republic even while maintaining formal neutrality."
+    },
+    {
+      "text": "The work, if constructed under these guaranties, will become a bond of peace instead of a subject of contention and strife between the nations of the earth.",
+      "startIndex": 13200,
+      "endIndex": 13357,
+      "significance": "Taylor's vision for the Nicaragua canal as an instrument of international peace — an idealistic framing that prefigures the debates over the Panama Canal fifty years later, revealing how early American leaders connected commercial infrastructure with geopolitical order."
+    },
+    {
+      "text": "The check provided by the Constitution in the clause conferring the qualified veto will never be exercised by me except in the cases contemplated by the fathers of the Republic.",
+      "startIndex": 20500,
+      "endIndex": 20675,
+      "significance": "A significant Whig constitutional statement constraining presidential power, reflecting the party's foundational suspicion of executive overreach. This self-limitation would ironically constrain Taylor's ability to shape the looming crisis over California statehood and slavery."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Invocation of National Stability and Divine Favor",
+      "sentiment": 0.8,
+      "intensity": 0.5
+    },
+    {
+      "section": "Survey of European Diplomatic Relations and Neutrality Declarations",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Schleswig-Holstein Incident and Neutrality Law Enforcement",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Cuba Filibustering Expedition, Abduction Case, and Neutrality Upheld",
+      "sentiment": 0,
+      "intensity": 0.55
+    },
+    {
+      "section": "Hungarian Independence, American Sympathy, and Russian Intervention",
+      "sentiment": -0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Latin American Relations, Canal Routes, and Pacific Commerce",
+      "sentiment": 0.5,
+      "intensity": 0.5
+    },
+    {
+      "section": "Treasury, Tariff Reform, and Domestic Economic Recommendations",
+      "sentiment": 0.2,
+      "intensity": 0.3
+    },
+    {
+      "section": "California and New Mexico Statehood — Cautious Advocacy",
+      "sentiment": 0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Western Development — Railroads, Mining, Indian Affairs, Coastal Surveys",
+      "sentiment": 0.6,
+      "intensity": 0.45
+    },
+    {
+      "section": "Separation of Powers, Veto Restraint, and Constitutional Principles",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Closing Paean to Union and Warning Against Dissolution",
+      "sentiment": 0.6,
+      "intensity": 0.8
+    }
+  ],
+  "commitments": [
+    "Maintain strict American neutrality toward all belligerent foreign powers",
+    "Enforce neutrality laws against filibustering expeditions, including suppressing the Cuba expedition already underway",
+    "Pursue claims against Portugal through diplomatic channels and submit a special message to Congress on the matter",
+    "Negotiate a treaty with Nicaragua pledging U.S. protection for a privately-built interoceanic canal",
+    "Recommend California's admission as a state if its constitution conforms to U.S. constitutional requirements",
+    "Recommend New Mexico's eventual application for statehood be received favorably",
+    "Recommend a revision of the tariff with adoption of a specific duties system to protect domestic industry and augment revenue",
+    "Seek authority to borrow funds to cover the projected Treasury deficit of approximately $16.3 million",
+    "Recommend establishment of an agricultural bureau within the Department of the Interior",
+    "Recommend a geological and mineralogical survey of California mineral lands and their disposition by sale or lease",
+    "Recommend establishment of a branch mint in California",
+    "Recommend organization of commissions to examine land titles in California and New Mexico",
+    "Recommend a scientific reconnaissance of proposed transcontinental railroad routes before committing to construction",
+    "Recommend increase of Army corps at distant western posts",
+    "Recommend reorganization of naval officer grades and establishment of a retired officers list",
+    "Recommend reduction of single-letter postage to a uniform rate of 5 cents regardless of distance",
+    "Recommend amendment of laws governing the African slave trade to prevent abuse of sea letters by American-built vessels",
+    "Recommend appropriations for river and harbor improvements already begun",
+    "Recommend commissions to survey and bring public lands in California, New Mexico, and Oregon to market",
+    "Recommend that customs collections made by military authority in California be confirmed by Congress"
+  ],
+  "problemsIdentified": [
+    "Projected Treasury deficit of approximately $16.3 million resulting from Mexican War expenses and territorial purchases",
+    "American citizens and vessels clandestinely participating in the African slave trade through abuse of sea letters and foreign vessel sales",
+    "Private filibustering expeditions being organized within the United States against foreign nations, specifically Cuba",
+    "Absence of any civil government in California despite rapidly growing population, creating a legal vacuum",
+    "No formal German Empire government yet constituted, leaving American diplomatic representation in limbo",
+    "Portugal's prolonged failure to settle claims of American citizens, now rising to a grave diplomatic concern",
+    "Inadequacy of existing postal laws and infrastructure for California and Oregon given distance and cost of labor",
+    "No prohibition or criminal punishment in federal law for the forcible abduction of persons seeking asylum in the United States",
+    "Military establishment insufficient to defend the greatly extended western frontier acquired from Mexico",
+    "Controversy and disharmony in Army ranks over brevet and staff commissions affecting seniority and rank",
+    "Inadequate funding for the U.S.-Mexico boundary survey commission to complete its work",
+    "Risk that any foreign power gaining control over an interoceanic canal route could monopolize world commerce",
+    "Insufficient scientific knowledge of proposed transcontinental railroad routes to determine feasibility",
+    "Mail service across the Isthmus of Panama inadequate under the 1844 convention with New Granada",
+    "Venezuela's civil war having damaged rights of American citizens resident or trading there, requiring diplomatic redress",
+    "The sub-treasury system requiring important modifications if continued",
+    "No federal mechanism for validating existing Spanish and Mexican land titles in newly acquired territories",
+    "Introduction of sectional and slavery-related topics threatening national harmony during territorial admission debates",
+    "Indian agencies not yet adequately extended to cover new territories in the Southwest and Pacific regions"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany (German Empire)",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Hungary",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "New Granada (Colombia)",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Italy (Italian States)",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Papal States",
+      "type": "country"
+    },
+    {
+      "name": "California",
+      "type": "territory"
+    },
+    {
+      "name": "New Mexico",
+      "type": "territory"
+    },
+    {
+      "name": "Oregon",
+      "type": "territory"
+    },
+    {
+      "name": "Sandwich Islands",
+      "type": "territory"
+    },
+    {
+      "name": "Isthmus of Panama",
+      "type": "region"
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "San Francisco",
+      "type": "city"
+    },
+    {
+      "name": "San Diego",
+      "type": "city"
+    },
+    {
+      "name": "Frankfort-on-the-Main",
+      "type": "city"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Lisbon",
+      "type": "city"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Bogota",
+      "type": "city"
+    },
+    {
+      "name": "Rome",
+      "type": "city"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Queretaro",
+      "type": "city"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "Memphis",
+      "type": "city"
+    },
+    {
+      "name": "Washington City",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Chagres",
+      "type": "city"
+    },
+    {
+      "name": "Astoria",
+      "type": "city"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Indian Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Africa (West Africa)",
+      "type": "continent"
+    },
+    {
+      "name": "eastern Asia",
+      "type": "region"
+    },
+    {
+      "name": "Gila River valley",
+      "type": "region"
+    },
+    {
+      "name": "Sacramento River valley",
+      "type": "region"
+    },
+    {
+      "name": "San Joaquin River valley",
+      "type": "region"
+    },
+    {
+      "name": "upper Missouri",
+      "type": "region"
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "city"
+    },
+    {
+      "name": "Santa Fe",
+      "type": "city"
+    },
+    {
+      "name": "Salt Lake",
+      "type": "region"
+    },
+    {
+      "name": "Guasacualco River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "North America",
+      "type": "continent"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    }
+  ]
+}

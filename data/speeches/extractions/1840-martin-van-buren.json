@@ -1,0 +1,718 @@
+{
+  "speechId": "1840-martin-van-buren",
+  "summary": "Van Buren's Fourth Annual Message, delivered in December 1840, is simultaneously a valedictory and a defense. Having just lost the presidential election to William Henry Harrison, Van Buren uses this final address to justify his administration's fiscal record, vindicate the Independent Treasury, and reaffirm his opposition to both a national debt and a national bank. The speech unfolds against the backdrop of the Panic of 1837 and its prolonged economic aftermath, during which Van Buren's government navigated severe revenue shortfalls without resorting to deficit spending or rechartering a central bank. Diplomatically, the address reviews the state of American relations with Britain (particularly the unresolved Maine boundary dispute), Europe, Latin America, and Texas. Militarily, it confronts the intractable Seminole War in Florida, noting years of costly and inconclusive operations. A brief but striking section addresses the African slave trade, with Van Buren unusually calling for prohibition of American commercial dealings with slave factories on the African coast. The speech's distinctive quality lies in its self-conscious, even defensive, comprehensiveness — a president marshaling evidence that the principles he championed worked, in what amounts to a closing argument before the court of history.",
+  "analysis": "Van Buren's final annual message is a peculiarly melancholy document, composed by a president who knows he has been repudiated at the polls. The Log Cabin campaign of 1840 had routed him, and yet the speech contains no direct acknowledgment of political defeat. Instead, it is structured as a sustained brief for Jacksonian fiscal orthodoxy — a nearly encyclopedic argument that the combination of the Independent Treasury, debt aversion, constitutional restraint, and rejection of a national bank had proven itself in practice, under conditions more adverse than any peacetime administration had previously faced. This retrospective quality is what makes the speech historically rich: Van Buren is not proposing a future but defending a legacy.\n\nThe most intellectually substantial sections concern public finance. Van Buren's attack on national debt is not merely conventional fiscal conservatism — it is a theory of republican sociology. He argues that debt creates a class of domestic and foreign creditors whose interests structurally diverge from those of citizens, that foreign stockholders who hold American securities gain leverage over American domestic policy, and that debt invariably breeds extravagance, patronage, and the corruption of republican institutions. This anticipates debates that would recur throughout the nineteenth and twentieth centuries. His characterization of states already mortgaged to European creditors — paying twelve million annually in interest — speaks directly to a crisis of state-level debt that was already beginning to produce state defaults in the early 1840s.\n\nThe anti-bank argument is equally revealing. Van Buren frames the Bank of the United States not merely as unconstitutional but as a political threat to democratic self-governance — a 'concentrated money power' capable of defeating 'the political power of the people themselves.' The rhetorical intensity here is striking; this is among the most forceful anti-Bank passages in any presidential address, going further than even Jackson's famous veto message in its systemic critique. Yet the speech was delivered after the political battle was essentially over, which gives it a quality of theoretical retrospection rather than active combat.\n\nThe treatment of Indigenous peoples is deeply troubling to modern readers but historically instructive. Van Buren claims the removal of over 40,000 Indians as an administrative success and characterizes it as 'eminently beneficial to that people' — a phrase of breathtaking paternalism. The Seminole War is framed not as a moral catastrophe but as a logistical frustration, attributing its duration to 'the wily character of the savages.' The contrast between this language and the careful, legalistic diplomacy he employs with European nations reveals the profound asymmetry in how the administration conceived of sovereignty and rights.\n\nThe slave trade passage near the speech's close is perhaps its most surprising element. Van Buren frames American moral leadership as requiring that the U.S. go further than other nations in prohibiting commercial dealings with African slave factories — not just the trade itself, but the supply chain enabling it. This sits awkwardly alongside an administration that systematically avoided any engagement with domestic slavery, revealing the era's characteristic compartmentalization: international condemnation of the trade coexisting with total silence on domestic institutions.\n\nDiplomatically, the Maine boundary dispute with Britain receives extended treatment, reflecting genuine anxiety about a potential military confrontation (the Aroostook War had nearly erupted two years earlier). Van Buren's careful navigation of this dispute, keeping negotiation alive while asserting American rights, illustrates his characteristic style: patient, legalistic, and averse to dramatic gestures. The mention of the Wilkes Expedition discovering Antarctica is a rare moment of genuine excitement in an otherwise sober document — the American republic briefly encountering the sublime.",
+  "topics": [
+    {
+      "name": "Independent Treasury System and Anti-Bank Fiscal Policy",
+      "relevance": 0.28
+    },
+    {
+      "name": "National Debt Aversion and Constitutional Spending Restraint",
+      "relevance": 0.2
+    },
+    {
+      "name": "Anglo-American Relations and Maine Boundary Dispute",
+      "relevance": 0.1
+    },
+    {
+      "name": "Seminole War and Military Operations in Florida",
+      "relevance": 0.09
+    },
+    {
+      "name": "Indian Removal and Western Resettlement",
+      "relevance": 0.07
+    },
+    {
+      "name": "African Slave Trade Suppression and Naval Enforcement",
+      "relevance": 0.06
+    },
+    {
+      "name": "Diplomatic Relations with European Powers and Commercial Treaties",
+      "relevance": 0.06
+    },
+    {
+      "name": "Latin American Claims, Treaties, and Diplomatic Relations",
+      "relevance": 0.05
+    },
+    {
+      "name": "Naval Activity and Global Commercial Protection",
+      "relevance": 0.04
+    },
+    {
+      "name": "Postal Service Finances and Reform",
+      "relevance": 0.03
+    },
+    {
+      "name": "Wilkes Exploring Expedition and Antarctic Discovery",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Martin Van Buren",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Maine",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Independent Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Texas",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Hannover",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Seminole Indians",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Paynes Landing",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of 1833",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "General Jesup",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "General Taylor",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Scott",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Armistead",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Clinch",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Eustis",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Gaines",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Governor Call",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General MacGrab",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Major Dade",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Thompson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Lieutenant Wilkes",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Lieutenant Hudson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Commodore Kearney",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Commander Aulick",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Fox",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Florida Territory",
+      "type": "region",
+      "mentions": 10
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "USS Constellation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Boston",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Yorktown",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Brig Dolphin",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Schooner Grampus",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Wilkes Exploring Expedition",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "National Debt",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Specie Payments",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Constitution",
+      "type": "legislation",
+      "mentions": 12
+    },
+    {
+      "name": "African slave trade",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "New Zealand",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Sandwich Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Superior",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Lake of the Woods",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Sabine River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Red River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 15
+    },
+    {
+      "name": "Army",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Navy",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Republican government",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Panic of 1837",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "European Governments",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Macedonia (ship)",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "when it had been so clearly demonstrated that a concentrated money power, wielding so vast a capital and combining such incalculable means of influence, may in those peculiar conjunctures to which this Government is unavoidably exposed prove an overmatch for the political power of the people themselves",
+      "startIndex": 18200,
+      "endIndex": 18460,
+      "significance": "The most radical formulation of the anti-Bank argument in any presidential address — framing the Bank not merely as unconstitutional but as capable of defeating democratic self-governance itself. Goes beyond Jackson's veto message in its systemic critique of concentrated financial power as a threat to popular sovereignty."
+    },
+    {
+      "text": "Never should a free people, if it be possible to avoid it, expose themselves to the necessity of having to treat of the peace, the honor, or the safety of the Republic with the governments of foreign creditors",
+      "startIndex": 12800,
+      "endIndex": 13010,
+      "significance": "A striking warning about foreign-held public debt as a threat to national sovereignty — anticipating later debates about foreign ownership of American obligations. Reveals the geopolitical dimension of Van Buren's fiscal conservatism."
+    },
+    {
+      "text": "Since the spring of 1837 more than 40,000 Indians have been removed to their new homes west of the Mississippi, and I am happy to add that all accounts concur in representing the result of this measure as eminently beneficial to that people.",
+      "startIndex": 28100,
+      "endIndex": 28340,
+      "significance": "Van Buren's self-congratulatory summary of Indian Removal, characterizing forced displacement of tens of thousands as beneficial to the displaced. The casual confidence of the framing reveals how thoroughly removal had been normalized within the administration's moral vocabulary."
+    },
+    {
+      "text": "I submit to your judgments whether this Government, having been the first to prohibit by adequate penalties the slave trade, the first to declare it piracy, should not be the first also to forbid to its citizens all trade with the slave factories on the coast of Africa",
+      "startIndex": 38600,
+      "endIndex": 38860,
+      "significance": "A surprisingly bold call to extend anti-slave-trade enforcement to the commercial supply chain supporting slave factories — an unusually assertive antislavery intervention for a president who systematically avoided domestic slavery questions. Historically undernoticed."
+    },
+    {
+      "text": "Bound by no entangling alliances, yet linked by a common nature and interest with the other nations of mankind, our aspirations are for the preservation of peace",
+      "startIndex": 2100,
+      "endIndex": 2265,
+      "significance": "A classic restatement of Washingtonian foreign policy doctrine — the echo of the Farewell Address is deliberate. The phrase 'entangling alliances' draws on Jefferson's inaugural formulation and places Van Buren within the canonical tradition of American non-entanglement."
+    },
+    {
+      "text": "a splendid government and an impoverished people",
+      "startIndex": 17900,
+      "endIndex": 17950,
+      "significance": "A memorable epigram summarizing Van Buren's theory of public debt's ultimate consequence — one of the most rhetorically polished phrases in the speech and a distillation of Jacksonian democratic theory about the relationship between government aggrandizement and popular welfare."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Thanksgiving and Peaceful International Standing",
+      "sentiment": 0.8,
+      "intensity": 0.4
+    },
+    {
+      "section": "Review of Diplomatic Relations with Britain and Europe",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Fiscal Crisis Narrative and Recovery from the Panic",
+      "sentiment": 0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Defense of Debt-Free Governance and Constitutional Restraint",
+      "sentiment": 0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Sustained Attack on National Banks and Concentrated Money Power",
+      "sentiment": -0.3,
+      "intensity": 0.85
+    },
+    {
+      "section": "Valedictory Vindication of Administration's Fiscal Principles",
+      "sentiment": 0.6,
+      "intensity": 0.7
+    },
+    {
+      "section": "Indian Removal Progress and Seminole War Difficulties",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Naval Affairs, Wilkes Expedition Discovery, and Postal Report",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "African Slave Trade and Call for Commercial Prohibition",
+      "sentiment": -0.2,
+      "intensity": 0.55
+    }
+  ],
+  "commitments": [
+    "Continue negotiation with Britain toward a final settlement of the Maine boundary dispute",
+    "Submit the Belgium commercial treaty to the Senate for ratification",
+    "Present the Portugal commerce and navigation treaty for Senate consideration",
+    "Dispatch the Hanoverian treaty ratification exchange via messenger to Berlin",
+    "Continue suppressing the African slave trade by maintaining naval vessels on the African coast",
+    "Propose to Congress that American citizens be prohibited from all trade with African slave factories",
+    "Resume the Maine-New Hampshire boundary survey commission in the next year",
+    "Pursue Treasury note redemption from accruing revenues without creating a permanent debt",
+    "Continue reduction of government expenditures to match reduced revenues",
+    "Seek congressional authorization to complete conditional purchases of marine hospital sites"
+  ],
+  "problemsIdentified": [
+    "Unresolved Maine-New Hampshire boundary dispute with Great Britain risking continued territorial friction",
+    "Unanswered British response to American arbitration proposal on Lake Superior to Lake of the Woods boundary",
+    "Revenue shortfalls persisting since the Panic of 1837 due to bank suspensions and reduced customs receipts",
+    "State governments deeply indebted to European creditors, paying twelve million annually in interest and inviting foreign interference",
+    "Intractable Seminole War in Florida continuing despite enormous military expenditure approaching fourteen million dollars",
+    "Unsettled claims of American citizens against the former Republic of Colombia",
+    "Brazil treaty of 1828 set to expire December 1841 leaving commercial relations without agreed framework",
+    "African slave trade continuing primarily under Portuguese colors with American flag prostituted to this use",
+    "American vessels and merchants supplying slave factories in Africa through ostensibly legitimate commerce",
+    "Post Office expenditures exceeding revenues due to expanded mail routes and commercial depression",
+    "State debts threatening to impose double taxation on citizens if Federal government adds its own debt burden",
+    "Risk that return to bank-dependent fiscal management would reproduce the speculative cycle that caused the Panic"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "New Hampshire",
+      "type": "state"
+    },
+    {
+      "name": "Florida",
+      "type": "territory"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Hannover",
+      "type": "country"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Lisbon",
+      "type": "city"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "country"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Sabine River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Red River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Superior",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake of the Woods",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Indian seas",
+      "type": "region"
+    },
+    {
+      "name": "Sandwich Islands",
+      "type": "region"
+    },
+    {
+      "name": "Society Islands",
+      "type": "region"
+    },
+    {
+      "name": "New Zealand",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Bay of Islands",
+      "type": "region"
+    },
+    {
+      "name": "West (Indian territory)",
+      "type": "region"
+    },
+    {
+      "name": "British Provinces",
+      "type": "region"
+    },
+    {
+      "name": "Antarctica (new continent)",
+      "type": "continent"
+    },
+    {
+      "name": "the frontier",
+      "type": "region"
+    }
+  ]
+}

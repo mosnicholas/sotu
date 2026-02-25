@@ -1,0 +1,866 @@
+{
+  "speechId": "1879-rutherford-b-hayes",
+  "summary": "Hayes's Third Annual Message (December 1879) is delivered at a moment of genuine national optimism following economic recovery after the long depression triggered by the Panic of 1873. The speech's central accomplishment is celebrating the successful resumption of specie payments under the Resumption Act — the return of paper currency to gold convertibility — which Hayes presents as vindicating sound-money Republicanism and restoring American creditworthiness in global markets. Beyond finance, the address ranges broadly across civil service reform (by far the most extensively developed domestic policy discussion), the 'Indian question' and allotment policy, polygamy enforcement in Utah, foreign relations spanning Europe, Latin America, East Asia, and the Pacific, and infrastructure needs including the Library of Congress, Washington Monument, and District of Columbia improvements. What makes the speech distinctive is its unusually sustained and philosophically serious treatment of civil service reform — Hayes devotes more intellectual energy to this subject than to any other, tracing the history of competitive examination systems in Britain, lamenting the partisan spoils system, and articulating a theory of meritocratic public service that anticipates the Pendleton Act of 1883. The speech reflects a president governing in the Reconstruction's aftermath, grappling with questions of citizenship, federal authority, and the limits of executive power.",
+  "analysis": "Hayes's 1879 Annual Message stands at a peculiar historical inflection point: the formal close of Reconstruction (Hayes had withdrawn federal troops from the South in 1877), the end of the long post-Civil War depression, and the beginning of what would become the Gilded Age's political and economic character. Reading the speech with the sweep of SOTU history in mind, several things emerge as genuinely remarkable.\n\nThe financial triumphalism with which the speech opens is not merely political boasting — it represents the resolution of one of the most consequential monetary debates in American history. The greenback question had torn the country apart since the Civil War: should paper money be pegged to gold, or could government fiat create legitimate currency? Hayes's celebration of resumption is ideologically charged, reflecting a hard-money orthodoxy that would remain contested through Bryan's 1896 cross-of-gold campaign. His warning about unlimited silver coinage — that the cheaper metal would drive out gold under Gresham's Law — shows genuine economic sophistication and anticipates precisely the bimetallic crisis that would come. The speech represents a moment when the sound-money view seemed to have won, though in reality the monetary debate had merely paused.\n\nThe civil service discussion is the speech's most intellectually ambitious section and one of the most extended treatments of administrative reform in SOTU history up to this point. Hayes essentially constructs a theory of bureaucratic neutrality — the idea that subordinate officials owe loyalty to their function rather than to the party that appointed them, and that their tenure should rest on competence rather than political allegiance. This is a genuinely new way of thinking about the federal government's relationship to politics, and Hayes frames it with unusual philosophical care. His invocation of Grant's 1870 message and the earlier Civil Service Commission under Dorman Eaton shows him positioning himself within a reform tradition, while his frustration that Congress refused to fund the Commission reveals the structural obstacle: congressional patronage interests had every incentive to block the reform he sought. Four years later, the Garfield assassination (motivated by a disappointed office-seeker) would create the political shock necessary to pass the Pendleton Act.\n\nThe 'Indian policy' section reveals the characteristic late-19th century paternalism that would culminate in the Dawes Act of 1887. Hayes endorses allotment — breaking up communal reservation lands into individual farm plots — with genuine humanitarian conviction, framing it as civilizational uplift. The reference to Carlisle Indian School (just established in 1879) and Hampton Institute shows the assimilationist project in its institutional infancy. Hayes is not cynical here; he genuinely believes individual land ownership and English education will benefit Native peoples. But the policy he recommends will prove catastrophic, reducing Indian landholding by approximately two-thirds in the decades following the Dawes Act.\n\nThe Utah polygamy section is fascinating as a case study in the tension between religious freedom and federal law. Hayes frames the Supreme Court's ruling in Reynolds v. United States (1878) — that religious belief does not exempt one from general laws — as removing the last obstacle to enforcement, and recommends potentially disenfranchising polygamists. The willingness to use citizenship rights as a coercive instrument reveals how elastic civil rights concepts remained even for a president who elsewhere champions voting rights for Black Americans.\n\nThe foreign policy sections, while occupying less rhetorical space, are globally ambitious. The Nicaragua canal discussion is prescient — Hayes sees the canal as strategically vital and implicitly American in its orientation, foreshadowing the Monroe Doctrine expansionism of later decades. His mention of Pago Pago and Samoa signals the very first steps of American Pacific imperialism. The recognition of Roumania and Serbia as new post-Ottoman sovereignties reflects the reshuffling of European order after the Congress of Berlin. The speech thus captures a United States beginning to think in genuinely global terms while still describing itself primarily as a continental republic.",
+  "topics": [
+    {
+      "name": "Resumption of Specie Payments and Hard Money Policy",
+      "relevance": 0.18
+    },
+    {
+      "name": "Civil Service Reform and the Spoils System",
+      "relevance": 0.22
+    },
+    {
+      "name": "National Debt Reduction and Federal Fiscal Management",
+      "relevance": 0.1
+    },
+    {
+      "name": "Silver Coinage and Bimetallic Currency Debate",
+      "relevance": 0.08
+    },
+    {
+      "name": "Indian Policy, Land Allotment, and Assimilation",
+      "relevance": 0.1
+    },
+    {
+      "name": "Polygamy Enforcement in Utah Territory",
+      "relevance": 0.05
+    },
+    {
+      "name": "Voting Rights, Electoral Integrity, and Reconstruction's Legacy",
+      "relevance": 0.06
+    },
+    {
+      "name": "Foreign Relations with European Powers",
+      "relevance": 0.05
+    },
+    {
+      "name": "Latin American Diplomacy and Inter-Oceanic Canal",
+      "relevance": 0.05
+    },
+    {
+      "name": "Trans-Pacific Relations and Pacific Territorial Expansion",
+      "relevance": 0.03
+    },
+    {
+      "name": "Army Funding, Military Operations, and Indian Wars",
+      "relevance": 0.03
+    },
+    {
+      "name": "Postal Service Operations and Mail Infrastructure",
+      "relevance": 0.03
+    },
+    {
+      "name": "Alaska Governance and Territorial Administration",
+      "relevance": 0.02
+    },
+    {
+      "name": "Library of Congress, Washington Monument, and DC Infrastructure",
+      "relevance": 0.03
+    },
+    {
+      "name": "Agriculture Promotion and Department of Agriculture Expansion",
+      "relevance": 0.03
+    },
+    {
+      "name": "Public Lands Timber Protection and Forest Conservation",
+      "relevance": 0.02
+    },
+    {
+      "name": "Federal Judiciary Capacity and Circuit Court Reform",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rutherford B. Hayes",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Forty-sixth Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Resumption Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "United States notes",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 9
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "British India",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Partisan Spoils System",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Pendleton Civil Service Act (anticipated)",
+      "type": "legislation",
+      "mentions": 0
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Utah Territory",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Polygamy",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Hampton Normal and Agricultural Institute",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Carlisle Indian School",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Ute tribe",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Apache tribe",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Victoria (Mescalero Apache leader)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "James B. Eads",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Bureau of Education",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Smithsonian Institution",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Library of Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Washington National Monument",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Samoa",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Pago-Pago harbor",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Switzerland",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Germany (German Empire)",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Turkey",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Romania",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Serbia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Greece",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Washington",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Dawes Allotment Policy (anticipated)",
+      "type": "concept",
+      "mentions": 0
+    },
+    {
+      "name": "Elective Franchise",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua Canal",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "South Pass of the Mississippi River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "White River Ute Reservation",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mescalero Agency",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fortune Bay",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Lew Chew Islands (Ryukyu Islands)",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Rio Grande",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Railway Mail Service",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Ulysses S. Grant (predecessor)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "General of the Army",
+      "type": "institution",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "It is my firm conviction that the issue of legal-tender paper money based wholly upon the authority and credit of the Government, except in extreme emergency, is without warrant in the Constitution",
+      "startIndex": 3820,
+      "endIndex": 4010,
+      "significance": "Hayes articulates a constitutional hard-money doctrine, asserting that greenbacks were a wartime emergency measure never intended as permanent currency — a position that anchored sound-money Republican orthodoxy and framed the ongoing monetary debate."
+    },
+    {
+      "text": "The authority of appointment and removal is not a perquisite, which may be used to aid a friend or reward a partisan, but is a trust, to be exercised in the public interest",
+      "startIndex": 12800,
+      "endIndex": 12975,
+      "significance": "A concise articulation of Hayes's civil service philosophy — anticipating the Pendleton Act of 1883 and representing a fundamental reconceptualization of public office from political reward to public trust."
+    },
+    {
+      "text": "Every citizen has an equal right to the honor and profit of entering the public service of his country. The only just ground of discrimination is the measure of character and capacity",
+      "startIndex": 13200,
+      "endIndex": 13385,
+      "significance": "A meritocratic declaration that frames civil service reform in the language of equal rights, rhetorically linking administrative reform to the era's broader civil rights discourse."
+    },
+    {
+      "text": "the practice of making levies for party purposes upon the salaries of officers is highly demoralizing to the public service and discreditable to the country",
+      "startIndex": 16100,
+      "endIndex": 16260,
+      "significance": "Direct condemnation of the practice of political assessments — requiring government employees to donate a portion of their salary to the party — a major reform target that would be outlawed by the Pendleton Act."
+    },
+    {
+      "text": "It is not doubted that should the work be undertaken under the protective auspices of the United States...the capital for its completion would be readily furnished",
+      "startIndex": 20800,
+      "endIndex": 20975,
+      "significance": "Hayes's endorsement of an American-controlled Nicaragua canal establishes a hemispheric Monroe Doctrine posture toward canal construction that foreshadows Roosevelt's Panama Canal diplomacy two decades later."
+    },
+    {
+      "text": "settle the Indians upon farm lots in severalty, to give them title in fee to their farms, inalienable for a certain number of years",
+      "startIndex": 26400,
+      "endIndex": 26545,
+      "significance": "Hayes explicitly previews what will become the Dawes Severalty Act of 1887 — the allotment policy that will devastate Native land holdings — presented here with genuine humanitarian conviction as civilizational uplift."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Congratulation and Financial Triumph",
+      "sentiment": 0.8,
+      "intensity": 0.6
+    },
+    {
+      "section": "Specie Resumption, Trade Balance, and Debt Reduction",
+      "sentiment": 0.75,
+      "intensity": 0.55
+    },
+    {
+      "section": "Silver Coinage Warning and Legal Tender Critique",
+      "sentiment": 0.1,
+      "intensity": 0.65
+    },
+    {
+      "section": "Utah Polygamy — Moral Urgency and Federal Authority",
+      "sentiment": -0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Voting Rights and Reconstruction's Unfinished Business",
+      "sentiment": 0.2,
+      "intensity": 0.75
+    },
+    {
+      "section": "Civil Service Reform — Philosophical and Historical Development",
+      "sentiment": 0.15,
+      "intensity": 0.7
+    },
+    {
+      "section": "Foreign Relations Survey — Measured Optimism",
+      "sentiment": 0.45,
+      "intensity": 0.4
+    },
+    {
+      "section": "Indian Policy, Allotment, and Western Settlement Pressures",
+      "sentiment": 0.2,
+      "intensity": 0.55
+    },
+    {
+      "section": "Departmental Reports — Army, Navy, Post Office, Treasury",
+      "sentiment": 0.4,
+      "intensity": 0.25
+    },
+    {
+      "section": "Agriculture, Education, Infrastructure, and National Institutions",
+      "sentiment": 0.6,
+      "intensity": 0.45
+    }
+  ],
+  "commitments": [
+    "Maintain existing sinking fund laws to extinguish the national debt within a limited period",
+    "Refund the maturing national debt at 4 percent interest to save approximately $11 million annually",
+    "Recommend legislation authorizing the Secretary of the Treasury to suspend silver dollar coinage if market value diverges from gold",
+    "Pursue firm and effective enforcement of anti-polygamy law in Utah Territory, including possible disenfranchisement of violators",
+    "Request Congress appropriate funds to resume the work of the Civil Service Commission",
+    "Enact legislation giving individual Indians fee-simple title (inalienable for 25 years) to allotted farm lands",
+    "Extend homestead act benefits to Indians who demonstrate self-sufficiency and detach from tribal relations",
+    "Protect Indian Territory from unauthorized settlement by non-Indians using executive and military power",
+    "Pursue negotiation with China regarding emigration of Chinese subjects to the United States",
+    "Extend good offices to China and Japan for peaceful resolution of the Lew Chew Islands dispute",
+    "Pursue legislation for organized civil government and basic law enforcement in Alaska Territory",
+    "Request appropriation for construction of a fireproof Library of Congress building",
+    "Continue and complete strengthening of the Washington Monument foundation",
+    "Provide appropriations for reclamation of Potomac marshes and repair of Washington DC streets",
+    "Support legislation enabling government to sell timber from public lands without conveying fee title",
+    "Expand the Department of Agriculture with a laboratory, veterinary division, and forestry division",
+    "Provide immediate appropriation for payment of US marshals and deputies denied compensation"
+  ],
+  "problemsIdentified": [
+    "Unlimited silver coinage threatening to drive out gold and undermine currency equivalence under Gresham's Law",
+    "Continued circulation of Civil War-era legal tender notes lacking constitutional basis in peacetime",
+    "Nearly $792 million in national debt maturing within two years, bearing 5-6 percent interest",
+    "Widespread violation of anti-polygamy laws in Utah Territory by prominent citizens with impunity for 17 years",
+    "Suppression and interference with the free exercise of voting rights in elections",
+    "Partisan spoils system corrupting federal appointments and creating mischievous political activity by officers",
+    "Political assessments (forced salary contributions to parties) demoralizing the public service",
+    "Congress's refusal to fund Civil Service Commission, leaving competitive examinations unsupported",
+    "Indian warfare in Colorado (White River Ute Reservation) and New Mexico (Mescalero Apache under Victoria)",
+    "Unauthorized settlement attempts in Indian Territory by land-hungry settlers from western states",
+    "Increasing pressure on Indian Territory from surrounding population growth making current reservation system unsustainable",
+    "No organized civil law or law enforcement authority in Alaska Territory",
+    "Supreme Court and circuit courts facing serious case backlogs threatening timely justice",
+    "Congress failed to appropriate funds for US marshals, leaving them uncompensated since June 30",
+    "No appropriation for enforcement of voting rights laws, though congressional elections approaching",
+    "Library of Congress lacking fireproof and adequate physical accommodations for growing collections",
+    "Washington DC streets laid with wooden blocks now decayed and dangerous to public health",
+    "Depredations on US public timber lands continuing, though somewhat reduced by prosecution efforts",
+    "American fishermen's rights violated by Canadian maritime provincial authorities at Fortune Bay"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.72,
+    "international": 0.28
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "British maritime provinces (Canada)",
+      "type": "region"
+    },
+    {
+      "name": "Fortune Bay",
+      "type": "region"
+    },
+    {
+      "name": "Australia",
+      "type": "country"
+    },
+    {
+      "name": "Sydney",
+      "type": "city"
+    },
+    {
+      "name": "Melbourne",
+      "type": "city"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "St. Pierre (French island)",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Greece",
+      "type": "country"
+    },
+    {
+      "name": "Athens",
+      "type": "city"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Turkey",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "New York City",
+      "type": "city"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Lew Chew Islands (Ryukyu Islands)",
+      "type": "region"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "region"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "country"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Samoa",
+      "type": "country"
+    },
+    {
+      "name": "Pago-Pago",
+      "type": "city"
+    },
+    {
+      "name": "Samoan Islands",
+      "type": "region"
+    },
+    {
+      "name": "Romania",
+      "type": "country"
+    },
+    {
+      "name": "Serbia",
+      "type": "country"
+    },
+    {
+      "name": "Alaska",
+      "type": "region"
+    },
+    {
+      "name": "Utah Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "territory"
+    },
+    {
+      "name": "White River Ute Reservation",
+      "type": "region"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "New Mexico",
+      "type": "territory"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Carlisle",
+      "type": "city"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "Forest Grove",
+      "type": "city"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region"
+    },
+    {
+      "name": "South Pass of the Mississippi",
+      "type": "region"
+    },
+    {
+      "name": "Washington DC",
+      "type": "city"
+    },
+    {
+      "name": "Potomac River",
+      "type": "region"
+    },
+    {
+      "name": "Western States",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "Southern States",
+      "type": "region"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "the Lakes (Great Lakes)",
+      "type": "region"
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "speechId": "1904-theodore-roosevelt",
+  "summary": "Theodore Roosevelt's Fourth Annual Message, delivered in December 1904, arrives at a pivotal moment: the year of his first full electoral mandate (he had assumed the presidency upon McKinley's assassination in 1901), and at the height of the Progressive Era's early energy. The speech is a sprawling, comprehensive document that reveals Roosevelt's governing philosophy in full: robust federal intervention in the industrial economy, vigorous conservation of natural resources, moral paternalism abroad and at home, and an assertive American role in world affairs. The speech's domestic core concerns the regulation of corporations and labor — Roosevelt articulates his 'Square Deal' framework without naming it as such, positioning the federal government as honest broker between capital and organized labor. The speech is distinctive for its extraordinary thematic breadth: railroad safety, forest reserves, irrigation, Washington D.C. housing reform, child labor, immigration and naturalization reform, Philippine governance, Alaskan development, the Monroe Doctrine's 'Roosevelt Corollary,' naval expansion, and the Russo-Japanese War all receive extended treatment. Roosevelt's voice is recognizable throughout — muscular, moralistic, confident, frequently invoking duty and righteousness — and the speech constitutes perhaps the fullest single expression of his Progressive nationalism.",
+  "analysis": "Roosevelt's 1904 Annual Message is a remarkable document for what it reveals about the structural transformation of the American presidency and the American state at the dawn of the twentieth century. Where Washington's annual messages ran to a few tightly organized pages focused on diplomacy and fiscal affairs, and where even Lincoln's wartime messages maintained a relatively constrained scope, Roosevelt sprawls across every dimension of national life with the confident energy of a man who believes the federal government has both the right and the obligation to shape American civilization. This expansiveness is itself the message.\n\nThe speech's most historically significant passage is its articulation of what would come to be called the Roosevelt Corollary to the Monroe Doctrine — the claim that the United States, in asserting hemispheric primacy, may be 'forced to the exercise of an international police power' when Latin American nations exhibit 'chronic wrongdoing or impotence.' This is a striking conceptual move: Roosevelt takes a doctrine originally conceived as defensive (keeping European powers out of the Western Hemisphere) and converts it into an affirmative interventionist license. The language of 'civilized' versus 'uncivilized' nations runs throughout the foreign policy sections, revealing the racial and evolutionary assumptions underwriting Progressive Era imperialism — assumptions that sit in fascinating and uncomfortable tension with Roosevelt's relatively enlightened rhetoric about immigration, where he insists that 'good Americanism' has 'nothing whatever to do with a man's birthplace or creed.'\n\nThis tension — between the inclusive civic nationalism Roosevelt applies to European immigrants and the paternalistic imperialism he applies to Filipinos, Latin Americans, and Native peoples — is one of the speech's deepest structural contradictions. He welcomes immigrants who are 'sound in body and in mind' while simultaneously describing Filipino people as 'utterly incapable of existing in independence at all.' The same Progressive faith in expertise, education, and moral improvement that leads him to advocate for juvenile courts and housing reform in Washington D.C. leads him to describe colonial administration of the Philippines as 'our share of the world's work.' The civilizationist logic is internally consistent even as it is morally troubling.\n\nThe extended treatment of railroad regulation — including the pivotal argument that the Interstate Commerce Commission should have power to set rates, with immediate effect subject to judicial review — foreshadows the Hepburn Act of 1906, making this one of the more consequential policy speeches in terms of its downstream legislative impact. Roosevelt's use of a lengthy quoted speech by a railroad executive to make his case for corporate transparency is rhetorically unusual and reveals his instinct for dramatization and his preference for persuasion over confrontation.\n\nThe conservation sections are remarkable for their scope and coherence. Roosevelt treats forest reserves, irrigation, and the preservation of game animals as a unified policy domain, and his argument for consolidating all forest work in the Department of Agriculture anticipates the creation of the U.S. Forest Service in 1905. The language of 'permanent' versus 'temporary' interests — settlers and businessmen with 'a stake in the country' versus those who 'reap what they have not sown and then move away' — shows Roosevelt deploying a property-and-community ethics in service of conservation, an interesting rhetorical strategy that appeals to frontier values rather than challenging them.\n\nThe speech's discussion of labor is notable for its careful balance — affirming the right to organize while condemning violence, affirming corporate necessity while demanding public accountability — that defines what would become the Progressive regulatory consensus. The call for an employer's liability law, railroad safety legislation limiting working hours, and a block-signal system reads as a legislative agenda that would take years to implement, with some provisions (like employer liability) becoming the foundation of workers' compensation law.",
+  "topics": [
+    {
+      "name": "Federal Regulation of Interstate Commerce and Railroad Rate-Setting",
+      "relevance": 0.85
+    },
+    {
+      "name": "Labor Rights, Organized Labor, and Worker Protection",
+      "relevance": 0.8
+    },
+    {
+      "name": "Conservation of Forests, Water, and Public Lands",
+      "relevance": 0.75
+    },
+    {
+      "name": "Roosevelt Corollary and Hemispheric Intervention Policy",
+      "relevance": 0.72
+    },
+    {
+      "name": "Corporate Accountability and Trust Regulation",
+      "relevance": 0.7
+    },
+    {
+      "name": "Naval Expansion and Military Preparedness",
+      "relevance": 0.65
+    },
+    {
+      "name": "Philippine Colonial Governance and Self-Government",
+      "relevance": 0.6
+    },
+    {
+      "name": "Immigration, Naturalization Reform, and Citizenship",
+      "relevance": 0.55
+    },
+    {
+      "name": "Irrigation, Reclamation, and Western Settlement",
+      "relevance": 0.5
+    },
+    {
+      "name": "Urban Reform, Housing Conditions, and Child Welfare in Washington D.C.",
+      "relevance": 0.5
+    },
+    {
+      "name": "Agricultural Science and Department of Agriculture Programs",
+      "relevance": 0.45
+    },
+    {
+      "name": "Railroad Safety Regulations and Accident Prevention",
+      "relevance": 0.45
+    },
+    {
+      "name": "Alaskan Territorial Development and Governance",
+      "relevance": 0.4
+    },
+    {
+      "name": "American Trade Expansion in Asia and China",
+      "relevance": 0.35
+    },
+    {
+      "name": "Peace, International Arbitration, and the Hague Conference",
+      "relevance": 0.35
+    },
+    {
+      "name": "Monroe Doctrine and Western Hemisphere Policy",
+      "relevance": 0.6
+    },
+    {
+      "name": "Indian Affairs and Native American Policy",
+      "relevance": 0.3
+    },
+    {
+      "name": "Electoral Integrity and Anti-Corruption Legislation",
+      "relevance": 0.25
+    },
+    {
+      "name": "Currency Reform and Financial System Stability",
+      "relevance": 0.2
+    },
+    {
+      "name": "National Parks and Wildlife Preservation",
+      "relevance": 0.3
+    }
+  ],
+  "entities": [
+    {
+      "name": "Theodore Roosevelt",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Interstate Commerce Commission",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Bureau of Corporations",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Department of Commerce and Labor",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bureau of Labor",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Indian Bureau",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Pension Bureau",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Reclamation Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Signal Corps of the Army",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Gallery of Art",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Smithsonian Institution",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Public Health and Marine-Hospital Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Steamboat-Inspection Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Interparliamentary Union",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "President McKinley",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Governor Wright",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Major L'Enfant",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Platt Amendment",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act to Regulate Commerce",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Reclamation Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Safety-Appliance Law",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of March 2, 1903",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Alaska Code",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of June 4, 1897",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Philippines",
+      "type": "nation",
+      "mentions": 15
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Panama",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Turkey",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Algeria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "South Africa",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sumatra",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Armenia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Macedonia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Java",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Formosa",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Turkestan",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The American Navy",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "The Army",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "National Live Stock Association",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Wool Growers Association",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "American Mining Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Irrigation Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Board of Trade",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Hague Conference",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Colorado mining strike",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Yellowstone Park",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Jews of Kishinev",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Civil War veterans",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Commission on the Public Lands",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Commission on Housing and Health Conditions",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Boll Weevil",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "San Jose scale",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Jamestown tricentennial",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Irish Americans",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Scandinavian Americans",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Isthmian Canal",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Chronic wrongdoing, or an impotence which results in a general loosening of the ties of civilized society, may in America, as elsewhere, ultimately require intervention by some civilized nation",
+      "startIndex": 38200,
+      "endIndex": 38400,
+      "significance": "The formal articulation of the Roosevelt Corollary to the Monroe Doctrine — the most consequential foreign policy pronouncement in the speech and one of the defining statements of American hemispheric imperialism. This passage would underwrite interventions in the Dominican Republic, Nicaragua, Haiti, and elsewhere for decades."
+    },
+    {
+      "text": "The peace of tyrannous terror, the peace of craven weakness, the peace of injustice, all these should be shunned as we shun unrighteous war.",
+      "startIndex": 36100,
+      "endIndex": 36280,
+      "significance": "A characteristic Rooseveltian rhetorical construction — the tripartite denunciation — expressing his muscular internationalism and rejection of pacifism as a governing philosophy. Reveals the moral framework underlying his foreign policy and naval buildup arguments."
+    },
+    {
+      "text": "In my judgment the most important legislative act now needed as regards the regulation of corporations is this act to confer on the Interstate Commerce Commission the power to revise rates",
+      "startIndex": 17200,
+      "endIndex": 17400,
+      "significance": "Roosevelt's most direct policy demand in the speech, foreshadowing the Hepburn Act of 1906, which would be his major domestic legislative achievement. This is a pivotal moment in the history of federal regulatory power over the economy."
+    },
+    {
+      "text": "It is an absurdity to expect to eliminate the abuses in great corporations by State action.",
+      "startIndex": 13800,
+      "endIndex": 13900,
+      "significance": "A concise statement of the constitutional and practical argument for federal supremacy in regulating interstate corporations — a foundational claim of Progressive Era governance that challenged the prevailing Gilded Age assumption of state primacy."
+    },
+    {
+      "text": "Good Americanism is a matter of heart, of conscience, of lofty aspiration, of sound common sense, but not of birthplace or of creed.",
+      "startIndex": 53000,
+      "endIndex": 53140,
+      "significance": "Roosevelt's clearest statement of civic rather than ethnic nationalism, notable for its relative inclusivity in an era of rising nativism — and for the tension it creates with his simultaneously expressed views on colonial peoples and racial fitness."
+    },
+    {
+      "text": "We owe it to future generations to keep alive the noble and beautiful creatures which by their presence add such distinctive character to the American wilderness.",
+      "startIndex": 34500,
+      "endIndex": 34670,
+      "significance": "An early articulation of intergenerational conservation ethics — the idea that the present generation holds natural heritage in trust for future Americans. This framing would become foundational to the conservation movement Roosevelt helped institutionalize."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Prosperity and Governmental Expansion",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "Labor Relations and Federal Jurisdiction",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Railroad Safety and Worker Protection",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Corporate Regulation and the Square Deal Framework",
+      "sentiment": 0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "Urban Reform, Housing, and Child Welfare in D.C.",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Conservation, Forest Reserves, and Western Resources",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Agriculture, Immigration, Naturalization, and Domestic Housekeeping",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Foreign Policy Philosophy: Peace, Justice, and Armed Readiness",
+      "sentiment": 0.2,
+      "intensity": 0.8
+    },
+    {
+      "section": "Roosevelt Corollary, Monroe Doctrine, and Western Hemisphere",
+      "sentiment": 0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "Philippines, Alaska, and Colonial Administration",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Naval Expansion and Military Lessons of Russo-Japanese War",
+      "sentiment": 0.4,
+      "intensity": 0.7
+    }
+  ],
+  "commitments": [
+    "Submit treaties of arbitration with all willing powers to the Senate",
+    "Ask the powers to join a second Hague conference",
+    "Lay before the Senate a full report of the Bureau of Labor investigation into the Colorado mining strike",
+    "Recommend that Congress confer on the Interstate Commerce Commission power to revise railroad rates, with rulings taking immediate effect subject to judicial review",
+    "Recommend enactment of a comprehensive employer's liability law for the District of Columbia, and appointment of a commission to study extending it nationwide",
+    "Recommend legislation limiting hours of labor for railroad employees engaged in interstate commerce",
+    "Recommend passage of a law requiring adoption of a block-signal system on railroads",
+    "Recommend consolidation of all government forest work in the Department of Agriculture",
+    "Recommend authorizing the President to set aside public lands as game refuges for bison, wapiti, and other large animals",
+    "Recommend extending limits of Yellowstone Park southward and making the Grand Canyon a national park",
+    "Recommend a comprehensive revision of naturalization laws including uniform certificate forms and court reporting requirements",
+    "Recommend enactment of a law against bribery and corruption in federal elections, including disclosure of campaign contributions",
+    "Recommend providing Alaska with a Delegate in Congress",
+    "Recommend construction of a trunk-line railway connecting the Gulf of Alaska with the Yukon River",
+    "Recommend creation of a mounted constabulary for Alaska",
+    "Recommend a special Commission on Housing and Health Conditions in Washington D.C.",
+    "Recommend enactment of a compulsory school attendance law for Washington D.C.",
+    "Recommend making the collection of objects of art in Section 5586 of the Revised Statutes an official National Gallery of Art",
+    "Recommend enactment of a National quarantine law",
+    "Recommend study of currency reform including retirement of greenbacks and making silver dollars redeemable in gold",
+    "Recommend encouraging American capital investment in the Philippines through immediate enactment of pending legislation",
+    "Recommend giving the Philippines lower tariff rates on exports to the United States",
+    "Recommend annual census of the nation's livestock",
+    "Recommend amending Congressional Medal of Honor law in the Navy to include commissioned and warrant officers"
+  ],
+  "problemsIdentified": [
+    "Difficulty of achieving uniform interstate regulation of corporations due to the federal division of authority between nation and states",
+    "Abuses in railroad rate-setting, including illegal rebates to large shippers, giving them competitive advantages",
+    "The Interstate Commerce Commission's lack of power to set affirmative replacement rates after finding existing rates unreasonable",
+    "Extremely high and rising casualty rates among railroad workers and passengers, with preventable accidents",
+    "Excessive hours of labor for railroad employees creating safety risks",
+    "The tendency of some labor unions to use violence, coercion, or improper means in labor disputes",
+    "Government employees banding together to extort improper salary increases from Congress through political threats",
+    "Overcrowding in urban tenements leading to dramatically elevated mortality rates, especially infant mortality",
+    "Child labor in factories and the absence of uniform child-labor standards across states",
+    "Absence of a compulsory school attendance law in Washington D.C., with 20% of children habitually absent",
+    "Insanitary housing conditions and 'hidden residential alleys' in Washington D.C. serving as breeding grounds for disease and vice",
+    "Fraudulent and improper naturalization of aliens, including forged certificates and perjured testimony",
+    "Inconsistency across courts in applying naturalization standards, defeating the constitutional intention of uniform rules",
+    "Russia's refusal to grant passports to American Jewish citizens for travel through Russian territory",
+    "Persecution of Jews at Kishinev and systematic oppression of Armenians by Turkey",
+    "Confusion and administrative inefficiency caused by forest work being divided among three independent government organizations",
+    "Threat of extinction of the bison, wapiti, and other large game animals",
+    "Boll weevil infestation threatening the American cotton crop",
+    "Inadequate governance and administrative framework in Alaska, with district judges exercising executive functions",
+    "Total lack of police protection in vast areas of Alaska outside incorporated towns",
+    "Philippine peoples being manipulated by American critics into pursuing premature independence, harming their actual development",
+    "Long delays and obstruction of justice in federal criminal proceedings against wealthy defendants",
+    "Inadequate naval strength relative to the nation's international commitments and ambitions",
+    "The danger that without American military strength, proclamations of peace and rights would be meaningless",
+    "Chronic political instability and financial irresponsibility in Latin American and Caribbean nations risking European intervention",
+    "Extravagance in government printing and publication of largely unread reports",
+    "Lack of a national quarantine law leaving disease control to inconsistent state action"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.65,
+    "international": 0.35
+  },
+  "geographicReferences": [
+    {
+      "name": "Washington D.C.",
+      "type": "city"
+    },
+    {
+      "name": "the District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Philippines",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Turkey",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Ireland",
+      "type": "country"
+    },
+    {
+      "name": "Scandinavia",
+      "type": "region"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "Algeria",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "South Africa",
+      "type": "country"
+    },
+    {
+      "name": "Armenia",
+      "type": "region"
+    },
+    {
+      "name": "Macedonia",
+      "type": "region"
+    },
+    {
+      "name": "Java",
+      "type": "region"
+    },
+    {
+      "name": "Formosa",
+      "type": "region"
+    },
+    {
+      "name": "Turkestan",
+      "type": "region"
+    },
+    {
+      "name": "Sumatra",
+      "type": "region"
+    },
+    {
+      "name": "the Far East",
+      "type": "region"
+    },
+    {
+      "name": "the Orient",
+      "type": "region"
+    },
+    {
+      "name": "the Western Hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "the Caribbean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "Hampton Roads",
+      "type": "region"
+    },
+    {
+      "name": "Jamestown, Virginia",
+      "type": "city"
+    },
+    {
+      "name": "Yellowstone Park",
+      "type": "region"
+    },
+    {
+      "name": "the Canyon of the Colorado",
+      "type": "region"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Colorado",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "the arid West",
+      "type": "region"
+    },
+    {
+      "name": "the West",
+      "type": "region"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Gulf of Alaska",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Yukon River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf coast",
+      "type": "region"
+    },
+    {
+      "name": "Kishinev",
+      "type": "city"
+    },
+    {
+      "name": "Manassas",
+      "type": "city"
+    },
+    {
+      "name": "Honolulu",
+      "type": "city"
+    },
+    {
+      "name": "Hawaii",
+      "type": "region"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "territory"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Plymouth",
+      "type": "city"
+    },
+    {
+      "name": "the Hudson",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Delaware",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the James",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Wall of China",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    }
+  ]
+}

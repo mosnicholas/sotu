@@ -1,0 +1,1007 @@
+{
+  "speechId": "1883-chester-a-arthur",
+  "summary": "Chester Arthur's Third Annual Message (1883) is a sprawling administrative survey delivered at a moment of relative domestic peace and burgeoning American ambition on the world stage. The speech addresses a vast range of subjects — from granular treaty negotiations with Danubian principalities and Pacific island kingdoms to the structural problem of a dangerously large federal surplus, from the beginnings of naval modernization to the suppression of Mormon polygamy in Utah Territory. What makes this speech historically distinctive is the simultaneity of its concerns: Arthur is governing a nation transitioning from Civil War-era preoccupations to recognizably modern challenges. He champions civil service reform, calls for railroad regulation, advocates for forest preservation, warns of coastal defense vulnerabilities, raises alarm about Chinese immigration enforcement, and grapples with the constitutional ambiguity of presidential succession. The financial data presented is remarkable in its precision, reflecting a Treasury flush with surplus revenue that must now be responsibly managed. Arthur speaks from a position of fiscal strength but strategic uncertainty, urging naval reconstruction and tariff recalibration without radical disruption. The speech captures a Gilded Age republic aware of its growing power but cautious about projecting it.",
+  "analysis": "Arthur's 1883 message is a document of quiet historical significance, remarkable less for any single dramatic proclamation than for the sheer density of modernizing impulses it contains. Reading across the arc of State of the Union addresses, this speech sits at a crucial inflection point: the old republic of continental preoccupation is giving way to a nation with hemispheric and even global interests, and the administrative state is beginning to develop the musculature it will need for the twentieth century.\n\nThe financial sections reveal a government almost embarrassed by its own solvency. A surplus of over $132 million — an extraordinary figure for the era — creates a paradox: rapid debt retirement risks contracting the money supply by eliminating the bonds that back national bank notes. Arthur's recommendation to allow banks to issue notes at 90% of market value rather than face value of deposited bonds is technically sophisticated monetary policy for the period, reflecting genuine engagement with the mechanics of a maturing financial system. His caution against further dramatic tax reduction so soon after the Tariff Act of 1883 shows a pragmatic conservatism rather than ideological rigidity.\n\nThe foreign affairs sections are perhaps the most historically underappreciated portion. Arthur is actively stitching together a diplomatic fabric with Korea, Siam, Persia, Madagascar, Serbia, Romania — nations at the periphery of American awareness that the speech treats as legitimate partners in a broadening commercial republic. His discussion of the Congo Free State is particularly arresting: he describes the International African Association (the entity that would become Leopold II's brutal personal colony) in optimistic, even philanthropic terms, suggesting American cooperation in opening the region to commerce. The distance between Arthur's 1883 framing and what the Congo would become by 1900 encapsulates the era's tragic naivety about European colonial enterprise.\n\nThe speech's treatment of race and civil rights is deeply conflicted in ways that mirror the Gilded Age's broader retreat from Reconstruction. Arthur references the Supreme Court's recent invalidation of civil rights statutes — the Civil Rights Cases of 1883 — and pledges to support any constitutional supplement Congress might devise. Yet the language is carefully hedged, and elsewhere the speech's treatment of Native Americans ('savages'), Chinese immigrants (suspected of gaming immigration restrictions), and Mormon polygamists reveals the period's hierarchies of belonging. The Utah Commission section is particularly telling: Arthur proposes stripping Utah of its existing government entirely and replacing it with a federal commission — an extraordinary assertion of federal power justified by moral urgency around polygamy, the same moral vocabulary that was simultaneously being withdrawn from the protection of Black civil rights.\n\nThe railroad regulation passage deserves special notice. Arthur's call for Congress to protect citizens 'against acts of injustice which the State governments are powerless to prevent' is a direct anticipation of the Interstate Commerce Act of 1887. His framing — acknowledging corporate rights while asserting a public interest in oversight — would become the template for Progressive Era regulatory language. Similarly, his forest preservation argument, linking deforestation to flood irregularities in the Missouri and Columbia watersheds, is prescient conservation thinking decades before Roosevelt.\n\nThe naval reconstruction discussion reflects anxieties about coastal vulnerability that would crescendo in the 1890s with Mahan's 'The Influence of Sea Power.' Arthur explicitly disclaims any ambition to rival great power navies while calling for harbor defense, a careful distinction that nonetheless begins the political legitimation of naval investment.\n\nCivil service reform receives notably restrained praise — Arthur was himself a product of the spoils system and had been pushed into reform by Garfield's assassination. His tepid endorsement ('I am persuaded that its effects have thus far proved beneficial') reads as the minimum politically tenable position for a president of his history.",
+  "topics": [
+    {
+      "name": "Federal Surplus Revenue and Fiscal Policy",
+      "relevance": 0.85
+    },
+    {
+      "name": "Naval Modernization and Coastal Defense",
+      "relevance": 0.72
+    },
+    {
+      "name": "Treaty Relations and Diplomatic Expansion in Asia and Pacific",
+      "relevance": 0.68
+    },
+    {
+      "name": "National Currency, Bank Notes, and Debt Retirement",
+      "relevance": 0.65
+    },
+    {
+      "name": "Railroad Regulation and Interstate Commerce",
+      "relevance": 0.55
+    },
+    {
+      "name": "Civil Service Reform",
+      "relevance": 0.5
+    },
+    {
+      "name": "Mormon Polygamy and Federal Control of Utah Territory",
+      "relevance": 0.5
+    },
+    {
+      "name": "Trade Relations with Latin America and Caribbean",
+      "relevance": 0.48
+    },
+    {
+      "name": "Chinese Immigration Restriction",
+      "relevance": 0.42
+    },
+    {
+      "name": "Forest Preservation and Environmental Conservation",
+      "relevance": 0.4
+    },
+    {
+      "name": "Alaska Governance and Territorial Administration",
+      "relevance": 0.38
+    },
+    {
+      "name": "Presidential Succession and Constitutional Interpretation",
+      "relevance": 0.37
+    },
+    {
+      "name": "Tariff Reduction and Revenue Reform",
+      "relevance": 0.35
+    },
+    {
+      "name": "African and Congo Valley Commercial Interests",
+      "relevance": 0.3
+    },
+    {
+      "name": "Indian Affairs and Frontier Pacification",
+      "relevance": 0.3
+    },
+    {
+      "name": "Civil Rights and the 14th Amendment",
+      "relevance": 0.28
+    },
+    {
+      "name": "British Relations, Fisheries, and Pauper Immigration",
+      "relevance": 0.28
+    },
+    {
+      "name": "Postal Service Modernization and Telegraph Regulation",
+      "relevance": 0.27
+    },
+    {
+      "name": "War in the Pacific: Chile, Bolivia, and Peru",
+      "relevance": 0.25
+    },
+    {
+      "name": "Public Land Reform and Preemption Act Repeal",
+      "relevance": 0.22
+    }
+  ],
+  "entities": [
+    {
+      "name": "Chester A. Arthur",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 35
+    },
+    {
+      "name": "Argentina",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Norway",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Serbia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Romania",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Korea",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Madagascar",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Switzerland",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Bulgaria",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Hawaii",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Persia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Siam",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Berlin",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Clayton-Bulwer Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Washington (fisheries articles)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Civil Service Act of 1883",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Tariff Act of March 3, 1883",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Edmunds Act (anti-polygamy, March 22, 1882)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "14th Amendment",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Attorney-General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Utah Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Naval Advisory Board",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "National Banks",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "General Iglesias",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "General Crook",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "King Kalakaua",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "King of the Belgians (Leopold II)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Simón Bolívar",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Czar of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "International African Association",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Mormons",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Polygamy",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Civil Rights Cases (1883)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "National Debt",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Free Delivery Postal System",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "USS Chicago",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Boston",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Atlanta",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Dolphin",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Puritan",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Amphitrite",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Terror",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "USS Monadnock",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Trade Dollar",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Blackfeet Indian Reservation",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Flathead Indian Reservation",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Benjamin Weil",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Abra Silver Mining Company",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "SS Masonic (vessel)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Centennial Exposition at New Orleans",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 4
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "It is no part of our policy to create and maintain a Navy able to cope with that of the other great powers of the world. We have no wish for foreign conquest",
+      "startIndex": 18200,
+      "endIndex": 18370,
+      "significance": "A defining statement of Gilded Age strategic restraint — explicitly disclaiming great power naval rivalry even while advocating naval reconstruction, reflecting the tension between commercial expansionism and traditional anti-imperialism."
+    },
+    {
+      "text": "I am convinced that polygamy has become so strongly intrenched in the Territory of Utah that it is profitless to attack it with any but the stoutest weapons which constitutional legislation can fashion.",
+      "startIndex": 26100,
+      "endIndex": 26300,
+      "significance": "Arthur's call for complete federal takeover of Utah's government represents one of the most aggressive assertions of federal territorial power in the post-Reconstruction era, revealing selective application of federalism."
+    },
+    {
+      "text": "The fourteenth amendment of the Constitution confers the rights of citizenship upon all persons born or naturalized in the United States... Certain statutory provisions intended to secure the enforcement of those rights have been recently declared unconstitutional by the Supreme Court.",
+      "startIndex": 36500,
+      "endIndex": 36780,
+      "significance": "Arthur's oblique reference to the Civil Rights Cases of 1883, one of the most consequential Supreme Court rulings of the century, effectively ending federal civil rights enforcement for decades."
+    },
+    {
+      "text": "The transference to China of American capital for the employment there of Chinese labor would in effect inaugurate a competition for the control of markets now supplied by our home industries.",
+      "startIndex": 10800,
+      "endIndex": 11000,
+      "significance": "A remarkably early articulation of what would become a persistent tension in American foreign economic policy: the conflict between free capital flows and domestic labor protection."
+    },
+    {
+      "text": "The Preservation of such portions of the forests on the national domain as essentially contribute to the equable flow of important water courses is of the highest consequence.",
+      "startIndex": 27900,
+      "endIndex": 28080,
+      "significance": "An early federal statement linking forest conservation to watershed management — anticipating the conservation arguments Roosevelt would make famous two decades later."
+    },
+    {
+      "text": "For sixteen years they have pleaded in vain for that which they should have received without the asking.",
+      "startIndex": 30200,
+      "endIndex": 30300,
+      "significance": "Arthur's frustrated plea for Alaska governance highlights how post-Civil War reconstruction consumed political bandwidth at the expense of territorial administration — a rare moment of moral urgency in an otherwise bureaucratic text."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Diplomatic Survey — Projecting Global Confidence",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "Bilateral Frictions and Trade Disputes with European Powers",
+      "sentiment": 0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Hemispheric Affairs and Latin American Instability",
+      "sentiment": 0.2,
+      "intensity": 0.35
+    },
+    {
+      "section": "Asian Diplomatic Expansion and Commercial Ambition",
+      "sentiment": 0.5,
+      "intensity": 0.45
+    },
+    {
+      "section": "Financial Surplus and Debt Retirement — Bureaucratic Detail",
+      "sentiment": 0.4,
+      "intensity": 0.2
+    },
+    {
+      "section": "Currency Contraction Warning — Cautionary Financial Argument",
+      "sentiment": -0.2,
+      "intensity": 0.55
+    },
+    {
+      "section": "Naval Reconstruction and Coastal Defense Urgency",
+      "sentiment": -0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "Postal, Telegraph, and Domestic Administrative Reforms",
+      "sentiment": 0.3,
+      "intensity": 0.25
+    },
+    {
+      "section": "Indian Affairs, Utah Polygamy, and Alaska Neglect — Moral Urgency",
+      "sentiment": -0.3,
+      "intensity": 0.65
+    },
+    {
+      "section": "Railroad Regulation, Forest Preservation, Civil Rights — Progressive Impulses",
+      "sentiment": 0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Civil Service Reform and Constitutional Questions — Measured Optimism",
+      "sentiment": 0.35,
+      "intensity": 0.4
+    }
+  ],
+  "commitments": [
+    "Recommend Congress create a commission to examine fishing rights and access to British North American fishing and sealing grounds",
+    "Appoint a competent commission to investigate the safety of American swine products exported to Germany",
+    "Propose establishment of an agency and consulate-general at Sofia, Bulgaria",
+    "Support treaty with Switzerland for referral of international disputes to arbitration",
+    "Seek approval of Senate for the boundary resurvey with Mexico and related commission treaties",
+    "Advocate for completion of naval vessels including Chicago, Boston, Atlanta, and Dolphin and monitors already launched",
+    "Support enactment of law repealing the tax on bank note circulation and permitting issuance at 90% of market value of deposited bonds",
+    "Recommend provision for reception of trade dollars by Treasury and mints as bullion",
+    "Consolidate customs districts under executive authority",
+    "Advocate for restoration of 1-cent letter postage rate",
+    "Support some form of federal supervision over interstate telegraphic communication",
+    "Recommend revision of juror and witness fee statutes and conversion of district attorneys and marshals to salary-only compensation",
+    "Favor repeal of preemption and timber-culture acts",
+    "Support federal aid to public primary education where states have inadequate provision",
+    "Recommend repeal of Utah territorial government act and establishment of federal commission to govern Utah",
+    "Call for immediate establishment of civil government in Alaska",
+    "Advocate for Congress to establish an interior coast line of waterways for naval defense",
+    "Recommend a forest preserve in the Montana mountain region near the northern boundary",
+    "Support equitable retaliatory measures against foreign governments discriminating against American trade",
+    "Recommend Congress propose a line-item veto amendment to the Constitution",
+    "Support any constitutional legislation supplementing 14th Amendment civil rights guarantees",
+    "Favor returning Canton indemnity fund to Japan as Congress did with the Simonoseki indemnity",
+    "Recommend increase of consular corps in Central American capitals to consul-general rank"
+  ],
+  "problemsIdentified": [
+    "Large and growing federal surplus risking politically pressured misuse or unsustainable debt retirement pace",
+    "Impending contraction of national bank currency as 3% bonds backing notes are retired ahead of schedule",
+    "German and other European restrictions on American swine product exports harming American agricultural trade",
+    "British deportation of paupers to the United States straining immigration enforcement",
+    "Unresolved Spanish colonial administration abuses against American citizens and vessels, including the Masonic case",
+    "Coastal fortifications and harbor defenses obsolete against modern armored warships",
+    "Navy insufficient for national defense and protection of commercial interests",
+    "Chinese government officials certifying ineligible immigrants under the Chinese Exclusion Act",
+    "Rights of American manufacturers in China uncertain under treaty interpretation",
+    "Korean independence potentially threatened by foreign encroachment",
+    "Unsettled war between Chile, Bolivia, and Peru threatening regional stability",
+    "Mormon polygamy deeply entrenched in Utah despite federal suppression efforts",
+    "Alaska completely without civil law for sixteen years despite treaty obligations",
+    "Railroad corporations engaging in unjust and oppressive practices against the public beyond reach of state regulation",
+    "Deforestation causing severe flooding and low water irregularities in major rivers",
+    "Illiteracy in certain portions of the country requiring federal educational aid",
+    "Presidential succession left constitutionally unresolved, risking government without a head",
+    "Trade dollar circulating as a disruptive element in domestic currency despite lacking legal tender status",
+    "Civil rights enforcement statutes declared unconstitutional by Supreme Court, leaving 14th Amendment guarantees unenforceable",
+    "Venezuela failing to make required payments under 1866 convention",
+    "Mexico's harsh enforcement of laws against American citizens and vessels without adequate diplomatic recourse",
+    "Liberia in boundary dispute with Great Britain requiring American diplomatic support",
+    "Ottoman Empire imposing oppressive petroleum storage taxes on American exports"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Norway",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Serbia",
+      "type": "country"
+    },
+    {
+      "name": "Romania",
+      "type": "country"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "Madagascar",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Moscow",
+      "type": "city"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "country"
+    },
+    {
+      "name": "Manila",
+      "type": "city"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Bulgaria",
+      "type": "country"
+    },
+    {
+      "name": "Sofia",
+      "type": "city"
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "British North America",
+      "type": "region"
+    },
+    {
+      "name": "British Islands",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Danubian countries",
+      "type": "region"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Lima",
+      "type": "city"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Hawaii",
+      "type": "country"
+    },
+    {
+      "name": "Persia",
+      "type": "country"
+    },
+    {
+      "name": "Siam",
+      "type": "country"
+    },
+    {
+      "name": "Seoul",
+      "type": "city"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Tokyo",
+      "type": "city"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Mannah River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Congo Valley",
+      "type": "region"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Arizona",
+      "type": "state"
+    },
+    {
+      "name": "Utah Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Montana",
+      "type": "state"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Saskatchewan River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Delaware River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "Hampton Roads",
+      "type": "region"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Cape Cod",
+      "type": "region"
+    },
+    {
+      "name": "The West",
+      "type": "region"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "Louisville",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Copenhagen",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Monrovia",
+      "type": "city"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "Antilles",
+      "type": "region"
+    },
+    {
+      "name": "Spanish West Indies",
+      "type": "region"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    }
+  ]
+}

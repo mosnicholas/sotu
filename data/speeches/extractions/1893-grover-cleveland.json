@@ -1,0 +1,887 @@
+{
+  "speechId": "1893-grover-cleveland",
+  "summary": "Cleveland's first annual message of his second term (1893) arrives at a moment of acute national crisis: the Panic of 1893 had triggered the worst economic depression the nation had yet experienced, bank failures were proliferating, gold reserves were depleting, and the political debate over the silver question had consumed the preceding congressional session. Cleveland had just secured repeal of the Sherman Silver Purchase Act, and this message attempts to consolidate that victory while pivoting to the next great reform: tariff reduction. The speech is simultaneously a comprehensive review of departmental affairs—immigration, naval expansion, pension fraud, Indian policy, postal operations, agricultural exports—and an urgent political manifesto for tariff reform, presented as a solemn democratic mandate that Congress dare not betray. Foreign affairs occupy significant space: the Hawaiian annexation controversy, the Brazilian naval rebellion, Samoa's 'entangling alliance,' and multiple bilateral disputes with European and Latin American powers. What makes this speech distinctive is Cleveland's combination of granular fiscal detail with impassioned progressive rhetoric, his frank acknowledgment of Treasury depletion, his endorsement of an income tax on corporate investments, and his unusually candid attack on pension fraud—a politically dangerous stand that reflects his characteristic bluntness and reformist conviction.",
+  "analysis": "Cleveland's 1893 message is a document in productive tension: it simultaneously reflects the optimism of a reformer finally in position to act and the anxiety of a president governing through financial catastrophe. The Panic of 1893 haunts every section. The Treasury deficiency projection of $28 million, the massive gold export figures, the bank suspensions (158 in a single year), and the Post Office's yawning deficit are not merely bureaucratic statistics—they are symptoms of a systemic crisis that Cleveland is carefully contextualizing without fully naming. His rhetorical strategy is to attribute financial disorder to the now-repealed Sherman Silver Purchase Act and to position tariff reform as the corrective second act of a coherent fiscal program.\n\nThe tariff section is the speech's argumentative climax, and its language is notably charged. Cleveland employs the vocabulary of democratic mandate—'emphatic mandate of the people,' 'solemnly pledged,' 'sheer recreancy'—to foreclose legislative resistance. This is Cleveland deploying popular sovereignty as a disciplining device against his own party's protectionist faction. The endorsement of an income tax on corporate investment income is remarkable: it anticipates the Wilson-Gorman Tariff's income tax provision by a year and the Sixteenth Amendment by two decades, though Cleveland frames it as a temporary and modest emergency measure rather than a structural reform.\n\nThe foreign affairs sections reveal an America whose international posture is simultaneously expanding and self-limiting. Cleveland's treatment of Hawaii is the speech's most historically consequential passage—his frank admission that American representatives had participated in the overthrow of a sovereign government and his commitment to restore the status quo represents a genuine moment of anti-imperial scruple almost without parallel in American presidential history. The Samoa commentary, characterizing the Berlin treaty as an 'entangling alliance' in unmistakable Washingtonian language, shows Cleveland's Jeffersonian reflex against multilateral commitments. Yet he is simultaneously championing the Nicaragua Canal, monitoring Brazil, policing neutrality in Honduras, and dispatching warships across three oceans—an empire of commerce and influence even while disavowing empire.\n\nThe pension fraud discussion is Cleveland at his most politically courageous and most morally earnest. Attacking fraudulent pensioners in the 1890s was roughly equivalent to attacking military benefits today—the Grand Army of the Republic was enormously powerful—yet Cleveland is unflinching. His language ('wicked imposition,' 'bad citizen,' 'perjury more common') reveals a moralist's indignation that runs throughout his political identity.\n\nThe Indian policy section is illuminating for what it reveals about assimilationist ideology: Cleveland expresses genuine sympathy while endorsing severalty allotments, boarding schools, and the dissolution of tribal relations—the full Dawes Act apparatus. His caveat that allotments done 'hastily' risk exchanging 'reservation life for the pauperism of civilization' shows unusual sensitivity to implementation failures, if not to the policy's fundamental premise.\n\nThe speech's rhetorical texture is notably legalistic and detail-saturated, characteristic of Cleveland's style: he governed like a lawyer reviewing contracts, and this message reflects that temperament. Yet beneath the columns of silver purchases and postal money orders, there are genuine flashes of democratic passion—particularly around tariff reform and civil service—that explain why Cleveland commanded fierce loyalty even from reformers who found his conservatism frustrating.",
+  "topics": [
+    {
+      "name": "Tariff Reform and Revenue Reduction",
+      "relevance": 0.85
+    },
+    {
+      "name": "Silver Repeal and Monetary Policy Stabilization",
+      "relevance": 0.75
+    },
+    {
+      "name": "Treasury Deficit and Fiscal Retrenchment",
+      "relevance": 0.65
+    },
+    {
+      "name": "Hawaiian Annexation Controversy and Imperial Restraint",
+      "relevance": 0.6
+    },
+    {
+      "name": "Naval Expansion and New Navy Construction",
+      "relevance": 0.55
+    },
+    {
+      "name": "Pension Fraud and Veterans Benefits Administration",
+      "relevance": 0.5
+    },
+    {
+      "name": "Civil Service Reform and Merit-Based Government",
+      "relevance": 0.45
+    },
+    {
+      "name": "Latin American Relations and Hemispheric Neutrality",
+      "relevance": 0.45
+    },
+    {
+      "name": "Indian Assimilation Policy and Land Allotment",
+      "relevance": 0.4
+    },
+    {
+      "name": "Chinese Immigration Restriction and the Geary Act",
+      "relevance": 0.35
+    },
+    {
+      "name": "Samoan Entanglement and Anti-Alliance Doctrine",
+      "relevance": 0.35
+    },
+    {
+      "name": "Agricultural Exports and Farm Economy",
+      "relevance": 0.35
+    },
+    {
+      "name": "National Quarantine and Public Health Infrastructure",
+      "relevance": 0.25
+    },
+    {
+      "name": "Public Land Settlement and Speculator Fraud",
+      "relevance": 0.25
+    },
+    {
+      "name": "International Arbitration and Peaceful Dispute Resolution",
+      "relevance": 0.3
+    },
+    {
+      "name": "Ottoman Empire Relations and Protection of American Missionaries",
+      "relevance": 0.25
+    },
+    {
+      "name": "Forest Preservation and Natural Resource Protection",
+      "relevance": 0.15
+    },
+    {
+      "name": "Federal Court Reform and Fee System Abolition",
+      "relevance": 0.2
+    },
+    {
+      "name": "Income Tax on Corporate Investments",
+      "relevance": 0.2
+    },
+    {
+      "name": "Seed Distribution Reform and Agricultural Department Economy",
+      "relevance": 0.2
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grover Cleveland",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Argentina",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Geary Law",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Colombia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Bering Sea Tribunal of Arbitration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Welland Canal",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Honduras",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Nicaragua Canal",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Norway",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Samoa",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Treaty of Berlin (Samoa)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Malietoa Laupepa",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Mataafa",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Caroline Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Santa Maria (caravel)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Anatolia College",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Armenia",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "British Guiana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Hawaii",
+      "type": "region",
+      "mentions": 6
+    },
+    {
+      "name": "James H. Blount",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Sherman Silver Purchase Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Department of the Navy",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Pension Bureau",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Army Gun Factory at Watervliet",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "West Point Military Academy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Chickamauga and Chattanooga National Military Park",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Gettysburg Battlefield",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Bureau of Animal Industry",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "National Guard",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Springfield Armory",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "International American Conference",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Brussels Act of 1890 (Slave Trade Suppression)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Independent State of the Congo",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Dawes Act / Land Allotment in Severalty",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Cherokee Outlet",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Rio Grande River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Marshall Islands",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Swiss Republic",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "USS Philadelphia",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Marine Hospital Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Railway Mail Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bureau of Military Information",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Adjutant-General Robert Williams",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Columbian Exposition",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Tariff Reform",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Civil Service Reform",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Gold Standard",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Entangling Alliances",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Reservations",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Venezuela Transportation Company",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "This incident and the events leading up to it signally illustrate the impolicy of entangling alliances with foreign powers.",
+      "startIndex": 14820,
+      "endIndex": 14918,
+      "significance": "Cleveland explicitly invokes Washington's Farewell Address language ('entangling alliances') to condemn the Samoan treaty — a rare presidential admission that a multilateral commitment was a mistake, and a marker of Jeffersonian non-interventionism at the very moment American imperial ambitions were accelerating."
+    },
+    {
+      "text": "Upon the facts developed it seemed to me the only honorable course for our Government to pursue was to undo the wrong that had been done by those representing us and to restore as far as practicable the status existing at the time of our forcible intervention.",
+      "startIndex": 17980,
+      "endIndex": 18240,
+      "significance": "Cleveland's acknowledgment that the Hawaiian overthrow constituted 'forcible intervention' and a 'wrong' is one of the most remarkable anti-imperialist statements in presidential history — essentially admitting American complicity in regime change and pledging to reverse it."
+    },
+    {
+      "text": "After a hard struggle tariff reform is directly before us. Nothing so important claims our attention and nothing so clearly presents itself as both an opportunity and a duty",
+      "startIndex": 36120,
+      "endIndex": 36291,
+      "significance": "The pivot to tariff reform marks the speech's rhetorical climax — Cleveland frames it as a democratic obligation, a 'mandate,' and a test of political integrity, setting the stage for the Wilson-Gorman Tariff battle of 1894."
+    },
+    {
+      "text": "Every name fraudulently put upon these rolls is a wicked imposition upon the kindly sentiment in which pensions have their origin; every fraudulent pensioner has become a bad citizen",
+      "startIndex": 30420,
+      "endIndex": 30603,
+      "significance": "Cleveland's aggressive attack on pension fraud, directed at a politically powerful veterans lobby, exemplifies his blunt reformism and willingness to incur political cost — and reflects his deep moral framework applied to public administration."
+    },
+    {
+      "text": "the committee have wisely embraced in their plan a few additional internal-revenue taxes, including a small tax upon incomes derived from certain corporate investments.",
+      "startIndex": 37800,
+      "endIndex": 37965,
+      "significance": "This passage endorses what will become the income tax provision of the Wilson-Gorman Tariff — a precursor to the Sixteenth Amendment, framed here as a modest, temporary, and equitable revenue supplement rather than a transformative fiscal instrument."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Constitutional Framing and Departmental Deference",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Foreign Relations Survey — Latin America, Brazil, Chile",
+      "sentiment": 0.2,
+      "intensity": 0.35
+    },
+    {
+      "section": "China, Ottoman Empire, and Bilateral Disputes",
+      "sentiment": 0,
+      "intensity": 0.3
+    },
+    {
+      "section": "Samoa and Hawaiian Crisis — Candor and Contrition",
+      "sentiment": -0.3,
+      "intensity": 0.65
+    },
+    {
+      "section": "Treasury Finances and Silver Repeal Aftermath",
+      "sentiment": -0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Military Readiness, Naval Construction, and Army Reform",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Pension Fraud and Veterans Administration",
+      "sentiment": -0.4,
+      "intensity": 0.7
+    },
+    {
+      "section": "Indian Policy, Public Lands, and Forestry",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Civil Service Reform and Administrative Economy",
+      "sentiment": 0.5,
+      "intensity": 0.55
+    },
+    {
+      "section": "Tariff Reform as Democratic Mandate and Concluding Appeal",
+      "sentiment": 0.6,
+      "intensity": 0.8
+    }
+  ],
+  "commitments": [
+    "To submit to Congress a full executive message on Hawaii with all relevant documents and facts once additional advices are received from the American minister in Honolulu",
+    "To recommend legislation prohibiting American citizens from selling arms and intoxicants to African natives in the regulated Brussels Act zone",
+    "To pursue extradition treaties with all countries not yet covered by such conventions",
+    "To support tariff reform legislation prepared by the appropriate Congressional committee reducing duties on necessaries of life and raw materials",
+    "To accept a small income tax on corporate investment income as a temporary revenue supplement to offset tariff reduction shortfalls",
+    "To pursue reorganization of the Army consistent with present military necessities including battalion formations and abandonment of smaller posts",
+    "To repeal the law forbidding reenlistment of soldiers after ten years of service",
+    "To pursue uninterrupted prosecution of seacoast defense fortification works through Congressional appropriations",
+    "To confine Agricultural Department seed distribution strictly to new and improved varieties distributed through experiment stations",
+    "To abolish the fee system for compensation of United States attorneys, marshals, clerks of Federal courts, and commissioners",
+    "To establish a more general and harmonious national quarantine system to prevent introduction of contagious diseases",
+    "To give the President general authority to invite nations to an international monetary conference when prospects for agreement are favorable",
+    "To amend existing statutes regarding government bond issuance authority to clarify and improve terms"
+  ],
+  "problemsIdentified": [
+    "Treasury deficit projected at $28 million for fiscal year ending June 30, 1894, resulting from insufficient revenue under current tariff laws",
+    "Massive gold export ($108 million in prior fiscal year) draining national monetary reserves and threatening financial stability",
+    "158 national bank suspensions during the year, with 65 insolvent, reflecting the depth of the Panic of 1893",
+    "Post Office deficiency expected to reach nearly $8 million for fiscal year 1894, far exceeding prior projections",
+    "Wholesale and gigantic frauds on the pension rolls, with many fraudulent names placed through conspiratorial schemes",
+    "Hawaiian government overthrown with the active aid of the American minister and through intimidation by armed U.S. naval forces",
+    "The Samoan entanglement in a three-power protectorate constituting an improvident 'entangling alliance' against American tradition",
+    "Brazilian naval insurgency threatening American commercial interests and requiring naval presence",
+    "Unauthorized actions of American diplomatic representatives — saluting Brazilian insurgent admiral, harboring Chilean revolutionaries",
+    "Chinese laborers in mass non-compliance with Geary Law registration requirements pending Supreme Court ruling",
+    "Murder of Swedish missionaries in China with apparent indifference from Chinese government",
+    "Turkish oppression of Armenian subjects and threatened expulsion of naturalized Armenian-Americans",
+    "Boundary dispute between Venezuela and British Guiana unresolved, risking British territorial encroachment",
+    "Nicaragua Canal company in serious financial embarrassment threatening the American-auspiced project",
+    "Indiscriminate and wasteful seed distribution from the Agricultural Department at taxpayer expense without legitimate benefit",
+    "Growing extravagance in government appropriations enabled by indirect taxation and diminished official accountability",
+    "Indian allotment policy proceeding too hastily, risking exchange of reservation life for 'pauperism of civilization'",
+    "Fraudulent and violent occupation of public lands during the Cherokee Outlet opening, evading government safeguards",
+    "Destruction of forests through indiscriminate and remediless exploitation requiring preservation measures",
+    "Animal tuberculosis widespread in cattle and dangerous to human health, requiring expanded investigation",
+    "Fee-based compensation system for court officials creating perverse incentives toward increased criminal prosecution volume",
+    "High tariff duties on raw materials handicapping American manufacturers against foreign competitors and limiting export markets",
+    "Armor plate delivery failures by contractors delaying armored naval vessel completion",
+    "Post Office relying on free distribution of matter (including 300 tons of seeds from Agriculture) inflating costs"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Argentina",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Sung-pu",
+      "type": "city"
+    },
+    {
+      "name": "Peking",
+      "type": "city"
+    },
+    {
+      "name": "Congo (Independent State)",
+      "type": "region"
+    },
+    {
+      "name": "Central Africa",
+      "type": "region"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Bering Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Welland Canal",
+      "type": "region"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "Amapala",
+      "type": "city"
+    },
+    {
+      "name": "Honduras",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Cavally River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "San Pedro River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "West Africa",
+      "type": "region"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Paso del Norte",
+      "type": "city"
+    },
+    {
+      "name": "El Paso",
+      "type": "city"
+    },
+    {
+      "name": "Rio Grande River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Norway",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Samoa",
+      "type": "region"
+    },
+    {
+      "name": "Apia",
+      "type": "city"
+    },
+    {
+      "name": "Marshall Islands",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Caroline Islands",
+      "type": "region"
+    },
+    {
+      "name": "Ponape",
+      "type": "region"
+    },
+    {
+      "name": "Ottoman Empire",
+      "type": "country"
+    },
+    {
+      "name": "Marsovan",
+      "type": "city"
+    },
+    {
+      "name": "Anatolia",
+      "type": "region"
+    },
+    {
+      "name": "Turkish Kurdistan",
+      "type": "region"
+    },
+    {
+      "name": "Constantinople",
+      "type": "city"
+    },
+    {
+      "name": "Armenia",
+      "type": "region"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "British Guiana",
+      "type": "region"
+    },
+    {
+      "name": "Hawaii",
+      "type": "region"
+    },
+    {
+      "name": "Honolulu",
+      "type": "city"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "Brussels",
+      "type": "city"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Cherokee Outlet",
+      "type": "region"
+    },
+    {
+      "name": "Springfield",
+      "type": "city"
+    },
+    {
+      "name": "Watervliet",
+      "type": "city"
+    },
+    {
+      "name": "Chickamauga",
+      "type": "region"
+    },
+    {
+      "name": "Chattanooga",
+      "type": "city"
+    },
+    {
+      "name": "Gettysburg",
+      "type": "city"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "United Kingdom",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    }
+  ]
+}

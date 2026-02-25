@@ -1,0 +1,810 @@
+{
+  "speechId": "1824-james-monroe",
+  "summary": "Monroe's Eighth and final Annual Message, delivered in December 1824, is simultaneously a valedictory address and a sweeping administrative survey delivered at a moment of genuine national optimism. It is the capstone of the 'Era of Good Feelings,' and Monroe presents a republic in robust health: revenues adequate, debt declining, territory expanding, and foreign relations largely cordial. Yet the speech is more than self-congratulation. It grapples seriously with the mechanics of empire-building — the organization of military and topographical engineers for internal improvements, the extension of naval power to the Pacific, and the vexed question of Indigenous peoples' fate within an expanding nation. Monroe's proposed solution for Native Americans — voluntary relocation to western territories with civil governments and schools — anticipates Indian Removal policy without yet endorsing force. His treatment of Latin American independence and European non-interference echoes the Monroe Doctrine articulated the previous year. His discussion of Greek independence against Ottoman rule, the suppression of piracy in the Caribbean, and the unresolved slave trade convention with Britain reflect the genuinely complex international moment. The speech closes with rare personal sentiment — Monroe acknowledging this as his final message and expressing gratitude — lending it an elegiac quality unusual in SOTU addresses.",
+  "analysis": "Monroe's final Annual Message repays careful reading as a document that stands at a precise hinge moment in American political development. It was delivered in December 1824 — a month after the inconclusive presidential election that would be decided by the House of Representatives, ultimately producing John Quincy Adams's controversial victory. Monroe himself is studiously above that fray, and the speech's studied nonpartisanship is itself a kind of political statement: this is what the 'Era of Good Feelings' looked like from the inside, a republic without organized party competition, led by a president who could enumerate disagreements with foreign powers in the same breath as thanksgiving to the Almighty.\n\nThe speech's treatment of internal improvements is historically significant. Monroe had previously expressed constitutional reservations about federal expenditures on roads and canals, yet here he enthusiastically reports on the Board of Engineers surveying routes from the Potomac to the Ohio, from Boston Harbor to Narragansett Bay, and gestures toward a road from Washington through the Southern states to New Orleans. The language is notable: he frames these improvements in dual military-commercial terms, a rhetorical maneuver that allows federal action without conceding the broader constitutional question. The Corps of Engineers becomes a kind of civilian development agency in his vision — military expertise harnessed to national economic integration.\n\nThe Indigenous peoples passages reveal the ideological scaffolding of what would become Jacksonian removal policy, but in a form that still insists on voluntarism and humanitarian framing. Monroe explicitly states that removal by force 'would be revolting to humanity and utterly unjustifiable' — a line that reads very differently after 1830. His proposal for western territories organized into civil districts with schools is presented as the humane alternative to extinction, and the word 'extinction' appears matter-of-factly alongside 'civilization' as the binary fate awaiting Native peoples. The 32 schools with 916 scholars — enumerated with bureaucratic precision — serve as evidence of the 'civilization' project's progress.\n\nThe slave trade passage is diplomatically revealing. Monroe describes a nearly-concluded convention with Britain to treat slave trading as piracy — which would have enabled mutual enforcement without the fraught right-of-search — and explains its suspension pending Congressional guidance. This is Monroe at his most constitutionally scrupulous, but also reveals how completely the slave trade question had become entangled with questions of national sovereignty and the specter of British naval authority.\n\nThe Lafayette passages are among the most rhetorically warm in Monroe's corpus. The general's tour had become a national ceremony of Revolutionary memory, and Monroe's description of aged veterans weeping at Lafayette's appearance taps deep into the founding mythology. The request for a 'generous provision' for Lafayette — the Congress would ultimately grant him $200,000 and a township of land — reflects the Republic's need to materially honor its diminishing connection to the founding generation.\n\nFinally, the closing paragraph's personal valediction — Monroe noting this as his last such message, expressing 'heart felt gratitude' — is unusual in SOTU discourse. Most presidents in this era maintained the fiction of impersonal constitutional duty. Monroe's willingness to speak in the first person about his own life of public service from 'early youth' marks a moment of genuine human presence breaking through the institutional form.",
+  "topics": [
+    {
+      "name": "National Prosperity and Union Cohesion",
+      "relevance": 0.75
+    },
+    {
+      "name": "Internal Improvements: Roads, Canals, and Engineering Surveys",
+      "relevance": 0.72
+    },
+    {
+      "name": "Public Debt Reduction and Treasury Finance",
+      "relevance": 0.65
+    },
+    {
+      "name": "Indigenous Peoples: Civilization Policy and Proposed Western Relocation",
+      "relevance": 0.65
+    },
+    {
+      "name": "Naval Expansion and Maritime Defense",
+      "relevance": 0.6
+    },
+    {
+      "name": "Foreign Commerce and Reciprocity Treaties",
+      "relevance": 0.58
+    },
+    {
+      "name": "Latin American Independence and Non-Interference Doctrine",
+      "relevance": 0.55
+    },
+    {
+      "name": "Suppression of the Atlantic Slave Trade",
+      "relevance": 0.5
+    },
+    {
+      "name": "Caribbean Piracy and Protection of Commerce",
+      "relevance": 0.48
+    },
+    {
+      "name": "Coastal Fortifications and Military Preparedness",
+      "relevance": 0.45
+    },
+    {
+      "name": "Lafayette's Visit and Revolutionary Memory",
+      "relevance": 0.42
+    },
+    {
+      "name": "Pacific Coast Interests and Columbia River Military Post",
+      "relevance": 0.38
+    },
+    {
+      "name": "Greek Independence and European Balance of Power",
+      "relevance": 0.35
+    },
+    {
+      "name": "Judicial Organization and Supreme Court Reform",
+      "relevance": 0.3
+    },
+    {
+      "name": "Franco-American Commercial Relations and Spoliation Claims",
+      "relevance": 0.28
+    },
+    {
+      "name": "Northwest Boundary Disputes with Great Britain",
+      "relevance": 0.25
+    },
+    {
+      "name": "Florida Acquisition and Land Sales",
+      "relevance": 0.22
+    },
+    {
+      "name": "Washington City Improvements and Capital Infrastructure",
+      "relevance": 0.15
+    }
+  ],
+  "entities": [
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "General Lafayette",
+      "type": "person",
+      "mentions": 8
+    },
+    {
+      "name": "Mr. Rodney",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Corps of Engineers",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Corps of Topographical Engineers",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Military Academy (West Point)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "PostMaster General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Naples",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Holland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Turkey",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Greece",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Colombia (Republic of)",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Tunis",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sardinia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Oldenburg (Dukedom)",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Hanseatic Cities",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Convention of Navigation and Commerce with France (1822)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1815 (US-British Commerce)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Florida Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Anti-Slave Trade Convention (London, March 1824)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty with Russia (St. Petersburg, April 1824)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Commerce with France (1778)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of March 3, 1815 (Commercial Reciprocity)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Survey Act of April 30 (Roads and Canals)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Civilization Fund",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Creek Indians",
+      "type": "entity",
+      "mentions": 1
+    },
+    {
+      "name": "Quapaw Indians",
+      "type": "entity",
+      "mentions": 1
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Independence",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Union",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "Civilization (applied to Indigenous peoples)",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Reciprocity (commercial principle)",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Piracy",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Slave Trade",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "North Carolina (ship of the line)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Columbia River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Mediterranean Squadron",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Algiers",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Thompson's Island (Key West)",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "To remove them from it by force, even with a view to their own security and happiness, would be revolting to humanity and utterly unjustifiable.",
+      "startIndex": 24100,
+      "endIndex": 24260,
+      "significance": "Monroe's explicit rejection of forced Indigenous removal stands in stark contrast to what Jackson would implement six years later. Read in retrospect, this passage reveals both the humanitarian rhetoric available in 1824 and how quickly it was abandoned. It marks the ideological boundary of the 'civilization' approach before Removal."
+    },
+    {
+      "text": "Separated as we are from Europe by the great Atlantic Ocean, we can have no concern in the wars of the European Governments nor in the causes which produce them.",
+      "startIndex": 20800,
+      "endIndex": 20970,
+      "significance": "A direct restatement of the Monroe Doctrine's hemispheric separation principle, articulated just one year after the Doctrine's proclamation. Monroe here weaves the non-entanglement principle into the SOTU as settled policy, not novelty — asserting American exceptionalism from European power politics."
+    },
+    {
+      "text": "I can not conclude this communication, the last of the kind which I shall have to make, without recollecting with great sensibility and heart felt gratitude the many instances of the public confidence",
+      "startIndex": 31800,
+      "endIndex": 32000,
+      "significance": "Rare personal valediction in SOTU discourse. Monroe breaks the convention of impersonal constitutional address to speak autobiographically. This closing marks the end of the Virginia dynasty and the Era of Good Feelings, lending the speech an elegiac quality."
+    },
+    {
+      "text": "The success of Greece, when the relative population of the contending parties is considered, commands our admiration and applause",
+      "startIndex": 21200,
+      "endIndex": 21340,
+      "significance": "Monroe's endorsement of Greek independence against Ottoman rule reflects the era's romantic nationalism and the rhetorical linking of American republican values to global liberation movements — a pattern that would recur throughout 19th century SOTU addresses."
+    },
+    {
+      "text": "it is doubted whether any other can be devised which would be less liable to that objection or more likely to succeed.",
+      "startIndex": 25800,
+      "endIndex": 25920,
+      "significance": "Monroe's tentative framing of western relocation for Indigenous peoples as the least-bad option reveals the ideological work being done: humanitarian language used to prepare the political ground for a massive dispossession policy, presented as reluctant pragmatism."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Celebration of National Prosperity and Union Strength",
+      "sentiment": 0.85,
+      "intensity": 0.55
+    },
+    {
+      "section": "Survey of Foreign Relations: Settled and Unsettled Differences",
+      "sentiment": 0.35,
+      "intensity": 0.45
+    },
+    {
+      "section": "Slave Trade Suppression and Diplomatic Complications",
+      "sentiment": -0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Public Finance and Debt Reduction Progress",
+      "sentiment": 0.7,
+      "intensity": 0.4
+    },
+    {
+      "section": "Military, Fortifications, and Internal Improvements",
+      "sentiment": 0.5,
+      "intensity": 0.45
+    },
+    {
+      "section": "Indigenous Peoples: Crisis and Proposed Relocation Solution",
+      "sentiment": -0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Lafayette's Visit and Revolutionary Memory",
+      "sentiment": 0.9,
+      "intensity": 0.8
+    },
+    {
+      "section": "Greek Independence, Latin American Republics, and Hemispheric Doctrine",
+      "sentiment": 0.55,
+      "intensity": 0.65
+    },
+    {
+      "section": "Judicial Reform and Constitutional Integrity",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Pacific Ambitions and Columbia River Post",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    },
+    {
+      "section": "Valedictory Conclusion and Personal Farewell",
+      "sentiment": 0.75,
+      "intensity": 0.7
+    }
+  ],
+  "commitments": [
+    "Complete the system of coastal fortifications to render the maritime frontier impregnable",
+    "Continue augmentation of the Navy to its prescribed legal limit",
+    "Conduct comprehensive surveys of roads and canals of national importance, beginning with a route from Washington through the Southern States to New Orleans",
+    "Establish a military post at the mouth of the Columbia River or another suitable point on the Pacific coast, and appropriate funds for a frigate and engineer to explore the site",
+    "Expand the Corps of Engineers and Topographical Engineers to execute internal improvement surveys",
+    "Assemble artillery companies at Old Point Comfort as a school for artillery instruction and rotate companies through for training",
+    "Pursue a treaty with Indian tribes on the Upper Missouri and Mississippi, with military escort for commissioners, in the next season",
+    "Seek a general peace among warring Indian tribes in the Upper Mississippi and Lakes regions",
+    "Continue pressing France for indemnity for commercial spoliations committed during the late wars",
+    "Pursue reduction of interest rates on the public debt to exploit favorable credit conditions",
+    "Seek to discharge the whole public debt within ten years",
+    "Submit the slave trade anti-piracy convention documents to Congress for its guidance before concluding a new convention",
+    "Lay the US-Russia Northwest Coast Convention before the Senate for ratification",
+    "Request Congressional provision for Lafayette commensurate with his services and sacrifices",
+    "Pursue reform of the federal judiciary organization to relieve Supreme Court justices of circuit duties",
+    "Pursue the improvement of Washington City's communications, public grounds, and completion of the canal from the Tiber to the Eastern Branch"
+  ],
+  "problemsIdentified": [
+    "Hostile Indian tribes on the Upper Missouri, Upper Mississippi, and Upper Lakes region who have plundered and murdered American citizens",
+    "Ongoing inter-tribal warfare fueling Indigenous hostility toward American settlers and traders",
+    "The long-term fate of Indigenous peoples within American limits — facing extinction if not civilized and integrated, yet resistant to assimilation on current territories",
+    "Unresolved French indemnity claims for commercial spoliations committed during the Napoleonic Wars",
+    "Failure to arrange satisfactory trade terms with British West Indian colonies",
+    "Unresolved Northwest boundary between US and British territories (Article 5 of Treaty of Ghent)",
+    "No finalised convention to suppress the slave trade by mutual agreement with Great Britain",
+    "Pervasive Caribbean piracy, conducted by land-based criminal networks exploiting weak local Cuban governance, involving murder of merchant crews",
+    "Dispersed condition of artillery corps undermining discipline and training effectiveness",
+    "Inadequate organization of the federal judiciary for a nation now spanning 24 states and vast territories",
+    "The public debt, though declining, remains at approximately $79 million and burdens the federal budget",
+    "Unfriendly relations between Algiers and European powers potentially threatening American Mediterranean commerce",
+    "Unresolved neutral rights in maritime warfare — the longstanding problem of belligerent interference with American neutral commerce",
+    "Constitutional uncertainty about the extent of federal power over internal improvements",
+    "Inadequate road and canal infrastructure connecting the extremities of the Union, with military and commercial implications"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Naples",
+      "type": "country"
+    },
+    {
+      "name": "Holland",
+      "type": "country"
+    },
+    {
+      "name": "Turkey",
+      "type": "country"
+    },
+    {
+      "name": "Greece",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Algiers",
+      "type": "country"
+    },
+    {
+      "name": "Tunis",
+      "type": "country"
+    },
+    {
+      "name": "Sardinia",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "Lisbon",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Washington (City)",
+      "type": "city"
+    },
+    {
+      "name": "Florida",
+      "type": "region"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mediterranean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Susquehanna River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Boston Harbor",
+      "type": "region"
+    },
+    {
+      "name": "Narragansett Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Barnstable Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Buzzards Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Delaware River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Raritan River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Allegheny Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Northwest Coast (Pacific)",
+      "type": "region"
+    },
+    {
+      "name": "Upper Mississippi",
+      "type": "region"
+    },
+    {
+      "name": "Upper Missouri",
+      "type": "region"
+    },
+    {
+      "name": "Upper Lakes",
+      "type": "region"
+    },
+    {
+      "name": "West Indies (British colonies)",
+      "type": "region"
+    },
+    {
+      "name": "East Indies",
+      "type": "region"
+    },
+    {
+      "name": "Africa (coast)",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Old Point Comfort",
+      "type": "region"
+    },
+    {
+      "name": "Presqu'isle (Lake Erie harbor)",
+      "type": "region"
+    },
+    {
+      "name": "Plymouth Beach",
+      "type": "region"
+    },
+    {
+      "name": "Thompson's Island (Key West)",
+      "type": "region"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Southern States",
+      "type": "region"
+    },
+    {
+      "name": "Western States and Territories",
+      "type": "region"
+    },
+    {
+      "name": "Tiber Creek",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Eastern Branch (Anacostia River)",
+      "type": "body-of-water"
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "speechId": "2023-joseph-r-biden-jr",
+  "summary": "Biden's 2023 State of the Union address, delivered to the 118th Congress with new Republican Speaker Kevin McCarthy presiding, is fundamentally a defense of his first two years in office while projecting an agenda of unfinished business. Delivered at a moment of divided government, post-pandemic economic turbulence, war in Ukraine, and ongoing threats to democratic norms, Biden frames his presidency as a restoration project — rebuilding the middle class, American manufacturing, democratic institutions, and national dignity after decades of erosion. The speech is distinctive for its unusual interactivity: Biden engages in extended, unscripted-feeling exchanges with hecklers on the floor, most memorably maneuvering Republicans into appearing to defend Social Security and Medicare. Structurally, it weaves together economic populism, health care access, climate investment, public safety, foreign policy strength, and democratic resilience under the recurring phrase 'let's finish the job.' The speech's rhetorical center of gravity is the working-class American who has been 'forgotten' — a figure Biden invokes with personal stories, constituent anecdotes, and biographical references to his father. It reflects a president keenly aware of his age, his legacy, and the fragility of democratic institutions following January 6th.",
+  "analysis": "Biden's 2023 SOTU is a remarkably revealing document precisely because it operates on multiple registers simultaneously — and the tensions between them illuminate both the political moment and the longer arc of American presidential rhetoric. At its surface, it is an accounting: a recitation of legislative achievements (the Inflation Reduction Act, the CHIPS Act, the bipartisan infrastructure law, the gun safety law) that rivals in ambition if not in singular drama the legislative records of LBJ or FDR. But Biden is governing in a media environment where legislation does not register the way it once did, and much of the speech reads as an effort to make tangible what has remained abstract to voters. The 'let's finish the job' refrain — repeated some dozen times — is both a rhetorical device and a tacit admission: the work is incomplete, the public has not fully credited the accomplishments, and the 2024 election looms.\n\nThe most historically interesting passage may be the spontaneous Social Security and Medicare exchange. What began as a confrontation became a masterclass in political judo: Biden drew out Republican objections, acknowledged them, then claimed a bipartisan consensus against cuts in real time, on live television. This is not the language of a written address — it is improvisational governance-as-theater, reflecting how profoundly the SOTU has evolved from Washington's spare constitutional report into a piece of political performance. The contrast with early SOTUs, which were often written documents submitted to Congress, could not be more stark.\n\nThematically, the speech sits at the intersection of two long-running currents in Democratic rhetoric: the New Deal tradition of economic security (Social Security, Medicare, worker dignity, fair taxation) and the post-1990s 'third way' embrace of markets and capitalism ('I'm a capitalist'). Biden explicitly rejects trickle-down economics while simultaneously reassuring corporations and billionaires they will 'still do very well.' This is the rhetorical tightrope of center-left governance in a plutocratic age.\n\nThe speech's treatment of China is worth examining across the corpus: Biden's framing — 'we seek competition, not conflict' — is markedly different from the explicit Cold War adversarialism of some predecessors but also distinct from the engagement optimism of Clinton-era speeches. The balloon shoot-down reference ('we did') signals a new assertiveness. The Ukraine sections invoke World War II memory explicitly, situating the present conflict in the longest arc of American internationalism.\n\nThe personal anecdote structure — Saria the ironworker, Brandon Tsay the Lunar New Year hero, Tyre Nichols's parents, Doug from New Hampshire — reflects a post-Reagan SOTU convention of the 'hero in the gallery,' but Biden employs these figures with unusual emotional density, often connecting them to his own grief (the death of his son Beau haunts the cancer sections). This is a speech about American resilience that is also, quietly, about presidential vulnerability and mortality.",
+  "topics": [
+    {
+      "name": "Manufacturing Revival and Supply Chain Sovereignty",
+      "relevance": 0.88
+    },
+    {
+      "name": "Middle-Class Economic Restoration and Worker Dignity",
+      "relevance": 0.85
+    },
+    {
+      "name": "Bipartisan Legislative Record and Calls for Unity",
+      "relevance": 0.8
+    },
+    {
+      "name": "Prescription Drug Pricing and Medicare Reform",
+      "relevance": 0.75
+    },
+    {
+      "name": "Infrastructure Investment and Domestic Rebuilding",
+      "relevance": 0.72
+    },
+    {
+      "name": "Corporate Taxation and Deficit Reduction",
+      "relevance": 0.7
+    },
+    {
+      "name": "Defense of Social Security and Medicare Against Cuts",
+      "relevance": 0.68
+    },
+    {
+      "name": "Climate Change, Clean Energy Transition, and the Inflation Reduction Act",
+      "relevance": 0.65
+    },
+    {
+      "name": "U.S.-China Strategic Competition",
+      "relevance": 0.6
+    },
+    {
+      "name": "Ukraine War and NATO Alliance Solidarity",
+      "relevance": 0.58
+    },
+    {
+      "name": "Police Reform and Racial Justice After Tyre Nichols",
+      "relevance": 0.55
+    },
+    {
+      "name": "Gun Violence and Assault Weapons Ban",
+      "relevance": 0.52
+    },
+    {
+      "name": "Fentanyl Crisis and Drug Trafficking",
+      "relevance": 0.5
+    },
+    {
+      "name": "Democratic Institutions, January 6th, and Political Violence",
+      "relevance": 0.48
+    },
+    {
+      "name": "Immigration Reform and Border Security",
+      "relevance": 0.42
+    },
+    {
+      "name": "Reproductive Rights and the Overturning of Roe v. Wade",
+      "relevance": 0.4
+    },
+    {
+      "name": "Consumer Protection and Junk Fee Elimination",
+      "relevance": 0.4
+    },
+    {
+      "name": "Veterans' Care, Burn Pits, and Military Families",
+      "relevance": 0.38
+    },
+    {
+      "name": "Cancer Research, Moonshot Initiative, and Public Health",
+      "relevance": 0.38
+    },
+    {
+      "name": "Children's Mental Health, Social Media Regulation, and Education",
+      "relevance": 0.35
+    },
+    {
+      "name": "LGBTQ Rights and the Equality Act",
+      "relevance": 0.28
+    },
+    {
+      "name": "COVID-19 Pandemic Recovery and Transition",
+      "relevance": 0.32
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kevin McCarthy",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Mitch McConnell",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Chuck Schumer",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Nancy Pelosi",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Kamala Harris",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jill Biden",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Vladimir Putin",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Xi Jinping",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Paul Pelosi",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Tyre Nichols",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Brandon Tsay",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Saria",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Courtney",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Doug (from Newton, NH)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Maurice and Kandice",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Ava",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Beau Biden",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "George W. Bush",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Barack Obama",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Denis McDonough",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Oksana Markarova (Ukrainian Ambassador)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "118th Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Veterans Affairs (VA)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Big Pharma",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Big Tech",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Big Oil",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "FedEx",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Intel",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "IBEW (International Brotherhood of Electrical Workers)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ironworkers Local 44",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "CHIPS and Science Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Bipartisan Infrastructure Law",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Affordable Care Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Violence Against Women Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Electoral Count Reform Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Respect for Marriage Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Heath Robinson PACT Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "PRO Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Equality Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Junk Fee Prevention Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "George Floyd Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Buy American Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "PEPFAR",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "ARPA-H",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Cancer Moonshot",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Roe v. Wade",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "January 6th",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "The Big Lie",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Democracy",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "The Middle Class",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Ukraine",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "China (People's Republic of China)",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Haiti",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Medicaid",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Dreamers (DACA recipients)",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Brent Spence Bridge",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Interstate Highway System",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fentanyl",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "COVID-19",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Insulin",
+      "type": "concept",
+      "mentions": 7
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "So, folks, as we all apparently agree, Social Security and Medicare is off the books now, right? They're not to be touched? All right. All right. We've got unanimity!",
+      "startIndex": 14800,
+      "endIndex": 14980,
+      "significance": "The most politically consequential improvisational moment in the speech — Biden successfully maneuvers Republican hecklers into appearing to publicly commit to protecting Social Security and Medicare, demonstrating live political judo rarely seen in SOTU history."
+    },
+    {
+      "text": "For decades, the middle class has been hollowed out... Too many good-paying manufacturing jobs moved overseas. Factories closed down. Once-thriving cities and towns became shadows of what they used to be. And along the way, something else we lost: pride.",
+      "startIndex": 4400,
+      "endIndex": 4650,
+      "significance": "The foundational diagnosis of the speech and Biden's presidency — an economic and moral declension narrative that frames all policy proposals as restoration, echoing themes from FDR through Reagan but directed toward a post-industrial working class."
+    },
+    {
+      "text": "We're the only country that has emerged from every crisis we've ever entered stronger than we got into it.",
+      "startIndex": 1650,
+      "endIndex": 1760,
+      "significance": "A signature statement of American exceptionalism that Biden returns to throughout, establishing the optimistic frame against which all problems and achievements are measured."
+    },
+    {
+      "text": "Capitalism without competition is not capitalism, it's extortion; it's exploitation.",
+      "startIndex": 20100,
+      "endIndex": 20185,
+      "significance": "One of the speech's most quotable formulations — encapsulates Biden's economic populism while remaining within capitalist orthodoxy, a deliberate rhetorical needle-threading."
+    },
+    {
+      "text": "Putin's invasion has been a test for the ages—a test for America, a test for the world. Would we stand for sovereignty? Would we stand for the right of people to live free of tyranny?",
+      "startIndex": 27500,
+      "endIndex": 27690,
+      "significance": "Frames the Ukraine war in the grandest historical terms, connecting American foreign policy to foundational democratic values and World War II memory, justifying continued military and financial commitment."
+    },
+    {
+      "text": "My fellow Americans, we meet tonight at an inflection point, one of those moments that only a few generations ever face, where the direction we now take is going to decide the course of this Nation for decades to come.",
+      "startIndex": 36200,
+      "endIndex": 36420,
+      "significance": "The peroration's pivot to historical stakes — Biden's use of 'inflection point' (a recurring term in his presidency) situates the moment alongside other civilizational turning points, elevating routine governance into a generational obligation."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Pleasantries and Bipartisan Congratulations",
+      "sentiment": 0.7,
+      "intensity": 0.3
+    },
+    {
+      "section": "Declaration of Progress: Jobs, COVID Recovery, Democracy Survived",
+      "sentiment": 0.85,
+      "intensity": 0.6
+    },
+    {
+      "section": "Economic Populism: Middle Class Restoration, Manufacturing, Infrastructure",
+      "sentiment": 0.65,
+      "intensity": 0.7
+    },
+    {
+      "section": "Health Care Costs, Prescription Drugs, and Insulin — Confronting Big Pharma",
+      "sentiment": 0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Social Security and Medicare Showdown with Republican Hecklers",
+      "sentiment": 0.5,
+      "intensity": 0.95
+    },
+    {
+      "section": "Taxation, Deficits, and Corporate Accountability",
+      "sentiment": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Climate, Consumer Protection, Worker Rights, and Education",
+      "sentiment": 0.55,
+      "intensity": 0.6
+    },
+    {
+      "section": "COVID Legacy, Fentanyl Crisis, Mental Health — Personal Grief and Recovery",
+      "sentiment": -0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Police Reform, Tyre Nichols, Racial Justice, and Gun Violence",
+      "sentiment": -0.4,
+      "intensity": 0.85
+    },
+    {
+      "section": "Ukraine, China, and International Democratic Leadership",
+      "sentiment": 0.4,
+      "intensity": 0.75
+    },
+    {
+      "section": "January 6th, Political Violence, and the Defense of Democracy",
+      "sentiment": -0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Cancer Moonshot, Unity Agenda, and Optimistic Peroration",
+      "sentiment": 0.8,
+      "intensity": 0.85
+    }
+  ],
+  "commitments": [
+    "Cap the cost of insulin at $35 per month for all Americans, not just Medicare seniors",
+    "Veto any legislation that raises prescription drug costs",
+    "Veto any cuts to Social Security or Medicare",
+    "Extend the Medicare Trust Fund by at least two decades",
+    "Release a fiscal plan next month cutting the deficit by another $2 trillion without cutting Medicare or Social Security",
+    "Require all construction materials in Federal infrastructure projects to be made in America (lumber, glass, drywall, fiber-optic cable)",
+    "Build 500,000 electric vehicle charging stations nationwide",
+    "Quadruple the tax on corporate stock buybacks",
+    "Pass the Junk Fee Prevention Act banning hidden resort fees, airline seat fees, and other surprise charges",
+    "Triple the antifraud strike force recovering pandemic relief funds",
+    "Double the statute of limitations on COVID relief fraud crimes",
+    "Launch a major surge to stop fentanyl production, trafficking, and border entry",
+    "Pass bipartisan legislation to stop Big Tech from collecting personal data on children and teenagers",
+    "Ban assault weapons",
+    "Provide a pathway to citizenship for Dreamers, farmworkers, and essential workers",
+    "Veto any national abortion ban",
+    "Pass the PRO Act guaranteeing workers' right to unionize",
+    "Provide universal preschool access for 3- and 4-year-olds",
+    "Cut cancer death rates by at least 50 percent in the next 25 years",
+    "Pass the bipartisan Equality Act protecting LGBTQ Americans",
+    "Finish the job on police reform including passage of the George Floyd Act",
+    "Make health insurance premium subsidies under the ACA permanent",
+    "Pass the billionaire minimum tax"
+  ],
+  "problemsIdentified": [
+    "Middle-class economic hollowing-out over four decades as manufacturing jobs moved overseas",
+    "Inflation driven by pandemic supply chain disruptions and Putin's war in Ukraine",
+    "America's fall from 1st to 13th in global infrastructure rankings",
+    "U.S. semiconductor manufacturing share fallen from 40% to 10% of world production, creating dangerous supply chain vulnerabilities",
+    "Prescription drug prices higher in America than any other nation, with insulin costing patients $400-500/month despite $10 manufacturing cost",
+    "55 Fortune 500 companies paid zero federal taxes in 2020 despite $40 billion in profits",
+    "National debt increased nearly 25% in a single prior administration",
+    "Republican threats to use the debt ceiling as economic hostage-taking",
+    "Proposals by some Republicans to sunset Social Security and Medicare",
+    "Record oil company profits ($200 billion) used for stock buybacks rather than domestic production investment",
+    "Fentanyl killing more than 70,000 Americans per year",
+    "Rampant fraud in pandemic relief programs under prior administration",
+    "Spike in violent crime in 2020 during the pandemic",
+    "Systematic racial disparities in policing, as evidenced by the death of Tyre Nichols",
+    "Political violence and domestic extremism, including January 6th attack and attack on Paul Pelosi",
+    "Voter suppression and undermining of election results",
+    "Climate crisis as an existential threat, with record floods, droughts, storms, and wildfires",
+    "More than a million Americans dead from COVID-19",
+    "Children's mental health crisis exacerbated by social media companies experimenting on youth for profit",
+    "Veterans suicide rate of 17 per day",
+    "10 million homes, 400,000 schools with poisonous lead pipes",
+    "30 million workers forced to sign noncompete agreements limiting their labor mobility",
+    "Record number of unhoused veterans",
+    "Unlawful migration and border security challenges, with human smuggling and drug trafficking",
+    "Rising autocracy globally as a threat to democratic order",
+    "China's ambitions to dominate industries defining the future"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.75,
+    "international": 0.25
+  },
+  "geographicReferences": [
+    {
+      "name": "United States of America",
+      "type": "country"
+    },
+    {
+      "name": "Ukraine",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Haiti",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "region"
+    },
+    {
+      "name": "Kentucky",
+      "type": "state"
+    },
+    {
+      "name": "Ohio",
+      "type": "state"
+    },
+    {
+      "name": "New Hampshire",
+      "type": "state"
+    },
+    {
+      "name": "Arizona",
+      "type": "state"
+    },
+    {
+      "name": "New Mexico",
+      "type": "state"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "Idaho",
+      "type": "state"
+    },
+    {
+      "name": "Columbus, Ohio",
+      "type": "city"
+    },
+    {
+      "name": "Cincinnati",
+      "type": "city"
+    },
+    {
+      "name": "Memphis",
+      "type": "city"
+    },
+    {
+      "name": "New York City",
+      "type": "city"
+    },
+    {
+      "name": "Newton, New Hampshire",
+      "type": "city"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "Atlanta",
+      "type": "city"
+    },
+    {
+      "name": "Portland",
+      "type": "city"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Brent Spence Bridge",
+      "type": "region"
+    },
+    {
+      "name": "the Heartland",
+      "type": "region"
+    },
+    {
+      "name": "the southern border",
+      "type": "region"
+    },
+    {
+      "name": "the Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    }
+  ]
+}

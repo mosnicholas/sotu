@@ -1,0 +1,863 @@
+{
+  "speechId": "1858-james-buchanan",
+  "summary": "Buchanan's Second Annual Message, delivered in December 1858, speaks to a nation still trembling from the twin shocks of the Panic of 1857 and the ongoing Kansas territorial crisis. The speech is fundamentally an exercise in presidential self-justification: Buchanan defends his support for the Lecompton Constitution, frames the Kansas controversy as essentially resolved, and attempts to re-center national attention on economic recovery, foreign policy successes, and continental expansion. The historical moment is the eye of the storm before the Civil War — sectional tensions nominally quieted but structurally unresolved. Buchanan presents a wide-ranging agenda: suppression of the Mormon 'rebellion' in Utah, stalled negotiations with Spain over Cuba and American claims, turbulent relations with Mexico and Central America, commercial diplomacy with China and Japan, a call for a Pacific railroad, the financial crisis and tariff reform, and the African slave trade. What makes this speech distinctive is its studied optimism — Buchanan consistently frames dangerous situations as nearly resolved while revealing through his own words how precarious each situation actually remains. The sheer breadth of international crises discussed is remarkable, reflecting how rapidly the United States was asserting itself as a hemispheric and even global power while simultaneously fracturing from within.",
+  "analysis": "Buchanan's 1858 message is a masterwork of political rationalization masquerading as sober statecraft. The speech opens with explicit religious gratitude — invoking 'Almighty Providence' — a rhetorical move that signals the gravity of the preceding year while simultaneously framing its resolution as divinely assisted rather than politically achieved. This is the tone throughout: Buchanan consistently presents disasters as near-misses, his own controversial decisions as obvious necessities, and ongoing crises as approaching resolution.\n\nThe Kansas sections are the heart of the speech and arguably among the most historically consequential passages in any antebellum SOTU. Buchanan's defense of the Lecompton Constitution reveals the central contradiction of his presidency: he claims to champion 'popular sovereignty' while defending a constitutional process that the majority of Kansans had boycotted and ultimately rejected. His language is legalistic and evasive — he cannot bring himself to acknowledge that the Lecompton Constitution represented a fraud, instead blaming anti-slavery settlers for 'refusing to vote' and thereby creating their own disenfranchisement. The phrase 'resistance to lawful authority' recurs like a drumbeat, reflecting a president who saw procedural legitimacy as morally sufficient regardless of the underlying substance. This position had already destroyed his relationship with Stephen Douglas and split the Democratic Party — the very coalition he needed for the 1860 election.\n\nThe Utah section is fascinating as a counterpoint: here Buchanan describes military coercion with obvious satisfaction, portraying the suppression of Mormon 'rebellion' as unambiguous federal authority rightly exercised. The contrast with his treatment of Kansas anti-slavery resistance is stark — the same president who wrung his hands over 'revolutionary' free-state settlers in Kansas celebrated sending an army to compel Mormon obedience. This inconsistency reflects the racial and religious hierarchies embedded in Buchanan's political imagination.\n\nThe foreign policy sections reveal an America simultaneously expanding its commercial reach — new treaties with China and Japan are announced with genuine excitement — and struggling to enforce basic rights for its citizens abroad. The Cuba passages are particularly revealing: Buchanan openly advocates purchasing Cuba from Spain, frames the island's colonial status as an 'annoyance' to American commerce, and invokes Napoleon's Louisiana Purchase as moral precedent. His suggestion that eliminating Cuba's slave market would end the African slave trade entirely is breathtaking in its cynicism or naivety — it ignores that American demand was driving the trade he claimed to deplore.\n\nThe economic sections — responding to the Panic of 1857 — show Buchanan as a hard-money conservative who correctly identifies speculative bank credit as the systemic cause of the crisis but offers limited remedies: a uniform bankruptcy law, tariff revision toward specific duties, and fiscal retrenchment. His resistance to high protective tariffs, even amid manufacturing distress, reflects his Pennsylvania background paradoxically overridden by his Democratic free-trade ideology.\n\nThe Pacific railroad recommendation, framed partly in terms of binding East and West together, carries an unspoken urgency: the same sectional forces tearing apart the political union might be physically counteracted by iron rails. This is Buchanan at his most visionary — seeing infrastructure as constitutional cement. The speech ends, almost poignantly, with Buchanan congratulating Congress for giving him more time to review legislation — a procedural nicety in a message describing a republic straining at every seam.",
+  "topics": [
+    {
+      "name": "Kansas Territorial Crisis and Lecompton Constitution",
+      "relevance": 0.22
+    },
+    {
+      "name": "Mormon Rebellion and Federal Authority in Utah",
+      "relevance": 0.1
+    },
+    {
+      "name": "Cuba Acquisition and Spanish-American Diplomatic Disputes",
+      "relevance": 0.1
+    },
+    {
+      "name": "Financial Panic of 1857 and Economic Recovery",
+      "relevance": 0.09
+    },
+    {
+      "name": "Tariff Reform and Federal Revenue Policy",
+      "relevance": 0.08
+    },
+    {
+      "name": "Central American Transit Routes and Isthmian Diplomacy",
+      "relevance": 0.08
+    },
+    {
+      "name": "Mexico Relations, Border Violence, and Territorial Protectorate",
+      "relevance": 0.07
+    },
+    {
+      "name": "Pacific Railroad Construction and Continental Integration",
+      "relevance": 0.06
+    },
+    {
+      "name": "Commercial Treaties with China and Japan",
+      "relevance": 0.05
+    },
+    {
+      "name": "African Slave Trade Suppression and the Echo Incident",
+      "relevance": 0.05
+    },
+    {
+      "name": "British-American Relations and Freedom of the Seas",
+      "relevance": 0.04
+    },
+    {
+      "name": "Popular Sovereignty and Territorial Statehood Requirements",
+      "relevance": 0.04
+    },
+    {
+      "name": "Federal Spending, Public Debt, and Fiscal Retrenchment",
+      "relevance": 0.04
+    },
+    {
+      "name": "Navy Expansion and Protection of American Commerce",
+      "relevance": 0.02
+    },
+    {
+      "name": "Post Office Department Deficits and Mail Service Reform",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kansas Territory",
+      "type": "region",
+      "mentions": 42
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 51
+    },
+    {
+      "name": "Lecompton Constitution",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Topeka Constitution",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Kansas-Nebraska Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Popular Sovereignty",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Utah Territory",
+      "type": "region",
+      "mentions": 14
+    },
+    {
+      "name": "Brigham Young",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Governor Cumming",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Colonel Thomas L. Kane",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Daniel H. Wells",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Johnston",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Nauvoo Legion",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Bridger",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Mormons",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 17
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 16
+    },
+    {
+      "name": "Cuba",
+      "type": "region",
+      "mentions": 12
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "New Granada",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Paraguay",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Clayton-Bulwer Treaty",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of Guadalupe Hidalgo",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Accessory Transit Company",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Pacific Railroad",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "African Slave Trade",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Echo (slave ship)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Liberia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "American Colonization Society",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "USS Dolphin",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Lieutenant J. N. Maffit",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Sumter",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Panic of 1857",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Tariff of 1857",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Tariff of 1846",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Mr. Monroe",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Mr. Forsyth",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Mr. Jefferson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Polk",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Napoleon",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "The Federal Constitution",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Arizona Territory",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "California",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Oregon Territory",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Washington Territory",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "USS Niagara",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "English Compromise",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of June 14 1858",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Act of December 23 1857",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of March 3 1819",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Amistad case",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "USS Water Witch",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Central American Republics",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Virginia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "New York",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Chihuahua",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Sonora",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Minnesota",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Louisiana",
+      "type": "region",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "One year ago the sectional strife between the North and the South on the dangerous subject of slavery had again become so intense as to threaten the peace and perpetuity of the Confederacy.",
+      "startIndex": 210,
+      "endIndex": 400,
+      "significance": "Buchanan uses 'the Confederacy' as a synonym for the federal Union — a usage that within three years would become bitterly ironic. His framing of slavery as a 'dangerous subject' rather than a moral wrong encapsulates his entire presidency."
+    },
+    {
+      "text": "The truth is that Cuba, in its existing colonial condition, is a constant source of injury and annoyance to the American people.",
+      "startIndex": 28400,
+      "endIndex": 28530,
+      "significance": "Buchanan's blunt assertion that Cuba must be acquired reflects the expansionist strain in antebellum Democratic ideology and the intertwining of slavery politics with foreign policy ambitions."
+    },
+    {
+      "text": "If this were accomplished, the last relic of the African slave trade would instantly disappear.",
+      "startIndex": 29100,
+      "endIndex": 29195,
+      "significance": "A remarkable rhetorical move: Buchanan justifies acquiring a slave society as an anti-slave-trade measure, revealing the contorted logic that characterized pro-slavery expansionism."
+    },
+    {
+      "text": "No government, and especially a government of such limited powers as that of the United States, could have prevented the late revulsion.",
+      "startIndex": 47200,
+      "endIndex": 47340,
+      "significance": "Buchanan's fatalistic response to the Panic of 1857 — disclaiming federal capacity to prevent or meaningfully address economic crises — reflects a constitutional conservatism that would leave him equally paralyzed facing secession."
+    },
+    {
+      "text": "Such a road would be a powerful bond of union between the States east and west of the Rocky Mountains.",
+      "startIndex": 55800,
+      "endIndex": 55905,
+      "significance": "The Pacific railroad framed explicitly as a constitutional bond — infrastructure as political cement — at a moment when the Union's bonds were visibly fraying. The metaphor is both hopeful and desperate."
+    },
+    {
+      "text": "I can imagine no possible remedy for these evils and no mode of restoring law and order on that remote and unsettled frontier but for the Government of the United States to assume a temporary protectorate over the northern portions of Chihuahua and Sonora",
+      "startIndex": 36800,
+      "endIndex": 37055,
+      "significance": "Buchanan requests essentially a military protectorate over Mexican territory — an extraordinarily aggressive proposal buried within a speech also preaching non-intervention, revealing the contradictions in American continental ambition."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Thanksgiving and Kansas Retrospective",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Defense of Lecompton and Popular Sovereignty Doctrine",
+      "sentiment": 0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Utah Rebellion Suppressed — Triumph of Federal Authority",
+      "sentiment": 0.6,
+      "intensity": 0.6
+    },
+    {
+      "section": "China, Japan, and British Relations — Diplomatic Successes",
+      "sentiment": 0.7,
+      "intensity": 0.4
+    },
+    {
+      "section": "Spain and Cuba — Frustration and Expansionist Desire",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Mexico and Central America — Crisis and Threatened Force",
+      "sentiment": -0.4,
+      "intensity": 0.7
+    },
+    {
+      "section": "South American Relations and Paraguay Expedition",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Panic of 1857 — Economic Distress and Recovery",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Tariff Reform and Treasury Finances",
+      "sentiment": 0,
+      "intensity": 0.3
+    },
+    {
+      "section": "Pacific Railroad and Continental Vision",
+      "sentiment": 0.7,
+      "intensity": 0.6
+    },
+    {
+      "section": "African Slave Trade and the Echo Case",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing Administrative Recommendations",
+      "sentiment": 0.3,
+      "intensity": 0.2
+    }
+  ],
+  "commitments": [
+    "Submit the treaty with China to the Senate for ratification",
+    "Submit the new treaty with Japan to the Senate without delay",
+    "Send a new minister to Spain for a final attempt to obtain justice and adjustment of claims",
+    "Instruct the minister to Spain to again urge granting the Captain-General of Cuba authority to settle disputes on-site",
+    "Lay the Cuba acquisition question before Congress and request authority to make advance payment after treaty signing",
+    "Recommend appropriation for distribution to claimants in the Amistad case",
+    "Seek a temporary protectorate over northern portions of Chihuahua and Sonora to suppress border lawlessness",
+    "Recommend establishment of a Territorial government for Arizona",
+    "Send a naval force to rendezvous near Buenos Aires in connection with the Paraguay dispute",
+    "Recommend passage of an act authorizing the President to use military force to keep isthmian transit routes open",
+    "Recommend construction of additional small Navy steamers",
+    "Recommend passage of a uniform bankruptcy law applicable to banking institutions",
+    "Recommend tariff revision toward specific duties to increase revenue and reduce fraud",
+    "Recommend a general act requiring a census before any Territory may apply for statehood",
+    "Recommend an appropriation for a census of the people of Kansas",
+    "Recommend extending land law and preemption system benefits to Utah by establishing a land office there",
+    "Recommend amending the second section of the Act of March 3, 1819 to clarify disposition of captured Africans",
+    "Recommend appropriation of $45,000 for the American Colonization Society to support rescued Africans in Liberia",
+    "Recommend restoration of the single-letter postage rate to 5 cents",
+    "Recommend substituting postage stamps for the franking privilege",
+    "Urge Congress to support Pacific railroad construction through land or money grants to private companies"
+  ],
+  "problemsIdentified": [
+    "Sectional conflict between North and South over slavery threatens the peace and perpetuity of the Union",
+    "The Kansas question has consumed two consecutive sessions of Congress without resolution and risks a third convulsion",
+    "Small-population territories gaining statehood prematurely creates disproportionate political power and sectional conflict",
+    "The Mormon quasi-government in Utah defied federal authority and waged armed resistance against U.S. troops",
+    "Spain repeatedly fails to provide redress for injuries to American citizens and their property in Cuba",
+    "Spain's colonial government of Cuba perpetuates the African slave trade, implicating the United States via treaty obligations",
+    "Cuba's strategic location at the mouth of the Mississippi threatens American commerce under foreign control",
+    "The Clayton-Bulwer Treaty with Great Britain remains unresolved, leaving Central American territorial questions open",
+    "British cruisers boarding American merchant vessels in the Gulf of Mexico violate freedom of the seas",
+    "Mexico has failed to protect American citizens or redress claims exceeding $10 million; civil war renders collection impossible",
+    "Lawless Indians and Mexicans on the southwestern frontier threaten American settlers, mail routes, and the Arizona territory",
+    "Arizona Territory lacks any functioning government, leaving over 10,000 inhabitants without law or justice",
+    "The Nicaraguan transit route remains closed since 1856, harming American citizens and commerce with Pacific possessions",
+    "Nicaragua's failure to ratify the 1857 transit treaty leaves American passage to California insecure",
+    "Costa Rica and Nicaragua have committed aggravated outrages against American citizens without providing redress",
+    "Paraguay attacked the USS Water Witch and has not made atonement or indemnified injured citizens",
+    "The Panic of 1857 caused widespread commercial, manufacturing, and labor distress throughout the country",
+    "Speculative bank credit and inflated currency produce inevitable periodic financial panics",
+    "Federal revenue is insufficient to cover ordinary government expenses, requiring Treasury notes and loans",
+    "The public debt is rapidly increasing, threatening future credit and fiscal stability",
+    "The Post Office Department runs an escalating deficit, projected to require $6.29 million from the Treasury",
+    "Mail transport costs have doubled since 1852, threatening the financial viability of the postal system",
+    "The African slave trade continues, with captured Africans creating legal ambiguity regarding federal responsibility",
+    "The act of March 3, 1819 is ambiguous regarding federal responsibility for captured Africans after delivery to Africa",
+    "The absence of a Pacific railroad leaves Atlantic and Pacific possessions poorly connected and commercially disadvantaged"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.48,
+    "international": 0.52
+  },
+  "geographicReferences": [
+    {
+      "name": "Kansas",
+      "type": "territory"
+    },
+    {
+      "name": "Utah",
+      "type": "territory"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "New Granada",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Paraguay",
+      "type": "country"
+    },
+    {
+      "name": "Liberia",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Arizona",
+      "type": "territory"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Oregon",
+      "type": "territory"
+    },
+    {
+      "name": "Washington Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "South Carolina",
+      "type": "state"
+    },
+    {
+      "name": "Kentucky",
+      "type": "state"
+    },
+    {
+      "name": "Chihuahua",
+      "type": "region"
+    },
+    {
+      "name": "Sonora",
+      "type": "region"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Salt Lake City",
+      "type": "city"
+    },
+    {
+      "name": "Fort Bridger",
+      "type": "region"
+    },
+    {
+      "name": "Fort Sumter",
+      "type": "region"
+    },
+    {
+      "name": "Castle Pinckney",
+      "type": "region"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "Cedar Valley",
+      "type": "region"
+    },
+    {
+      "name": "Green River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Panama",
+      "type": "region"
+    },
+    {
+      "name": "Tehuantepec",
+      "type": "region"
+    },
+    {
+      "name": "Virgin Bay",
+      "type": "region"
+    },
+    {
+      "name": "Bogota",
+      "type": "city"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "city"
+    },
+    {
+      "name": "Canton",
+      "type": "city"
+    },
+    {
+      "name": "San Francisco",
+      "type": "city"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "Memphis",
+      "type": "city"
+    },
+    {
+      "name": "Louisiana",
+      "type": "region"
+    },
+    {
+      "name": "Kay Verde",
+      "type": "region"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "territory"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "North America",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    },
+    {
+      "name": "western frontier",
+      "type": "region"
+    },
+    {
+      "name": "southwestern frontier",
+      "type": "region"
+    }
+  ]
+}

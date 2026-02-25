@@ -1,0 +1,899 @@
+{
+  "speechId": "1903-theodore-roosevelt",
+  "summary": "Theodore Roosevelt's Third Annual Message of 1903 is a sprawling, historically consequential address delivered at a pivotal moment in American imperial and industrial maturation. Most dramatically, it presents an extended — and at times brazenly self-justifying — account of the Panama Canal negotiations and the Panamanian revolution of November 1903, which Roosevelt essentially engineered or at minimum facilitated by recognizing the new republic within days and preventing Colombian reconquest. The speech simultaneously advances Roosevelt's emerging 'Square Deal' philosophy: regulating corporate power through the new Department of Commerce and Labor and Bureau of Corporations, fighting corruption in naturalization and public lands, expanding the Navy, and pressing for conservation of natural resources. What makes this speech distinctive is its extraordinary length, the depth of Roosevelt's personal engagement on the Panama question (including extensive historical documentation of Colombian instability), and its revelation of a president attempting to simultaneously manage the 'trust question' at home and assert muscular American hegemony abroad — two projects that, in Roosevelt's mind, both demanded vigorous executive action over entrenched institutional resistance.",
+  "analysis": "Roosevelt's 1903 message is best understood as a document of American empire-building in both its domestic and international registers simultaneously — and the parallelism is not accidental. At home, Roosevelt is building the administrative state: the Department of Commerce and Labor, the Bureau of Corporations, the Reclamation Service, expanded civil service, forest reserves. Abroad, he is building an empire in the Caribbean and Pacific. Both projects require the same thing: active, energetic federal government displacing older laissez-faire arrangements. The language Roosevelt uses in both contexts is strikingly similar — in regulatory policy, he insists corporations must 'obey the law' as a matter of right, not favor; in Panama, he insists the United States acted out of 'obligation to mankind.' Both framings use moralized necessity to justify expansions of executive power that would have been unthinkable to earlier presidents.\n\nThe Panama section is the rhetorical and historical heart of the speech, and it is a remarkable piece of motivated historical reasoning. Roosevelt provides a list of 53 revolutions, riots, and disturbances across 57 years to 'prove' Colombian incapacity — a kind of prosecutorial brief against Colombia that reads more like advocacy than analysis. He quotes extensively from Secretaries Cass and Seward to establish precedent for American intervention on the Isthmus, and he frames recognition of Panama not as opportunism but as the fulfillment of a half-century obligation. The passage where he quotes the Colombian offer to ratify the treaty by decree if the U.S. would land troops — and uses this to argue that Colombia 'had absolute control over the situation, but did not choose to exercise this control' — is a masterpiece of bad-faith argumentation dressed in the language of statesmanship. What Roosevelt cannot quite acknowledge is that he wanted this outcome: an independent Panama was far more tractable than Colombia.\n\nYet the speech also shows Roosevelt at his most genuinely progressive. His corporate regulation language is carefully calibrated — he insists repeatedly that he is not attacking wealth or enterprise, but misconduct. The line 'no man is above the law and no man is below it' encapsulates a genuine constitutional vision that would resonate through the Progressive Era. His discussion of corruption — extending from corporate misconduct to fraudulent naturalization to bribery of public officials — reveals a coherent theory of democratic legitimacy under threat from plutocratic and criminal capture.\n\nThe conservation passages, though somewhat buried in the speech, are historically significant. Roosevelt's appointment of a commission including Gifford Pinchot to review public land policy, his insistence on preserving forest headwaters for irrigation, his call for salmon hatcheries in Alaska — these anticipate the great conservation initiatives of his second term. The speech also reflects anxieties about demographic concentration: his concern about rural depopulation and urban overcrowding is a distinctly Progressive-Era preoccupation, as is his support for rural free delivery as a tool of social integration.\n\nRhetorically, the speech oscillates between the bureaucratic and the grandiloquent in ways characteristic of Roosevelt. Passages of dry administrative accounting — personnel counts, fiscal surpluses, consular service expenditures — give way suddenly to passages of genuine moral passion about bribery ('He is worse than the thief, for the thief robs the individual, while the corrupt official plunders an entire city or State'). This tonal variability mirrors the man himself: simultaneously the administrator-reformer and the romantic imperialist, the trust-buster and the canal-builder.",
+  "topics": [
+    {
+      "name": "Panama Canal Acquisition and Panamanian Independence",
+      "relevance": 0.28
+    },
+    {
+      "name": "Corporate Regulation and the Bureau of Corporations",
+      "relevance": 0.14
+    },
+    {
+      "name": "Anti-Corruption Enforcement and Bribery as Extraditable Offense",
+      "relevance": 0.08
+    },
+    {
+      "name": "Public Land Policy, Homesteading, and Fraudulent Land Acquisition",
+      "relevance": 0.07
+    },
+    {
+      "name": "Naval Expansion and Military Modernization",
+      "relevance": 0.06
+    },
+    {
+      "name": "International Arbitration and the Hague Tribunal",
+      "relevance": 0.05
+    },
+    {
+      "name": "Immigration Control and Naturalization Fraud",
+      "relevance": 0.05
+    },
+    {
+      "name": "Forest Conservation and Reclamation of Arid Lands",
+      "relevance": 0.05
+    },
+    {
+      "name": "Alaska Development and Territorial Governance",
+      "relevance": 0.04
+    },
+    {
+      "name": "American Merchant Marine and Ocean Commerce",
+      "relevance": 0.04
+    },
+    {
+      "name": "Alaska Boundary Dispute with Great Britain",
+      "relevance": 0.04
+    },
+    {
+      "name": "Venezuela Debt Arbitration and Monroe Doctrine Application",
+      "relevance": 0.03
+    },
+    {
+      "name": "Civil Service Reform and Merit-Based Appointment",
+      "relevance": 0.03
+    },
+    {
+      "name": "Federal Fiscal Policy and Currency Stability",
+      "relevance": 0.03
+    },
+    {
+      "name": "Commercial Treaty with China and Manchurian Trade",
+      "relevance": 0.03
+    },
+    {
+      "name": "Rural Free Delivery and Counteracting Urban Concentration",
+      "relevance": 0.02
+    },
+    {
+      "name": "Philippines and Porto Rico Colonial Governance",
+      "relevance": 0.02
+    },
+    {
+      "name": "Army Modernization and Promotion Reform",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Theodore Roosevelt",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Commerce and Labor",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Bureau of Corporations",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 38
+    },
+    {
+      "name": "Interstate Commerce Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Republic of Colombia",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Republic of Panama",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "New Granada",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Costa Rica",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Permanent Court of Arbitration at The Hague",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Hague Tribunal",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Interparliamentary Union for International Arbitration",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bureau of Forestry",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Reclamation Service",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Pension Bureau",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "West Point",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Elihu Root",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Henry Cabot Lodge",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "George Turner",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Lord Alverstone",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Gifford Pinchot",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain Pershing",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "President McKinley",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "President Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary Cass",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary Seward",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Attorney-General Speed",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Fish",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Bayard",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Everett",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "W. A. Richards",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "F. H. Newell",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of 1846 with New Granada",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "Hay-Herran Treaty",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Panama Canal Treaty (1903 with Panama)",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Anti-trust law",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Alaska Boundary Convention (1903)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Reclamation Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Ocean Mail Act of 1891",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Safety Appliance Law",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of 1825 between Great Britain and Russia",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "The Square Deal (implied)",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Obedience to Law",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "International Arbitration",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "The Isthmus of Panama",
+      "type": "region",
+      "mentions": 20
+    },
+    {
+      "name": "Philippines",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Alaska",
+      "type": "region",
+      "mentions": 12
+    },
+    {
+      "name": "Porto Rico",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Hawaii",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "National Guard",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "New Panama Canal Company",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Panama Railway",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Louisiana Purchase Exposition",
+      "type": "institution",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "No man is above the law and no man is below it; nor do we ask any man's permission when we require him to obey it. Obedience to the law is demanded as a right; not asked as a favor.",
+      "startIndex": 5800,
+      "endIndex": 5980,
+      "significance": "One of Roosevelt's most celebrated formulations of democratic equality under law. This phrase encapsulates the Square Deal philosophy and would resonate across the Progressive Era. It applies equally to corporations and labor unions, reflecting Roosevelt's genuine attempt at impartial regulation."
+    },
+    {
+      "text": "There can be no crime more serious than bribery. Other offenses violate one law while corruption strikes at the foundation of all law.",
+      "startIndex": 15200,
+      "endIndex": 15340,
+      "significance": "This passage begins Roosevelt's moral treatise on corruption as a systemic threat to democratic self-government — more dangerous than ordinary crime. It contextualizes his push for bribery extradition treaties and signals the anti-corruption theme running through the entire speech."
+    },
+    {
+      "text": "The question now, therefore, is not by which route the isthmian canal shall be built, for that question has been definitely and irrevocably decided. The question is simply whether or not we shall have an isthmian canal.",
+      "startIndex": 31200,
+      "endIndex": 31420,
+      "significance": "Roosevelt's rhetorical coup de grace on the Panama question — he collapses a contested geopolitical choice into a binary, presenting American acquisition of canal rights as inevitable and opposition as mere obstructionism. This passage previews his entire justificatory strategy."
+    },
+    {
+      "text": "The possession of a territory fraught with such peculiar capacities as the Isthmus in question carries with it obligations to mankind.",
+      "startIndex": 40800,
+      "endIndex": 40940,
+      "significance": "This is Roosevelt's most explicit invocation of a quasi-imperial manifest destiny logic — that strategic geography imposes obligations that supersede ordinary sovereignty. It represents a significant extension of the Monroe Doctrine and anticipates the Roosevelt Corollary (1904)."
+    },
+    {
+      "text": "No other class of our citizens deserves so well of the Nation as those to whom the Nation owes its very being, the veterans of the civil war.",
+      "startIndex": 26800,
+      "endIndex": 26940,
+      "significance": "A formulaic but revealing passage showing how Civil War veterans remained a politically vital constituency in 1903 — four decades after Appomattox. The Pension Bureau's processing of 825 claims per working day illustrates the enormous ongoing administrative legacy of the war."
+    },
+    {
+      "text": "It is not pretended that as yet we are near a position in which it will be possible wholly to prevent war...but by a mixture of prudence and firmness with wisdom we think it is possible to do away with much of the provocation and excuse for war.",
+      "startIndex": 20100,
+      "endIndex": 20340,
+      "significance": "A nuanced, realist position on international peace — Roosevelt is simultaneously promoting the Hague Tribunal and building the Navy, and this passage reveals his genuine worldview: arbitration as supplement to, not replacement for, power politics."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Celebration of Domestic Legislative Achievement",
+      "sentiment": 0.7,
+      "intensity": 0.5
+    },
+    {
+      "section": "Detailed Defense of Corporate Regulation Philosophy",
+      "sentiment": 0.5,
+      "intensity": 0.6
+    },
+    {
+      "section": "Fiscal Affairs, Currency, and Administrative Housekeeping",
+      "sentiment": 0.2,
+      "intensity": 0.2
+    },
+    {
+      "section": "Immigration, Naturalization Fraud, and Citizenship Integrity",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Anti-Corruption Crusade and Extradition of Bribe-Givers",
+      "sentiment": -0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Alaska Boundary Award and International Arbitration Triumphs",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    },
+    {
+      "section": "Venezuela Arbitration and Hague Tribunal as Peace Architecture",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    },
+    {
+      "section": "Domestic Infrastructure: Merchant Marine, Rural Delivery, Conservation",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Navy, Army Modernization, and Colonial Governance",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Panama Canal: Historical Justification and Colombia's Failure",
+      "sentiment": -0.1,
+      "intensity": 0.9
+    },
+    {
+      "section": "Triumphant Submission of Panama Treaty and Call to Action",
+      "sentiment": 0.8,
+      "intensity": 0.85
+    }
+  ],
+  "commitments": [
+    "Submit the Panama Canal treaty with the Republic of Panama to the Senate for ratification",
+    "Continue and expand the Bureau of Corporations' investigation of corporate conduct",
+    "Pursue prosecution of naturalization fraud with expanded appropriations under the Attorney-General",
+    "Seek legislative authority to make bribery an extraditable offense in all future treaties",
+    "Recommend appointment of a joint boundary commission to implement the Alaska boundary award",
+    "Establish a commission to recommend legislation for the American merchant marine and ocean mail service",
+    "Appoint a public land commission to review and report on land law reforms",
+    "Continue the Reclamation Service's work on arid land irrigation projects",
+    "Consolidate forest reserve administration in the Bureau of Forestry under the Department of Agriculture",
+    "Recommend an appropriation to build lighthouses in Hawaii",
+    "Extend rural free delivery service and address compensation of postal workers",
+    "Seek establishment of a naval general staff analogous to the Army General Staff",
+    "Establish a naval base at Subig Bay in the Philippines",
+    "Support the Lewis and Clark Centennial Exposition in Portland, Oregon (1905)",
+    "Continue reform of the civil service merit system and expand competitive examination",
+    "Seek prompt legislation to address the boll weevil threat to cotton-growing states",
+    "Renew recommendation for international agreement exempting private property at sea from capture in wartime",
+    "Extend the international bimetallic currency commission and fund its further work"
+  ],
+  "problemsIdentified": [
+    "Colombian government's refusal to ratify the Hay-Herran Canal Treaty, blocking isthmian canal construction",
+    "Colombian chronic instability on the Isthmus (53 disturbances in 57 years) threatening transit and commerce",
+    "Widespread naturalization fraud enabling corrupt politicians to create artificial voting blocs",
+    "Fraudulent acquisition of thousands of acres of public lands through forgery and perjury",
+    "Postal service corruption resulting in criminal prosecutions across the country",
+    "Official bribery in American cities (notably St. Louis) with perpetrators fleeing to foreign countries",
+    "Lack of extradition treaties covering bribery enabling corrupt officials to escape punishment abroad",
+    "American merchant marine falling behind German and British competitors in speed and capacity",
+    "Undesirable immigration concentrated in already congested urban areas while rural areas lack workers",
+    "Rapid disposal of public lands without corresponding increase in homesteading and settlement",
+    "Concentration of timber and grazing lands in large holdings retarding settlement",
+    "Inadequate protection of forest headwaters threatening Western irrigation water supply",
+    "Alaska lacking adequate infrastructure: lighthouses, roads, railroads, land surveys, and coal-land laws",
+    "Army promotion system based on pure seniority rewarding mediocrity over merit",
+    "Absence of a naval general staff creating inadequate strategic planning capacity",
+    "Lack of a naval base in the Philippines leaving the Pacific fleet strategically vulnerable",
+    "Rural depopulation as young people leave farms for cities due to isolation and poor services",
+    "Venezuelan debt crisis precedent of European powers using force to collect debts from Western Hemisphere nations",
+    "Fiscal risk: customs revenue declining, threatening elimination of government budget surplus",
+    "Indian Territory children lacking access to public schools",
+    "Ongoing safety hazards to railroad workers due to inadequate federal inspection"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.55,
+    "international": 0.45
+  },
+  "geographicReferences": [
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Costa Rica",
+      "type": "country"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Norway",
+      "type": "country"
+    },
+    {
+      "name": "Finland",
+      "type": "country"
+    },
+    {
+      "name": "Isthmus of Panama",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Philippines",
+      "type": "territory"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "territory"
+    },
+    {
+      "name": "Hawaii",
+      "type": "territory"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Canal Zone",
+      "type": "region"
+    },
+    {
+      "name": "Lynn Canal",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Portland Canal",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Stikine River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Klehini River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Yalu River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bay of Panama",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mount St. Elias",
+      "type": "region"
+    },
+    {
+      "name": "White Pass",
+      "type": "region"
+    },
+    {
+      "name": "Chilkoot Pass",
+      "type": "region"
+    },
+    {
+      "name": "Porcupine River",
+      "type": "region"
+    },
+    {
+      "name": "Glacier Creek",
+      "type": "region"
+    },
+    {
+      "name": "Tongass Inlet",
+      "type": "region"
+    },
+    {
+      "name": "Wales Island",
+      "type": "region"
+    },
+    {
+      "name": "Pearse Island",
+      "type": "region"
+    },
+    {
+      "name": "Sitka",
+      "type": "city"
+    },
+    {
+      "name": "Mukden",
+      "type": "city"
+    },
+    {
+      "name": "Manchuria",
+      "type": "region"
+    },
+    {
+      "name": "Shanghai",
+      "type": "city"
+    },
+    {
+      "name": "Beirut",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Vienna",
+      "type": "city"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "New York City",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Panama City",
+      "type": "city"
+    },
+    {
+      "name": "Colon",
+      "type": "city"
+    },
+    {
+      "name": "Bogota",
+      "type": "city"
+    },
+    {
+      "name": "Chagres",
+      "type": "city"
+    },
+    {
+      "name": "Oregon",
+      "type": "state"
+    },
+    {
+      "name": "Washington (state)",
+      "type": "state"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Arizona",
+      "type": "state"
+    },
+    {
+      "name": "Nevada",
+      "type": "state"
+    },
+    {
+      "name": "Portland, Oregon",
+      "type": "city"
+    },
+    {
+      "name": "Fort Leavenworth",
+      "type": "city"
+    },
+    {
+      "name": "Fort Riley",
+      "type": "city"
+    },
+    {
+      "name": "Subig Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "the arid West",
+      "type": "region"
+    },
+    {
+      "name": "Quebec",
+      "type": "region"
+    },
+    {
+      "name": "Toronto",
+      "type": "city"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "Caracas",
+      "type": "city"
+    }
+  ]
+}

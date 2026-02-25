@@ -1,0 +1,606 @@
+{
+  "speechId": "1841-john-tyler",
+  "summary": "John Tyler's First Annual Message, delivered in December 1841, arrives at a moment of acute political instability. Tyler, who ascended to the presidency upon William Henry Harrison's death just months earlier, had already been expelled from the Whig Party following his veto of a national bank bill — making him essentially a president without a party. This speech attempts to establish his independent governing vision while navigating an extraordinary range of pressing concerns. Internationally, the address is dominated by tensions with Great Britain — the McLeod affair, the Caroline steamboat incident, the right-of-search controversy over the African slave trade, and the ongoing Maine-New Hampshire boundary dispute collectively occupy a substantial portion of the text. Domestically, Tyler proposes an alternative financial institution to the Bank of the United States he had vetoed — a quasi-fiscal agency he believed would pass constitutional muster — while addressing tariff policy, currency instability, and state debts. The speech also touches on the ongoing Second Seminole War in Florida, the census revealing the nation's rapid population growth, the Navy, postal service reform, and even the future use of the Smithsonian bequest. Tyler's distinctive voice emerges in his call to reform the spoils system and in his carefully hedged financial proposals — a president trying to govern from a position of near-total political isolation.",
+  "analysis": "Tyler's 1841 Annual Message is in many respects a document of political survival dressed as statesmanship. Delivered by a man who had just been repudiated by his own party and whose cabinet had resigned en masse, the speech exhibits a remarkable tone of methodical calm — almost studied — as though measured reasoning alone could substitute for the partisan backing Tyler no longer possessed. This rhetorical posture is itself historically significant: in a moment when lesser politicians might have been strident or defensive, Tyler proceeds as though the presidency still commands the full moral authority the office carries, relying on the institution where he cannot rely on a coalition.\n\nThe relationship with Great Britain dominates the international sections and reveals the extraordinary complexity of Anglo-American relations in this period. The McLeod affair — a British subject tried in a New York court for murder during the Caroline incident — encapsulates a constitutional tension that Tyler handles with unusual sophistication: he acknowledges the limits of executive power over state courts while simultaneously calling on Congress to create mechanisms for removing such cases to federal jurisdiction. This is not mere diplomatic housekeeping; it anticipates structural debates about federal supremacy that will recur through the century. The Caroline incident itself, in which British forces crossed into American territory to destroy a ship, allows Tyler to articulate a principle of territorial sovereignty that reads almost as a proto-Monroe Doctrine for the northern border — 'The territory of the United States must be regarded as sacredly secure against all such invasions.'\n\nEqually striking is the slave-trade passage, which reveals the ideological contradictions embedded in American foreign policy. Tyler must simultaneously affirm American revulsion toward the slave trade (for domestic and international moral legitimacy), resist British rights-of-search on the high seas (for commercial and sovereign reasons), and carefully avoid any statement that might antagonize the Southern slaveholding states whose political sympathy he desperately needs. He threads this needle by framing the issue as one of maritime sovereignty rather than morality — American ships cannot be stopped on the high seas regardless of the pretext — while assuring readers that America remains committed to ending the trade through its own laws.\n\nThe extended financial proposal is the speech's most tortured section and the most politically revealing. Having vetoed two Bank bills, Tyler now proposes his own 'fiscal agency' — an institution carefully designed to be just different enough from a bank to claim constitutional legitimacy while providing similar functions. The elaborate detail with which he describes this plan (Treasury notes capped at $15 million, state deposits, bill purchases limited by geographic distance) suggests a president aware that Congress is looking for reasons to dismiss him, and who believes that sheer technical specificity might substitute for political trust. It likely did not.\n\nTyler's call for civil service reform — explicitly arguing against using office removal to reward partisan loyalty — is historically underappreciated. He is articulating an anti-spoils principle decades before the Pendleton Act, though his motivations are at least partly self-interested: a president without a party has every reason to protect career civil servants from partisan displacement by his enemies.\n\nThe recommendation for a chain of military posts from Council Bluffs to the Pacific, and the reference to 'American settlements at the mouth of the Columbia River,' is a quiet but extraordinary marker of continental ambition — the Pacific coast is already being imagined as within the American sphere, years before the Oregon Treaty of 1846 and the Mexican-American War. This passage presages the expansionist explosion of the mid-1840s that Tyler himself will help initiate with Texas annexation.",
+  "topics": [
+    {
+      "name": "Anglo-American Territorial Sovereignty and the Caroline Affair",
+      "relevance": 0.18
+    },
+    {
+      "name": "Fiscal Policy and Alternative to the National Bank",
+      "relevance": 0.2
+    },
+    {
+      "name": "Right of Search, African Slave Trade, and Maritime Sovereignty",
+      "relevance": 0.1
+    },
+    {
+      "name": "Maine-New Hampshire Boundary Dispute with Britain",
+      "relevance": 0.06
+    },
+    {
+      "name": "Currency Reform and State Banking Instability",
+      "relevance": 0.1
+    },
+    {
+      "name": "Tariff Policy and Revenue Reform",
+      "relevance": 0.07
+    },
+    {
+      "name": "Second Seminole War and Indian Policy in Florida",
+      "relevance": 0.06
+    },
+    {
+      "name": "Continental Expansion and Western Military Posts toward the Pacific",
+      "relevance": 0.05
+    },
+    {
+      "name": "Relations with Latin American Republics and Claims Settlement",
+      "relevance": 0.05
+    },
+    {
+      "name": "Civil Service Reform and the Spoils System",
+      "relevance": 0.05
+    },
+    {
+      "name": "State Debts and Foreign Creditors",
+      "relevance": 0.04
+    },
+    {
+      "name": "Naval Expansion and National Defense",
+      "relevance": 0.04
+    },
+    {
+      "name": "Postal Service Modernization and Railroad Rate Monopoly",
+      "relevance": 0.03
+    },
+    {
+      "name": "Population Growth and the 1840 Census",
+      "relevance": 0.03
+    },
+    {
+      "name": "Smithsonian Bequest and Public Education",
+      "relevance": 0.02
+    },
+    {
+      "name": "Texas Boundary and Relations with the Republic of Texas",
+      "relevance": 0.03
+    }
+  ],
+  "entities": [
+    {
+      "name": "Alexander McLeod",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "Caroline (steamboat)",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Upper Canada",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Mr. Fox (Henry Stephen Fox)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mr. Stevenson (Andrew Stevenson)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Lord Palmerston",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "State of New York",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "African seas",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1834 (U.S.-Spain claims)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Belgium",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of Commerce with Belgium (1840)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Texas",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Louisiana",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Arkansas",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Florida",
+      "type": "state",
+      "mentions": 4
+    },
+    {
+      "name": "Seminole tribes",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 25
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Navy",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Bank of Pennsylvania",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Compromise Act of 1833",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Land-Proceeds Distribution Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Smithson bequest (Smithsonian endowment)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "James Smithson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Columbia River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 2
+    },
+    {
+      "name": "Navy Island",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Schlosser",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Maine",
+      "type": "state",
+      "mentions": 2
+    },
+    {
+      "name": "New Hampshire",
+      "type": "state",
+      "mentions": 2
+    },
+    {
+      "name": "Vermont",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Bank of Augusta v. Earle",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Territorial sovereignty",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Specie payments",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Divine Providence",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Civil liberty",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Spoils system / partisan removals",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Grogan (abducted American)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "St. James (Court of)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Quito",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Washington D.C.",
+      "type": "city",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The territory of the United States must be regarded as sacredly secure against all such invasions until they shall voluntarily acknowledge their inability to acquit themselves of their duties to others.",
+      "startIndex": 5200,
+      "endIndex": 5410,
+      "significance": "Tyler's most forceful articulation of territorial sovereignty in response to the Caroline incident — a principled statement that anticipates later doctrines about foreign incursions and that frames American soil as inviolable regardless of provocations by those sheltering within it."
+    },
+    {
+      "text": "American citizens prosecuting a lawful commerce in the African seas under the flag of their country are not responsible for the abuse or unlawful use of that flag by others",
+      "startIndex": 7800,
+      "endIndex": 7980,
+      "significance": "Core statement of American maritime sovereignty resisting British right-of-search claims, revealing the tension between anti-slavery rhetoric and commercial/sovereign interests that would define U.S. policy for decades."
+    },
+    {
+      "text": "I recommend particularly to your consideration that portion of the Secretary's report which proposes the establishment of a chain of military posts from Council Bluffs to some point on the Pacific Ocean within our limits.",
+      "startIndex": 28500,
+      "endIndex": 28720,
+      "significance": "A remarkably early official presidential endorsement of a transcontinental military and commercial corridor to the Pacific — anticipating Manifest Destiny, the Oregon question, and the eventual transcontinental railroad by years."
+    },
+    {
+      "text": "I feel it my duty to bring under your consideration a practice which has grown up in the administration of the Government...I allude to the exercise of the power which usage rather than reason has vested in the Presidents of removing incumbents from office in order to substitute others more in favor with the dominant party.",
+      "startIndex": 31200,
+      "endIndex": 31520,
+      "significance": "An unusually direct presidential critique of the spoils system, decades before formal civil service reform. Tyler's political isolation gives him unusual candor here — he has no party machine to protect."
+    },
+    {
+      "text": "Wealth can only be accumulated by the earnings of industry and the savings of frugality, and nothing can be more ill judged than to look to facilities in borrowing or to a redundant circulation for the power of discharging pecuniary obligations.",
+      "startIndex": 22800,
+      "endIndex": 23040,
+      "significance": "A classically Jeffersonian statement of fiscal conservatism that reveals Tyler's ideological roots and explains his resistance to both the Bank and to easy monetary expansion — a governing philosophy at odds with Whig commercial nationalism."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Thanksgiving and National Prosperity",
+      "sentiment": 0.85,
+      "intensity": 0.4
+    },
+    {
+      "section": "McLeod Affair and Anglo-American Legal Tensions",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Caroline Incident and Territorial Sovereignty",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Slave Trade and Maritime Rights — Diplomatic Assertion",
+      "sentiment": -0.1,
+      "intensity": 0.65
+    },
+    {
+      "section": "Boundary Disputes, Spain, Belgium, Texas, Latin America — Diplomatic Survey",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Seminole War and Indian Policy",
+      "sentiment": 0.2,
+      "intensity": 0.45
+    },
+    {
+      "section": "Census, Treasury Finances, and Tariff Policy",
+      "sentiment": 0,
+      "intensity": 0.35
+    },
+    {
+      "section": "Currency Crisis and Extended Fiscal Agency Proposal",
+      "sentiment": -0.2,
+      "intensity": 0.55
+    },
+    {
+      "section": "State Debts, Military Fortifications, Western Posts, and Naval Expansion",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Civil Service Reform, Spoils System, and Closing Recommendations",
+      "sentiment": 0.1,
+      "intensity": 0.45
+    }
+  ],
+  "commitments": [
+    "Submit to Congress a Treasury fiscal agency plan as an alternative to a national bank, with Treasury notes capped at $15 million",
+    "Press Great Britain for atonement and reparations for the Caroline incident and the violation of American territorial sovereignty",
+    "Seek full indemnity for American merchants subjected to British right-of-search in the African seas",
+    "Pursue completion of the Maine-New Hampshire boundary survey and submit results to Congress",
+    "Prosecute the Seminole War to a speedy conclusion under existing military command in Florida",
+    "Recommend legislation allowing removal of cases involving international obligations from state to federal courts",
+    "Propose regulations limiting and reforming the presidential power of removal from office",
+    "Recommend Congress designate a specific application for the Smithson bequest funds",
+    "Recommend establishment of military posts from Council Bluffs to the Pacific Ocean",
+    "Seek increased naval appropriations and expansion of naval capacity",
+    "Work to ensure Spanish compliance with the 1834 claims convention",
+    "Submit to the Senate a claims convention with Peru",
+    "Press Brazil for settlement of outstanding American citizen claims"
+  ],
+  "problemsIdentified": [
+    "British invasion of American territory in the Caroline affair without adequate atonement or acknowledgment",
+    "British assertion of right-of-search of American vessels in the African seas — an unacceptable infringement on maritime sovereignty",
+    "Inability of the executive branch to transfer internationally sensitive criminal cases from state to federal courts",
+    "Ongoing Maine-New Hampshire boundary uncertainty with British North America",
+    "Unstable and depreciated state bank paper currency replacing sound specie circulation",
+    "Deficit in Treasury projected at roughly $627,000 by January 1842",
+    "Difficulty placing the $12 million congressional loan due to its short duration",
+    "Potential inconvenience of the Compromise Act's home valuation provisions taking effect June 1842",
+    "Continued Spanish failure to pay interest under the 1834 claims convention",
+    "Failure of the Belgium commerce treaty due to non-approval by Belgian legislature",
+    "Persistent sanguinary conflicts among former Spanish colonies destabilizing Latin American commerce",
+    "Troublesome and expensive Second Seminole War still ongoing",
+    "Heavy and monopolistic railroad charges on postal routes threatening Post-Office Department finances",
+    "Spoils system corrupting civil service and distorting electoral politics",
+    "State debts totaling $200 million owed to foreign creditors threatening American credit abroad",
+    "Foreign abuse of the American flag to conduct the slave trade",
+    "Inadequate naval and coastal fortification for national defense"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.48,
+    "international": 0.52
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Upper Canada",
+      "type": "region"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "New Hampshire",
+      "type": "state"
+    },
+    {
+      "name": "Vermont",
+      "type": "state"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Florida",
+      "type": "state"
+    },
+    {
+      "name": "New York",
+      "type": "state"
+    },
+    {
+      "name": "Navy Island",
+      "type": "region"
+    },
+    {
+      "name": "Schlosser",
+      "type": "city"
+    },
+    {
+      "name": "African seas",
+      "type": "region"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Belgium",
+      "type": "country"
+    },
+    {
+      "name": "Texas",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "Quito",
+      "type": "city"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "city"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Washington D.C.",
+      "type": "city"
+    },
+    {
+      "name": "England",
+      "type": "country"
+    },
+    {
+      "name": "Court of St. James",
+      "type": "city"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Mississippi (river system, implied inland commerce)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    }
+  ]
+}

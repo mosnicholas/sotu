@@ -1,0 +1,354 @@
+{
+  "speechId": "1807-thomas-jefferson",
+  "summary": "Jefferson's Seventh Annual Message, delivered in October 1807, is a crisis address convened early specifically because of escalating threats to American sovereignty and commerce. The speech is dominated by two interlocking crises: British maritime aggression — most dramatically the June 1807 attack on the USS Chesapeake by HMS Leopard — and the broader collapse of neutral trading rights as Britain and Napoleonic France wage economic warfare across the Atlantic and Mediterranean. Jefferson frames the United States as a peaceful republic forced reluctantly toward defensive mobilization, cataloguing British impressment, seizures of American vessels, violations of American harbor jurisdiction, and a new British order interdicting neutral trade between enemy ports. The speech also addresses: the failure of diplomatic negotiations in London; Spanish border tensions; restiveness among northwestern Indian nations; the Aaron Burr conspiracy trial and its implications for constitutional safeguards against treason; defense appropriations for coastal fortifications and gunboats; militia call-ups and volunteer enlistments; and a notably healthy fiscal condition, with $25.5 million of the national debt extinguished. Distinctive for its simultaneous tone of republican restraint and barely suppressed outrage, the speech charts a nation trying to preserve peace while confronting the reality that peace may no longer be within its power to preserve.",
+  "analysis": "Jefferson's Seventh Annual Message stands at one of the most fraught junctures in early American history — the period between the Chesapeake-Leopard Affair and the Embargo Act — and the speech's internal tensions are extraordinarily revealing of both the man and the moment. Jefferson had built his presidency on a philosophy of minimal government, reduced military expenditure, and commercial rather than military power as the instrument of foreign policy. Yet this address finds him confessing to unauthorized military expenditures, calling up militia, encouraging volunteers, and contemplating a regular army — all while carefully preserving the rhetorical posture of the reluctant republican. The gap between Jeffersonian ideology and Jeffersonian practice, always present, is nowhere more visible.\n\nThe Chesapeake incident functions in this speech almost as a rhetorical fulcrum. Jefferson says almost nothing about it directly — 'no commentaries are necessary' — precisely because its emotional power was understood to be self-evident to every citizen. This is a sophisticated rhetorical move: by declining to elaborate, Jefferson lets the outrage speak for itself while implying that his own restraint in not immediately going to war reflects statesmanship rather than weakness. The 'indignant voices of our citizens with an emphasis and unanimity never exceeded' is cited not to inflame but to legitimize — the people have already rendered judgment.\n\nThe British orders-in-council and their systematic destruction of American neutral commerce represent the second and arguably more structurally significant grievance. Jefferson frames this as a revolutionary violation of international law, a 'new law of the ocean' that abrogates the established rights of neutral nations. This language connects to a broader Enlightenment discourse about the law of nations and to the specific American interest in neutral commerce that had been a core foreign policy concern since the 1790s. The Mediterranean trade, swept away by seizures, is mentioned almost in passing — a detail that would have carried enormous weight for Americans who had only recently fought the Barbary Wars to open that market.\n\nThe Aaron Burr passage is fascinating for what it does not say. Jefferson points Congress toward the circuit court proceedings and the constitutional questions they raise about treason law without explicitly attacking Chief Justice Marshall, who had presided and whose rulings had frustrated the prosecution. The language — 'whether the defect was in the testimony, in the law, or in the administration of the law' — is a masterpiece of politically charged neutrality, inviting Congress to investigate while maintaining executive dignity.\n\nThe fiscal section reveals the other Jefferson — the devoted republican debt-reducer — and functions rhetorically to reassure that the nation's strength rests on sound foundations even as external threats mount. The $25.5 million of extinguished funded debt is presented almost triumphantly, as evidence that the Jeffersonian project of small government and fiscal virtue has succeeded. The surplus now in treasury is offered as a resource for defense, neatly reconciling republican frugality with military necessity.\n\nPerhaps most striking from a long historical view is what this speech anticipates. The crisis it describes will produce the Embargo Act within months — Jefferson's great gamble that economic coercion could substitute for military force. That policy, a disaster that devastated American commerce and effectively ended Jefferson's political legacy, is not yet here; but all its preconditions are assembled in this address. The speech sits on the knife's edge between a republic that still believes in peaceful remedies and one about to discover their limits.",
+  "topics": [
+    {
+      "name": "British Maritime Aggression and Impressment of American Sailors",
+      "relevance": 0.32
+    },
+    {
+      "name": "Failure of Anglo-American Diplomatic Negotiations",
+      "relevance": 0.12
+    },
+    {
+      "name": "Neutral Trade Rights and Freedom of the Seas",
+      "relevance": 0.14
+    },
+    {
+      "name": "Coastal Defense, Harbor Fortification, and Gunboat Policy",
+      "relevance": 0.1
+    },
+    {
+      "name": "Militia Mobilization and Volunteer Enlistment",
+      "relevance": 0.07
+    },
+    {
+      "name": "Aaron Burr Conspiracy and Treason Law",
+      "relevance": 0.07
+    },
+    {
+      "name": "Federal Revenue, Debt Reduction, and Treasury Surplus",
+      "relevance": 0.07
+    },
+    {
+      "name": "Spanish Border Tensions and Unresolved Territorial Disputes",
+      "relevance": 0.04
+    },
+    {
+      "name": "Native American Relations and Frontier Stability",
+      "relevance": 0.04
+    },
+    {
+      "name": "Franco-American Commercial Relations and Napoleon's Continental System",
+      "relevance": 0.03
+    }
+  ],
+  "entities": [
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "USS Chesapeake",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Aaron Burr",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "British Admiral",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Army",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "United States Militia",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Circuit Court of Virginia",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Barbary States",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "London",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Funded Debt",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Neutral Rights",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Law of Nations",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Republican Principles",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "French Decree of November 21, 1806",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Gun Boats",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Northwestern Indian Tribes",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Southwestern Indian Tribes",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Treason",
+      "type": "concept",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "on the 22nd day of June last by a formal order from a British admiral the frigate Chesapeake...was attacked by one of those vessels which had been lying in our harbors under the indulgences of hospitality",
+      "startIndex": 1820,
+      "endIndex": 2020,
+      "significance": "The central incident of the speech — the Chesapeake-Leopard Affair — presented with deliberate factual starkness. Jefferson lets the details convict Britain without editorial elaboration, saying 'no commentaries are necessary.' This passage encapsulates the national crisis."
+    },
+    {
+      "text": "The Government of that nation has issued an order interdicting all trade by neutrals between ports not in amity with them...our trade on the Mediterranean has been swept away by seizures and condemnations",
+      "startIndex": 3200,
+      "endIndex": 3420,
+      "significance": "Jefferson identifies Britain's orders-in-council as a 'new law of the ocean' — a radical violation of neutral rights. This framing sets up the intellectual and legal case for the Embargo Act that would follow within months."
+    },
+    {
+      "text": "You will be enabled to judge whether the defect was in the testimony, in the law, or in the administration of the law; and wherever it shall be found, the Legislature alone can apply or originate the remedy.",
+      "startIndex": 6100,
+      "endIndex": 6310,
+      "significance": "A masterfully indirect attack on the Burr treason trial's outcome, implying without naming that the judiciary (Marshall's court) may have failed the republic, while assigning remedial authority to Congress. Reveals deep tensions between Jefferson and the federal judiciary."
+    },
+    {
+      "text": "these payments, with those of the preceding 5.5 years, have extinguished of the funded debt $25.5M, being the whole which could be paid or purchased within the limits of the law",
+      "startIndex": 6700,
+      "endIndex": 6890,
+      "significance": "Jefferson's proudest domestic achievement — systematic debt reduction as a republican virtue — offered as a counterweight to the crisis narrative and as evidence that the nation possesses resources to meet the emergency."
+    },
+    {
+      "text": "The love of peace so much cherished in the bosoms of our citizens, which has so long guided the proceedings of their public councils and induced forbearance under so many wrongs, may not insure our continuance in the quiet pursuits of industry.",
+      "startIndex": 142,
+      "endIndex": 385,
+      "significance": "The opening philosophical statement establishing the speech's central tension: Jeffersonian pacific republicanism confronting the limits of forbearance. Sets the entire address's argumentative frame."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: The Failure of Peace and the Burden of Injuries",
+      "sentiment": -0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Failed Diplomacy with Britain: Missions, Negotiations, and Rebuff",
+      "sentiment": -0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "The Chesapeake Outrage: Controlled Fury and Executive Response",
+      "sentiment": -0.7,
+      "intensity": 0.8
+    },
+    {
+      "section": "British Orders and Mediterranean Trade Destruction",
+      "sentiment": -0.6,
+      "intensity": 0.6
+    },
+    {
+      "section": "Spain, France, Barbary, and Indian Affairs: Surveying the Periphery",
+      "sentiment": -0.1,
+      "intensity": 0.3
+    },
+    {
+      "section": "Coastal Defense, Gunboats, and Military Preparations",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "The Burr Conspiracy and Constitutional Questions of Treason",
+      "sentiment": -0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Fiscal Health, Debt Reduction, and Surplus as National Strength",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing: Deferred Judgment and Congressional Authority",
+      "sentiment": 0.1,
+      "intensity": 0.3
+    }
+  ],
+  "commitments": [
+    "Dispatch an armed vessel to London demanding satisfaction and security for the Chesapeake outrage",
+    "Transmit the unratified treaty with Britain to Congress once the crisis response permits",
+    "Prohibit British armed vessels from American harbors and waters by presidential proclamation",
+    "Order defense preparations for Norfolk and other threatened ports",
+    "Apply harbor defense appropriations primarily toward New York, Charleston, and New Orleans",
+    "Assign gunboats chiefly to New York, New Orleans, and the Chesapeake",
+    "Call on states for militia quotas and accept volunteer enlistments for national defense",
+    "Lay before Congress the proceedings and evidence from the Burr treason trial",
+    "Transmit a full Treasury revenue statement to Congress once accounts are completed",
+    "Continue to instruct Native American tribes to remain peaceful and pursue agricultural industry"
+  ],
+  "problemsIdentified": [
+    "British naval attack on the USS Chesapeake — an act of war against an American warship in American waters",
+    "Ongoing British impressment of American sailors from naval and commercial vessels",
+    "British orders-in-council interdicting neutral trade between ports at war with Britain, effectively blockading American commerce",
+    "Systematic British violations of American harbor jurisdiction by armed naval vessels",
+    "Destruction of American Mediterranean trade by British seizures and condemnations",
+    "Failure of diplomatic negotiations in London to secure acceptable treaty terms or neutral rights protections",
+    "Unresolved Spanish territorial and commercial disputes along the southern and southwestern borders",
+    "Restiveness and potential hostility among northwestern Indian nations, possibly incited by foreign agents",
+    "The Aaron Burr conspiracy's partial escape from legal accountability, raising questions about the adequacy of treason law",
+    "Insufficient military stores and magazine supplies relative to the national emergency",
+    "Inadequate coastal fortifications and harbor defenses at exposed port cities",
+    "Questions about whether a regular standing army must be raised in response to British aggression",
+    "Constitutional ambiguity about whether the executive can authorize military expenditures without prior legislative sanction in emergencies"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.38,
+    "international": 0.62
+  },
+  "geographicReferences": [
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Norfolk",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "the Chesapeake",
+      "type": "region"
+    },
+    {
+      "name": "the Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Sabine",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Mississippi",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the high seas",
+      "type": "region"
+    },
+    {
+      "name": "Barbary Coast",
+      "type": "region"
+    },
+    {
+      "name": "northwestern frontier",
+      "type": "region"
+    },
+    {
+      "name": "southwestern quarter",
+      "type": "region"
+    },
+    {
+      "name": "our harbors",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

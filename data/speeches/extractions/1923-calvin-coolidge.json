@@ -1,0 +1,585 @@
+{
+  "speechId": "1923-calvin-coolidge",
+  "summary": "Coolidge's first Annual Message, delivered in December 1923, is a transitional address marking both his accession to the presidency following Harding's death and his own programmatic vision for the country. Delivered at a moment of postwar economic normalization, it is fundamentally a conservative governing manifesto: fiscal retrenchment, tax reduction, protective tariffs, restricted immigration, and skepticism toward expansive government intervention. Coolidge explicitly rejects the League of Nations, cautiously endorses the World Court with reservations, and refuses diplomatic recognition of Soviet Russia absent repayment of debts and cessation of anti-American agitation. Domestically, the speech sprawls across an unusually wide policy canvas — railroads, coal, agriculture, Muscle Shoals, veterans, prohibition, civil service reform, immigration restriction, public works, and the condition of Black Americans — revealing a president anxious to demonstrate command across the full breadth of federal concerns. Its rhetorical tone is characteristically Coolidgean: plain, deliberate, moralistic without being evangelical. The closing invocation of the Monroe Doctrine's centennial and America's new 'great and powerful' responsibility to world stability lends the speech an unexpected internationalist flourish that contrasts with its otherwise relentlessly domestic focus.",
+  "analysis": "Coolidge's 1923 message arrives at a fascinating hinge moment in American political history. The country had just passed through the Progressive Era, a world war, the Red Scare, and the opening years of the Roaring Twenties — and this speech reflects the ideological settlement that emerges from that turbulence: a conservative restoration that accepts some progressive institutional innovations (the Budget System, the Federal Reserve implied in fiscal discussions, regulatory agencies) while firmly rejecting others (government ownership, direct agricultural price supports, League membership, generous debt cancellation).\n\nThe speech's treatment of taxation is perhaps its most historically revealing passage. Coolidge frames tax reduction not merely as sound policy but as a moral imperative — 'to give every home a better chance' — and his opposition to 'war taxes in time of peace' encodes a governing philosophy that treats the wartime fiscal state as aberrant, something to be dismantled rather than institutionalized. This is the ideological foundation of what historians would later call 'Mellonism,' after Treasury Secretary Andrew Mellon, whose tax plan Coolidge explicitly endorses here. The argument that cutting surtaxes on the wealthy might 'actually increase' revenue anticipates supply-side logic by half a century.\n\nThe Russia section is a remarkable document of early Cold War thinking avant la lettre. Coolidge's formulation — 'I do not propose to barter away for the privilege of trade any of the cherished rights of humanity' — establishes a moralized anti-communism that will echo through American foreign policy for decades. Yet the passage is also notably conciliatory, expressing genuine desire to help 'that great people, who are our traditional friends.' The tension between ideological hostility and pragmatic commercial interest is already fully visible in 1923.\n\nThe section on 'The Negro' is historically significant and historically painful. Coolidge's acknowledgment of lynching as a 'hideous crime' and his call for congressional action represents genuine engagement with racial violence by a president who might easily have avoided the subject entirely. But the subsequent retreat into 'local problems' and 'mutual forbearance' — the language of non-intervention — reveals the limits of that acknowledgment. The speech simultaneously acknowledges federal responsibility and disclaims it, a pattern that will characterize presidential rhetoric on race for generations.\n\nThe immigration section's famous phrase — 'America must be kept American' — is perhaps the speech's most historically resonant line, crystallizing the nativist anxieties that would produce the Immigration Act of 1924. Coolidge's language here borrows from the eugenicist vocabulary of 'capacity' and 'selectivity' while maintaining rhetorical plausibility deniability.\n\nThe closing Monroe Doctrine passage is tonally striking after 6,000 words of bureaucratic specificity. The sudden shift to moral universalism — 'The spiritual forces of the world make all its final determinations' — reads almost as a different speech, suggesting Coolidge or his speechwriters felt obligated to lift the address toward something elevated. It also encodes a genuine tension in early-1920s American foreign policy: between isolationist instincts and the unavoidable reality of great-power responsibility.",
+  "topics": [
+    {
+      "name": "Federal Tax Reduction and Fiscal Retrenchment",
+      "relevance": 0.92
+    },
+    {
+      "name": "Foreign Policy Independence and League of Nations Rejection",
+      "relevance": 0.72
+    },
+    {
+      "name": "Agricultural Distress and Farm Relief Policy",
+      "relevance": 0.68
+    },
+    {
+      "name": "Immigration Restriction and Americanism",
+      "relevance": 0.55
+    },
+    {
+      "name": "Railroad Regulation and Consolidation",
+      "relevance": 0.52
+    },
+    {
+      "name": "Coal Industry Crisis and Fuel Supply",
+      "relevance": 0.5
+    },
+    {
+      "name": "Veterans Care and Bonus Debate",
+      "relevance": 0.48
+    },
+    {
+      "name": "Recognition of Soviet Russia and Foreign Debt Collection",
+      "relevance": 0.45
+    },
+    {
+      "name": "Prohibition Enforcement and Smuggling",
+      "relevance": 0.38
+    },
+    {
+      "name": "Racial Violence, Lynching, and Black American Civil Rights",
+      "relevance": 0.35
+    },
+    {
+      "name": "Public Works, Waterways, and Infrastructure Investment",
+      "relevance": 0.35
+    },
+    {
+      "name": "Muscle Shoals Power Development and Sale",
+      "relevance": 0.3
+    },
+    {
+      "name": "World Court and International Arbitration",
+      "relevance": 0.3
+    },
+    {
+      "name": "Military Readiness and Naval Strength",
+      "relevance": 0.28
+    },
+    {
+      "name": "Monroe Doctrine Centennial and American World Responsibility",
+      "relevance": 0.25
+    },
+    {
+      "name": "Civil Service Reform and Merit System",
+      "relevance": 0.22
+    },
+    {
+      "name": "Merchant Marine and Shipping Policy",
+      "relevance": 0.2
+    },
+    {
+      "name": "Government Reorganization and Budgetary Science",
+      "relevance": 0.2
+    },
+    {
+      "name": "Child Labor, Women's Wages, and Social Welfare Legislation",
+      "relevance": 0.18
+    },
+    {
+      "name": "Tariff Policy and Domestic Production Protection",
+      "relevance": 0.18
+    }
+  ],
+  "entities": [
+    {
+      "name": "Warren G. Harding",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 28
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "League of Nations",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Permanent Court of International Justice",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "The Hague Tribunal",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Soviet regime",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Canada",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Andrew Mellon",
+      "type": "person",
+      "mentions": 0
+    },
+    {
+      "name": "Budget System",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Interstate Commerce Commission",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Railroad Labor Board",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bureau of Investigation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Federal Trade Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Coast Guard",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Shipping Board",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Civil Service Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "War Finance Corporation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Howard University",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "American Legion",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Mixed Claims Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Coal Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Commerce",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Muscle Shoals",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "prohibition amendment",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "tariff law",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "American citizenship",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "liberty",
+      "type": "concept",
+      "mentions": 0
+    },
+    {
+      "name": "the Czar",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Republic of Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Panama Canal",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Judicial Council",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of the Interior",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Our country has definitely refused to adopt and ratify the covenant of the League of Nations. The incident, so far as we are concerned, is closed.",
+      "startIndex": 1050,
+      "endIndex": 1194,
+      "significance": "Coolidge's definitive closure of the League debate — one of the most contested foreign policy questions of the era — in a single blunt sentence. This formulation is historically significant as it formally settles American non-participation under his administration."
+    },
+    {
+      "text": "America must be kept American. For this purpose, it is necessary to continue a policy of restricted immigration.",
+      "startIndex": 9820,
+      "endIndex": 9932,
+      "significance": "The speech's most famous and historically consequential phrase, crystallizing the nativist ideology that would produce the Immigration Act of 1924. The slogan encodes ethnic and racial anxieties in the language of civic identity."
+    },
+    {
+      "text": "The Congress ought to exercise all its powers of prevention and punishment against the hideous crime of lynching, of which the negroes are by no means the sole sufferers, but for which they furnish a majority of the victims.",
+      "startIndex": 8450,
+      "endIndex": 8671,
+      "significance": "A rare presidential acknowledgment of lynching as a federal concern and call for congressional action, significant for a president of his era and party, though ultimately unmatched by legislative follow-through."
+    },
+    {
+      "text": "Of all services which the Congress can render to the country, I have no hesitation in declaring to neglect it, to postpone it, to obstruct it by unsound proposals, is to become unworthy of public confidence and untrue to public trust.",
+      "startIndex": 5890,
+      "endIndex": 6124,
+      "significance": "Coolidge's most forceful rhetorical moment — using the language of moral duty to make tax reduction the supreme legislative priority. The intensity is unusual for his typically restrained style."
+    },
+    {
+      "text": "It is 100 years since our country announced the Monroe doctrine...We are no longer a weak Nation, thinking mainly of defense...New powers bring new responsibilities.",
+      "startIndex": 15200,
+      "endIndex": 15395,
+      "significance": "The centennial invocation of the Monroe Doctrine pivots to a new, more assertive internationalism — America as stabilizing great power — marking an evolution of the doctrine's meaning from defense to hegemonic responsibility."
+    },
+    {
+      "text": "I do not propose to barter away for the privilege of trade any of the cherished rights of humanity. I do not propose to make merchandise of any American principles.",
+      "startIndex": 2780,
+      "endIndex": 2945,
+      "significance": "A moralized anti-communist formulation that subordinates commercial pragmatism to ideological principle, establishing the template for American non-recognition policy toward the Soviet Union that would persist until 1933."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Memorial tribute to President Harding and rededication to service",
+      "sentiment": -0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Foreign policy: peace, League rejection, World Court, and Russia",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Fiscal condition: tax reduction as moral and economic imperative",
+      "sentiment": 0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Economic infrastructure: tariffs, shipping, railroads, and public works",
+      "sentiment": 0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Domestic order: prohibition, justice reform, civil service, and immigration",
+      "sentiment": 0.1,
+      "intensity": 0.45
+    },
+    {
+      "section": "Social concerns: race, veterans, education, welfare, and agriculture",
+      "sentiment": 0,
+      "intensity": 0.5
+    },
+    {
+      "section": "Industrial policy: coal, Muscle Shoals, and government reorganization",
+      "sentiment": -0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Monroe Doctrine centennial and America's moral world mission",
+      "sentiment": 0.55,
+      "intensity": 0.75
+    }
+  ],
+  "commitments": [
+    "Pursue tax reduction, especially on earned incomes, investment income, and abolition of nuisance taxes",
+    "Oppose excess-profits taxes in peacetime",
+    "Seek constitutional amendment prohibiting tax-exempt securities",
+    "Administer tariff elastic clause to correct inequalities in schedules",
+    "Transfer the government merchant fleet to private ownership under conditions ensuring national defense and commerce",
+    "Resume development of intracoastal waterways, Mississippi and Colorado flood control, Great Lakes-Gulf waterway, and St. Lawrence River project",
+    "Pursue treaty with Canada for St. Lawrence River power and navigation development",
+    "Seek legislative authority for voluntary railroad consolidations",
+    "Oppose granting a veterans bonus",
+    "Authorize all government hospitals to receive veterans in vacant beds without charge",
+    "Negotiate treaty with Great Britain on search of hovering vessels for prohibition enforcement",
+    "Strengthen Coast Guard and provide swift power boats to prevent smuggling",
+    "Recommend Howard University medical funding of approximately $500,000",
+    "Propose creation of a biracial commission on racial understanding",
+    "Extend classified civil service to postmasters at first, second, and third class offices",
+    "Bring prohibition enforcement field force within classified civil service",
+    "Recommend legislation for aviation regulation",
+    "Recommend revision of radio interference laws",
+    "Recommend legislation for load lines on vessels",
+    "Support further legislation to protect Alaskan fisheries",
+    "Sell Muscle Shoals to private ownership with covenants for fertilizer experimentation",
+    "Appoint joint congressional committee to negotiate Muscle Shoals sale",
+    "Grant Secretary of Interior discretionary authority to suspend and readjust reclamation project charges",
+    "Continue federal highway funding to states",
+    "Authorize War Finance Corporation to provide liberal export payment terms for farm fats and grains",
+    "Seek authority for presidential commission to handle coal industry emergencies and prevent profiteering",
+    "Support reorganization of government departments as proposed by joint committee",
+    "Do not favor government ownership or operation of coal mines",
+    "Create a separate Cabinet-level department for education and welfare",
+    "Pursue constitutional amendment limiting child labor",
+    "Pursue minimum wage law for women in federal jurisdiction",
+    "Continue restricted immigration policy with selective inspection at source",
+    "Enact law requiring immediate registration of all aliens",
+    "Increase Army aircraft and Navy submarines",
+    "Perfect defenses of Panama",
+    "Reorganize and improve the foreign service",
+    "Create commission to revise and codify United States laws",
+    "Create commission of federal judges and lawyers to simplify federal court procedure",
+    "Provide federal prison employment for all prisoners not competing with private business",
+    "Build two independent reformatories — one for women, one for first-time young male offenders",
+    "Create Division of Criminal Identification within Bureau of Investigation"
+  ],
+  "problemsIdentified": [
+    "Excessive federal taxation burdening households, industry, agriculture, and transportation",
+    "Tax-exempt securities allowing wealthy individuals to avoid contributing to national expenses",
+    "Soviet Russia's refusal to recognize international obligations and repay debts to American citizens",
+    "Approximately $7.2 billion in foreign government debts outstanding exclusive of British debt",
+    "$255 million German debt for army of occupation and up to $500 million in American citizen claims against Germany",
+    "Economic instability in Europe threatening American creditor interests",
+    "Inadequate reorganization and staffing of the foreign service",
+    "Freight rate structure that disadvantages agricultural producers",
+    "Failure of railroad labor disputes mechanism to satisfy public, workers, or companies",
+    "Insufficient railroad consolidation authority under current law",
+    "Unbearably high cost of coal placing burden on industrial and domestic life",
+    "Intermittent operation in bituminous coal fields causing waste of capital and labor",
+    "Overexpanded wheat acreage driving down prices below profitable levels",
+    "Distress among farmers wholly dependent on single crops, especially wheat growers in Minnesota, North Dakota, and westward",
+    "Range cattle prices still depressed",
+    "Agriculture not selling on parity with industrial products",
+    "Government-held merchant fleet not yet transferred to efficient private operation",
+    "Lynching of Black Americans and the failure of the government to suppress it",
+    "Illiteracy rates across the United States",
+    "Insufficient and inadequate federal prison facilities and lack of employment for prisoners",
+    "Prohibition violations, smuggling of liquor, and disrespect for law",
+    "Inadequate enforcement infrastructure for prohibition, including insufficient Coast Guard capacity",
+    "Excessive and uncontrolled immigration threatening absorption capacity",
+    "Defects in veterans hospital system including 9,500 vacant beds and administrative problems",
+    "Crowded and scattered Washington government buildings impeding departmental efficiency",
+    "Coastal water pollution from oil and refuse from vessels",
+    "Lack of aviation regulation",
+    "Radio interference regulation inadequate",
+    "Alaskan fisheries at risk of destruction from inadequate regulation",
+    "Army and Navy personnel dangerously reduced; inadequate aircraft for Army and submarines for Navy",
+    "Financial difficulties of reclamation project occupants with government investment over $135 million at risk",
+    "Absence of a dedicated Cabinet-level department for education and welfare",
+    "Muscle Shoals project as ongoing expense burden without clear public benefit",
+    "Shortage of affordable fertilizer for American agriculture",
+    "Lack of federal law revision since 1878 creating legal obsolescence",
+    "Insufficient federal district and circuit judges to handle caseloads",
+    "Excessive delays in federal court proceedings"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.78,
+    "international": 0.22
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "America",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Colorado River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "region"
+    },
+    {
+      "name": "St. Lawrence River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Panama",
+      "type": "country"
+    },
+    {
+      "name": "Panama Canal",
+      "type": "region"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "North Dakota",
+      "type": "state"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "Muscle Shoals",
+      "type": "region"
+    },
+    {
+      "name": "Northeastern States",
+      "type": "region"
+    },
+    {
+      "name": "southern district of New York",
+      "type": "region"
+    },
+    {
+      "name": "northern district of Georgia",
+      "type": "region"
+    },
+    {
+      "name": "Eighth Circuit",
+      "type": "region"
+    },
+    {
+      "name": "the continent",
+      "type": "continent"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "insular possessions",
+      "type": "territory"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "speechId": "1820-james-monroe",
+  "summary": "Monroe's Fourth Annual Message, delivered in November 1820, presents a carefully calibrated assessment of a nation simultaneously prospering and adjusting. Delivered during the Era of Good Feelings — a period of nominal political consensus but real economic stress following the Panic of 1819 — Monroe frames temporary commercial pressures as natural consequences of European upheaval and the War of 1812's economic distortions, while insisting the republic's fundamental health is sound. The speech addresses an extraordinary range of concerns: the stalled ratification of the Adams-Onís Treaty with Spain, the brewing independence movements in Spanish America, commercial disputes with Britain and France, the reduction of the national debt, an ambitious coastal fortification program, westward military expansion, and the treatment of Native Americans. The passage on Indian 'civilization' is particularly revealing of the era's paternalistic ideology. The speech also contains a brief but notable reference to the slave trade suppression, with naval vessels deployed to Africa. Monroe speaks from a position of confidence — national debt reduced, peace maintained, commerce expanding — but the undercurrents of crisis (land debt, currency instability, Spanish Florida, hemispheric revolution) are unmistakable beneath the optimistic surface.",
+  "analysis": "Monroe's 1820 Annual Message is a document that rewards close reading precisely because its confident tone masks the turbulence of one of the most consequential years in American history. Eighteen-twenty was the year of the Missouri Compromise, the Panic of 1819's continuing devastation, and a moment when the continental shape of the republic was being actively negotiated. Yet Monroe's address scarcely alludes to the sectional crisis directly — the word 'slavery' appears only in the context of the transatlantic slave trade, and Missouri is conspicuously absent. This silence is itself historically significant: it reflects Monroe's deliberate strategy of projecting national unity and consensus from above, avoiding the inflammatory language that the Missouri debates were generating in Congress even as he wrote.\n\nThe speech's opening philosophical framing is characteristic of Monroe's rhetorical style — Enlightenment-inflected, Ciceronian in its cadence, building from individual happiness to national felicity to providential design. When Monroe attributes economic pressures to 'the peculiar character of the epoch in which we live,' he is deploying a sophisticated argument: the republic's institutions are sound; disruptions are exogenous, caused by European wars and their aftermath, not by structural failures of American governance. This is a deeply political claim, designed to deflect criticism from the administration's economic management while simultaneously gesturing toward American exceptionalism.\n\nThe foreign policy sections are dense with diplomatic significance. The Adams-Onís Treaty — under negotiation since 1819 — hangs unresolved, and Monroe's careful, almost legalistic account of Spanish non-ratification conceals real frustration. The passage on smuggling through East Florida is a barely veiled justification for continued American pressure on Spain. More striking is his treatment of the Latin American independence movements. Monroe's language about Venezuela and New Granada is cautiously optimistic, suggesting that Spanish reconquest is implausible and that recognition may eventually follow — a preview of the Monroe Doctrine that would emerge three years later. His framing of 'friendly counsels' with European powers regarding the Spanish colonies is diplomatically elliptical but strategically clear: the United States is positioning itself as hemispheric arbiter.\n\nThe fiscal passages deserve attention. The reduction of national debt from roughly $159 million to $92 million in five years, accomplished without direct taxation, is presented as proof of republican vitality. Yet the land debt problem — over $22 million owed to the Treasury for public land purchases made at inflated prices — is a direct consequence of the speculative bubble and the Panic of 1819. Monroe's request for Congressional relief for distressed land purchasers is a rare moment of social empathy in an otherwise institutionally focused text.\n\nThe Indian policy passages are perhaps the most historically charged. Monroe's framing of inevitable Native 'extirpation' if left alone — offered as justification for 'civilizing' intervention — represents the ideological scaffolding that would support removal policies throughout the antebellum era. His language is simultaneously paternalistic and eliminationist: trade, military posts, and 'civil administration' are tools not of coexistence but of absorption and transformation.\n\nThe coastal fortification program receives extraordinary detail — fort by fort, bay by bay — reflecting Monroe's conviction, shaped by the War of 1812's humiliations, that permanent military infrastructure was essential to republican security. This is a vision of a developmental state investing in durable national assets, anticipating the internal improvements debates that would define the next decade.",
+  "topics": [
+    {
+      "name": "National Economic Health and Post-War Commercial Pressures",
+      "relevance": 0.75
+    },
+    {
+      "name": "Public Debt Reduction and Fiscal Management",
+      "relevance": 0.65
+    },
+    {
+      "name": "Adams-Onís Treaty and Relations with Spain",
+      "relevance": 0.55
+    },
+    {
+      "name": "Latin American Independence and U.S. Hemispheric Policy",
+      "relevance": 0.5
+    },
+    {
+      "name": "Coastal Fortification and National Defense Infrastructure",
+      "relevance": 0.6
+    },
+    {
+      "name": "Anglo-American Commercial Relations and Treaty of Ghent",
+      "relevance": 0.35
+    },
+    {
+      "name": "Franco-American Commercial Negotiations and Reciprocity",
+      "relevance": 0.3
+    },
+    {
+      "name": "Native American Policy and Forced Civilization",
+      "relevance": 0.45
+    },
+    {
+      "name": "Western Military Expansion and Interior Posts",
+      "relevance": 0.3
+    },
+    {
+      "name": "Naval Expansion and Maritime Commerce Protection",
+      "relevance": 0.3
+    },
+    {
+      "name": "Slave Trade Suppression and African Naval Deployment",
+      "relevance": 0.15
+    },
+    {
+      "name": "Public Land Sales and Debtor Relief",
+      "relevance": 0.25
+    },
+    {
+      "name": "Republican Governance and National Felicity",
+      "relevance": 0.4
+    },
+    {
+      "name": "Barbary States and Mediterranean Naval Presence",
+      "relevance": 0.1
+    }
+  ],
+  "entities": [
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "His Catholic Majesty",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Adams-Onís Treaty",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Cortes",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Congress of Angostura",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Province of East Florida",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Venezuela",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "New Granada",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "West Indies",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Barbary States",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mediterranean Sea",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Sea",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Arkansas River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Pontchartrain",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Belle Point",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Green Bay",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mobile Point",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Dauphin Island",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Old Point Comfort",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "James River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Washington",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Delaware River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Diamond",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "New York harbor",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Boston",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Baltimore",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Norfolk",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Charleston",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Niagara",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "North Carolina",
+      "type": "state",
+      "mentions": 1
+    },
+    {
+      "name": "Cape Fear",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Africa",
+      "type": "continent",
+      "mentions": 1
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "National Government",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "State governments",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Supreme Author of All Good",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Indian tribes",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Slave trade",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Madrid",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Paris",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi stock",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Constitution of 1812 (Spain)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "In their original state game is their sustenance and war their occupation, and if they find no employment from civilized powers they destroy each other. Left to themselves their extirpation is inevitable.",
+      "startIndex": 8200,
+      "endIndex": 8390,
+      "significance": "A stark articulation of the era's eliminationist logic toward Native Americans, presenting forced 'civilization' as humanitarian rescue while foreclosing indigenous autonomy. This ideological framework will underpin Removal policy under Jackson."
+    },
+    {
+      "text": "No facts are known to this Government to warrant the belief that any of the powers of Europe will take part in the contest, whence it may be inferred...that an adjustment will finally take place on the basis proposed by the colonies.",
+      "startIndex": 6100,
+      "endIndex": 6320,
+      "significance": "A cautious but clear signal of U.S. sympathy for Latin American independence and skepticism of European intervention — a precursor to the Monroe Doctrine of 1823."
+    },
+    {
+      "text": "the direct tax and excise were repealed soon after the termination of the late war, and that the revenue applied to these purposes has been derived almost wholly from other sources.",
+      "startIndex": 7300,
+      "endIndex": 7480,
+      "significance": "Monroe's pride in funding debt reduction without direct taxation reflects the Jeffersonian republican ideal of limited, unobtrusive government — a defining tension of antebellum political economy."
+    },
+    {
+      "text": "In execution of the law of the last session for the suppression of the slave trade some of our public ships have also been employed on the coast of Africa, where several captures have already been made",
+      "startIndex": 12800,
+      "endIndex": 13000,
+      "significance": "One of the earliest SOTU references to active naval enforcement of slave trade suppression, briefly noted at the speech's end — its marginal placement revealing its political sensitivity."
+    },
+    {
+      "text": "it is impossible to behold so gratifying, so glorious a spectacle without being penetrated with the most profound and grateful acknowledgments to the Supreme Author of All Good",
+      "startIndex": 2900,
+      "endIndex": 3080,
+      "significance": "Monroe's providential language frames American republican success as divinely ordained — characteristic of the Era of Good Feelings' civil-religious nationalism."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Philosophical Frame: National Felicity and Bounded Optimism",
+      "sentiment": 0.7,
+      "intensity": 0.4
+    },
+    {
+      "section": "Diagnosing Commercial Pressures as External and Transitory",
+      "sentiment": 0.3,
+      "intensity": 0.35
+    },
+    {
+      "section": "Providential Celebration of Republican Institutions",
+      "sentiment": 0.9,
+      "intensity": 0.6
+    },
+    {
+      "section": "Warning of Foreign Uncertainty and Need for Vigilance",
+      "sentiment": 0.1,
+      "intensity": 0.45
+    },
+    {
+      "section": "Diplomatic Survey: Spain, Britain, France, and Latin America",
+      "sentiment": 0.2,
+      "intensity": 0.3
+    },
+    {
+      "section": "Fiscal Achievements and Public Debt Reduction",
+      "sentiment": 0.7,
+      "intensity": 0.4
+    },
+    {
+      "section": "Coastal Fortification and Military Infrastructure",
+      "sentiment": 0.6,
+      "intensity": 0.35
+    },
+    {
+      "section": "Indian Policy, Western Posts, and Naval Expansion",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Slave Trade Suppression and Maritime Commerce",
+      "sentiment": 0.15,
+      "intensity": 0.25
+    }
+  ],
+  "commitments": [
+    "Submit to the Senate the question of whether Spain's late ratification of the Adams-Onís Treaty should be accepted in exchange",
+    "Communicate to Congress the result of Spanish Cortes deliberations on the treaty as soon as received",
+    "Continue naval presence in the Mediterranean to preserve peace with Barbary powers",
+    "Continue construction of coastal fortifications at Mobile Point, Dauphin Island, Rigolets, Old Point Comfort, Fort Washington, Pea Patch, and Fort Diamond",
+    "Maintain military posts at Belle Point, Council Bluffs, St. Peters, and Green Bay",
+    "Continue implementing the Congressional act for the civilization of Indian tribes",
+    "Employ naval vessels to suppress the slave trade on the coast of Africa",
+    "Propose to Congress a plan for relief of distressed public land purchasers",
+    "Continue pursuing a commercial reciprocity treaty with France",
+    "Continue naval protection of U.S. commerce in the Indian Sea and Pacific"
+  ],
+  "problemsIdentified": [
+    "Economic pressures on American commercial interests caused by post-Napoleonic European disruptions and War of 1812 debt",
+    "Spain's continued non-ratification of the Adams-Onís Treaty, leaving Florida's status unresolved",
+    "Smuggling operations being established in East Florida using open ports on the U.S. boundary",
+    "British maintenance of restrictions on U.S. trade with West Indian colonies",
+    "Ongoing commercial inequality between U.S. and France, with French tonnage duties disadvantaging American vessels",
+    "Division and instability in Buenos Aires weakening the broader Latin American independence cause",
+    "Threat of future European wars that could again entangle or harm American commerce and security",
+    "Vulnerability of the Atlantic coast to naval attack, exposed during the War of 1812",
+    "Large outstanding land debt of over $22 million owed to the Treasury by purchasers now unable to pay at depressed prices",
+    "Continued existence of the transatlantic slave trade requiring active naval suppression",
+    "Risk of Native American tribes destroying each other or raiding settlements without U.S. intervention and trade regulation",
+    "Inadequate communication and supply lines to remote interior military posts"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.52,
+    "international": 0.48
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Florida",
+      "type": "territory"
+    },
+    {
+      "name": "East Florida",
+      "type": "territory"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "New Granada",
+      "type": "region"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Mediterranean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Barbary Coast",
+      "type": "region"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Indian Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "Arkansas River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Pontchartrain",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Green Bay",
+      "type": "region"
+    },
+    {
+      "name": "Mobile Point",
+      "type": "region"
+    },
+    {
+      "name": "Dauphin Island",
+      "type": "region"
+    },
+    {
+      "name": "Rigolets",
+      "type": "region"
+    },
+    {
+      "name": "Old Point Comfort",
+      "type": "region"
+    },
+    {
+      "name": "James River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rip-Rap",
+      "type": "region"
+    },
+    {
+      "name": "Fort Washington",
+      "type": "region"
+    },
+    {
+      "name": "Pea Patch",
+      "type": "region"
+    },
+    {
+      "name": "Delaware River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New York harbor",
+      "type": "region"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "Baltimore",
+      "type": "city"
+    },
+    {
+      "name": "Norfolk",
+      "type": "city"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "Niagara",
+      "type": "region"
+    },
+    {
+      "name": "North Carolina",
+      "type": "state"
+    },
+    {
+      "name": "Cape Fear",
+      "type": "region"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "region"
+    },
+    {
+      "name": "Belle Point",
+      "type": "region"
+    },
+    {
+      "name": "St. Peters",
+      "type": "region"
+    }
+  ]
+}

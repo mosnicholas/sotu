@@ -1,0 +1,641 @@
+{
+  "speechId": "1827-john-quincy-adams",
+  "summary": "John Quincy Adams's Third Annual Message of 1827 is a wide-ranging administrative survey delivered at a moment of relative national prosperity but considerable diplomatic friction. Adams opens with almost Edenic gratitude for peace and plenty, then pivots to an exhaustive account of the nation's foreign relations — dominated by the complex, multi-front negotiation with Great Britain over boundaries, commercial treaties, and colonial trade access. The speech is distinguished by Adams's lawyerly precision: he tracks specific treaty dates, financial figures, and commission outcomes with unusual granularity. Domestically, the address is marked by strong advocacy for internal improvements — roads, canals, harbors — as instruments of national development, reflecting Adams's National Republican vision. He reports on Army operations against the Winnebago tribe, the progress of public land sales, postal expansion, and the sinking of the national debt. Adams also advocates for a naval academy, relief for public land debtors, and judicial expansion into newer states. The speech reflects a president managing the practical machinery of government with administrative seriousness, operating in the shadow of a hostile Congress and the rising Jacksonian challenge, and still pressing his ambitious developmental nationalism despite diminishing political capital.",
+  "analysis": "John Quincy Adams's 1827 address is, in many respects, the fullest expression of his administrative philosophy and political worldview — and perhaps the most revealing document of his presidency's contradictions. It is a speech that proceeds with the confidence of a man who believes in the rational management of public affairs, even as his political world was disintegrating around him.\n\nThe speech opens with a passage of almost Augustan tranquility — peace, health, abundance, the 'never slumbering eye of a wise and beneficent Providence' — that sits jarringly against the bitter political atmosphere of 1827, when Adams's presidency was already effectively under siege from the Jacksonian coalition. This rhetorical move, invoking divine Providence to frame national circumstances, was conventional in the era, but Adams uses it with particular deliberateness, as if to insulate his governance from partisan attack by placing it within a larger providential order.\n\nThe diplomatic sections reveal Adams's most natural register: the trained diplomat, meticulous and legalistic, tracking the labyrinthine British negotiations with exhaustive specificity. The dispute over colonial trade access is especially illuminating. Britain's exclusion of American vessels from colonial ports had become a symbolic and practical irritant, and Adams's frustration is barely concealed beneath the diplomatic prose. His observation that 'It becomes not the self respect of the United States either to solicit gratuitous favors or to accept as the grant of a favor that for which an ample equivalent is exacted' is one of the speech's most characteristically Adamsian moments — proud, precise, and slightly stiff. The passage on commercial reciprocity as a philosophical principle ('The radical principle of all commercial intercourse between independent nations is the mutual interest of both parties') reflects his Enlightenment rationalism applied to international relations.\n\nThe internal improvements section is where Adams's developmental nationalism burns most clearly. His cataloguing of surveys — Chesapeake and Ohio Canal, National Road extensions, Florida canal feasibility, harbor improvements — reads less like a president reporting to Congress and more like a chief engineer reporting to shareholders. He is genuinely excited by this material, and his argument that topographical knowledge alone would justify the expenditure is revealing: Adams sees government investment in knowledge infrastructure as intrinsically valuable, a position that would be deeply contested by Jacksonian small-government opponents.\n\nThe treatment of the Winnebago conflict is striking in its brevity and its framing. The suppression of indigenous 'hostility' is presented as a simple administrative success — a display of force that 'overawed the hostile purposes' of the Indians — without any acknowledgment of the deeper dispossession underway. Adams's reference to treaties with 'Northwestern Indians' and the machinery of treaty enforcement reflects the period's bureaucratic normalization of indigenous removal, even as his personal attitudes on Native Americans were more complicated than his successors.\n\nThe section on the Greek struggle for independence deserves attention. Adams frames it as a cause of 'freedom and humanity,' expressing sympathy for Greek self-determination and hope that Russia and the European powers will secure Greek independence. This is carefully managed: Adams expresses warm sympathy without making specific commitments, reflecting the Monroe Doctrine's logic of non-entanglement even as it projects American ideological affinity for republican causes.\n\nThe speech's treatment of public debt reduction is notable for its fiscal conservatism — the almost religious commitment to the sinking fund and to keeping expenditures within receipts — even as Adams simultaneously advocates for massive public investment in infrastructure. This is not quite a contradiction: Adams believed internal improvements were capital formation, not consumption spending, and that they would generate future revenue. But it is a tension that would define the era's political economy debates.\n\nFinally, the Panama Congress discussion — the admission that those treaties had not been ratified and the congress had been postponed — is an implicit acknowledgment of one of the great failures of Adams's hemispheric ambitions. The Pan-American vision he had championed was already fading, and the circumspect language here barely conceals the disappointment.",
+  "topics": [
+    {
+      "name": "Anglo-American Diplomatic Relations and Treaty Negotiations",
+      "relevance": 0.28
+    },
+    {
+      "name": "British Colonial Trade Exclusion and Commercial Reciprocity",
+      "relevance": 0.12
+    },
+    {
+      "name": "Internal Improvements: Roads, Canals, and Harbor Development",
+      "relevance": 0.14
+    },
+    {
+      "name": "Public Debt Reduction and Fiscal Management",
+      "relevance": 0.08
+    },
+    {
+      "name": "U.S.-Brazilian Relations and Neutral Rights at Sea",
+      "relevance": 0.05
+    },
+    {
+      "name": "Pan-American Relations and the Panama Congress",
+      "relevance": 0.05
+    },
+    {
+      "name": "Greek Independence and European Great Power Politics",
+      "relevance": 0.04
+    },
+    {
+      "name": "Military Readiness, Army Organization, and Frontier Defense",
+      "relevance": 0.05
+    },
+    {
+      "name": "Naval Development and the Proposed Naval Academy",
+      "relevance": 0.05
+    },
+    {
+      "name": "Public Land Sales, Disposal Policy, and Debtor Relief",
+      "relevance": 0.05
+    },
+    {
+      "name": "Postal Service Expansion and National Communications",
+      "relevance": 0.03
+    },
+    {
+      "name": "Winnebago Conflict and Indigenous Treaty Enforcement",
+      "relevance": 0.03
+    },
+    {
+      "name": "U.S.-French Relations and Claims Settlement",
+      "relevance": 0.03
+    },
+    {
+      "name": "Latin American Independence and Hemispheric Republicanism",
+      "relevance": 0.04
+    },
+    {
+      "name": "Judiciary Expansion and Federal Court Reform",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 35
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 28
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Emperor Alexander",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Emperor Nicholas",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Atkinson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Governor Cass",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "PostMaster General",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "West Point Military Academy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Hanseatic Republics",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Winnebago tribe",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Greece",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Panama Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1815",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention of 1818",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Act of 1824 (Internal Improvements Survey Act)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Chesapeake and Ohio Canal",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Cumberland Road",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Public Treasury",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Providence",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Reciprocity",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Freedom and Independence",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Hamburg, Lubeck, and Bremen",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "John Quincy Adams",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "State of Maine",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "State of Illinois",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Territory of Michigan",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "State of Alabama",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The radical principle of all commercial intercourse between independent nations is the mutual interest of both parties. It is the vital spirit of trade itself",
+      "startIndex": 4820,
+      "endIndex": 4980,
+      "significance": "Adams articulates a philosophical foundation for commercial diplomacy rooted in Enlightenment rationalism — mutual benefit as the natural law of trade. This reflects his broader National Republican vision and distinguishes his approach from purely power-based mercantilist logic."
+    },
+    {
+      "text": "It becomes not the self respect of the United States either to solicit gratuitous favors or to accept as the grant of a favor that for which an ample equivalent is exacted.",
+      "startIndex": 9850,
+      "endIndex": 10020,
+      "significance": "A proud declaration of national dignity in the face of British colonial trade exclusion — one of the most characteristically Adamsian formulations in the speech, combining principle with restrained indignation."
+    },
+    {
+      "text": "appropriations...may be considered rather as treasures laid up from the contributions of the present age for the benefit of posterity than as unrequited applications of the accruing revenues",
+      "startIndex": 19800,
+      "endIndex": 19990,
+      "significance": "Adams's most eloquent defense of internal improvements spending — framing public investment as intergenerational capital formation rather than expenditure, anticipating later arguments about infrastructure as national investment."
+    },
+    {
+      "text": "that acquaintance with the principles of honor and justice...which constitutes the great distinction between the warrior-patriot and the licensed robber and pirate",
+      "startIndex": 23100,
+      "endIndex": 23280,
+      "significance": "Adams's argument for a naval academy reaches moral elevation here — education in ethics and law as what separates legitimate military force from criminality. A distinctive Adamsian fusion of martial and humanistic values."
+    },
+    {
+      "text": "the friends of freedom and of humanity may indulge the hope that they will obtain relief from that most unequal of conflicts which they have so long and so gallantly sustained",
+      "startIndex": 13400,
+      "endIndex": 13580,
+      "significance": "Adams's expression of sympathy for Greek independence reflects American ideological identification with republican self-determination — carefully calibrated to express moral solidarity without entangling military commitment."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Providential Opening: Peace, Health, and National Abundance",
+      "sentiment": 0.85,
+      "intensity": 0.5
+    },
+    {
+      "section": "Anglo-American Diplomacy: Treaty Settlements and Boundary Progress",
+      "sentiment": 0.4,
+      "intensity": 0.45
+    },
+    {
+      "section": "British Colonial Trade Dispute: Frustration and Diplomatic Impasse",
+      "sentiment": -0.2,
+      "intensity": 0.55
+    },
+    {
+      "section": "European Relations: France, Sweden, Russia, and Greek Independence",
+      "sentiment": 0.5,
+      "intensity": 0.45
+    },
+    {
+      "section": "Latin American Hemispheric Affairs: Hope and Disappointment",
+      "sentiment": 0.1,
+      "intensity": 0.4
+    },
+    {
+      "section": "Fiscal Report: Treasury, Debt Reduction, and Revenue Projections",
+      "sentiment": 0.35,
+      "intensity": 0.25
+    },
+    {
+      "section": "Internal Improvements: Roads, Canals, and National Development",
+      "sentiment": 0.75,
+      "intensity": 0.65
+    },
+    {
+      "section": "Military and Naval Affairs Including Winnebago Frontier Action",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Postal Expansion and Public Lands Policy",
+      "sentiment": 0.55,
+      "intensity": 0.3
+    },
+    {
+      "section": "Closing Legislative Agenda: Judiciary, Militia, Revolutionary Pensions",
+      "sentiment": 0.4,
+      "intensity": 0.35
+    }
+  ],
+  "commitments": [
+    "Submission of two conventions continuing the 1815 and 1818 commercial treaties with Great Britain to the Senate for ratification",
+    "Submission of the fourth convention on boundary arbitration (London, September 1827) to the Senate",
+    "Submission of a new treaty of amity, navigation, and commerce with Sweden to the Senate",
+    "Continued pursuit of negotiation with the Hanseatic Republics for a treaty of amity and commerce",
+    "Transmission to Congress of results from a special agent investigating alleged outrages on the Maine-Canada border",
+    "Continued executive attention to the gradual improvement of the Navy per the last session's act",
+    "Recommendation to Congress for revival of the 1826 act providing relief to public land debtors",
+    "Recommendation to Congress for remission of forfeitures on partial payments for public land purchases",
+    "Advocacy for establishment of a naval academy for the systematic education of naval officers",
+    "Continued devotion of $10,000,000 annually to discharge of the public debt under the 1817 act",
+    "Completion and submission to Congress of remaining survey reports on internal improvement routes",
+    "Hearty cooperation with whatever legislative measures Congress may sanction on judiciary, militia, and insolvency reform"
+  ],
+  "problemsIdentified": [
+    "British exclusion of American vessels from colonial ports creating mutual commercial interdiction with no negotiated resolution in sight",
+    "Unresolved boundary disputes between the United States and Great Britain on the northeastern frontier, with recent violent incidents in the contested Maine territory",
+    "Failure of the contracting parties to ratify the Panama treaties and indefinite postponement of the Tacubaya congress, stalling Pan-American hemispheric cooperation",
+    "Intestine divisions among the southern American republics threatening regional stability and harmony",
+    "Brazilian naval officers asserting unlawful blockade principles and capturing American vessels, straining diplomatic relations",
+    "Breakdown of formal diplomatic relations with Brazil following the American chargé d'affaires's unilateral withdrawal",
+    "Unprovoked Winnebago attacks on American citizens on the northwestern frontier threatening treaty-based peace",
+    "Remaining balance of approximately $4.3 million in public land debts, with oppressive terms burdening frontier settlers, especially in Alabama",
+    "Revenue shortfall in 1826-1827 threatening the pace of public debt retirement",
+    "Lack of a naval academy leaving naval officers without systematic theoretical and ethical education",
+    "Inadequate extension of federal judicial administration to newer states comprising roughly one-third of the Union's territory",
+    "Outstanding French claims for indemnification of American citizens' losses remaining unresolved despite repeated diplomatic efforts",
+    "Militia system remaining fragmented, ineffective, and non-uniform across states"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.45,
+    "international": 0.55
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Greece",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "North Carolina",
+      "type": "state"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Territory of Michigan",
+      "type": "territory"
+    },
+    {
+      "name": "Florida",
+      "type": "territory"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "Panama",
+      "type": "city"
+    },
+    {
+      "name": "Tacubaya",
+      "type": "city"
+    },
+    {
+      "name": "Hamburg",
+      "type": "city"
+    },
+    {
+      "name": "Lubeck",
+      "type": "city"
+    },
+    {
+      "name": "Bremen",
+      "type": "city"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Tennessee River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Pontchartrain",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Kennebec River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pamlico Sound",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Cape Fear",
+      "type": "region"
+    },
+    {
+      "name": "Wilmington",
+      "type": "city"
+    },
+    {
+      "name": "Baltimore",
+      "type": "city"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Buffalo",
+      "type": "city"
+    },
+    {
+      "name": "Cumberland",
+      "type": "city"
+    },
+    {
+      "name": "Zanesville",
+      "type": "city"
+    },
+    {
+      "name": "Columbus",
+      "type": "city"
+    },
+    {
+      "name": "Canton",
+      "type": "city"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mobile Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pensacola",
+      "type": "city"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Christopher (island)",
+      "type": "region"
+    },
+    {
+      "name": "Virgin Islands",
+      "type": "region"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "West Point",
+      "type": "city"
+    },
+    {
+      "name": "Muscle Shoals",
+      "type": "region"
+    },
+    {
+      "name": "Hiwassee River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Coosa River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "James River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Kanawha River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "La Plaisance Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Newburyport",
+      "type": "city"
+    },
+    {
+      "name": "Edgartown",
+      "type": "city"
+    },
+    {
+      "name": "Hyannis",
+      "type": "city"
+    },
+    {
+      "name": "Northwestern frontier",
+      "type": "region"
+    },
+    {
+      "name": "Southern America",
+      "type": "continent"
+    }
+  ]
+}

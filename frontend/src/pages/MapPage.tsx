@@ -1,12 +1,12 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { Link } from 'react-router';
 import { WorldMap } from '@/components/map/WorldMap';
-import type { GeoAttentionPoint } from '@/components/map/WorldMap';
 import { MapControls } from '@/components/map/MapControls';
 import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
 import { loadSpeechMetadata, loadSpeechExtractions } from '@/lib/data-loader';
+import { resolveCountryCodes, ISO_TO_NAME } from '@/lib/geo-country-map';
 import { lookupCoordinates } from '@/lib/geo-lookup';
-import type { SpeechMetadata, SpeechExtraction } from '@/types/data';
+import type { SpeechMetadata, SpeechExtraction, CountryAttention, FallbackPoint } from '@/types/data';
 import './MapPage.css';
 
 // ---------------------------------------------------------------------------
@@ -18,6 +18,7 @@ type PlaybackSpeed = 1 | 2 | 4;
 interface RegionDetail {
   name: string;
   totalMentions: number;
+  contributingNames: { name: string; count: number }[];
   speeches: { id: string; president: string; year: number; mentions: number }[];
 }
 
@@ -25,17 +26,25 @@ interface RegionDetail {
 // Helpers
 // ---------------------------------------------------------------------------
 
-/** Aggregate geographic attention for a time window. */
-function computeAttentionPoints(
+/** Aggregate geographic attention for a time window, returning country polygons + fallback points. */
+function computeCountryAttention(
   extractions: Record<string, SpeechExtraction>,
   metadata: SpeechMetadata[],
   yearStart: number,
   yearEnd: number,
-): GeoAttentionPoint[] {
+): { countries: CountryAttention[]; fallbackPoints: FallbackPoint[] } {
   const metaById = new Map(metadata.map((m) => [m.id, m]));
 
-  // place name -> aggregated data
-  const placeMap = new Map<
+  const countryMap = new Map<
+    string,
+    {
+      mentions: number;
+      names: Map<string, number>;
+      speeches: Map<string, { id: string; president: string; year: number }>;
+    }
+  >();
+
+  const fallbackMap = new Map<
     string,
     {
       lat: number;
@@ -51,38 +60,63 @@ function computeAttentionPoints(
     if (meta.year < yearStart || meta.year > yearEnd) continue;
 
     for (const geoRef of extraction.geographicReferences) {
-      const coords = lookupCoordinates(geoRef.name);
-      if (!coords) continue;
+      const codes = resolveCountryCodes(geoRef.name, geoRef.type || '');
 
-      let entry = placeMap.get(geoRef.name);
-      if (!entry) {
-        entry = {
-          lat: coords.lat,
-          lng: coords.lng,
-          mentions: 0,
-          speeches: new Map(),
-        };
-        placeMap.set(geoRef.name, entry);
-      }
-
-      entry.mentions += 1;
-      if (!entry.speeches.has(speechId)) {
-        entry.speeches.set(speechId, {
-          id: speechId,
-          president: meta.president,
-          year: meta.year,
-        });
+      if (codes.length > 0) {
+        for (const code of codes) {
+          let entry = countryMap.get(code);
+          if (!entry) {
+            entry = { mentions: 0, names: new Map(), speeches: new Map() };
+            countryMap.set(code, entry);
+          }
+          entry.mentions += 1;
+          entry.names.set(geoRef.name, (entry.names.get(geoRef.name) || 0) + 1);
+          if (!entry.speeches.has(speechId)) {
+            entry.speeches.set(speechId, { id: speechId, president: meta.president, year: meta.year });
+          }
+        }
+      } else {
+        const coords = lookupCoordinates(geoRef.name);
+        if (coords) {
+          let entry = fallbackMap.get(geoRef.name);
+          if (!entry) {
+            entry = { lat: coords.lat, lng: coords.lng, mentions: 0, speeches: new Map() };
+            fallbackMap.set(geoRef.name, entry);
+          }
+          entry.mentions += 1;
+          if (!entry.speeches.has(speechId)) {
+            entry.speeches.set(speechId, { id: speechId, president: meta.president, year: meta.year });
+          }
+        }
       }
     }
   }
 
-  return Array.from(placeMap.entries()).map(([name, data]) => ({
+  let maxMentions = 0;
+  for (const entry of countryMap.values()) {
+    if (entry.mentions > maxMentions) maxMentions = entry.mentions;
+  }
+
+  const countries: CountryAttention[] = Array.from(countryMap.entries()).map(([code, data]) => ({
+    countryCode: code,
+    name: ISO_TO_NAME[code] || code,
+    mentions: data.mentions,
+    intensity: maxMentions > 0 ? data.mentions / maxMentions : 0,
+    contributingNames: Array.from(data.names.entries())
+      .map(([n, c]) => ({ name: n, count: c }))
+      .sort((a, b) => b.count - a.count),
+    speeches: Array.from(data.speeches.values()),
+  }));
+
+  const fallbackPoints: FallbackPoint[] = Array.from(fallbackMap.entries()).map(([name, data]) => ({
     name,
     lat: data.lat,
     lng: data.lng,
     mentions: data.mentions,
     speeches: Array.from(data.speeches.values()),
   }));
+
+  return { countries, fallbackPoints };
 }
 
 // ---------------------------------------------------------------------------
@@ -160,18 +194,11 @@ function MapPage() {
     };
   }, []);
 
-  // ---- Compute attention points for current window ----
-  const { points, maxMentions } = useMemo(() => {
+  // ---- Compute country attention for current window ----
+  const { countries, fallbackPoints } = useMemo(() => {
     const yearStart = year;
     const yearEnd = year + windowSize - 1;
-    const pts = computeAttentionPoints(
-      extractions,
-      metadata,
-      yearStart,
-      yearEnd,
-    );
-    const max = pts.reduce((acc, p) => Math.max(acc, p.mentions), 0);
-    return { points: pts, maxMentions: max };
+    return computeCountryAttention(extractions, metadata, yearStart, yearEnd);
   }, [extractions, metadata, year, windowSize]);
 
   // Track year via ref so the interval callback can read current value
@@ -222,14 +249,14 @@ function MapPage() {
     setIsPlaying(false);
   }, []);
 
-  const handlePointClick = useCallback(
-    (point: GeoAttentionPoint) => {
-      // Build a detailed view of all speeches mentioning this region across all time
+  const handleCountryClick = useCallback(
+    (country: CountryAttention) => {
       const metaById = new Map(metadata.map((m) => [m.id, m]));
       const speechMentions = new Map<
         string,
         { id: string; president: string; year: number; mentions: number }
       >();
+      const nameCountMap = new Map<string, number>();
 
       for (const [speechId, extraction] of Object.entries(extractions)) {
         const meta = metaById.get(speechId);
@@ -237,8 +264,10 @@ function MapPage() {
 
         let mentionCount = 0;
         for (const geoRef of extraction.geographicReferences) {
-          if (geoRef.name === point.name) {
+          const codes = resolveCountryCodes(geoRef.name, geoRef.type || '');
+          if (codes.includes(country.countryCode)) {
             mentionCount++;
+            nameCountMap.set(geoRef.name, (nameCountMap.get(geoRef.name) || 0) + 1);
           }
         }
 
@@ -256,10 +285,14 @@ function MapPage() {
         (a, b) => b.year - a.year,
       );
       const total = speeches.reduce((acc, s) => acc + s.mentions, 0);
+      const contributingNames = Array.from(nameCountMap.entries())
+        .map(([n, c]) => ({ name: n, count: c }))
+        .sort((a, b) => b.count - a.count);
 
       setSelectedRegion({
-        name: point.name,
+        name: country.name,
         totalMentions: total,
+        contributingNames,
         speeches,
       });
     },
@@ -304,9 +337,9 @@ function MapPage() {
         <p className="map-page-subtitle">
           Geographic attention across{' '}
           {maxYear - minYear + 1} years of State of the Union addresses.
-          {points.length > 0 && (
+          {countries.length > 0 && (
             <span className="map-page-point-count">
-              {' '}{points.length} location{points.length !== 1 ? 's' : ''} referenced
+              {' '}{countries.length} countr{countries.length !== 1 ? 'ies' : 'y'} highlighted
             </span>
           )}
         </p>
@@ -316,13 +349,13 @@ function MapPage() {
       <div className="map-page-content">
         <div className="map-page-map-wrapper">
           <WorldMap
-            points={points}
-            maxMentions={maxMentions}
-            onPointClick={handlePointClick}
+            countries={countries}
+            fallbackPoints={fallbackPoints}
+            onCountryClick={handleCountryClick}
           />
 
           {/* Empty state overlay */}
-          {points.length === 0 && (
+          {countries.length === 0 && fallbackPoints.length === 0 && (
             <div className="map-page-empty-overlay">
               <p>No geographic references in this time window</p>
             </div>
@@ -358,6 +391,20 @@ function MapPage() {
                 total mention{selectedRegion.totalMentions !== 1 ? 's' : ''}
               </span>
             </div>
+
+            {selectedRegion.contributingNames.length > 0 && (
+              <div className="map-page-detail-names">
+                <h3 className="map-page-detail-section-title">Referenced as</h3>
+                <ul className="map-page-detail-name-list">
+                  {selectedRegion.contributingNames.slice(0, 15).map((cn) => (
+                    <li key={cn.name} className="map-page-detail-name-item">
+                      <span className="map-page-detail-name-text">{cn.name}</span>
+                      <span className="map-page-detail-name-count">{cn.count}x</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             <div className="map-page-detail-speeches">
               <h3 className="map-page-detail-section-title">Speeches</h3>

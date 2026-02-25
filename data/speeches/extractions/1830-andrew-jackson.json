@@ -1,0 +1,676 @@
+{
+  "speechId": "1830-andrew-jackson",
+  "summary": "Jackson's Second Annual Message of 1830 is a sprawling legislative agenda address delivered at a pivotal moment in American political development. It encompasses foreign diplomacy (trade agreements with Britain, treaty with Ottoman Turkey, unresolved claims against France and Spain), fierce constitutional arguments about internal improvements and federal spending, the landmark advocacy for Indian Removal following the Indian Removal Act of 1830, tariff policy debates, financial conditions of the Treasury, and proposed constitutional amendments to reform Presidential elections. The speech is fundamentally about the limits of federal power and the proper role of government — a Jacksonian ideological manifesto wrapped in the form of an annual report. Jackson defends his vetoes of infrastructure spending bills, argues for distributing surplus revenues to states rather than funding federal projects, raises early alarms about the Bank of the United States, and — most historically consequential — frames Indian removal in the language of humanitarianism and progress. The speech reveals the central tension of Jacksonian democracy: a populist president expanding executive authority while simultaneously arguing for strict constitutional limits on federal power, all while dispossessing Indigenous peoples.",
+  "analysis": "Jackson's 1830 Annual Message is one of the most ideologically charged and historically consequential speeches in the SOTU corpus. It arrives at a hinge moment: the Indian Removal Act had passed that same year, the nullification crisis was building toward its 1832 climax, and the debate over the nature of the Union — federal versus state sovereignty, concentrated versus distributed power — was reaching a fever pitch.\n\nThe speech's treatment of Indian Removal is its most historically significant and morally disturbing section. Jackson deploys a sophisticated rhetorical strategy to make dispossession appear as benevolence. He invokes 'philanthropy' and 'humanity' while describing the extinction of Native peoples as a natural process analogous to generational change. The passage 'Philanthropy could not wish to see this continent restored to the condition in which it was found by our forefathers' is a remarkable ideological construction — it pre-emptively silences humanitarian objection by co-opting humanitarian language. Jackson explicitly compares Indian removal to white settlers moving westward, erasing the fundamental distinction between voluntary migration and coerced displacement. The word 'savage' appears repeatedly, functioning as the rhetorical engine that justifies the entire enterprise. This passage will stand as a defining artifact of settler colonial ideology in the American historical record.\n\nEqually striking is Jackson's extended constitutional argument against internal improvements funding. His vetoes of the Maysville Road bill and related legislation represent a genuinely principled (if politically convenient) Jeffersonian position: that federal investment in local infrastructure corrupts republican government by creating patronage networks, consolidating power in Washington, and breeding sectional resentment. His warning that a government 'becoming the principal stock-holder in corporations, controlling every canal and each 60 or 100 miles of every important road' would be 'dangerous to the liberties of the people' anticipates later debates about corporate capture of government that would echo across centuries. The proposal to distribute surplus federal revenues to states by population ratio rather than fund federal projects directly is a sophisticated fiscal federalism argument.\n\nThe speech's discussion of the tariff reveals the emerging sectional fracture that would dominate the decade. Jackson walks a careful line — defending the constitutionality of protective tariffs while acknowledging their defects and warning against using them as instruments of faction. His observation that 'the effects of the present tariff are doubtless over-rated, both in its evils and in its advantages' reads as an early attempt to defuse the South Carolina nullification movement.\n\nThe Bank of the United States section is brief but prophetic. Jackson raises 'constitutional and other objections' and sketches an alternative Treasury-based currency institution — a preview of the Bank War that would define his second term. The language is careful and qualified ('suggestions are made not so much as a recommendation') but the hostility is unmistakable.\n\nThe French Revolution of 1830 provides Jackson an opportunity to celebrate popular sovereignty while invoking Washington's non-interference maxim — a delicate rhetorical balance that praises revolutionary France without committing America to interventionism. The detailed trade diplomacy sections — particularly the West Indies trade settlement with Britain and the new Ottoman commercial treaty — reflect an expansionist commercial republic seeking equal access to global markets.\n\nRhetorically, the speech is characteristic early 19th-century American political prose: long compound sentences, elaborate qualification, classical republican vocabulary ('philanthropy,' 'patriotism,' 'the general weal'), and constant appeals to constitutional principle. Jackson presents himself simultaneously as a restrained executive respecting constitutional limits and a vigorous popular tribune. The tension between these two self-images — constitutional strict constructionist and democratic champion — runs through every section and constitutes the defining paradox of Jacksonian democracy.",
+  "topics": [
+    {
+      "name": "Indian Removal and Indigenous Displacement Policy",
+      "relevance": 0.85
+    },
+    {
+      "name": "Federal Internal Improvements and Constitutional Limits on Infrastructure Spending",
+      "relevance": 0.82
+    },
+    {
+      "name": "Tariff Reform and Protective Duties on Manufactures",
+      "relevance": 0.62
+    },
+    {
+      "name": "Anglo-American Trade Relations and West Indies Commerce",
+      "relevance": 0.58
+    },
+    {
+      "name": "Public Debt Reduction and Treasury Fiscal Condition",
+      "relevance": 0.45
+    },
+    {
+      "name": "Bank of the United States and Federal Banking Policy",
+      "relevance": 0.42
+    },
+    {
+      "name": "State Sovereignty versus Federal Consolidation",
+      "relevance": 0.72
+    },
+    {
+      "name": "Constitutional Reform of Presidential Elections",
+      "relevance": 0.38
+    },
+    {
+      "name": "Ottoman Turkey and Black Sea Commercial Treaty",
+      "relevance": 0.32
+    },
+    {
+      "name": "French Revolution of 1830 and American Sympathy",
+      "relevance": 0.28
+    },
+    {
+      "name": "Unresolved French and Spanish Claims for Commercial Spoliations",
+      "relevance": 0.3
+    },
+    {
+      "name": "Revenue Distribution to States from Federal Surplus",
+      "relevance": 0.4
+    },
+    {
+      "name": "Naval Preparedness and Maritime Defense",
+      "relevance": 0.22
+    },
+    {
+      "name": "Post Office and Mail Service Improvements",
+      "relevance": 0.15
+    },
+    {
+      "name": "Governance of the District of Columbia",
+      "relevance": 0.12
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 35
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 20
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 42
+    },
+    {
+      "name": "Turkey (Ottoman Empire)",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "Sublime Porte",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Denmark",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Austria",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Louis-Philippe (King of the French)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Mr. McLane (Louis McLane)",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Lafayette",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "James Madison",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Attorney General's Office",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Solicitor of the Treasury",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Revenue Cutter Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Choctaw Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Chickasaw Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Indian Removal Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Louisville and Portland Canal Company",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Maysville Road",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Rockville Road",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Adrianople",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Treaty of 1794 (Jay Treaty)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Denmark Treaty (1830)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Constitution",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "State Sovereignty",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Internal Improvements",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Tariff",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "Public Debt",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Indian Title",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Self-government",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Black Sea",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Bosphorus",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "West India colonies",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "Court of St. James",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Georgia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Ohio",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Indiana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Illinois",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Missouri",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi (state)",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Alabama",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Arkansas",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Tennessee",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Louisiana",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Newfoundland",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Philanthropy could not wish to see this continent restored to the condition in which it was found by our forefathers. What good man would prefer a country covered with forests and ranged by a few thousand savages to our extensive Republic",
+      "startIndex": 38200,
+      "endIndex": 38420,
+      "significance": "Core ideological statement of Indian Removal policy — Jackson co-opts humanitarian language to justify dispossession, framing Indigenous removal as civilizational progress. Reveals the rhetorical strategy of settler colonialism: presenting elimination as beneficence."
+    },
+    {
+      "text": "The power which the General Government would acquire within the several States by becoming the principal stock-holder in corporations, controlling every canal and each 60 or 100 miles of every important road...is almost inconceivable, and in my view dangerous to the liberties of the people.",
+      "startIndex": 17800,
+      "endIndex": 18050,
+      "significance": "Foundational statement of Jacksonian strict-constructionist opposition to federal infrastructure investment. Anticipates debates about corporate-government entanglement across American history."
+    },
+    {
+      "text": "It gives me pleasure to announce to Congress that the benevolent policy of the Government, steadily pursued for nearly 30 years, in relation to the removal of the Indians beyond the white settlements is approaching to a happy consummation.",
+      "startIndex": 34200,
+      "endIndex": 34430,
+      "significance": "Formal announcement of Indian Removal policy progress following the Indian Removal Act of 1830 — one of the most consequential and devastating policy announcements in SOTU history, framed in the language of benevolence."
+    },
+    {
+      "text": "The importance of the principles involved in the inquiry whether it will be proper to recharter the Bank of the United States requires that I should again call the attention of Congress to the subject.",
+      "startIndex": 54800,
+      "endIndex": 55000,
+      "significance": "Early signal of the Bank War that would define Jackson's second term. The careful, qualified language masks deep hostility to the Bank that would culminate in his 1832 veto."
+    },
+    {
+      "text": "Acquiescence in the constitutionally expressed will of the majority, and the exercise of that will in a spirit of moderation, justice, and brotherly kindness, will constitute a cement which would for ever preserve our Union.",
+      "startIndex": 30100,
+      "endIndex": 30310,
+      "significance": "Articulates Jacksonian majoritarianism — the philosophical core of his democratic vision, implicitly aimed at nullification advocates in South Carolina who were questioning majority rule."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Congratulations and National Prosperity",
+      "sentiment": 0.8,
+      "intensity": 0.4
+    },
+    {
+      "section": "French Revolution of 1830 — Celebration of Popular Sovereignty",
+      "sentiment": 0.85,
+      "intensity": 0.65
+    },
+    {
+      "section": "Foreign Relations Survey — Trade Treaties and Diplomatic Progress",
+      "sentiment": 0.5,
+      "intensity": 0.35
+    },
+    {
+      "section": "Veto of Internal Improvements Bills — Constitutional Argument",
+      "sentiment": -0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "State Revenue Distribution Proposal — Federalism Defense",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Presidential Election Reform — Constitutional Amendment Plea",
+      "sentiment": 0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "Indian Removal — Announced as Humanitarian Progress",
+      "sentiment": 0.6,
+      "intensity": 0.75
+    },
+    {
+      "section": "Tariff Policy — Call for Balanced Reform and National Unity",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Treasury Finances, Military, Navy, and Administrative Reports",
+      "sentiment": 0.55,
+      "intensity": 0.25
+    },
+    {
+      "section": "Bank of the United States — Cautious Warning",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Closing Invocation of Patriotism and Providence",
+      "sentiment": 0.75,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Submit treaties with the Choctaw and Chickasaw nations to Congress for ratification authorizing their removal beyond the Mississippi River",
+    "Pursue and complete the Indian Removal policy across all remaining Southern tribes",
+    "Lay before Congress the full record of the West Indies trade negotiation with Great Britain once British execution is confirmed",
+    "Submit the new commercial treaty with the Ottoman Empire (Sublime Porte) to the Senate",
+    "Pursue resolution of American commercial spoliation claims against France and Spain",
+    "Withhold approval from internal improvements bills of purely local character",
+    "Pursue a constitutional amendment to eliminate the House of Representatives' role in contingent presidential elections",
+    "Recommend making the President ineligible for reelection after one term",
+    "Pursue reform of the Attorney General's office to give it general superintendence over all federal legal proceedings",
+    "Apply public funds saved from vetoed appropriations to accelerated reduction of the national debt",
+    "Recommend legislation for a reorganized Bank of the United States as a branch of the Treasury without lending powers",
+    "Seek a general constitutional rule governing federal expenditures on internal improvements"
+  ],
+  "problemsIdentified": [
+    "Federal internal improvements spending is unconstitutional when applied to local projects, creates unequal distribution among states, and breeds corruption and patronage",
+    "Government stock subscriptions in private corporations dangerously consolidate federal power and undermine state sovereignty",
+    "The existing presidential election mechanism — with contingent election by the House — can allow a single congressman to determine the presidency, undermining popular will",
+    "The tariff in its current form is defective: it protects interests too local, taxes consumer goods too heavily, and forces premature industrialization",
+    "The Bank of the United States as currently organized poses constitutional dangers and exercises dangerous influence over large segments of the population",
+    "Outstanding French spoliation claims for damages to American commerce remain unresolved despite their clear justice",
+    "American vessels have been excluded from the Black Sea and treated on sufferance in Ottoman ports",
+    "Portuguese national vessels have recently committed depredations against American commerce",
+    "Pending boundary disputes with Mexico on the Arkansas frontier risk armed collision",
+    "The District of Columbia suffers from non-uniform penal laws and lacks representation before Congress",
+    "Indian tribes remaining in Eastern states face inevitable conflict with state laws and white settlers — presented as a problem requiring removal as solution",
+    "Past internal improvements appropriations have been distributed with gross inequality among states, generating sectional resentment",
+    "Sectional prejudices and partisan conflicts threaten to prevent rational resolution of the tariff question",
+    "The nullification threat — implied throughout — represents a danger of states refusing to acquiesce in the will of the national majority",
+    "Fiscal irregularities in lighthouse construction suggest wasteful and potentially corrupt appropriations practices"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.68,
+    "international": 0.32
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Turkey",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Denmark",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Austria",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "Black Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bosphorus",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Newfoundland",
+      "type": "region"
+    },
+    {
+      "name": "North American colonies (British)",
+      "type": "region"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Mississippi",
+      "type": "state"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Arkansas",
+      "type": "state"
+    },
+    {
+      "name": "Ohio",
+      "type": "state"
+    },
+    {
+      "name": "Indiana",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Maryland",
+      "type": "state"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "city"
+    },
+    {
+      "name": "Potomac River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "Louisville",
+      "type": "city"
+    },
+    {
+      "name": "Portland (Kentucky)",
+      "type": "city"
+    },
+    {
+      "name": "Maysville",
+      "type": "city"
+    },
+    {
+      "name": "Rockville",
+      "type": "city"
+    },
+    {
+      "name": "The West (frontier territory)",
+      "type": "region"
+    },
+    {
+      "name": "Eastern States",
+      "type": "region"
+    },
+    {
+      "name": "southwestern frontier",
+      "type": "region"
+    },
+    {
+      "name": "the South",
+      "type": "region"
+    }
+  ]
+}

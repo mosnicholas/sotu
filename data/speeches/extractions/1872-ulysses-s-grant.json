@@ -1,0 +1,831 @@
+{
+  "speechId": "1872-ulysses-s-grant",
+  "summary": "Grant's Fourth Annual Message of 1872 is a sprawling, confident administrative survey delivered at a moment of genuine national achievement and lingering postwar tension. The speech opens with gratitude for peace and prosperity, then pivots to celebrate two signal diplomatic victories: the Geneva Arbitration awarding the United States $15.5 million from Great Britain for Civil War-era Alabama Claims, and the German Emperor's boundary arbitration confirming American sovereignty over the San Juan Archipelago, eliminating the last disputed boundary with British North America. These twin successes frame the speech's optimistic international posture. Domestically, Grant reports aggressive public debt reduction — nearly $100 million in the fiscal year alone — while addressing Reconstruction enforcement, Indian policy consolidation, western infrastructure planning, civil service reform, and preparations for the 1876 Centennial. The speech is distinctive for its extraordinary breadth: it functions almost as a corporate annual report, moving methodically through each executive department. Running beneath this administrative confidence are significant tensions — the ongoing Cuban insurrection, Klan-era violence against Black citizens, Mormon polygamy in Utah, and an acknowledgment that civil service reform remains incomplete. Grant's Fourth Message captures a nation still defining itself in the post-Civil War order, simultaneously triumphant in diplomacy and unresolved in democracy.",
+  "analysis": "Grant's 1872 Annual Message is a document that rewards close reading precisely because it disguises its most consequential content inside bureaucratic prose. The speech opens with what seems like routine gratitude — peace at home, peace abroad — but Grant is in fact announcing something historically significant: for the first time in American history, the United States has no disputed territorial boundary with Great Britain on the North American continent. The San Juan arbitration and the Geneva Award together represent the capstone of a remarkable diplomatic effort, managed largely through the Treaty of Washington (1871), that transformed Anglo-American relations from chronic tension to something approaching genuine partnership. Grant lingers on these achievements not merely out of pride but because they validate his administration's central foreign policy doctrine: that great-power disputes can and should be resolved through international arbitration rather than force. This is an early articulation of what will become a significant strand in American internationalist thought.\n\nThe fiscal narrative is equally striking. Grant reports nearly $100 million in public debt reduction in a single year — part of a four-year trend totaling over $363 million — and uses this as evidence of national vitality. His insistence on currency stability and eventual gold convertibility places him squarely in the hard-money camp that will generate enormous political conflict in the 1870s and 1880s. The speech foreshadows the coming struggle over greenbacks and silver coinage without yet naming the adversaries.\n\nOn Reconstruction, Grant's language is careful but revealing. He defends the Enforcement Acts against the Klan with evident conviction, calling the perpetrators 'reckless and lawless men,' but immediately hedges by expressing hope that prosecutions will become unnecessary and by signaling openness to pardons for convicted Klansmen 'as far as my sense of justice will permit.' This ambivalence — firm in principle, accommodating in practice — anticipates the unraveling of Reconstruction enforcement that will accelerate after 1874.\n\nThe Indian policy section is particularly illuminating for historians of indigenous displacement. Grant presents his 'Peace Policy' — consolidation of tribes onto Indian Territory in present-day Oklahoma — as humane progress, a reduction of conflict, and an enabler of railroad construction and white settlement. The language of 'improvement' and 'civilization' frames forced relocation as benevolence. The explicit linkage between Indian policy success and the 'extension of the great railways through the public domain' reveals that humanitarian rhetoric and economic extraction were not in tension — they were integrated.\n\nThe Cuba section contains Grant's most morally urgent language. He identifies slavery as the 'strongest inducement' to the Cuban insurrection and calls it 'a terrible wrong' that produces 'a terrible evil' — notably strong language for a diplomatic document about a foreign power's internal affairs. His concern that American citizens are 'large holders' of enslaved people in Cuba, 'in defiance of the spirit of our own laws,' connects domestic Reconstruction values to hemispheric slave politics in a way rarely articulated so directly.\n\nFinally, the civil service section reveals the reform impulse's limits. Grant has established rules under Congressional authority, but acknowledges they cannot bind his successors without legislation — a frank admission that the spoils system will outlast his good intentions. The 1872 message thus encodes in miniature the fault lines — monetary policy, racial justice, indigenous rights, patronage — that will define American politics for the next quarter century.",
+  "topics": [
+    {
+      "name": "Geneva Arbitration and Alabama Claims Settlement with Great Britain",
+      "relevance": 0.14
+    },
+    {
+      "name": "Pacific Northwest Boundary Dispute and San Juan Archipelago Award",
+      "relevance": 0.09
+    },
+    {
+      "name": "Public Debt Reduction and Federal Fiscal Policy",
+      "relevance": 0.1
+    },
+    {
+      "name": "Reconstruction Enforcement and Klan Violence Against Black Citizens",
+      "relevance": 0.06
+    },
+    {
+      "name": "Indian Consolidation Policy and Indian Territory Organization",
+      "relevance": 0.06
+    },
+    {
+      "name": "Cuban Insurrection, Slavery, and U.S. Hemispheric Interest",
+      "relevance": 0.05
+    },
+    {
+      "name": "Western Infrastructure and Transportation Routes to the Atlantic",
+      "relevance": 0.05
+    },
+    {
+      "name": "Civil Service Reform and Patronage Abuses",
+      "relevance": 0.04
+    },
+    {
+      "name": "Naval Strength and American Merchant Marine Decline",
+      "relevance": 0.04
+    },
+    {
+      "name": "Centennial Celebration Planning and National Progress Commemoration",
+      "relevance": 0.04
+    },
+    {
+      "name": "Post-Office Department Operations and Ocean Steamship Subsidies",
+      "relevance": 0.04
+    },
+    {
+      "name": "Alaska-British Columbia Boundary Demarcation",
+      "relevance": 0.03
+    },
+    {
+      "name": "Treaty Relations with Japan and China and Diplomatic Capacity",
+      "relevance": 0.03
+    },
+    {
+      "name": "Pension Administration for Civil War Veterans and War of 1812 Survivors",
+      "relevance": 0.04
+    },
+    {
+      "name": "Public Land Disposal, Homesteading, and Railroad Land Grants",
+      "relevance": 0.03
+    },
+    {
+      "name": "Utah Territory, Mormon Polygamy, and Federal Authority",
+      "relevance": 0.02
+    },
+    {
+      "name": "Patent Office Reform and Industrial Innovation",
+      "relevance": 0.02
+    },
+    {
+      "name": "Bureau of Education and Federal Support for Public Schooling",
+      "relevance": 0.02
+    },
+    {
+      "name": "Vienna Exposition and American Commercial Representation Abroad",
+      "relevance": 0.02
+    },
+    {
+      "name": "Mexico Border Violence, Claims Convention, and Neighborly Relations",
+      "relevance": 0.03
+    },
+    {
+      "name": "Currency Stability and Gold Convertibility of National Currency",
+      "relevance": 0.03
+    },
+    {
+      "name": "Forest Conservation and Public Land Timber Preservation",
+      "relevance": 0.01
+    },
+    {
+      "name": "Inter-Oceanic and Coastal Navigation Improvements",
+      "relevance": 0.02
+    }
+  ],
+  "entities": [
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Geneva Tribunal",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Treaty of Washington",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Emperor of Germany",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Charles Francis Adams",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "George Bancroft",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Haro Channel",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "San Juan Islands",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Alaska Territory",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Venezuela",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Austro-Hungarian Empire",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden and Norway",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Navy Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of Justice",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Interior Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Freedmen's Bureau",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Bureau of Education",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Enforcement Acts",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Fourteenth Amendment",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Territory",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Pacific Mail Steamship Company",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Ku Klux Klan",
+      "type": "institution",
+      "mentions": 0
+    },
+    {
+      "name": "Public Debt",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Civil Service Reform",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Polygamy",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Utah Territory",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Boston",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Chicago",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "1876 Centennial Celebration",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "International Statistical Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Vienna Exposition",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Niagara Falls Ship Canal",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "War of 1812",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "War of the Rebellion",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Signal Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Sutro Tunnel",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Military Academy (West Point)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Vancouver Island",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Berlin",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Texas Frontier",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Ninth Census",
+      "type": "institution",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "I can not doubt that the continued maintenance of slavery in Cuba is among the strongest inducements to the continuance of this strife. A terrible wrong is the natural cause of a terrible evil.",
+      "startIndex": 11200,
+      "endIndex": 11395,
+      "significance": "Grant's most morally charged language in the speech — invoking the antislavery framework of Reconstruction to indict a foreign power's institution and implicitly linking the Cuban insurrection to unresolved hemispheric slavery. Remarkably direct for presidential diplomatic discourse."
+    },
+    {
+      "text": "This award confirms the United States in their claim to the important archipelago of islands...and leaves us, for the first time in the history of the United States as a nation, without a question of disputed boundary between our territory and the possessions of Great Britain on this continent.",
+      "startIndex": 5400,
+      "endIndex": 5690,
+      "significance": "A historically significant declaration: the resolution of all Anglo-American territorial disputes in North America, marking the effective end of a geopolitical competition dating to the Revolution. Grant rightly frames this as unprecedented."
+    },
+    {
+      "text": "The policy which was adopted at the beginning of this Administration with regard to the management of the Indians has been as successful as its most ardent friends anticipated...tended to give the largest opportunity for the extension of the great railways through the public domain.",
+      "startIndex": 28100,
+      "endIndex": 28400,
+      "significance": "Reveals the true economic logic behind the 'Peace Policy' — Indian consolidation explicitly serves railroad expansion and white settlement. The juxtaposition of humanitarian rhetoric with infrastructure development is historically telling."
+    },
+    {
+      "text": "Reckless and lawless men, I regret to say, have associated themselves together in some localities to deprive other citizens of those rights guaranteed to them by the Constitution of the United States, and to that end have committed deeds of blood and violence.",
+      "startIndex": 26700,
+      "endIndex": 26960,
+      "significance": "Grant's characterization of Klan violence without naming the Klan — a deliberately restrained formulation that nonetheless defends Reconstruction enforcement. The passive construction 'it is regretted' signals political caution alongside genuine conviction."
+    },
+    {
+      "text": "The preservation of our national credit is of the highest importance; next in importance to this comes a solemn duty to provide a national currency of fixed, unvarying value as compared with gold...convertible into gold at par.",
+      "startIndex": 22100,
+      "endIndex": 22330,
+      "significance": "Grant's hard-money position stated explicitly — gold convertibility as a 'solemn duty.' This commitment places him in the deflationary camp that will generate the Greenback movement and silver agitation of the 1870s-1890s, foreshadowing decades of monetary conflict."
+    },
+    {
+      "text": "Heretofore Federal offices have been regarded too much as the reward of political services.",
+      "startIndex": 40100,
+      "endIndex": 40195,
+      "significance": "A frank admission of the spoils system's dominance — remarkable coming from a president whose administration was itself deeply enmeshed in patronage politics. Signals the early stirrings of the civil service reform movement that will culminate in the Pendleton Act of 1883."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Thanksgiving and National Prosperity",
+      "sentiment": 0.8,
+      "intensity": 0.4
+    },
+    {
+      "section": "Geneva Arbitration Triumph and Anglo-American Diplomacy",
+      "sentiment": 0.85,
+      "intensity": 0.6
+    },
+    {
+      "section": "Pacific Boundary Award and Resolution of British Territorial Disputes",
+      "sentiment": 0.9,
+      "intensity": 0.65
+    },
+    {
+      "section": "Relations with European Powers and Treaty Exchanges",
+      "sentiment": 0.7,
+      "intensity": 0.35
+    },
+    {
+      "section": "Mexican Border Violence and Cuban Insurrection",
+      "sentiment": -0.3,
+      "intensity": 0.55
+    },
+    {
+      "section": "Treasury Finances and Debt Reduction",
+      "sentiment": 0.6,
+      "intensity": 0.3
+    },
+    {
+      "section": "War Department, Army Operations, and Infrastructure",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Reconstruction Enforcement and Klan Violence",
+      "sentiment": -0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Indian Policy and Western Settlement",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Departmental Reports: Lands, Patents, Pensions, Education",
+      "sentiment": 0.5,
+      "intensity": 0.2
+    },
+    {
+      "section": "Centennial Celebration and National Progress",
+      "sentiment": 0.85,
+      "intensity": 0.55
+    },
+    {
+      "section": "Civil Service Reform and Closing Appeal",
+      "sentiment": 0.4,
+      "intensity": 0.45
+    }
+  ],
+  "commitments": [
+    "Recommend creation of a board of commissioners to distribute the $15.5 million Geneva Award among eligible claimants",
+    "Recommend appointment of a joint commission with Great Britain to complete boundary survey through the Haro Channel",
+    "Recommend appointment of a joint commission with Great Britain to determine the Alaska-British Columbia boundary",
+    "Recommend legislation to enable American participation in the Washington Treaty fisheries provisions",
+    "Recommend appropriation to fund increased joint boundary survey force between Lake of the Woods and the Rocky Mountains",
+    "Recommend appropriation to support American exhibitors at the Vienna Exposition of 1873",
+    "Recommend authorization for Navy vessels to transport American goods to and from the Vienna Exposition",
+    "Recommend special appropriation to enable commissioners to resume investigation of Texas frontier depredations",
+    "Recommend legislation to discourage or prevent American citizens from holding or dealing in slaves in Cuba",
+    "Recommend appropriation to support at least four American youths in Japan and China as diplomatic interpreters",
+    "Recommend transfer of Territorial affairs from the State Department to the Interior Department",
+    "Recommend authority and appropriation for consular relief of destitute American citizens abroad",
+    "Recommend legislation providing for a national currency convertible into gold at par",
+    "Recommend appointment of committee or commission to study transportation routes from the Mississippi Valley to the Atlantic seaboard",
+    "Recommend appointment of committee or commission to consider acquisition of telegraph lines and integration with postal service",
+    "Recommend post-office savings banks establishment",
+    "Recommend subsidy for American mail steamship line between San Francisco, New Zealand, and Australia",
+    "Recommend consideration of steamship line subsidy between Panama and western South American ports",
+    "Recommend liberal mail contracts with existing American-flag steamship lines",
+    "Recommend revision of Utah Territory laws and enactment of legislation to extinguish polygamy",
+    "Recommend appropriation to reimburse Washington D.C. citizens for improvements along public grounds",
+    "Recommend legislation for Census in 1875 stripped of political/apportionment character",
+    "Recommend Congressional action on bill appropriating public land sales proceeds for educational purposes",
+    "Recommend reorganization of the Patent Office under new legislative framework",
+    "Enforce civil service rules throughout administration and seek Congressional legislation to bind successors",
+    "Maintain Indian Peace Policy without fundamental change, pursuing Indian Territory consolidation"
+  ],
+  "problemsIdentified": [
+    "Boston fire of 1872 causing massive destruction of accumulated wealth",
+    "Ongoing Cuban insurrection now in its fourth year with no resolution and continued slavery enabling the conflict",
+    "American citizens illegally holding enslaved persons in Cuba in defiance of U.S. law",
+    "Lawless border violence and American citizen injuries along the Texas-Mexico frontier",
+    "Venezuela's failure to pay outstanding treaty-adjudicated awards to the United States",
+    "Klan-era violence and organized conspiracies depriving Black citizens of constitutional rights",
+    "Inadequate enforcement capacity under Reconstruction laws requiring ongoing prosecutions",
+    "Threat that civil service patronage abuses will continue without binding Congressional legislation",
+    "Navy's deteriorating strength leaving the United States potentially the weakest ocean power among great nations",
+    "American merchant marine's severe decline in carrying trade over the past decade",
+    "Utah Territory's legislature evading federal authority and hosting polygamy in defiance of national law",
+    "Insufficient transportation infrastructure to move western and southern agricultural surpluses to eastern markets",
+    "Production growing faster than transportation capacity throughout the nation",
+    "Lack of Congressional appropriation threatening American representation at the Vienna Exposition",
+    "Post-Office Department operating at a deficit requiring General Treasury transfers",
+    "Patent Office outgrowing its original organizational structure with inadequate space for models and files",
+    "Fifty-nine vacancies in Army medical corps with insufficient qualified candidates to fill them",
+    "Long delays between decennial censuses making demographic data obsolete before the next count",
+    "Disputed Alaska-British Columbia boundary unmarked through sparsely settled but strategically important territory",
+    "Unexecuted Spanish emancipation law for Cuba lacking enforcement regulations",
+    "Destitute American citizens abroad lacking any consular relief mechanism unlike other nations' systems"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Geneva",
+      "type": "city"
+    },
+    {
+      "name": "Switzerland",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Haro Channel",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Vancouver Island",
+      "type": "region"
+    },
+    {
+      "name": "San Juan Islands",
+      "type": "region"
+    },
+    {
+      "name": "Alaska",
+      "type": "territory"
+    },
+    {
+      "name": "British North American possessions",
+      "type": "region"
+    },
+    {
+      "name": "Lake of the Woods",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Austro-Hungarian Empire",
+      "type": "country"
+    },
+    {
+      "name": "Sweden and Norway",
+      "type": "country"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "Vienna",
+      "type": "city"
+    },
+    {
+      "name": "Trieste",
+      "type": "city"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Texas frontier",
+      "type": "region"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Pacific Coast",
+      "type": "region"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Argentine Republic",
+      "type": "country"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "region"
+    },
+    {
+      "name": "Venezuela",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Indian Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Kansas",
+      "type": "state"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rock Island",
+      "type": "city"
+    },
+    {
+      "name": "La Crosse",
+      "type": "city"
+    },
+    {
+      "name": "Charleston, S.C.",
+      "type": "city"
+    },
+    {
+      "name": "Savannah, Ga.",
+      "type": "city"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Tennessee River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Savannah River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Ocmulgee River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Kanawha and James River Canal",
+      "type": "region"
+    },
+    {
+      "name": "Chesapeake and Ohio Canal",
+      "type": "region"
+    },
+    {
+      "name": "Niagara Falls",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic Coast",
+      "type": "region"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Maine",
+      "type": "state"
+    },
+    {
+      "name": "San Francisco",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "Honolulu",
+      "type": "city"
+    },
+    {
+      "name": "Hawaiian Islands",
+      "type": "region"
+    },
+    {
+      "name": "New Zealand",
+      "type": "country"
+    },
+    {
+      "name": "Australia",
+      "type": "country"
+    },
+    {
+      "name": "Panama",
+      "type": "region"
+    },
+    {
+      "name": "Utah",
+      "type": "state"
+    },
+    {
+      "name": "Washington, D.C.",
+      "type": "city"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "San Antonio",
+      "type": "city"
+    },
+    {
+      "name": "West India Islands",
+      "type": "region"
+    },
+    {
+      "name": "Canada",
+      "type": "country"
+    },
+    {
+      "name": "Eastern Europe",
+      "type": "region"
+    },
+    {
+      "name": "City of Mexico",
+      "type": "city"
+    }
+  ]
+}

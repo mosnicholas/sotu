@@ -1,0 +1,503 @@
+{
+  "speechId": "1806-thomas-jefferson",
+  "summary": "Jefferson's Sixth Annual Message arrives at a moment of extraordinary geopolitical complexity and domestic possibility. On one hand, the nation faces unresolved tensions with both Britain and Spain over territorial boundaries, neutral shipping rights, and sovereignty along the western frontier — particularly around the Sabine River and the disputed borderlands of Louisiana and Spanish Texas. On the other, Jefferson presents Congress with a vision of national flourishing: the triumphant return of Lewis and Clark, a Treasury overflowing with surplus revenue, rapid debt reduction, the imminent constitutional opportunity to ban the Atlantic slave trade, and an ambitious proposal for federally funded infrastructure and education. The speech is distinctive for its remarkable tonal range — moving from cautious diplomatic hedging to nationalist celebration, from military preparedness to Enlightenment idealism about public improvement. Jefferson's constitutionalism runs throughout: he acknowledges that his infrastructure and education proposals require a constitutional amendment, and he frames the suppression of the slave trade in explicitly constitutional terms. This is a speech that captures Jefferson at the apex of his presidency — confident, expansionist, idealistic, and yet acutely aware that the peace of Europe could unravel American prosperity at any moment.",
+  "analysis": "Jefferson's 1806 message is a document of fascinating tensions, and those tensions illuminate both the man and his era with unusual clarity. Consider the structural arc: the speech opens in studied diplomatic uncertainty — problems with Britain and Spain are real, ongoing, and unresolved — and yet by its midpoint it has pivoted into something approaching triumphalism. The Louisiana Purchase has secured the Mississippi; Lewis and Clark have mapped the continent; the Treasury is flush; the national debt is being extinguished at a remarkable pace. Jefferson wants Congress and the country to hold both realities simultaneously: we are imperiled, and we are flourishing.\n\nThe Barbary Coast passage is brief but telling. Just a few years after the conclusion of the First Barbary War, Jefferson mentions Tunis with studied nonchalance — 'some uncertainty remains' — as if the possibility of renewed conflict with North African powers is simply a background variable in American strategic calculations. The Mediterranean fund, a war tax levied on luxuries to finance that naval campaign, is about to expire, and Jefferson's recommendation that it be extended briefly and then replaced by abolishing the salt tax reveals his fiscal imagination: progressive in distributional terms, committed to debt elimination, and already thinking past the immediate military emergency toward a post-debt future.\n\nThat post-debt future is where the speech becomes most historically interesting. Jefferson's proposal that surplus revenues be applied to 'the great purposes of the public education, roads, rivers, canals' — and his frank acknowledgment that doing so requires a constitutional amendment — places him at the center of a debate that will consume American politics for the next half century. He is, in essence, proposing what Henry Clay will later call the American System, but insisting on constitutional propriety that Clay and later nationalists will abandon. This passage anticipates Jackson's veto of the Maysville Road bill, the endless antebellum debates over internal improvements, and ultimately the constitutional transformations of the Civil War era.\n\nThe slave trade passage is among the most carefully constructed in the speech. Jefferson does not use the word 'slavery.' He speaks of 'violations of human rights' against 'the unoffending inhabitants of Africa,' framing the issue in the language of Enlightenment moral philosophy rather than domestic political economy. He congratulates Congress on the approach of their constitutional authority to act — the Constitution's 1808 deadline on congressional action — but says nothing about the institution of slavery itself, nothing about enslaved people already within American borders. The passage is at once morally elevated and studiously limited. For a corpus-level analysis spanning the full history of SOTU addresses, this moment is a kind of watershed: it is the last time a president will address the slave trade with anything approaching moral urgency for decades, and it reveals the precise boundary of what Jeffersonian republicanism could and could not say.\n\nThe Aaron Burr conspiracy lurks behind the speech's discussion of private individuals 'combining together, arming and organizing themselves contrary to law' to conduct military expeditions against Spain. Jefferson never names Burr, but the speech's call for stronger preventive legal authorities against such 'enterprises' is a direct response to the Burr conspiracy then unfolding. The episode illuminates Jefferson's deep anxiety about the fragility of republican order — even in a republic of laws, private ambition can threaten the peace.\n\nFinally, Jefferson's rhetoric of restraint in military affairs — 'Were armies to be raised whenever a speck of war is visible in our horizon, we never should have been without them' — is a capsule statement of Jeffersonian foreign policy philosophy that will echo through American history in both its virtues and its dangers. The confident belief that militia, gunboats, and fortifications can substitute for standing armies is about to be tested severely in the War of 1812.",
+  "topics": [
+    {
+      "name": "Territorial Disputes and Border Negotiations with Spain",
+      "relevance": 0.18
+    },
+    {
+      "name": "British-American Diplomatic Relations and Neutral Rights",
+      "relevance": 0.08
+    },
+    {
+      "name": "Lewis and Clark Expedition and Continental Exploration",
+      "relevance": 0.1
+    },
+    {
+      "name": "National Debt Reduction and Treasury Surplus",
+      "relevance": 0.12
+    },
+    {
+      "name": "Federal Infrastructure Investment — Roads, Rivers, and Canals",
+      "relevance": 0.1
+    },
+    {
+      "name": "National Public Education and Constitutional Amendment",
+      "relevance": 0.08
+    },
+    {
+      "name": "Atlantic Slave Trade Abolition and the 1808 Constitutional Deadline",
+      "relevance": 0.08
+    },
+    {
+      "name": "Coastal and Naval Defense — Gunboats and Fortifications",
+      "relevance": 0.08
+    },
+    {
+      "name": "Illegal Private Military Expeditions and the Burr Conspiracy",
+      "relevance": 0.07
+    },
+    {
+      "name": "Tariff and Tax Policy — Salt Tax, Mediterranean Fund, and Luxury Imposts",
+      "relevance": 0.06
+    },
+    {
+      "name": "Barbary States Relations and Mediterranean Naval Presence",
+      "relevance": 0.04
+    },
+    {
+      "name": "Native American Relations and Federal Patronage Policy",
+      "relevance": 0.04
+    },
+    {
+      "name": "Defense of New Orleans and the Lower Mississippi",
+      "relevance": 0.06
+    },
+    {
+      "name": "Militia Organization and Republican Military Philosophy",
+      "relevance": 0.05
+    }
+  ],
+  "entities": [
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Meriwether Lewis",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "William Clark",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Mr. Freeman",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Lieutenant Pike",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Lewis and Clark Expedition",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Louisiana",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Louisiana Purchase",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Sabine River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Red River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Mississippi River",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Missouri River",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Columbia River",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "New Orleans",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Bayou Pierre",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Barbary States",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Tunis",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Mediterranean",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Mediterranean Fund",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Africa",
+      "type": "continent",
+      "mentions": 1
+    },
+    {
+      "name": "Atlantic Slave Trade",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Funded Debt",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "American Claims (Louisiana Payment)",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Territory of Orleans",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Territory of Mississippi",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Native American Tribes",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "National University",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "State Legislatures",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Union",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Republican Government",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Gunboats",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Militia",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Volunteer Cavalry",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Europe",
+      "type": "continent",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "I congratulate you, fellow citizens, on the approach of the period at which you may interpose your authority constitutionally to withdraw the citizens of the United States from all further participation in those violations of human rights which have been so long continued on the unoffending inhabitants of Africa",
+      "startIndex": 5820,
+      "endIndex": 6070,
+      "significance": "Jefferson's most direct presidential statement on the Atlantic slave trade — framed in Enlightenment human rights language but conspicuously silent on domestic slavery. Marks the last moment of presidential moral engagement with the slave trade for a generation, and reveals the precise outer limit of Jeffersonian antislavery rhetoric."
+    },
+    {
+      "text": "Their patriotism would certainly prefer its continuance and application to the great purposes of the public education, roads, rivers, canals, and such other objects of public improvement as it may be thought proper to add to the constitutional enumeration of Federal powers.",
+      "startIndex": 8350,
+      "endIndex": 8610,
+      "significance": "Jefferson's proposal for federally funded internal improvements and public education anticipates the American System debate by two decades. His insistence on a constitutional amendment distinguishes his nationalist vision from later Hamiltonian appropriations of the same agenda."
+    },
+    {
+      "text": "I suppose an amendment to the Constitution, by consent of the States, necessary, because the objects now recommended are not among those enumerated in the Constitution, and to which it permits the public moneys to be applied.",
+      "startIndex": 9100,
+      "endIndex": 9320,
+      "significance": "Pivotal statement of strict constructionist constitutional philosophy applied to domestic spending — Jefferson acknowledges his own proposals exceed existing federal authority. This passage becomes a touchstone in later debates over internal improvements and the limits of congressional power."
+    },
+    {
+      "text": "Were armies to be raised whenever a speck of war is visible in our horizon, we never should have been without them. Our resources would have been exhausted on dangers which have never happened, instead of being reserved for what is really to take place.",
+      "startIndex": 10800,
+      "endIndex": 11050,
+      "significance": "Quintessential Jeffersonian military philosophy: skepticism of standing armies, preference for militia and naval defense. This reasoning will be tested catastrophically in the War of 1812 and shapes American civil-military debates through the 19th century."
+    },
+    {
+      "text": "Messrs. Lewis and Clarke and their brave companions have by this arduous service deserved well of their country.",
+      "startIndex": 4900,
+      "endIndex": 5010,
+      "significance": "Jefferson's formal, presidential announcement of the success of the Lewis and Clark Expedition — a moment of genuine national pride and the first comprehensive report on the geography of the American West delivered to Congress."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Diplomatic Caution — Britain and Spain",
+      "sentiment": -0.2,
+      "intensity": 0.3
+    },
+    {
+      "section": "Western Frontier Crisis — Spanish Incursion and Military Response",
+      "sentiment": -0.3,
+      "intensity": 0.55
+    },
+    {
+      "section": "Suppression of Illegal Private Military Enterprise",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Naval and Coastal Defense Appropriations",
+      "sentiment": 0,
+      "intensity": 0.3
+    },
+    {
+      "section": "Republican Constitutional Order and Law",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Barbary States and Mediterranean Affairs",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Native American Relations — Confidence and Friendship",
+      "sentiment": 0.4,
+      "intensity": 0.3
+    },
+    {
+      "section": "Lewis and Clark Triumph and Western Exploration",
+      "sentiment": 0.85,
+      "intensity": 0.65
+    },
+    {
+      "section": "Slave Trade Abolition — Moral Congratulation",
+      "sentiment": 0.5,
+      "intensity": 0.55
+    },
+    {
+      "section": "Treasury Surplus and Debt Extinguishment",
+      "sentiment": 0.7,
+      "intensity": 0.4
+    },
+    {
+      "section": "Infrastructure, Education, and Constitutional Amendment",
+      "sentiment": 0.6,
+      "intensity": 0.55
+    },
+    {
+      "section": "Closing Warning — European Instability and Military Readiness",
+      "sentiment": -0.15,
+      "intensity": 0.6
+    }
+  ],
+  "commitments": [
+    "Send reinforcements into the Mediterranean unless prior information makes it unnecessary",
+    "Issue proclamations and special orders to suppress illegal private military expeditions against Spain",
+    "Communicate to Congress the results of negotiations with Britain and Spain as they become known",
+    "Recommend further appropriations for construction of additional gunboats for coastal defense",
+    "Recommend appropriations for repairing existing fortifications and constructing new ones",
+    "Recommend suppression of duties on salt and extension of the Mediterranean Fund as replacement",
+    "Propose a constitutional amendment authorizing federal expenditure on education, roads, rivers, and canals",
+    "Propose establishment of a national institution of public education",
+    "Provide Congress with maps and journals from the Lewis and Clark, Freeman, and Pike expeditions",
+    "Recommend authorization and appropriations for further exploration of remaining unmapped rivers",
+    "Propose timely notice to prevent slave trade expeditions before the 1808 constitutional deadline takes effect",
+    "Strengthen defenses at the mouth of the Mississippi River, including an armed position commanding river passage",
+    "Encourage strong settlement on the western side of the Mississippi within reach of New Orleans"
+  ],
+  "problemsIdentified": [
+    "Unresolved diplomatic disputes with Great Britain over neutral shipping and other grievances",
+    "Spanish military incursion west of the Mississippi — troops posted at Bayou Pierre on the Red River",
+    "Ambiguous and disputed boundary between U.S. and Spanish territories along the Sabine River",
+    "Illegal private military expedition (Burr Conspiracy) organizing against Spanish territories in violation of U.S. law",
+    "Inadequate legal authority to prevent private individuals from organizing unauthorized military enterprises against the United States itself",
+    "Insufficient coastal and naval defenses for American seaport towns and waters",
+    "Inadequate security at the mouth of the Mississippi River and approaches to New Orleans",
+    "Ongoing uncertainty regarding Tunis and potential renewed conflict with Barbary States",
+    "Treasury surplus accumulating beyond contracted debt repayment capacity — funds without authorized application",
+    "Absence of constitutional authority for federal expenditure on internal improvements and education",
+    "Imminent expiration of Mediterranean Fund revenue with salt tax as inequitable replacement",
+    "Incomplete geographic knowledge of western rivers requiring further exploration",
+    "European instability threatening to disrupt American neutrality and peace at any moment",
+    "Inadequate militia organization for rapid deployment to threatened points"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.58,
+    "international": 0.42
+  },
+  "geographicReferences": [
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bayou Pierre",
+      "type": "region"
+    },
+    {
+      "name": "Red River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Sabine River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Louisiana",
+      "type": "territory"
+    },
+    {
+      "name": "Orleans Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Mississippi Territory",
+      "type": "territory"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Tunis",
+      "type": "country"
+    },
+    {
+      "name": "Barbary Coast",
+      "type": "region"
+    },
+    {
+      "name": "western frontier",
+      "type": "region"
+    },
+    {
+      "name": "western waters",
+      "type": "region"
+    },
+    {
+      "name": "sea port towns",
+      "type": "region"
+    },
+    {
+      "name": "the continent",
+      "type": "region"
+    }
+  ]
+}

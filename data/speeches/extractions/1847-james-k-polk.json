@@ -1,0 +1,822 @@
+{
+  "speechId": "1847-james-k-polk",
+  "summary": "Polk's Third Annual Message, delivered in December 1847, is fundamentally a war speech — a sustained justification and strategic direction for the ongoing Mexican-American War. Delivered at a moment when American forces had captured Mexico City but Mexico refused to negotiate peace, the speech confronts the central question of what the United States should do with its stunning military victories. Polk uses the address to simultaneously defend the war's origins (casting Mexico as the aggressor), celebrate military successes, argue for territorial indemnity as the only just peace settlement, reject alternatives like withdrawal or defensive lines, and propose the formal annexation of New Mexico and California as territories. Beyond the war, Polk vigorously defends the Walker Tariff of 1846 against its critics, reporting increased revenue and broad prosperity, and champions the Independent Treasury system. He also addresses Oregon's need for formal territorial governance, relations with China and other trading partners, postal steam service competition with Britain, and Indian policy. The speech closes with a striking appeal to Washington's Farewell Address, warning against geographical sectionalism — a signal that the slavery question lurking beneath the debate over conquered territories was already threatening national cohesion. This is a speech that marks a pivotal expansion of American continental ambition.",
+  "analysis": "Polk's 1847 Annual Message is one of the most consequential and revealing State of the Union addresses of the antebellum era, capturing American expansionism at its most confident and its most contradictory.\n\nThe speech's central rhetorical achievement — and its deepest historical irony — is its elaborate construction of the Mexican-American War as defensive. Polk insists repeatedly that Mexico 'commenced' the war, 'shedding the blood of our citizens on our own soil,' a claim that was already fiercely contested in Congress (Abraham Lincoln's 'Spot Resolutions,' demanding Polk identify the exact spot where American blood was shed, had been introduced just days before this speech). Yet from this defensive framing, Polk proceeds to outline what is unmistakably an offensive territorial acquisition program: the seizure of New Mexico and Upper California, territories he argues the United States must retain permanently. The tension between 'we were forced into this' and 'we shall now permanently annex vast territories' runs throughout the speech without ever being directly acknowledged.\n\nPolks strategic arguments against withdrawal or a defensive line are sophisticated and historically interesting. His guerrilla warfare analysis — that a static defensive line would empower Mexican irregular forces while robbing the U.S. of the initiative — reflects real military thinking of the era and prefigures debates about counterinsurgency strategy that would recur throughout American history. His argument that 'the doctrine of no territory is the doctrine of no indemnity' is a masterpiece of logical compression, reducing complex moral questions about conquest to a simple financial accounting.\n\nThe California rationale is particularly revealing of the geopolitical imagination of the 1840s. Polk explicitly invokes the Monroe Doctrine to argue that if the U.S. relinquishes California, some European power will seize it — a remarkably candid admission that the acquisition is as much about blocking European rivals as governing American settlers. His vision of San Francisco Bay as a commercial hub for Pacific trade with China is strikingly prescient, essentially forecasting the strategic logic that would drive American Pacific policy for the next century and a half.\n\nThe domestic economic sections reveal a president deeply invested in demonstrating the correctness of Democratic economic orthodoxy. The Walker Tariff of 1846 and the Independent Treasury are presented as triumphantly vindicated — commerce up, manufacturing up, wages up, revenue up. This is political argumentation dressed as statistical reporting. The attack on protective tariffs as 'taxing' agriculture for the benefit of manufacturers reflects the deep sectional economic fault lines of the era.\n\nMost haunting is the speech's conclusion. Polk quotes Washington's Farewell Address warning against 'geographical discriminations' between North and South, Atlantic and West — precisely the kinds of divisions that the conquered Mexican territories were about to ignite through the Wilmot Proviso debate over slavery's extension. Polk sees the danger but cannot name it. The slave question is the great silence of this speech, present everywhere and mentioned nowhere. Within three years, the very territories he is annexing here would produce the Compromise of 1850 and accelerate the nation toward civil war.",
+  "topics": [
+    {
+      "name": "Mexican-American War Justification and Origins",
+      "relevance": 0.85
+    },
+    {
+      "name": "Territorial Acquisition and Continental Expansion",
+      "relevance": 0.82
+    },
+    {
+      "name": "Military Strategy and War Prosecution",
+      "relevance": 0.75
+    },
+    {
+      "name": "Peace Negotiations and Treaty Terms with Mexico",
+      "relevance": 0.7
+    },
+    {
+      "name": "Walker Tariff of 1846 and Revenue Policy",
+      "relevance": 0.5
+    },
+    {
+      "name": "War Finance, Public Debt, and Loans",
+      "relevance": 0.45
+    },
+    {
+      "name": "Independent Treasury and Specie Currency",
+      "relevance": 0.35
+    },
+    {
+      "name": "Oregon Territory Governance and Settlement",
+      "relevance": 0.3
+    },
+    {
+      "name": "Naval Expansion and Steam Warships",
+      "relevance": 0.25
+    },
+    {
+      "name": "Pacific Commerce and Relations with China",
+      "relevance": 0.2
+    },
+    {
+      "name": "National Union, Sectionalism, and Washington's Legacy",
+      "relevance": 0.2
+    },
+    {
+      "name": "Postal Steam Service and Transatlantic Competition with Britain",
+      "relevance": 0.18
+    },
+    {
+      "name": "Indian Removal, Tribal Relations, and Frontier Settlement",
+      "relevance": 0.18
+    },
+    {
+      "name": "Public Lands Sales, Preemption Rights, and Western Settlement",
+      "relevance": 0.2
+    },
+    {
+      "name": "American General Prosperity and Economic Performance",
+      "relevance": 0.3
+    },
+    {
+      "name": "Diplomatic Relations with Latin American Republics",
+      "relevance": 0.12
+    },
+    {
+      "name": "Monroe Doctrine and Exclusion of European Powers from the Americas",
+      "relevance": 0.22
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 78
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 95
+    },
+    {
+      "name": "James K. Polk",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 45
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "New Mexico",
+      "type": "region",
+      "mentions": 18
+    },
+    {
+      "name": "Upper California",
+      "type": "region",
+      "mentions": 12
+    },
+    {
+      "name": "California",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "Oregon Territory",
+      "type": "region",
+      "mentions": 12
+    },
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 7
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water",
+      "mentions": 5
+    },
+    {
+      "name": "General Winfield Scott",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "General Zachary Taylor",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Secretary of War",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Secretary of State",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Secretary of the Treasury",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Postmaster-General",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Washington's Farewell Address",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Tariff Act of 1846",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "Walker Tariff",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Tariff Act of 1842",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Act of May 13, 1846",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Independent Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Constitutional Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Mint of the United States",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Battle of Buena Vista",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Battle of Vera Cruz",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Battle of Cerro Gordo",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Battle of Contreras",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Battle of Churubusco",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "City of Mexico",
+      "type": "city",
+      "mentions": 5
+    },
+    {
+      "name": "Vera Cruz",
+      "type": "city",
+      "mentions": 4
+    },
+    {
+      "name": "San Juan de Ulloa",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Jalapa",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Puebla",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Bay of San Francisco",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "President Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "General Paredes",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "President Herrera",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "National Honor",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Territorial Indemnity",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Peru",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Papal States",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Bolivia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Guatemala",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ecuador",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ottoman Empire (Sublime Porte)",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Tripoli",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Tunis",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Morocco",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Muscat",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Bremen",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Amistad Case",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty with Spain of 1795",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Cherokee Treaty of 1846",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Cherokee Treaty of 1835-36",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Warehousing Act of 1846",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Self-Government",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 4
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water",
+      "mentions": 3
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water",
+      "mentions": 2
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "U.S. Army",
+      "type": "institution",
+      "mentions": 25
+    },
+    {
+      "name": "U.S. Navy",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Guerrilla Warfare",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Republican Government",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Providence / Divine Protection",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Attorney General of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Solicitor of the Treasury",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The doctrine of no territory is the doctrine of no indemnity, and if sanctioned would be a public acknowledgment that our country was wrong and that the war declared by Congress...was unjust.",
+      "startIndex": 12800,
+      "endIndex": 12990,
+      "significance": "Polk's most rhetorically compressed argument against war opponents: to deny territorial acquisition is to admit the war was unjust. This formulation directly targets the Wilmot Proviso faction and frames the territorial question as one of national honor rather than conquest."
+    },
+    {
+      "text": "I am satisfied that they should never be surrendered to Mexico. Should Congress concur with me in this opinion...I can perceive no good reason why the civil jurisdiction and laws of the United States should not at once be extended over them.",
+      "startIndex": 22100,
+      "endIndex": 22340,
+      "significance": "The clearest statement of Polk's territorial annexation goal — a direct call to permanently absorb New Mexico and California, bypassing a formal peace treaty if necessary. This is the policy announcement that most directly shapes subsequent American history."
+    },
+    {
+      "text": "The sagacity of powerful European nations has long since directed their attention to the commercial importance of that Province, and there can be little doubt that the moment the United States shall relinquish...an effort would be made by some foreign power to possess it.",
+      "startIndex": 19800,
+      "endIndex": 20060,
+      "significance": "Polk's invocation of European imperial rivalry to justify California annexation — an explicit application of the Monroe Doctrine logic to continental expansion, revealing how foreign policy containment rationale was used to justify domestic territorial ambition."
+    },
+    {
+      "text": "It is of infinite moment that you should properly estimate the immense value of your national union...watching for its preservation with jealous anxiety; discountenancing whatever may suggest even a suspicion that it can in any event be abandoned.",
+      "startIndex": 42500,
+      "endIndex": 42740,
+      "significance": "Polk quotes Washington's Farewell Address warning against sectional division. Coming at the height of debates over slavery in the territories — the Wilmot Proviso's subtext — this is a veiled plea for unity that acknowledges without naming the greatest threat to the Union."
+    },
+    {
+      "text": "It has never been contemplated by me, as an object of the war, to make a permanent conquest of the Republic of Mexico or to annihilate her separate existence as an independent nation.",
+      "startIndex": 25900,
+      "endIndex": 26090,
+      "significance": "Polk's disavowal of total conquest or annexation of all Mexico, which was being demanded by some expansionists. This marks a rhetorical boundary around ambition while still claiming vast territories — a distinction the speech struggles to maintain consistently."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening celebration of American prosperity, self-government, and divine favor",
+      "sentiment": 0.8,
+      "intensity": 0.5
+    },
+    {
+      "section": "War origins — Mexico as aggressor, justification of American response",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Military triumph — celebration of victories and praise for officers and soldiers",
+      "sentiment": 0.7,
+      "intensity": 0.8
+    },
+    {
+      "section": "Failed peace negotiations — commissioner dispatched, Mexico's bad faith and unreasonable terms",
+      "sentiment": -0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Territorial indemnity argument — California and New Mexico must be retained permanently",
+      "sentiment": 0.1,
+      "intensity": 0.75
+    },
+    {
+      "section": "Strategic policy — rejection of withdrawal and defensive line, call for aggressive prosecution",
+      "sentiment": -0.2,
+      "intensity": 0.8
+    },
+    {
+      "section": "Domestic economic triumph — tariff, treasury, commerce, navigation, manufactures",
+      "sentiment": 0.85,
+      "intensity": 0.55
+    },
+    {
+      "section": "War finance, public debt, loans, and proposed war duties on tea and coffee",
+      "sentiment": 0,
+      "intensity": 0.4
+    },
+    {
+      "section": "Oregon, public lands, Indian affairs, and western governance",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Naval expansion, postal steam service, and diplomatic relations",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Closing appeal to Washington's Farewell Address and warning against sectional division",
+      "sentiment": 0.2,
+      "intensity": 0.65
+    }
+  ],
+  "commitments": [
+    "Prosecute the war with Mexico with increased energy and power until a just and honorable peace is obtained",
+    "Levy military contributions on the enemy in all conquered territories to help defray war expenses",
+    "Never surrender New Mexico and California to Mexico — retain them permanently as U.S. territory",
+    "Recommend Congress establish territorial governments over New Mexico and California",
+    "Recall the U.S. peace commissioner and make no further peace overtures unless Mexico initiates",
+    "Request authority from Congress to raise additional regular troops to serve during the war",
+    "Request authority from Congress to call for additional volunteers as needed",
+    "Recommend imposition of revenue duties on tea and coffee as war duties",
+    "Recommend graduation and reduction of prices on unsold public lands",
+    "Recommend expansion of preemption rights to settlers who improve lands before survey",
+    "Recommend establishment of a territorial government over Oregon",
+    "Recommend grants of public lands to citizens who have emigrated or will emigrate to Oregon",
+    "Recommend establishment of a branch Mint in New York City",
+    "Recommend appropriation to Spain for claimants in the Amistad case",
+    "Recommend appropriations for diplomatic missions to Bolivia, Guatemala, Ecuador, and the Papal States",
+    "Adhere to the Independent Treasury system and reject bank deposits of public revenue",
+    "Apply postwar surplus to a sinking fund to extinguish the war debt",
+    "Insist on fair reciprocal postal arrangements with Great Britain for mail steamers"
+  ],
+  "problemsIdentified": [
+    "Mexico refuses all peace terms and continues to protract the war despite military defeats",
+    "Mexico's political instability — successive military factions prevent any government from concluding peace",
+    "Risk that European powers might seize California if the United States relinquishes its claim",
+    "Risk that Mexico could fall under a European monarchy if the U.S. withdraws without peace",
+    "Guerrilla warfare by Mexican civilians and irregular forces harassing U.S. supply lines",
+    "Growing public debt from war expenditures requiring new loans",
+    "Insufficient revenue to meet war expenses without additional borrowing",
+    "Danger of a purely defensive line strategy enabling Mexico to continue harassing warfare indefinitely",
+    "Congress has not yet established territorial government for Oregon, leaving citizens without legal protection",
+    "American citizens in China subject to no law due to absence of U.S. judicial authority there",
+    "Treaty obligations with China and North African states require implementing legislation Congress has not passed",
+    "British discriminatory postage rates disadvantaging American mail steamers relative to British competitors",
+    "Unsold public lands sitting at artificially high prices, retarding western settlement",
+    "Uncertainty about the slavery question in acquired territories — implied but unspoken throughout",
+    "Fierce and warlike Indian tribes raiding settlements in New Mexico that Mexico is too weak to suppress",
+    "Some Indian bands attacking U.S. supply trains on the Missouri-Santa Fe road",
+    "Mexican citizens, especially women and children, held captive by Native tribes in New Mexico"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.42,
+    "international": 0.58
+  },
+  "geographicReferences": [
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "New Mexico",
+      "type": "territory"
+    },
+    {
+      "name": "Upper California",
+      "type": "territory"
+    },
+    {
+      "name": "California",
+      "type": "territory"
+    },
+    {
+      "name": "Oregon",
+      "type": "territory"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Rio Grande",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Bay of San Francisco",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Isthmus of Tehuantepec",
+      "type": "region"
+    },
+    {
+      "name": "City of Mexico",
+      "type": "city"
+    },
+    {
+      "name": "Vera Cruz",
+      "type": "city"
+    },
+    {
+      "name": "Jalapa",
+      "type": "city"
+    },
+    {
+      "name": "Puebla",
+      "type": "city"
+    },
+    {
+      "name": "Monterey",
+      "type": "city"
+    },
+    {
+      "name": "Santa Fe",
+      "type": "city"
+    },
+    {
+      "name": "Astoria",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "Savannah",
+      "type": "city"
+    },
+    {
+      "name": "Havana",
+      "type": "city"
+    },
+    {
+      "name": "Chagres",
+      "type": "city"
+    },
+    {
+      "name": "Panama",
+      "type": "city"
+    },
+    {
+      "name": "Liverpool",
+      "type": "city"
+    },
+    {
+      "name": "Southampton",
+      "type": "city"
+    },
+    {
+      "name": "Bremen",
+      "type": "city"
+    },
+    {
+      "name": "North American continent",
+      "type": "continent"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Peru",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Papal States",
+      "type": "country"
+    },
+    {
+      "name": "Bolivia",
+      "type": "country"
+    },
+    {
+      "name": "Guatemala",
+      "type": "country"
+    },
+    {
+      "name": "Ecuador",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Western States",
+      "type": "region"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Lima",
+      "type": "city"
+    }
+  ]
+}

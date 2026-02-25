@@ -1,0 +1,594 @@
+{
+  "speechId": "1963-john-f-kennedy",
+  "summary": "Delivered in January 1963, Kennedy's third State of the Union address arrives at a moment of cautious confidence following the Cuban Missile Crisis, early economic recovery, and stabilization of Cold War flashpoints. The speech is fundamentally a programmatic argument for activist liberalism — that domestic strength and international security are not competing priorities but mutually reinforcing imperatives. Kennedy's central legislative proposal is a sweeping $13.5 billion federal income tax cut, framed paradoxically as fiscally responsible Keynesian stimulus rather than deficit recklessness. Beyond tax policy, the speech advances a broad social agenda: federal education investment, Medicare precursor health programs, civil rights (including voting rights and legal counsel), conservation, and mental health reform. Internationally, Kennedy surveys the Cold War landscape with measured optimism — the Sino-Soviet split, Berlin, Laos, Vietnam, Cuba, the Nassau Agreement, the Atlantic Alliance, and the Alliance for Progress all receive treatment. The speech is distinctive for its structural sophistication, its rhetorical discipline, and its sustained argument that American domestic vitality is the foundation of global freedom — 'We shall be judged more by what we do at home than by what we preach abroad.' Delivered eleven months before Kennedy's assassination, this address reads historically as a comprehensive liberal governing vision at its most ambitious and coherent.",
+  "analysis": "Kennedy's 1963 State of the Union is a masterwork of mid-century liberal statecraft, and its most intellectually interesting quality is the architecture of its central argument: that domestic policy and foreign policy are not separate domains but expressions of the same national character and strategic necessity. This was not mere rhetorical flourish. Kennedy genuinely believed — and the speech makes the case systematically — that unemployment at home undermined American credibility abroad, that an undertaxed and underperforming economy ceded ideological ground to Soviet claims of superior economic planning, and that the failure to educate or enfranchise American citizens was a Cold War liability as much as a moral failure.\n\nThe tax cut proposal is the speech's most historically consequential element, and its framing is extraordinary. Kennedy is essentially making a supply-side-adjacent Keynesian argument — he explicitly rejects massive spending increases as the preferred stimulus mechanism, instead placing faith in private consumption and investment unleashed by tax reduction. This puts him at odds with the liberal spending wing of his own party, and he acknowledges as much through a series of deliberate 'no doubt' rhetorical concessions. The proposal would ultimately pass as the Revenue Act of 1964 under Johnson — one of the great posthumous legislative victories in American history. Kennedy's willingness to couple rate reductions with structural reform (base-broadening, closing preferences) reflects an economic sophistication that transcends the ideological categories that would later harden around tax policy.\n\nThe social policy sections are equally revealing as historical documents. Kennedy's mention of 'contributing now to their own retirement health program through the Social Security System' is, in coded language, a call for what would become Medicare — a politically explosive proposal in 1963. His language around mental illness and mental retardation is remarkably direct for the era, and his acknowledgment that institutionalization 'inflicts needless cruelty' anticipates the deinstitutionalization movement. The civil rights section is notably careful — Kennedy mentions voting rights and legal counsel but does not yet deploy the moral urgency he would bring to his June 1963 civil rights address. The centennial of Emancipation is invoked, but the speech stops well short of the moral confrontation that would define that summer.\n\nInternationally, the speech's treatment of the Sino-Soviet split is historically interesting: Kennedy counsels caution ('a dispute over how best to bury the free world is no grounds for Western rejoicing') while acknowledging that internal Communist disunity is real and structural. His framing of Vietnam — 'the spearpoint of aggression has been blunted' — reads with terrible historical irony from the vantage of later years. The Alliance for Progress material is genuinely proud and specific, reflecting Kennedy's genuine investment in Latin American development as a Cold War strategy.\n\nRhetorically, the speech is organized with an unusual formality — nine numbered sections, each with its own analytical question ('How fares the grand alliance?'). This structure imparts a policy-seminar quality unusual in the genre, reflecting Kennedy's intellectual style. The nautical metaphor that closes the speech — Jefferson's 'leaving Fear astern,' the 'Good Ship Union' — is consciously literary and slightly self-conscious, but it captures the speech's sustained confidence: not triumphalism, but a mature belief that the winds of history favor liberal democracy. The three fallen soldiers named at the close — Anderson, Johnson, Pendell — ground the speech's abstractions in human cost, a rhetorical move Kennedy used with growing effectiveness throughout his presidency.",
+  "topics": [
+    {
+      "name": "Federal Income Tax Reduction and Structural Reform",
+      "relevance": 0.92
+    },
+    {
+      "name": "Economic Growth, Unemployment, and Full Employment Policy",
+      "relevance": 0.78
+    },
+    {
+      "name": "Cold War Strategy and Anti-Communist Competition",
+      "relevance": 0.75
+    },
+    {
+      "name": "Atlantic Alliance, NATO, and Nuclear Defense Sharing",
+      "relevance": 0.62
+    },
+    {
+      "name": "Foreign Aid, Developing Nations, and Alliance for Progress",
+      "relevance": 0.6
+    },
+    {
+      "name": "Federal Education Investment and Youth Development",
+      "relevance": 0.5
+    },
+    {
+      "name": "Healthcare Access, Medicare Precursor, and Medical Education",
+      "relevance": 0.45
+    },
+    {
+      "name": "Civil Rights, Voting Rights, and Equal Protection",
+      "relevance": 0.4
+    },
+    {
+      "name": "Vietnam and Southeast Asian Security",
+      "relevance": 0.38
+    },
+    {
+      "name": "Sino-Soviet Split and Internal Communist Tensions",
+      "relevance": 0.35
+    },
+    {
+      "name": "Nuclear Arms, Defense Spending, and Military Modernization",
+      "relevance": 0.35
+    },
+    {
+      "name": "Peace Corps and Idealism in American Foreign Policy",
+      "relevance": 0.3
+    },
+    {
+      "name": "Disarmament, Nuclear Testing, and International Security",
+      "relevance": 0.28
+    },
+    {
+      "name": "Balance of Payments and International Trade",
+      "relevance": 0.27
+    },
+    {
+      "name": "Natural Resources, Conservation, and Urban Growth",
+      "relevance": 0.22
+    },
+    {
+      "name": "Mental Health Reform and Treatment of the Mentally Ill",
+      "relevance": 0.18
+    },
+    {
+      "name": "Berlin Crisis and European Freedom",
+      "relevance": 0.25
+    },
+    {
+      "name": "United Nations and International Institutions",
+      "relevance": 0.22
+    },
+    {
+      "name": "Farm Surpluses and Agricultural Policy",
+      "relevance": 0.15
+    },
+    {
+      "name": "Space Race and Scientific Superiority",
+      "relevance": 0.18
+    }
+  ],
+  "entities": [
+    {
+      "name": "John F. Kennedy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "88th Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Prime Minister Macmillan",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Karl Marx",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Major Rudolf Anderson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Specialist James Allen Johnson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Sergeant Gerald Pendell",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 18
+    },
+    {
+      "name": "Soviet Union",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Communist China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "United Nations",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "European Common Market",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Peace Corps",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Alliance for Progress",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Social Security System",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 0
+    },
+    {
+      "name": "Nassau Agreement",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Revenue Act / Tax Reduction and Reform Bill",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "West Berlin",
+      "type": "region",
+      "mentions": 4
+    },
+    {
+      "name": "Viet-Nam",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Laos",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Congo",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Latin America",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Africa",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Middle East",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Eastern Europe",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 22
+    },
+    {
+      "name": "Communism",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The Communist Bloc",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Nuclear Deterrence",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Disarmament",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Troika Doctrine",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Cold War",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "West New Guinea",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "South Korea",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "South China Sea",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Berlin Wall",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Indian Reservations",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The mere absence of war is not peace. The mere absence of recession is not growth. We have made a beginning--but we have only begun.",
+      "startIndex": 1620,
+      "endIndex": 1758,
+      "significance": "The rhetorical pivot of the entire speech's opening — Kennedy deflects any temptation toward complacency and establishes the governing logic that progress demands active ambition, not passive relief. This formulation encapsulates his liberal activist philosophy."
+    },
+    {
+      "text": "I can report to you that the state of this old but youthful Union, in the 175th year of its life, is good.",
+      "startIndex": 812,
+      "endIndex": 920,
+      "significance": "The formal declaration required by constitutional tradition, but notably qualified — 'old but youthful' captures Kennedy's synthesis of historical continuity and energetic renewal, central to his political persona."
+    },
+    {
+      "text": "This country cannot afford to be materially rich and spiritually poor.",
+      "startIndex": 7840,
+      "endIndex": 7910,
+      "significance": "One of the most memorable aphorisms in the speech — a compressed moral argument for the social investment agenda that follows, linking economic policy to national character. Widely quoted as a defining Kennedy formulation."
+    },
+    {
+      "text": "We shall be judged more by what we do at home than by what we preach abroad.",
+      "startIndex": 12100,
+      "endIndex": 12178,
+      "significance": "The speech's master strategic claim, integrating domestic and foreign policy into a single framework. This sentence is the argumentative spine connecting the tax cuts and social programs to Cold War competition."
+    },
+    {
+      "text": "No successful system builds a wall to keep its people in and freedom out--and the wall of shame dividing Berlin is a symbol of Communist failure.",
+      "startIndex": 17900,
+      "endIndex": 18046,
+      "significance": "Kennedy's sharpest rhetorical attack on Soviet legitimacy — the Berlin Wall as proof of systemic failure. The phrase 'wall of shame' foreshadows Reagan's 'tear down this wall' while reflecting Kennedy's own confrontational clarity on Berlin."
+    },
+    {
+      "text": "For we seek not the worldwide victory of one nation or system but a worldwide victory of man.",
+      "startIndex": 21200,
+      "endIndex": 21293,
+      "significance": "The speech's most universalist statement of purpose — Kennedy reframes American Cold War objectives not as national aggrandizement but as human liberation, anticipating the humanist internationalism that would characterize his final months."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening: Salutation, Historical Stakes, and State of the Union Declaration",
+      "sentiment": 0.65,
+      "intensity": 0.55
+    },
+    {
+      "section": "Global and Domestic Survey: Cautious Progress on Multiple Fronts",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    },
+    {
+      "section": "Pivot Warning: No Room for Complacency — The Work Ahead",
+      "sentiment": 0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Tax Reduction Proposal: Urgent Legislative Case for Economic Growth",
+      "sentiment": 0.45,
+      "intensity": 0.8
+    },
+    {
+      "section": "Social Investment Agenda: Education, Health, Civil Rights, Resources",
+      "sentiment": 0.6,
+      "intensity": 0.65
+    },
+    {
+      "section": "International Survey: Atlantic Alliance and Nuclear Defense Sharing",
+      "sentiment": 0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Developing Nations, Foreign Aid, and Alliance for Progress",
+      "sentiment": 0.55,
+      "intensity": 0.55
+    },
+    {
+      "section": "Sino-Soviet Tensions and Communist Internal Contradictions",
+      "sentiment": 0.35,
+      "intensity": 0.6
+    },
+    {
+      "section": "Path to Peace: Defense, Disarmament, and Conditional Negotiation",
+      "sentiment": 0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Peroration: Universal Human Victory, Fallen Soldiers, and Hopeful Close",
+      "sentiment": 0.72,
+      "intensity": 0.85
+    }
+  ],
+  "commitments": [
+    "Propose a permanent reduction in federal income tax rates totaling $13.5 billion, reducing individual rates from a range of 20-91% to 14-65%",
+    "Reduce corporate tax rates from 52 percent to the pre-Korean War level of 47 percent",
+    "Phase tax cuts over 3 calendar years beginning in 1963 with approximately $6 billion in annual rate cuts",
+    "Submit a fiscal 1964 administrative budget holding non-defense, non-space, non-interest expenditures below current year levels",
+    "Propose legislation for medical and dental school expansion to increase capacity by 50 and 100 percent respectively over 10 years",
+    "Expand the Peace Corps from 900 to more than 9,000 volunteers within one year",
+    "Create a domestic service corps modeled on the Peace Corps to serve mental hospitals, Indian reservations, centers for the aged, and schools",
+    "Use congressional trade authority to encourage trade expansion across the Atlantic and globally",
+    "Continue and reform the mutual defense and assistance program for developing nations",
+    "Support enactment of legislation guaranteeing the right to competent legal counsel for all persons accused of crime in federal court",
+    "Pursue disarmament of strategic materials stockpiles valued at $8.5 billion that exceed current need",
+    "Plan now for expansion of national parks, forests, wilderness preserves, and water projects to accommodate doubled visitation within 10 years",
+    "Support reform of local mass transit through federal stimulation and assistance",
+    "Continue pursuing a multilateral nuclear force within NATO following the Nassau Agreement framework",
+    "Maintain defense spending above $15 billion on nuclear weapons systems while improving conventional and anti-guerrilla forces"
+  ],
+  "problemsIdentified": [
+    "Federal income tax system too burdensome and outdated, checking growth rather than inflation as originally designed, with top rates of 91 percent",
+    "Unemployment persistently at or above 5 percent for 61 of the past 62 months",
+    "Pressure for a 35-hour workweek that could increase hourly labor costs by 14 percent and trigger wage-price inflation",
+    "Chronic federal budget deficits caused partly by inadequate economic growth and an obsolete tax structure",
+    "4 out of 10 fifth-grade students failing to complete high school, representing unacceptable waste of human potential",
+    "One million young Americans out of school and out of work with no productive outlet for their energies",
+    "Balance-of-payments deficit that remains stubborn and troublesome despite recent decline",
+    "Growing nationwide shortage of doctors, dentists, and nurses insufficient for the existing population",
+    "Nationwide shortage of nursing homes and modern urban hospital facilities",
+    "Widespread abandonment of the mentally ill and mentally retarded to inadequate custodial institutions",
+    "Mental retardation incidence in the United States three times higher than Sweden",
+    "Denial of the right to vote to citizens on grounds of race or color",
+    "Federal government holding more than $16 billion in storage and stockpiles including $7.5 billion in farm surpluses and $8.5 billion in strategic materials",
+    "Overcrowded national parks and recreation areas projected to face double current visitation within 10 years",
+    "Communist subversion and 'wars of liberation' threatening developing nations' independence",
+    "Nuclear proliferation and the hazard of new nations mastering nuclear weapons",
+    "European Common Market risk of moving toward protectionism and undermining free trade principles",
+    "Cuba transformed into a Soviet nuclear striking base threatening Western hemisphere security",
+    "Communist China's invasion of India threatening stability of South Asia",
+    "Sino-Soviet dispute that, while representing communist disunity, still reflects shared goals hostile to the free world",
+    "Persistent Cold War competition requiring defense spending greater than the combined budgets of European allies"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.48,
+    "international": 0.52
+  },
+  "geographicReferences": [
+    {
+      "name": "West Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Laos",
+      "type": "country"
+    },
+    {
+      "name": "Viet-Nam",
+      "type": "country"
+    },
+    {
+      "name": "Congo",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region"
+    },
+    {
+      "name": "Africa",
+      "type": "region"
+    },
+    {
+      "name": "Eastern Europe",
+      "type": "region"
+    },
+    {
+      "name": "Latin America",
+      "type": "region"
+    },
+    {
+      "name": "outer space",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Western Europe",
+      "type": "region"
+    },
+    {
+      "name": "East Germany",
+      "type": "country"
+    },
+    {
+      "name": "West Germany",
+      "type": "country"
+    },
+    {
+      "name": "Eastern Europe",
+      "type": "region"
+    },
+    {
+      "name": "North Viet-Nam",
+      "type": "country"
+    },
+    {
+      "name": "South Viet-Nam",
+      "type": "country"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "South China Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "West New Guinea",
+      "type": "region"
+    },
+    {
+      "name": "South Korea",
+      "type": "country"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    },
+    {
+      "name": "Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Americas",
+      "type": "region"
+    },
+    {
+      "name": "Indian reservations",
+      "type": "region"
+    },
+    {
+      "name": "Nassau",
+      "type": "city"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    }
+  ]
+}

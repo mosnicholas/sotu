@@ -1,0 +1,711 @@
+{
+  "speechId": "2013-barack-obama",
+  "summary": "Delivered in February 2013 during Obama's second inaugural year, this State of the Union address confronts a nation in uneven recovery from the Great Recession while navigating the political minefield of automatic sequestration cuts set to trigger that spring. The speech is fundamentally about the promise and precariousness of the middle class — Obama frames nearly every domestic policy domain, from education and immigration to minimum wage and manufacturing, through the lens of rebuilding middle-class economic security. The address is also notable for its moral urgency on gun control in the wake of the Newtown massacre two months prior, deploying an emotionally devastating gallery of victims' families as a rhetorical crescendo. Internationally, Obama announces a significant Afghanistan drawdown (34,000 troops home within a year), signals counterterrorism's evolution away from large-scale ground wars, and introduces new trade initiatives including a Transatlantic Trade and Investment Partnership. What distinguishes this speech is its rhetorical architecture: Obama systematically links deficit reduction, investment, and economic growth as mutually reinforcing rather than contradictory, challenges congressional Republicans on sequestration, and closes with a meditation on citizenship and collective obligation that elevates the speech above routine policy enumeration.",
+  "analysis": "This speech arrives at a distinctive hinge point in Obama's presidency and in American political history. The Great Recession's acute phase has passed but its distributive consequences remain raw — corporate profits at record highs while wages stagnate, a housing market technically healing but still excluding creditworthy families. Obama's rhetorical strategy is to name this contradiction explicitly: the recovery is real but incomplete, and the incompleteness is not random but structured around class. The phrase 'middle class' recurs throughout with an almost liturgical insistence, functioning as both a descriptive category and a moral claim about what America owes its working people.\n\nThe speech's most interesting structural tension is between Obama's posture as a pragmatic, deficit-conscious centrist and his genuinely progressive policy agenda. He frames every proposal — minimum wage increases, universal pre-K, manufacturing hubs, immigration reform — as economically rational and fiscally responsible, preemptively deflecting charges of big-government liberalism. The line 'It is not a bigger Government we need, but a smarter Government' is a direct rhetorical inheritance from the Clinton triangulation era, yet it sits alongside proposals that would represent substantial federal expansion. This tension reflects the peculiar political grammar of post-2008 America: ambitions that a previous generation might have argued on redistributive grounds now require economic efficiency justifications.\n\nThe gun violence section marks a genuine departure from technocratic incrementalism. The invocation of Hadiya Pendleton — fifteen years old, killed one mile from Obama's Chicago home, having just performed at his inauguration — is among the most emotionally raw moments in modern SOTU history. The rhetorical device of naming victims' families present in the chamber and demanding they 'deserve a vote' transforms a legislative ask into a moral indictment. This passage also reveals the limits of Obama's second-term legislative leverage; he cannot command passage, only shame inaction.\n\nOn foreign policy, the speech shows the administration's counterterrorism doctrine maturing beyond the Bush-era 'war on terror' framing. Obama explicitly argues against sending 'tens of thousands of our sons and daughters abroad' in favor of training, partnerships, and targeted direct action — a formulation that quietly acknowledges and defends the drone program without naming it. The cyberwarfare passage is historically notable as among the earliest prominent SOTU treatments of cyber threats, anticipating what would become a dominant national security concern across subsequent administrations.\n\nThe closing movement — featuring ordinary Americans as exemplars of citizenship — is characteristic Obama: grounding abstract democratic ideals in specific human stories, then asking the audience to generalize upward. This rhetoric of citizenship-as-shared-identity ('We are citizens. It's a word that doesn't just describe our nationality or legal status. It describes the way we're made.') is both his most authentic register and his most politically ambitious — an attempt to invoke a common identity that transcends the partisan warfare the rest of the speech diagnoses. Whether it succeeds or merely papers over the contradictions is the question that haunts this speech's legacy.",
+  "topics": [
+    {
+      "name": "Middle Class Economic Recovery and Wage Stagnation",
+      "relevance": 0.92
+    },
+    {
+      "name": "Federal Budget, Deficit Reduction, and Sequestration Avoidance",
+      "relevance": 0.82
+    },
+    {
+      "name": "Gun Violence Prevention and Post-Newtown Reform",
+      "relevance": 0.72
+    },
+    {
+      "name": "Manufacturing Renaissance and Domestic Job Creation",
+      "relevance": 0.65
+    },
+    {
+      "name": "Education Reform from Early Childhood to Higher Education",
+      "relevance": 0.68
+    },
+    {
+      "name": "Climate Change, Clean Energy, and Energy Independence",
+      "relevance": 0.65
+    },
+    {
+      "name": "Comprehensive Immigration Reform and Border Security",
+      "relevance": 0.55
+    },
+    {
+      "name": "Afghanistan Withdrawal and Military Drawdown",
+      "relevance": 0.52
+    },
+    {
+      "name": "Counterterrorism Strategy and Al Qaeda's Evolution",
+      "relevance": 0.5
+    },
+    {
+      "name": "Tax Reform, Loopholes, and Corporate Taxation",
+      "relevance": 0.48
+    },
+    {
+      "name": "Cybersecurity and Infrastructure Defense",
+      "relevance": 0.38
+    },
+    {
+      "name": "Nuclear Nonproliferation and Rogue State Threats",
+      "relevance": 0.35
+    },
+    {
+      "name": "Infrastructure Investment and Modernization",
+      "relevance": 0.42
+    },
+    {
+      "name": "Minimum Wage Increase and Worker Economic Rights",
+      "relevance": 0.45
+    },
+    {
+      "name": "Trade Expansion and Trans-Pacific and Transatlantic Partnerships",
+      "relevance": 0.35
+    },
+    {
+      "name": "Voting Rights and Electoral Integrity",
+      "relevance": 0.28
+    },
+    {
+      "name": "Women's Equality in the Workplace and Domestic Violence",
+      "relevance": 0.3
+    },
+    {
+      "name": "Veterans' Care and Military Families",
+      "relevance": 0.28
+    },
+    {
+      "name": "Global Poverty Eradication and Foreign Development Aid",
+      "relevance": 0.25
+    },
+    {
+      "name": "Democratic Transitions and Human Rights Abroad",
+      "relevance": 0.28
+    }
+  ],
+  "entities": [
+    {
+      "name": "John F. Kennedy",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "Barack Obama",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Joe Biden",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Michelle Obama",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jill Biden",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mitt Romney",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "John McCain",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Joe Lieberman",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Hadiya Pendleton",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Gabby Giffords",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Aung San Suu Kyi",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Menchu Sanchez",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Desiline Victor",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Brian Murphy",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Nate and Cleo Pendleton",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Simpson-Bowles Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Affordable Care Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "The Sequester",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "American Jobs Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Violence Against Women Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Paycheck Fairness Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Higher Education Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Race to the Top",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Second Amendment",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Al Qaeda",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "North Korea",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Syria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Egypt",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Mali",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Yemen",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Libya",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Somalia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Burma (Myanmar)",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "European Union",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Trans-Pacific Partnership",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Transatlantic Trade and Investment Partnership",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "United States Armed Forces",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of Defense",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "The Middle Class",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Caterpillar",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ford",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Apple",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Siemens America",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "IBM",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "P-TECH",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "City University of New York",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "New York Public Schools",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Superstorm Sandy",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Newtown",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "September 11 attacks",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Fix-It-First Program",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Energy Security Trust",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "It is our generation's task, then, to reignite the true engine of America's economic growth: a rising, thriving middle class.",
+      "startIndex": 1420,
+      "endIndex": 1543,
+      "significance": "The thesis statement of the entire speech. Obama defines middle-class prosperity not merely as a social goal but as America's primary economic engine, reframing distributive justice as growth policy."
+    },
+    {
+      "text": "The greatest nation on Earth cannot keep conducting its business by drifting from one manufactured crisis to the next.",
+      "startIndex": 7340,
+      "endIndex": 7458,
+      "significance": "A pointed indictment of congressional brinkmanship — debt ceiling fights, sequestration standoffs — that became a defining feature of Obama-era governance. Captures the era's governing dysfunction."
+    },
+    {
+      "text": "But if Congress won't act soon to protect future generations, I will. I will direct my Cabinet to come up with executive actions we can take, now and in the future, to reduce pollution",
+      "startIndex": 14230,
+      "endIndex": 14413,
+      "significance": "A pivotal announcement of executive unilateralism on climate change, foreshadowing Obama's second-term strategy of bypassing a gridlocked Congress — and the debates over executive power that followed."
+    },
+    {
+      "text": "They deserve a vote. They deserve a vote. Gabby Giffords deserves a vote. The families of Newtown deserve a vote. The families of Aurora deserve a vote.",
+      "startIndex": 33100,
+      "endIndex": 33252,
+      "significance": "The rhetorical climax of the gun violence section — an anaphoric demand that transforms legislative procedure into moral obligation. Among the most emotionally charged passages in modern SOTU history."
+    },
+    {
+      "text": "Tonight I can announce that over the next year, another 34,000 American troops will come home from Afghanistan.",
+      "startIndex": 23850,
+      "endIndex": 23960,
+      "significance": "A major military policy announcement embedded in the speech, signaling the effective end of the Afghanistan combat mission and drawing down one of the defining conflicts of the Obama presidency."
+    },
+    {
+      "text": "We are citizens. It's a word that doesn't just describe our nationality or legal status. It describes the way we're made.",
+      "startIndex": 36700,
+      "endIndex": 36820,
+      "significance": "The philosophical anchor of Obama's peroration — citizenship redefined as a moral and relational identity rather than a legal status, characteristic of his civic republican rhetorical tradition."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening invocation of Kennedy and celebration of recovery",
+      "sentiment": 0.7,
+      "intensity": 0.6
+    },
+    {
+      "section": "Pivot to unfinished business and the plight of the middle class",
+      "sentiment": 0.1,
+      "intensity": 0.65
+    },
+    {
+      "section": "Deficit and budget framework — sequestration warning and balanced approach",
+      "sentiment": -0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Jobs, manufacturing, innovation, and energy — optimistic domestic agenda",
+      "sentiment": 0.65,
+      "intensity": 0.7
+    },
+    {
+      "section": "Climate change — urgency and executive action threat",
+      "sentiment": -0.1,
+      "intensity": 0.75
+    },
+    {
+      "section": "Education, immigration, minimum wage, and workforce — progressive social agenda",
+      "sentiment": 0.5,
+      "intensity": 0.65
+    },
+    {
+      "section": "Afghanistan drawdown and counterterrorism evolution",
+      "sentiment": 0.3,
+      "intensity": 0.6
+    },
+    {
+      "section": "North Korea, Iran, cyber threats — international dangers",
+      "sentiment": -0.4,
+      "intensity": 0.7
+    },
+    {
+      "section": "Gun violence — Hadiya Pendleton and victims demand a vote",
+      "sentiment": -0.7,
+      "intensity": 0.95
+    },
+    {
+      "section": "Closing stories of ordinary citizen heroism and meditation on citizenship",
+      "sentiment": 0.75,
+      "intensity": 0.85
+    }
+  ],
+  "commitments": [
+    "Announce the launch of three additional manufacturing innovation hubs and ask Congress to create a network of 15 total",
+    "Direct Cabinet to develop executive actions to reduce carbon pollution and prepare communities for climate change consequences",
+    "Propose an Energy Security Trust funded by oil and gas revenues to drive research toward oil-free transportation",
+    "Issue a new goal to cut energy wasted by homes and businesses in half over the next 20 years",
+    "Propose a Fix-It-First program for urgent infrastructure repairs, including structurally deficient bridges",
+    "Propose a public-private Partnership to Rebuild America for ports, pipelines, and schools",
+    "Propose working with states to make high-quality preschool available to every four-year-old in America",
+    "Announce a new challenge to redesign America's high schools for STEM and technical career readiness",
+    "Ask Congress to change the Higher Education Act to tie federal aid to college affordability and value",
+    "Release a college scorecard allowing students to compare schools on educational value",
+    "Call on Congress to pass comprehensive immigration reform and sign it immediately upon receipt",
+    "Urge Congress to pass the Violence Against Women Act",
+    "Ask Congress to pass the Paycheck Fairness Act",
+    "Propose raising the federal minimum wage to $9 per hour",
+    "Propose tying the minimum wage to the cost of living",
+    "Announce partnerships with 20 of the hardest-hit communities to revitalize them with resources for safety, education, and housing",
+    "Announce a nonpartisan commission to improve the voting experience and reduce wait times",
+    "Sign an executive order strengthening cyber defenses through information sharing and national standards",
+    "Announce withdrawal of 34,000 additional troops from Afghanistan over the next year, with the war ending by end of 2014",
+    "Launch negotiations on a comprehensive Transatlantic Trade and Investment Partnership with the European Union",
+    "Commit to pursuing nuclear arsenal reductions with Russia",
+    "Commit to working with Congress on additional transparency around counterterrorism targeting and detention",
+    "Enact Medicare reforms achieving savings equivalent to Simpson-Bowles Commission proposals by next decade",
+    "Pursue a market-based, bipartisan solution to climate change and threaten executive action if Congress fails to act",
+    "Call for a congressional vote on gun violence prevention proposals including universal background checks"
+  ],
+  "problemsIdentified": [
+    "Millions of Americans working hard but not seeing wage or income growth despite rising corporate profits",
+    "Too many Americans unable to find full-time employment despite job market recovery",
+    "The sequester — automatic arbitrary budget cuts of roughly $1 trillion threatening military readiness, education, and medical research",
+    "Rising cost of health care for an aging population driving long-term federal debt",
+    "Tax loopholes and deductions allowing wealthy individuals and corporations to avoid fair tax burden",
+    "Persistent structural poverty in factory towns, urban, and rural communities where upward mobility is nearly impossible",
+    "Fewer than 3 in 10 four-year-olds enrolled in high-quality preschool programs, with access inequities harming low-income children",
+    "Skyrocketing college costs pricing out young people or saddling them with unsustainable debt",
+    "Full-time minimum wage workers earning $14,500 per year, living below the poverty line",
+    "Women earning less than men for equal work and facing workplace discrimination",
+    "Nearly 70,000 structurally deficient bridges and broadly deteriorating public infrastructure",
+    "Creditworthy homeowners being denied refinancing or new mortgages despite record-low rates",
+    "Long-term unemployed workers being shut out of hiring despite qualifications",
+    "Climate change evidenced by 12 of the hottest years on record occurring in the last 15 years, with increasing extreme weather events",
+    "American dependence on foreign oil and vulnerability to energy price spikes",
+    "Al Qaeda affiliates and extremist groups evolving and spreading from the Arabian Peninsula to Africa",
+    "North Korean provocations and nuclear weapons program threatening regional stability",
+    "Iran's pursuit of nuclear weapons capability",
+    "Cyber attacks from foreign countries and criminal actors threatening power grids, financial institutions, and air traffic control",
+    "Gun violence epidemic — more than 1,000 deaths in the two months since Newtown",
+    "Voters waiting 5–7 hours to cast ballots due to inadequate electoral infrastructure",
+    "Afghan security forces not yet capable of maintaining security independently",
+    "Extreme global poverty with billions living on little more than a dollar a day"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.67,
+    "international": 0.33
+  },
+  "geographicReferences": [
+    {
+      "name": "United States of America",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "North Korea",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Syria",
+      "type": "country"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "Israel",
+      "type": "country"
+    },
+    {
+      "name": "Mali",
+      "type": "country"
+    },
+    {
+      "name": "Yemen",
+      "type": "country"
+    },
+    {
+      "name": "Libya",
+      "type": "country"
+    },
+    {
+      "name": "Somalia",
+      "type": "country"
+    },
+    {
+      "name": "Burma",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Youngstown, Ohio",
+      "type": "city"
+    },
+    {
+      "name": "Brooklyn, New York",
+      "type": "city"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "North Carolina",
+      "type": "state"
+    },
+    {
+      "name": "Georgia",
+      "type": "state"
+    },
+    {
+      "name": "Oklahoma",
+      "type": "state"
+    },
+    {
+      "name": "Wisconsin",
+      "type": "state"
+    },
+    {
+      "name": "Newtown",
+      "type": "city"
+    },
+    {
+      "name": "Aurora",
+      "type": "city"
+    },
+    {
+      "name": "Oak Creek",
+      "type": "city"
+    },
+    {
+      "name": "Tucson",
+      "type": "city"
+    },
+    {
+      "name": "Blacksburg",
+      "type": "city"
+    },
+    {
+      "name": "North Miami",
+      "type": "city"
+    },
+    {
+      "name": "Rangoon",
+      "type": "city"
+    },
+    {
+      "name": "the Middle East",
+      "type": "region"
+    },
+    {
+      "name": "the Arabian Peninsula",
+      "type": "region"
+    },
+    {
+      "name": "Africa",
+      "type": "region"
+    },
+    {
+      "name": "Asia",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "the Americas",
+      "type": "region"
+    },
+    {
+      "name": "the southern border",
+      "type": "region"
+    },
+    {
+      "name": "the Pacific",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    }
+  ]
+}

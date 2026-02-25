@@ -1,0 +1,425 @@
+{
+  "speechId": "1814-james-madison",
+  "summary": "Delivered in September 1814 at an extraordinary moment of national peril — just weeks after British forces burned Washington, D.C. — Madison's Sixth Annual Message is simultaneously a war report, a call for emergency resource mobilization, and a defiant assertion of American resolve. The speech addresses a Congress convened early precisely because the Treasury was inadequate and peace negotiations with Britain remained uncertain. Madison must thread an extraordinarily difficult needle: acknowledge the humiliation of the capital's sacking while reframing it as a minor episode in a war that is, overall, going well for American arms. He catalogues military victories on the Canadian frontier (Brown, Scott, Gaines), at Baltimore, Plattsburg, Lake Champlain (Macdonough), and at sea (Porter, Warrington, Blakely) to construct a narrative of resilience against an overwhelming enemy. He characterizes Britain not merely as a military adversary but as a civilizational threat — a nation drunk on Napoleonic-era success, bent on commercial monopoly and maritime dominance, willing to violate the laws of civilized warfare. The speech culminates in an urgent demand for military and fiscal expansion, framed as a test of republican virtue. Its distinctive quality is the psychological work it performs: transforming catastrophic defeat into a recruitment and fundraising appeal.",
+  "analysis": "Madison's 1814 message is one of the most psychologically complex documents in the SOTU corpus. It was composed under conditions no other president except Lincoln would face: the physical destruction of the capital, the executive mansion in ruins, the government temporarily displaced. The rhetorical challenge is almost impossibly difficult — a president must appear before a legislature whose meeting hall has been burned and explain why the war is going well.\n\nMadison's solution is architecturally elegant. He opens not with the burning of Washington but with diplomatic uncertainty — the ambiguity of British intentions — thereby establishing intellectual distance from the emotional wound. Only well into the speech, after cataloguing a string of American military successes, does he acknowledge 'the recent enterprises against this metropolis and the neighboring town of Alexandria' — and even then, he immediately pivots to the enemy's 'precipitate retreat' and frames the episode as a violation of civilized warfare norms that dishonors Britain before the world. This is masterful damage control: the burning of the capital becomes evidence of British barbarity rather than American weakness.\n\nThe speech reveals important tensions in early republican ideology. Madison must simultaneously honor militia forces — the Jeffersonian-republican ideal of the citizen-soldier — while arguing that the militia system is inadequate and must be reformed. He praises 'militia and volunteers' at Baltimore in one breath and calls for filling 'the ranks of the Regular Army' and reforming the militia system in another. This tension between republican anti-standing-army ideology and the practical demands of a serious war runs throughout the War of 1812 period and points forward to post-war debates about military organization.\n\nThe treatment of Native Americans is casually brutal and revealing. Jackson's campaigns are celebrated for having 'subdued the principal tribes of hostile savages' — the language of extermination presented as ordinary military bookkeeping. The tribes of the northwestern frontier who have 'acceded to stipulations' binding them to American interests are mentioned in the same register as naval maneuvers on Lake Huron. This unreflective integration of Indigenous dispossession into the war narrative illustrates how thoroughly the erasure of Native sovereignty was normalized in the official discourse of the early republic.\n\nMadison's characterization of Britain is historically significant. He frames British aggression not as a traditional interstate conflict but as a threat to the entire 'civilized and commercial world' — language that echoes the Napoleonic-era discourse of European equilibrium. By positioning Britain as drunk on maritime dominance and commercial monopoly, he implicitly links American republican liberty to a broader international order that requires balance of power. This is sophisticated geopolitical thinking for 1814 and anticipates later American conceptions of itself as a defender of open international commerce.\n\nThe fiscal section, brief but urgent, reveals the war's structural problem: of $32M received, only $11M came from revenue — the rest from loans. The United States was functionally financing a major war almost entirely through debt, a situation that would haunt the post-war settlement and accelerate the very debates about banking and currency that would define the next generation of American politics. Madison's call for 'large sums' is a masterpiece of understatement given the actual crisis.\n\nRhetorically, the speech's final section is its most interesting. The invocation of Providence, the Revolutionary struggle, and the certainty of ultimate victory constitutes a full activation of what would later be theorized as American civil religion — the war recast as a providential test of republican worthiness. This framing would echo through every subsequent wartime SOTU, from Lincoln to Wilson to Roosevelt.",
+  "topics": [
+    {
+      "name": "War of 1812 Military Operations and Campaign Assessment",
+      "relevance": 0.85
+    },
+    {
+      "name": "British Hostility, Maritime Aggression, and Commercial Monopoly",
+      "relevance": 0.75
+    },
+    {
+      "name": "Burning of Washington and Enemy Violations of Civilized Warfare",
+      "relevance": 0.6
+    },
+    {
+      "name": "Military Reform: Regular Army Expansion and Militia Reorganization",
+      "relevance": 0.55
+    },
+    {
+      "name": "War Finance, Treasury Shortfalls, and Public Debt",
+      "relevance": 0.45
+    },
+    {
+      "name": "Naval Operations and Command of the Great Lakes",
+      "relevance": 0.65
+    },
+    {
+      "name": "Peace Negotiations with Britain and Diplomatic Uncertainty",
+      "relevance": 0.4
+    },
+    {
+      "name": "Impressment of American Sailors and Maritime Rights",
+      "relevance": 0.35
+    },
+    {
+      "name": "Indigenous Nations as Military Allies and Enemies",
+      "relevance": 0.3
+    },
+    {
+      "name": "Republican Patriotism and National Will to Resist",
+      "relevance": 0.5
+    },
+    {
+      "name": "American Naval Heroism and Frigate Warfare",
+      "relevance": 0.4
+    },
+    {
+      "name": "Privateering and Neutral Commerce",
+      "relevance": 0.2
+    }
+  ],
+  "entities": [
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Major-General Andrew Jackson",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Major-General Jacob Brown",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Brigadier Winfield Scott",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Brigadier Edmund Gaines",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain Thomas Macdonough",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain David Porter",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Captain Lewis Warrington",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain Johnston Blakely",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Regular Army",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "American militia",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Tennessee",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Ontario",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Huron",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Lake Champlain",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Niagara",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Plattsburg",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Baltimore",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Alexandria",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "Mackinaw",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Washington (metropolis)",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Canada (Canadian frontier)",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "the Union",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "American independence",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "civilized warfare (laws of)",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "impressment",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Orders in Council (British)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Providence",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "hostile Indian tribes",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "American privateers",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "neutral powers",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "American Revolution",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "he is aiming with his undivided force a deadly blow at our growing prosperity, perhaps at our national existence.",
+      "startIndex": 5800,
+      "endIndex": 5920,
+      "significance": "Madison's starkest articulation of existential stakes — rare presidential acknowledgment that national survival itself is in question. Sets the emotional high point of the speech's call to arms."
+    },
+    {
+      "text": "his retreats were as precipitate as his attempts were bold and fortunate",
+      "startIndex": 2100,
+      "endIndex": 2172,
+      "significance": "Madison's rhetorical pivot on the burning of Washington — acknowledging British success while immediately minimizing it. A masterpiece of damage control framing."
+    },
+    {
+      "text": "the principal tribes of hostile savages, and, by establishing a peace with them, preceded by recent and exemplary chastisement",
+      "startIndex": 3200,
+      "endIndex": 3330,
+      "significance": "Reveals the era's casual normalization of Indigenous dispossession within the official war narrative — extermination campaigns reported in the same register as naval maneuvers."
+    },
+    {
+      "text": "humanity tore down the colors which valor had nailed to the mast",
+      "startIndex": 4700,
+      "endIndex": 4770,
+      "significance": "One of the most celebrated phrases in the speech — honoring Captain Porter's defeat in the Essex engagement. A paradigmatic example of Madison's ability to extract honor from military loss."
+    },
+    {
+      "text": "Having forborne to declare war until to other aggressions had been added the capture of near 1000 American vessels and the impressment of thousands of American sea faring citizens",
+      "startIndex": 7100,
+      "endIndex": 7290,
+      "significance": "A retrospective justification of the war's origins, giving the most concrete statistics in the speech. Positions American patience against British aggression for posterity."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Diplomatic Uncertainty and the Question of Peace or War",
+      "sentiment": -0.2,
+      "intensity": 0.4
+    },
+    {
+      "section": "Characterizing British Aggression: Intoxication with Power",
+      "sentiment": -0.5,
+      "intensity": 0.6
+    },
+    {
+      "section": "Reframing Washington's Burning as British Dishonor",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Catalogue of American Military Victories",
+      "sentiment": 0.7,
+      "intensity": 0.7
+    },
+    {
+      "section": "Naval Heroism and the Glory of the American Flag",
+      "sentiment": 0.8,
+      "intensity": 0.8
+    },
+    {
+      "section": "Urgent Call for Military Expansion and Militia Reform",
+      "sentiment": -0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Treasury Crisis and Fiscal Emergency",
+      "sentiment": -0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Britain as Existential Threat to American Civilization",
+      "sentiment": -0.7,
+      "intensity": 0.9
+    },
+    {
+      "section": "Patriotic Appeal to Republican Spirit and Divine Providence",
+      "sentiment": 0.8,
+      "intensity": 0.95
+    }
+  ],
+  "commitments": [
+    "Fill the ranks of the Regular Army immediately",
+    "Enlarge provision for special mounted and unmounted corps engaged for longer service periods than militia",
+    "Reform the militia system by classing and disciplining those most capable of prompt active service",
+    "Secure adequate fiscal provisions (large sums) to meet authorized expenditures and war expansion costs",
+    "Continue prosecuting the war until honorable peace terms are achieved"
+  ],
+  "problemsIdentified": [
+    "Treasury inadequacy: of $32M received in nine months, only $11M from revenue; disbursements of $34M exceeded income, leaving near $5M on hand",
+    "British refusal to accept Russian mediation and delays in direct peace negotiations signal continued hostile intent",
+    "British military now has 'disposable armaments' freed from European campaigns and is directing them against the United States",
+    "The burning of Washington and sacking of Alexandria demonstrate enemy willingness to violate laws of civilized warfare",
+    "Militia system is structurally inadequate for sustained, extended warfare — too costly and insufficiently disciplined for the war's demands",
+    "British naval blockade vexes neutral commerce and falsely claims legitimacy",
+    "British seek to destroy American navigation and manufactures through targeted commercial warfare",
+    "Hostile Indian tribes on southern and northwestern frontiers have cooperated with British military operations"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.55,
+    "international": 0.45
+  },
+  "geographicReferences": [
+    {
+      "name": "Washington (metropolis / seat of Government)",
+      "type": "city"
+    },
+    {
+      "name": "Alexandria",
+      "type": "city"
+    },
+    {
+      "name": "Baltimore",
+      "type": "city"
+    },
+    {
+      "name": "Plattsburg",
+      "type": "city"
+    },
+    {
+      "name": "Niagara",
+      "type": "region"
+    },
+    {
+      "name": "Canada (Canadian side of the Niagara)",
+      "type": "region"
+    },
+    {
+      "name": "Lake Ontario",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Huron",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Champlain",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mackinaw",
+      "type": "region"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Atlantic frontier (our Atlantic frontier)",
+      "type": "region"
+    },
+    {
+      "name": "Southern border (our southern border)",
+      "type": "region"
+    },
+    {
+      "name": "Northwestern frontier",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "the ocean",
+      "type": "body-of-water"
+    }
+  ]
+}
