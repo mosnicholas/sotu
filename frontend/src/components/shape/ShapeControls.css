@@ -1,0 +1,179 @@
+/* ============================================================
+   ShapeControls — Time Scrubber + Info Panel
+   ============================================================ */
+
+.shape-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+/* ----------------------------------------------------------
+   Speech Info
+   ---------------------------------------------------------- */
+
+.shape-info {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.shape-info-year {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.shape-info-president {
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.shape-info-title {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  flex-basis: 100%;
+}
+
+/* ----------------------------------------------------------
+   Slider Row
+   ---------------------------------------------------------- */
+
+.shape-slider-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.shape-slider-row .time-slider {
+  flex: 1;
+  max-width: none;
+}
+
+/* Hide the numeric footer — year is shown prominently in shape-info */
+.shape-slider-row .time-slider-footer {
+  display: none;
+}
+
+/* ----------------------------------------------------------
+   Play Button
+   ---------------------------------------------------------- */
+
+.shape-play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border-default);
+  color: var(--color-accent);
+  transition:
+    background var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default),
+    color var(--duration-fast) var(--ease-default);
+}
+
+.shape-play-btn:hover {
+  background: var(--color-bg-elevated);
+  border-color: var(--color-accent);
+  color: var(--color-text-primary);
+}
+
+.shape-play-btn:active {
+  transform: scale(0.95);
+}
+
+.shape-play-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+/* ----------------------------------------------------------
+   Speed Control
+   ---------------------------------------------------------- */
+
+.shape-speed {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.shape-speed-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.shape-speed-btn {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background: transparent;
+  transition:
+    color var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default);
+}
+
+.shape-speed-btn--active {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.shape-speed-btn:hover {
+  color: var(--color-text-primary);
+  border-color: var(--color-text-tertiary);
+}
+
+/* ----------------------------------------------------------
+   Ghost Toggle
+   ---------------------------------------------------------- */
+
+.shape-ghost-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.shape-ghost-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.shape-ghost-checkbox {
+  accent-color: var(--color-accent);
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+
+/* ----------------------------------------------------------
+   Empty / Loading States
+   ---------------------------------------------------------- */
+
+.shape-controls-empty {
+  padding: var(--space-4) var(--space-6);
+  color: var(--color-text-tertiary);
+  font-size: var(--text-sm);
+  text-align: center;
+}

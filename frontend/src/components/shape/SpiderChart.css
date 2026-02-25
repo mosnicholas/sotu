@@ -1,0 +1,116 @@
+/* ============================================================
+   SpiderChart — Radar / Spider Visualization
+   ============================================================ */
+
+.spider-chart {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.spider-chart svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------------------------------------------------------
+   Axis Lines & Grid
+   ---------------------------------------------------------- */
+
+.spider-axis-line {
+  stroke: var(--color-border-subtle);
+  stroke-width: 1;
+  opacity: 0.4;
+}
+
+.spider-grid-ring {
+  fill: none;
+  stroke: var(--color-border-subtle);
+  stroke-width: 0.5;
+  opacity: 0.25;
+}
+
+/* ----------------------------------------------------------
+   Axis Labels
+   ---------------------------------------------------------- */
+
+.spider-axis-label {
+  font-family: var(--font-primary);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  fill: var(--color-text-secondary);
+  cursor: default;
+  transition: fill var(--duration-fast) var(--ease-default);
+  user-select: none;
+}
+
+.spider-axis-label:hover {
+  fill: var(--color-text-primary);
+}
+
+/* ----------------------------------------------------------
+   Data Shape — Current Speech
+   ---------------------------------------------------------- */
+
+.spider-shape-current {
+  fill: var(--color-accent-muted);
+  stroke: var(--color-accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: d var(--duration-slow) var(--ease-default);
+}
+
+/* ----------------------------------------------------------
+   Data Shape — Ghost (trailing shape)
+   ---------------------------------------------------------- */
+
+.spider-shape-ghost {
+  fill: none;
+  stroke: var(--color-text-tertiary);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+  stroke-linejoin: round;
+  opacity: 0.35;
+}
+
+/* ----------------------------------------------------------
+   Data Dots (vertices)
+   ---------------------------------------------------------- */
+
+.spider-dot {
+  fill: var(--color-accent);
+  stroke: var(--color-bg-primary);
+  stroke-width: 1.5;
+  transition:
+    r var(--duration-fast) var(--ease-default),
+    fill var(--duration-fast) var(--ease-default);
+}
+
+.spider-dot:hover {
+  fill: var(--color-text-primary);
+}
+
+/* ----------------------------------------------------------
+   Grid Labels (score values 0.2, 0.4, etc.)
+   ---------------------------------------------------------- */
+
+.spider-grid-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  fill: var(--color-text-tertiary);
+  opacity: 0.5;
+}
+
+/* ----------------------------------------------------------
+   Empty State
+   ---------------------------------------------------------- */
+
+.spider-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--color-text-tertiary);
+  font-size: var(--text-md);
+}

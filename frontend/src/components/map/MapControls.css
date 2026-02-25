@@ -1,0 +1,133 @@
+/* ============================================================
+   MapControls — Timelapse Playback & Time Window Controls
+   ============================================================ */
+
+.map-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+/* ----------------------------------------------------------
+   Main row: Play + Speed + Slider
+   ---------------------------------------------------------- */
+
+.map-controls-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Play / Pause button */
+.map-controls-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-bg-primary);
+  transition:
+    background var(--duration-fast) var(--ease-default),
+    transform var(--duration-fast) var(--ease-default);
+}
+
+.map-controls-play:hover {
+  background: #e0b85e;
+  transform: scale(1.05);
+}
+
+.map-controls-play:active {
+  transform: scale(0.95);
+}
+
+/* Speed toggle button */
+.map-controls-speed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 28px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  transition:
+    background var(--duration-fast) var(--ease-default),
+    color var(--duration-fast) var(--ease-default);
+}
+
+.map-controls-speed:hover {
+  background: var(--color-bg-elevated);
+  color: var(--color-accent);
+}
+
+/* Slider stretches to fill remaining space */
+.map-controls-slider {
+  flex: 1;
+  min-width: 0;
+}
+
+.map-controls-slider .time-slider {
+  max-width: none;
+}
+
+/* ----------------------------------------------------------
+   Options row: Window size selector
+   ---------------------------------------------------------- */
+
+.map-controls-options {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.map-controls-option-label {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.map-controls-window-sizes {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.map-controls-window-btn {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  transition:
+    background var(--duration-fast) var(--ease-default),
+    color var(--duration-fast) var(--ease-default);
+}
+
+.map-controls-window-btn:hover {
+  background: var(--color-bg-elevated);
+  color: var(--color-text-secondary);
+}
+
+.map-controls-window-btn--active {
+  background: var(--color-accent);
+  color: var(--color-bg-primary);
+}
+
+.map-controls-window-btn--active:hover {
+  background: #e0b85e;
+  color: var(--color-bg-primary);
+}

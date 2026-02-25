@@ -112,6 +112,44 @@ export async function loadThemeCorrelations(): Promise<ThemeCorrelations> {
   );
 }
 
+// ---- Text loader ----------------------------------------------------------
+
+/**
+ * Fetches the raw speech text for a single speech.
+ *
+ * The pipeline stores one `.txt` file per speech in
+ * `/data/speeches/raw_texts/{speechId}.txt`.
+ */
+export async function loadSpeechRawText(speechId: string): Promise<string> {
+  const cacheKey = `${DATA}/speeches/raw_texts/${encodeURIComponent(speechId)}.txt`;
+  const cached = cache.get(cacheKey);
+  if (cached !== undefined) {
+    return cached as string;
+  }
+
+  const url = cacheKey.startsWith('/') ? cacheKey : `/${cacheKey}`;
+
+  let response: Response;
+  try {
+    response = await fetch(url);
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    throw new DataLoadError(`Network error fetching ${url}: ${message}`, url);
+  }
+
+  if (!response.ok) {
+    throw new DataLoadError(
+      `Failed to fetch ${url}: ${response.status} ${response.statusText}`,
+      url,
+      response.status,
+    );
+  }
+
+  const text = await response.text();
+  cache.set(cacheKey, text);
+  return text;
+}
+
 // ---- Lazy loaders (loaded on demand) --------------------------------------
 
 /**

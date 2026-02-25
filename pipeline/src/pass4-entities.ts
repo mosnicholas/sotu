@@ -97,32 +97,49 @@ async function main(): Promise<void> {
 
   console.log(`Collected ${rawEntities.length} raw entity mentions from ${extractionsBySpeech.size} speeches`);
 
-  // 2. Get unique entity names
-  const uniqueNames = [...new Set(rawEntities.map((e) => e.name))];
-  console.log(`Unique entity names: ${uniqueNames.length}`);
+  // 2. Aggregate unique entities with their types, total mentions, and year ranges
+  const entityAgg = new Map<string, { name: string; type: EntityType; totalMentions: number; years: Set<number> }>();
+  for (const e of rawEntities) {
+    const key = e.name.toLowerCase();
+    const existing = entityAgg.get(key);
+    if (existing) {
+      existing.totalMentions += e.mentions;
+      existing.years.add(e.year);
+    } else {
+      entityAgg.set(key, { name: e.name, type: e.type, totalMentions: e.mentions, years: new Set([e.year]) });
+    }
+  }
+
+  // Sort by mention count descending, take top entities to keep prompt manageable
+  const sortedEntities = [...entityAgg.values()].sort((a, b) => b.totalMentions - a.totalMentions);
+  console.log(`Unique entity names: ${sortedEntities.length}`);
 
   // 3. Call Claude to resolve/deduplicate
-  const entityList = rawEntities
-    .map((e) => `"${e.name}" (${e.type}, ${e.year})`)
+  const entityList = sortedEntities
+    .map((e) => {
+      const yearList = [...e.years].sort((a, b) => a - b);
+      const yearRange = yearList.length === 1 ? `${yearList[0]}` : `${yearList[0]}-${yearList[yearList.length - 1]}`;
+      return `"${e.name}" (${e.type}, ${e.totalMentions} mentions, years: ${yearRange})`;
+    })
     .join("\n");
 
   const prompt = `You are a historian resolving entity mentions from State of the Union addresses spanning 1790-2024.
 
-Below are all entity mentions extracted from ${extractionsBySpeech.size} speeches. Many refer to the same real-world entity under different names (e.g., "Russia", "Soviet Union", "USSR" are the same geopolitical entity; "the Congress" and "United States Congress" are the same).
+Below are ${sortedEntities.length} unique entity names extracted from ${extractionsBySpeech.size} speeches, sorted by mention count. Many refer to the same real-world entity under different names (e.g., "Russia"/"Soviet Union"/"USSR"; "the Congress"/"United States Congress").
 
-**Entity mentions:**
+**Entity names (with type, total mentions, and year range):**
 ${entityList}
 
 **Instructions:**
-1. Group these into canonical entities. Merge duplicates and variations.
+1. Group these into canonical entities. Merge duplicates and name variations aggressively.
 2. For each canonical entity, provide:
    - A kebab-case ID (e.g., "united-states-congress", "soviet-union")
    - The canonical name (most common/modern form)
-   - All aliases (variant names seen in the data)
+   - All aliases (variant names from the data above)
    - Entity type: one of "person", "nation", "institution", "legislation", "concept", "region"
-   - For geographic entities (nation, region), provide approximate lat/lng coordinates of the capital or center
-3. Focus on substantive entities. Skip very generic terms like "the people" or "this nation" (referring to the US in general).
-4. Keep the total to a manageable number — merge aggressively where appropriate.
+   - For geographic entities (nation, region), provide approximate lat/lng coordinates
+3. Skip very generic terms ("the people", "this nation", "the government" when referring to US generically).
+4. Target 60-120 resolved canonical entities. Merge aggressively.
 
 **Output format:** Return ONLY valid JSON (no markdown fences):
 {
@@ -146,7 +163,7 @@ For non-geographic entities, omit the coordinates field.`;
       console.log(`\nCalling Claude for entity resolution (attempt ${attempt})...`);
       const stream = client.messages.stream({
         model: MODEL,
-        max_tokens: 16384,
+        max_tokens: 32768,
         messages: [{ role: "user", content: prompt }],
       });
       const response = await stream.finalMessage();

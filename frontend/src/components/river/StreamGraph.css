@@ -1,0 +1,96 @@
+/* ============================================================
+   StreamGraph — The River Visualization
+   ============================================================ */
+
+.stream-graph {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.stream-graph-svg {
+  display: block;
+  width: 100%;
+  cursor: grab;
+  user-select: none;
+}
+
+.stream-graph-svg:active {
+  cursor: grabbing;
+}
+
+/* ---- Bands ---- */
+
+.stream-band {
+  transition: opacity var(--duration-fast) var(--ease-default);
+  cursor: pointer;
+}
+
+/* ---- Axes ---- */
+
+.axis text {
+  font-family: var(--font-primary);
+  fill: var(--color-text-tertiary);
+}
+
+.axis line,
+.axis path {
+  stroke: var(--color-border-subtle);
+}
+
+/* ---- Playhead ---- */
+
+.playhead {
+  pointer-events: none;
+}
+
+/* ---- Tooltip Content ---- */
+
+.stream-tooltip {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.stream-tooltip-theme {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--text-sm);
+}
+
+.stream-tooltip-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.stream-tooltip-name {
+  color: var(--color-text-primary);
+}
+
+.stream-tooltip-score {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-accent);
+}
+
+.stream-tooltip-speech {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.stream-tooltip-year {
+  font-family: var(--font-mono);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.stream-tooltip-title {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  font-style: italic;
+}

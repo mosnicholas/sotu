@@ -1,0 +1,136 @@
+/* ============================================================
+   RiverControls — Playback & Scrub Controls
+   ============================================================ */
+
+.river-controls {
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-subtle);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+.river-controls-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* ---- Buttons ---- */
+
+.river-controls-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  transition: color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default);
+  flex-shrink: 0;
+}
+
+.river-controls-btn:hover {
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-tertiary);
+}
+
+.river-controls-play {
+  color: var(--color-accent);
+}
+
+.river-controls-play:hover {
+  color: var(--color-accent);
+  background-color: var(--color-accent-muted);
+}
+
+/* ---- Year Display ---- */
+
+.river-controls-year {
+  font-family: var(--font-mono);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  min-width: 44px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ---- Slider ---- */
+
+.river-controls-slider-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 120px;
+}
+
+.river-controls-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--color-accent) 0%,
+    var(--color-accent) var(--slider-progress, 0%),
+    var(--color-bg-tertiary) var(--slider-progress, 0%),
+    var(--color-bg-tertiary) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.river-controls-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 2px solid var(--color-bg-secondary);
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-default);
+}
+
+.river-controls-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+.river-controls-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 2px solid var(--color-bg-secondary);
+  cursor: pointer;
+}
+
+/* ---- Speed Buttons ---- */
+
+.river-controls-speed {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.river-controls-speed-btn {
+  padding: 2px 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  border-radius: var(--radius-sm);
+  transition: color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default);
+}
+
+.river-controls-speed-btn:hover {
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg-tertiary);
+}
+
+.river-controls-speed-btn.active {
+  color: var(--color-accent);
+  background-color: var(--color-accent-muted);
+}

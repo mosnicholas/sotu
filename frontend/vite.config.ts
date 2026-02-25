@@ -31,7 +31,12 @@ function serveDataDir(): Plugin {
             return
           }
 
-          res.setHeader('Content-Type', 'application/json')
+          const ext = path.extname(resolved).toLowerCase()
+          const mimeTypes: Record<string, string> = {
+            '.json': 'application/json',
+            '.txt': 'text/plain; charset=utf-8',
+          }
+          res.setHeader('Content-Type', mimeTypes[ext] ?? 'application/octet-stream')
           fs.createReadStream(resolved).pipe(res)
         })
       })

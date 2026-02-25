@@ -1,0 +1,78 @@
+/* ============================================================
+   RiverPage — The River (Timeline Stream Graph)
+   ============================================================ */
+
+.page--river {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - var(--nav-height));
+  padding: var(--space-6) var(--space-6) var(--space-8);
+  gap: var(--space-5);
+}
+
+.page--river-loading,
+.page--river-error {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-4);
+}
+
+.page--river-error h2 {
+  color: var(--color-error);
+}
+
+/* ---- Header ---- */
+
+.river-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.river-header h1 {
+  font-size: var(--text-2xl);
+}
+
+.river-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  max-width: 700px;
+}
+
+/* ---- Canvas (graph + controls) ---- */
+
+.river-canvas {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+/* ---- Legend ---- */
+
+.river-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-3) 0;
+}
+
+.river-legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.river-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.river-legend-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}

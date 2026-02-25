@@ -1,0 +1,258 @@
+/* ============================================================
+   WebControls — Sidebar controls for the Web view
+   ============================================================ */
+
+.web-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  background: var(--color-bg-secondary);
+  border-right: 1px solid var(--color-border-subtle);
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  overflow-y: auto;
+}
+
+/* ----------------------------------------------------------
+   Section Headings
+   ---------------------------------------------------------- */
+
+.web-controls-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.web-controls-section-title {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ----------------------------------------------------------
+   Search
+   ---------------------------------------------------------- */
+
+.web-controls-search {
+  position: relative;
+}
+
+.web-controls-search-input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  padding-left: var(--space-8);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  outline: none;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default);
+}
+
+.web-controls-search-input::placeholder {
+  color: var(--color-text-tertiary);
+}
+
+.web-controls-search-input:focus {
+  border-color: var(--color-accent-muted);
+  box-shadow: 0 0 0 2px rgba(212, 168, 75, 0.15);
+}
+
+.web-controls-search-icon {
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-tertiary);
+  font-size: var(--text-sm);
+  pointer-events: none;
+}
+
+.web-controls-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: var(--space-2);
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-tertiary);
+}
+
+.web-controls-search-result {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+
+.web-controls-search-result:hover {
+  background: var(--color-bg-elevated);
+  color: var(--color-text-primary);
+}
+
+.web-controls-search-result + .web-controls-search-result {
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.web-controls-search-result-type {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: capitalize;
+}
+
+/* ----------------------------------------------------------
+   Time Range
+   ---------------------------------------------------------- */
+
+.web-controls-time-range {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.web-controls-time-inputs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.web-controls-time-input {
+  flex: 1;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  font-family: var(--font-mono);
+  text-align: center;
+  outline: none;
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+.web-controls-time-input:focus {
+  border-color: var(--color-accent-muted);
+}
+
+.web-controls-time-separator {
+  color: var(--color-text-tertiary);
+  font-size: var(--text-sm);
+}
+
+.web-controls-time-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.web-controls-time-preset {
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default);
+}
+
+.web-controls-time-preset:hover {
+  color: var(--color-text-secondary);
+  border-color: var(--color-border-default);
+}
+
+.web-controls-time-preset--active {
+  color: var(--color-accent);
+  border-color: var(--color-accent-muted);
+  background: rgba(212, 168, 75, 0.08);
+}
+
+/* ----------------------------------------------------------
+   Stats Summary
+   ---------------------------------------------------------- */
+
+.web-controls-stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.web-controls-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.web-controls-stat-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+.web-controls-stat-value {
+  font-size: var(--text-sm);
+  font-family: var(--font-mono);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ----------------------------------------------------------
+   Reset Button
+   ---------------------------------------------------------- */
+
+.web-controls-reset {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-tertiary);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transition:
+    color var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default);
+}
+
+.web-controls-reset:hover {
+  color: var(--color-text-secondary);
+  border-color: var(--color-border-default);
+}
+
+/* ----------------------------------------------------------
+   Responsive
+   ---------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .web-controls {
+    width: 100%;
+    min-width: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border-subtle);
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .web-controls-section {
+    min-width: 200px;
+    flex: 1;
+  }
+}
