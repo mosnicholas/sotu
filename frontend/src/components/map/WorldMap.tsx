@@ -169,11 +169,13 @@ export function WorldMap({ countries, fallbackPoints, onCountryClick }: WorldMap
         const id = this.getAttribute('data-country-id') || '';
         const attn = countryLookup.get(id);
         if (!attn) return COLOR_BASE;
+        if (attn.regionOnly) return 'rgba(212, 168, 75, 0.06)';
         return intensityFill(attn.intensity);
       })
       .attr('stroke', function () {
         const id = this.getAttribute('data-country-id') || '';
         const attn = countryLookup.get(id);
+        if (attn?.regionOnly) return 'rgba(212, 168, 75, 0.18)';
         if (attn && attn.intensity > 0) return 'rgba(212, 168, 75, 0.3)';
         return '#2a2a35';
       });
@@ -184,10 +186,15 @@ export function WorldMap({ countries, fallbackPoints, onCountryClick }: WorldMap
         const id = this.getAttribute('data-country-id') || '';
         return countryLookup.has(id);
       })
+      .classed('map-country--region-only', function () {
+        const id = this.getAttribute('data-country-id') || '';
+        const attn = countryLookup.get(id);
+        return !!attn?.regionOnly;
+      })
       .classed('map-country--hot', function () {
         const id = this.getAttribute('data-country-id') || '';
         const attn = countryLookup.get(id);
-        return !!attn && attn.intensity > 0.6;
+        return !!attn && !attn.regionOnly && attn.intensity > 0.6;
       })
       .attr('cursor', function () {
         const id = this.getAttribute('data-country-id') || '';
@@ -202,7 +209,9 @@ export function WorldMap({ countries, fallbackPoints, onCountryClick }: WorldMap
         setTooltip({
           x: svgRect.left + bounds.x + bounds.width / 2,
           y: svgRect.top + bounds.y - 4,
-          content: `${attn.name}: ${attn.mentions} mention${attn.mentions !== 1 ? 's' : ''}`,
+          content: attn.regionOnly
+            ? `${attn.name} (via ${attn.contributingNames[0]?.name ?? 'region'})`
+            : `${attn.name}: ${attn.mentions} mention${attn.mentions !== 1 ? 's' : ''}`,
           visible: true,
         });
       })
@@ -218,12 +227,12 @@ export function WorldMap({ countries, fallbackPoints, onCountryClick }: WorldMap
         if (attn) onCountryClick?.(attn);
       });
 
-    // Apply glow filter to high-intensity countries
+    // Apply glow filter to high-intensity countries (skip region-only)
     d3Svg.selectAll<SVGPathElement, unknown>('path.map-country')
       .attr('filter', function () {
         const id = this.getAttribute('data-country-id') || '';
         const attn = countryLookup.get(id);
-        return attn && attn.intensity > 0.5 ? 'url(#country-glow)' : null;
+        return attn && !attn.regionOnly && attn.intensity > 0.5 ? 'url(#country-glow)' : null;
       });
 
     // ---- Fallback dots for unmappable references ----

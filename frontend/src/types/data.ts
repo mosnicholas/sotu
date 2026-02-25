@@ -183,6 +183,8 @@ export interface CountryAttention {
   mentions: number;
   /** Normalized intensity 0-1 */
   intensity: number;
+  /** True if this country was only referenced via region expansion (e.g. "Europe"), never by name */
+  regionOnly: boolean;
   /** Contributing place names and their individual counts */
   contributingNames: { name: string; count: number }[];
   /** Speeches that reference this country (directly or indirectly) */

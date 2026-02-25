@@ -32,6 +32,11 @@
   filter: brightness(1.4);
 }
 
+/* Region-only countries (via "Europe", "Asia", etc.) — very faint */
+.map-country--region-only:hover {
+  filter: brightness(1.2);
+}
+
 /* Subtle pulse for high-intensity countries */
 .map-country--hot {
   animation: country-pulse 3s ease-in-out infinite;

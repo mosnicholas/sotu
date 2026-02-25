@@ -4,7 +4,7 @@ import { WorldMap } from '@/components/map/WorldMap';
 import { MapControls } from '@/components/map/MapControls';
 import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
 import { loadSpeechMetadata, loadSpeechExtractions } from '@/lib/data-loader';
-import { resolveCountryCodes, ISO_TO_NAME } from '@/lib/geo-country-map';
+import { resolveCountryCodes, isRegionExpansion, ISO_TO_NAME } from '@/lib/geo-country-map';
 import { lookupCoordinates } from '@/lib/geo-lookup';
 import type { SpeechMetadata, SpeechExtraction, CountryAttention, FallbackPoint } from '@/types/data';
 import './MapPage.css';
@@ -39,6 +39,7 @@ function computeCountryAttention(
     string,
     {
       mentions: number;
+      hasDirect: boolean;
       names: Map<string, number>;
       speeches: Map<string, { id: string; president: string; year: number }>;
     }
@@ -61,15 +62,17 @@ function computeCountryAttention(
 
     for (const geoRef of extraction.geographicReferences) {
       const codes = resolveCountryCodes(geoRef.name, geoRef.type || '');
+      const isRegion = isRegionExpansion(geoRef.name);
 
       if (codes.length > 0) {
         for (const code of codes) {
           let entry = countryMap.get(code);
           if (!entry) {
-            entry = { mentions: 0, names: new Map(), speeches: new Map() };
+            entry = { mentions: 0, hasDirect: false, names: new Map(), speeches: new Map() };
             countryMap.set(code, entry);
           }
           entry.mentions += 1;
+          if (!isRegion) entry.hasDirect = true;
           entry.names.set(geoRef.name, (entry.names.get(geoRef.name) || 0) + 1);
           if (!entry.speeches.has(speechId)) {
             entry.speeches.set(speechId, { id: speechId, president: meta.president, year: meta.year });
@@ -102,6 +105,7 @@ function computeCountryAttention(
     name: ISO_TO_NAME[code] || code,
     mentions: data.mentions,
     intensity: maxMentions > 0 ? data.mentions / maxMentions : 0,
+    regionOnly: !data.hasDirect,
     contributingNames: Array.from(data.names.entries())
       .map(([n, c]) => ({ name: n, count: c }))
       .sort((a, b) => b.count - a.count),
@@ -339,7 +343,7 @@ function MapPage() {
           {maxYear - minYear + 1} years of State of the Union addresses.
           {countries.length > 0 && (
             <span className="map-page-point-count">
-              {' '}{countries.length} countr{countries.length !== 1 ? 'ies' : 'y'} highlighted
+              {' '}{countries.filter(c => !c.regionOnly).length} countr{countries.filter(c => !c.regionOnly).length !== 1 ? 'ies' : 'y'} highlighted
             </span>
           )}
         </p>

@@ -765,3 +765,8 @@ export function resolveCountryCodes(name: string, type: string): string[] {
   // Not resolvable (oceans, abstract concepts, etc.)
   return [];
 }
+
+/** Returns true if the name resolves via region/continent expansion (e.g. "Europe") */
+export function isRegionExpansion(name: string): boolean {
+  return name in REGION_TO_ISO;
+}
