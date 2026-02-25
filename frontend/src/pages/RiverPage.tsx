@@ -196,7 +196,7 @@ function RiverPage() {
   return (
     <div className="page page--river">
       <header className="river-header">
-        <h1>The River</h1>
+        <h1>Currents</h1>
         <p className="river-subtitle">
           {data.speeches.length} speeches spanning{' '}
           {maxYear - minYear} years of American discourse.

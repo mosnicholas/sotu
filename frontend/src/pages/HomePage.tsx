@@ -17,9 +17,9 @@ interface ViewCard {
 const VIEW_CARDS: ViewCard[] = [
   {
     to: '/shape',
-    title: 'The Shape',
+    title: 'Priorities',
     description:
-      'A radar chart that morphs through time, revealing how each president weighted the themes of their era.',
+      'How each president weighted the issues of their era \u2014 defense, economy, social policy \u2014 in a morphing radar chart.',
     color: 'var(--color-theme-2)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -30,9 +30,9 @@ const VIEW_CARDS: ViewCard[] = [
   },
   {
     to: '/river',
-    title: 'The River',
+    title: 'Currents',
     description:
-      'A stream graph flowing across 230+ years, showing how themes of American discourse rise and fall.',
+      'The great themes of American discourse \u2014 war, economy, civil rights \u2014 rising and falling across 230+ years.',
     color: 'var(--color-theme-1)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -44,9 +44,9 @@ const VIEW_CARDS: ViewCard[] = [
   },
   {
     to: '/map',
-    title: 'The Map',
+    title: 'World Stage',
     description:
-      'Every place mentioned in a State of the Union, plotted on a globe. See America\'s gaze shift across eras.',
+      'Every country mentioned in a State of the Union, highlighted on a globe. Watch America\'s attention shift across eras.',
     color: 'var(--color-theme-4)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -58,9 +58,9 @@ const VIEW_CARDS: ViewCard[] = [
   },
   {
     to: '/web',
-    title: 'The Web',
+    title: 'Connections',
     description:
-      'An entity network connecting people, nations, and institutions that co-appear across speeches.',
+      'The people, nations, and institutions that co-appear across speeches \u2014 a network revealing relationships hidden in plain text.',
     color: 'var(--color-theme-3)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -77,9 +77,9 @@ const VIEW_CARDS: ViewCard[] = [
   },
   {
     to: '/stats',
-    title: 'Statistics',
+    title: 'Trends',
     description:
-      'Trends over time: speech length, reading level, sentiment, and more. Data-forward exploration.',
+      'Speech length, reading level, sentiment, and more \u2014 how the address itself evolved, by the numbers.',
     color: 'var(--color-theme-6)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -93,7 +93,7 @@ const VIEW_CARDS: ViewCard[] = [
     to: '/data',
     title: 'Open Data',
     description:
-      'Download the raw dataset: metadata, extractions, theme scores, and entity graphs. All open source.',
+      'Download the complete dataset: metadata, extractions, theme scores, and entity graphs. All open source.',
     color: 'var(--color-theme-5)',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">

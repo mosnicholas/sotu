@@ -265,7 +265,7 @@ function StatsPage() {
   return (
     <div className="stats-dashboard">
       <div className="stats-header">
-        <h1>Corpus Statistics</h1>
+        <h1>Trends</h1>
         <p>
           Aggregate metrics derived from {summaryStats?.totalSpeeches ?? 0}{' '}
           State of the Union addresses spanning{' '}

@@ -331,7 +331,7 @@ function MapPage() {
       {/* Header */}
       <header className="map-page-header">
         <div className="map-page-title-row">
-          <h1 className="map-page-title">The Map</h1>
+          <h1 className="map-page-title">World Stage</h1>
           <span className="map-page-year-badge">{yearRangeLabel}</span>
         </div>
         <p className="map-page-subtitle">

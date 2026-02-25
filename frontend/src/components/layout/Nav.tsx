@@ -3,14 +3,14 @@ import { NavLink } from 'react-router';
 import './Nav.css';
 
 const primaryLinks = [
-  { to: '/shape', label: 'Shape' },
-  { to: '/river', label: 'River' },
-  { to: '/map', label: 'Map' },
-  { to: '/web', label: 'Web' },
+  { to: '/shape', label: 'Priorities' },
+  { to: '/river', label: 'Currents' },
+  { to: '/map', label: 'World Stage' },
+  { to: '/web', label: 'Connections' },
 ] as const;
 
 const secondaryLinks = [
-  { to: '/stats', label: 'Stats' },
+  { to: '/stats', label: 'Trends' },
   { to: '/compare', label: 'Compare' },
   { to: '/data', label: 'Data' },
 ] as const;

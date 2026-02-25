@@ -213,7 +213,7 @@ function ShapePage() {
         ) : (
           <div className="shape-no-scores">
             <div className="shape-no-scores-inner">
-              <h2>The Shape</h2>
+              <h2>Priorities</h2>
               <p>
                 Score matrix data not yet available. Run the scoring pipeline to
                 generate <code>speech_theme_matrix.json</code>.
