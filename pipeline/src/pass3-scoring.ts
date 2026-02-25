@@ -65,9 +65,9 @@ function flattenThemes(themes: ThemeNode[]): Array<{ id: string; name: string; d
   return result;
 }
 
-function buildPrompt(
-  speechSummary: string,
-  topicNames: string[],
+// The system prompt with taxonomy is identical across all speech scoring calls
+// and gets cached via cache_control.
+function buildSystemPrompt(
   flatThemes: Array<{ id: string; name: string; description: string }>,
 ): string {
   const themeList = flatThemes
@@ -75,10 +75,6 @@ function buildPrompt(
     .join("\n");
 
   return `You are a political historian scoring a State of the Union address against a thematic taxonomy.
-
-**Speech summary:** ${speechSummary}
-
-**Topics discovered in this speech:** ${topicNames.join(", ")}
 
 **Theme taxonomy (score each of these):**
 ${themeList}
@@ -99,13 +95,23 @@ ${themeList}
 }`;
 }
 
+function buildUserMessage(
+  speechSummary: string,
+  topicNames: string[],
+): string {
+  return `**Speech summary:** ${speechSummary}
+
+**Topics discovered in this speech:** ${topicNames.join(", ")}`;
+}
+
 // ---------------------------------------------------------------------------
 // Scoring logic
 // ---------------------------------------------------------------------------
 
 async function scoreSpeech(
   speechId: string,
-  flatThemes: Array<{ id: string; name: string; description: string }>,
+  systemPrompt: string,
+  expectedThemeCount: number,
 ): Promise<Record<string, number> | null> {
   // Load extraction
   const extractionPath = path.join(extractionsDir, `${speechId}.json`);
@@ -119,14 +125,21 @@ async function scoreSpeech(
   }
 
   const topicNames = extraction.topics.map((t) => t.name);
-  const prompt = buildPrompt(extraction.summary, topicNames, flatThemes);
+  const userMessage = buildUserMessage(extraction.summary, topicNames);
 
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
     try {
       const stream = client.messages.stream({
         model: MODEL,
         max_tokens: 8192,
-        messages: [{ role: "user", content: prompt }],
+        system: [
+          {
+            type: "text" as const,
+            text: systemPrompt,
+            cache_control: { type: "ephemeral" as const },
+          },
+        ],
+        messages: [{ role: "user", content: userMessage }],
       });
       const response = await stream.finalMessage();
 
@@ -144,8 +157,8 @@ async function scoreSpeech(
 
       // Basic validation
       const scoreCount = Object.keys(scores).length;
-      if (scoreCount < flatThemes.length * 0.5) {
-        throw new Error(`Too few scores: got ${scoreCount}, expected ~${flatThemes.length}`);
+      if (scoreCount < expectedThemeCount * 0.5) {
+        throw new Error(`Too few scores: got ${scoreCount}, expected ~${expectedThemeCount}`);
       }
 
       console.log(`  [done] ${speechId} — ${scoreCount} theme scores`);
@@ -176,8 +189,10 @@ async function main(): Promise<void> {
   const taxonomyRaw = await fs.readFile(taxonomyPath, "utf-8");
   const taxonomy: ThemeTaxonomy = JSON.parse(taxonomyRaw);
   const flatThemes = flattenThemes(taxonomy.themes);
+  const systemPrompt = buildSystemPrompt(flatThemes);
   console.log(`Taxonomy: ${flatThemes.length} themes (flat)`);
-  console.log(`Speeches: ${SPEECH_SUBSET.length}\n`);
+  console.log(`Speeches: ${SPEECH_SUBSET.length}`);
+  console.log(`Prompt caching: enabled (taxonomy cached across all scoring calls)\n`);
 
   await fs.mkdir(scoresDir, { recursive: true });
 
@@ -188,7 +203,7 @@ async function main(): Promise<void> {
   const results = await Promise.all(
     SPEECH_SUBSET.map((id) =>
       limit(async () => {
-        const scores = await scoreSpeech(id, flatThemes);
+        const scores = await scoreSpeech(id, systemPrompt, flatThemes.length);
         return { id, scores };
       }),
     ),

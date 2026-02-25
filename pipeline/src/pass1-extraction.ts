@@ -62,22 +62,15 @@ async function delay(ms: number): Promise<void> {
 // Prompt — the most important part of this entire pipeline
 // ---------------------------------------------------------------------------
 
-function buildPrompt(
-  speechText: string,
-  president: string,
-  year: number,
-  title: string,
-): string {
-  return `You are a distinguished political historian performing a deep analytical reading of a State of the Union address. This analysis is part of a corpus-level study spanning every SOTU from 1790 to present — your work here will be synthesized across 230+ speeches to reveal how American presidential discourse, priorities, and the national conversation have evolved over two centuries.
+// The system prompt is identical across all speeches, so it gets cached.
+const SYSTEM_PROMPT = `You are a distinguished political historian performing a deep analytical reading of a State of the Union address. This analysis is part of a corpus-level study spanning every SOTU from 1790 to present — your work here will be synthesized across 230+ speeches to reveal how American presidential discourse, priorities, and the national conversation have evolved over two centuries.
 
-**Speech:** "${title}" by President ${president} (${year})
-
-Read this speech carefully and in its entirety. Produce a thorough analytical extraction. Every field below should reflect genuine scholarly engagement with the text — not surface categorization. The quality of the entire downstream analysis depends on the richness of this extraction.
+Read the speech carefully and in its entirety. Produce a thorough analytical extraction. Every field below should reflect genuine scholarly engagement with the text — not surface categorization. The quality of the entire downstream analysis depends on the richness of this extraction.
 
 Return your analysis as a single JSON object (no markdown fences, no text outside the JSON). The structure:
 
 {
-  "speechId": "${president}-${year}",
+  "speechId": "<president>-<year>",
 
   "summary": "A thorough analytical summary of 150-250 words. What is this speech fundamentally about? What historical moment does it speak to? What is the president trying to accomplish? What makes this speech distinctive? Write as a historian would — with context, specificity, and interpretive depth.",
 
@@ -138,7 +131,15 @@ Return your analysis as a single JSON object (no markdown fences, no text outsid
   "// geo guidance": "Every geographic reference, explicit or contextual. Include both literal mentions ('France', 'the state of Virginia') and contextual/metaphorical geographic references ('the frontier', 'our southern border', 'the Pacific coast'). These will be geocoded later to build an attention map."
 }
 
-IMPORTANT: The "// ... guidance" fields are instructions for you — do NOT include them in your output. Return only the actual data fields.
+IMPORTANT: The "// ... guidance" fields are instructions for you — do NOT include them in your output. Return only the actual data fields.`;
+
+function buildUserMessage(
+  speechText: string,
+  president: string,
+  year: number,
+  title: string,
+): string {
+  return `**Speech:** "${title}" by President ${president} (${year})
 
 **Full speech text:**
 
@@ -181,14 +182,21 @@ async function extractSpeech(
     return false;
   }
 
-  const prompt = buildPrompt(speechText, meta.president, meta.year, meta.title);
+  const userMessage = buildUserMessage(speechText, meta.president, meta.year, meta.title);
 
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
     try {
       const stream = client.messages.stream({
         model: MODEL,
         max_tokens: MAX_OUTPUT_TOKENS,
-        messages: [{ role: "user", content: prompt }],
+        system: [
+          {
+            type: "text" as const,
+            text: SYSTEM_PROMPT,
+            cache_control: { type: "ephemeral" as const },
+          },
+        ],
+        messages: [{ role: "user", content: userMessage }],
       });
 
       const response = await stream.finalMessage();
