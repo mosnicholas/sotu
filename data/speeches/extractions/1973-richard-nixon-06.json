@@ -68,127 +68,302 @@
     {
       "name": "Carl Sandburg",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carl Sandburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 4
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "Federal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of Economic Opportunity",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Office of Economic Opportunity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet departments",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cabinet departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State and local governments",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "State and local governments",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Special Revenue Sharing",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "special revenue sharing programs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society programs",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The American People",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 3
+        },
+        {
+          "form": "Americans",
+          "count": 2
+        },
+        {
+          "form": "we Americans",
+          "count": 1
+        },
+        {
+          "form": "all Americans",
+          "count": 1
+        },
+        {
+          "form": "all our citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "more than 10 years of war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam-era veterans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnam-era veterans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "American Indian",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Indian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Health Insurance",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "comprehensive health insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Cancer Initiative",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a national drive for the conquest of cancer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Peace Accords",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Human Resources Programs",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "human resources programs",
+          "count": 2
+        },
+        {
+          "form": "human resources",
+          "count": 2
+        },
+        {
+          "form": "Federal programs for human resources",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Welfare System",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the welfare system",
+          "count": 2
+        },
+        {
+          "form": "the present welfare system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free American Economy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the free American economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Student Assistance System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new student assistance system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our American Union",
+          "count": 1
+        },
+        {
+          "form": "our Union's",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hospital Construction Subsidies",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "hospital construction subsidies",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

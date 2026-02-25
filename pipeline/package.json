@@ -12,6 +12,7 @@
     "pass4": "tsx src/pass4-entities.ts",
     "pass5": "tsx src/pass5-relationships.ts",
     "validate": "tsx src/validate.ts",
+    "backfill-refs": "tsx src/backfill-referred-as.ts",
     "pipeline": "npm run pass1 && npm run pass2 && npm run pass3 && npm run pass4 && npm run pass5 && npm run validate"
   },
   "dependencies": {

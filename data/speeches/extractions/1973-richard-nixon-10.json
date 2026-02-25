@@ -56,132 +56,348 @@
     {
       "name": "John Stennis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator John Stennis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this Administration",
+          "count": 1
+        },
+        {
+          "form": "My Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Attorney General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Criminal Code",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Criminal Code",
+          "count": 1
+        },
+        {
+          "form": "the entire Federal Criminal Code",
+          "count": 1
+        },
+        {
+          "form": "Our new Code",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Narcotics and Dangerous Drugs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Narcotics and Dangerous Drugs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FBI",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the FBI",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "FBI Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the new FBI Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the White House",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "heroin trafficking legislation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the heroin trafficking legislation",
+          "count": 1
+        },
+        {
+          "form": "This legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "death penalty statute",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a death penalty statute",
+          "count": 1
+        },
+        {
+          "form": "a statute consistent with the Supreme Court's recent decision on the death penalty",
+          "count": 1
+        },
+        {
+          "form": "This statute",
+          "count": 2
+        },
+        {
+          "form": "The law I will propose",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "LSD",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "LSD",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "heroin",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "heroin",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "marijuana",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "marijuana",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "organized crime",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "organized crime",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "insanity defense",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the insanity defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom from the fear of crime",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freedom from the fear of crime",
+          "count": 1
+        },
+        {
+          "form": "free from fear",
+          "count": 1
+        },
+        {
+          "form": "a nation free from crime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "law and order",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "law and order",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "permissive philosophy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this permissive philosophy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 10
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        },
+        {
+          "form": "this nation",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "prisoners of war",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "prisoners of war",
+          "count": 1
+        },
+        {
+          "form": "our returning prisoners of war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State and local governments",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "State and local governments",
+          "count": 2
+        },
+        {
+          "form": "State and local law enforcement authorities",
+          "count": 1
+        },
+        {
+          "form": "State and local police",
+          "count": 1
+        },
+        {
+          "form": "State and local police officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Furman v. Georgia",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court's recent decision on the death penalty",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

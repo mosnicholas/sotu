@@ -68,152 +68,420 @@
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln's",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 11
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "GENTLEMEN OF THE CONGRESS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 6
+        },
+        {
+          "form": "United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Democracy",
+          "count": 7
+        },
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "a great democracy",
+          "count": 1
+        },
+        {
+          "form": "the sample democracy of the world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "the German people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 2
+        },
+        {
+          "form": "the struggling government of Armenia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Islands",
+          "count": 1
+        },
+        {
+          "form": "those islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury of the United States",
       "type": "institution",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Treasury of the United States",
+          "count": 2
+        },
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Federal Reserve Banks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve Banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Napoleon / Napoleonic decrees",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the arbitrary Napoleonic decrees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Board for Vocational Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Board for Vocational Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Internal Revenue",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Internal Revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty Bonds",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberty Bonds",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Victory Notes",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Victory Notes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War Savings Certificates",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "War Savings Certificates",
+          "count": 1
+        },
+        {
+          "form": "War. Savings Certificates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transportation Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Transportation Act",
+          "count": 1
+        },
+        {
+          "form": "this act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Budget Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the budget bill",
+          "count": 2
+        },
+        {
+          "form": "the bill",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sixty-sixth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Sixty-sixth Congress",
+          "count": 1
+        },
+        {
+          "form": "the last Congress",
+          "count": 1
+        },
+        {
+          "form": "the last session of the Congress",
+          "count": 1
+        },
+        {
+          "form": "the second session of the Sixty-sixth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Autocracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "autocracy",
+          "count": 1
+        },
+        {
+          "form": "the principle of autocracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Old World",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Old World",
+          "count": 1
+        },
+        {
+          "form": "the other side of the water",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orders in Council",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Orders in Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War of 1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the war",
+          "count": 4
+        },
+        {
+          "form": "the late war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agriculture",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Agriculture",
+          "count": 1
+        },
+        {
+          "form": "agricultural production",
+          "count": 1
+        },
+        {
+          "form": "agricultural marketing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied governments",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Allied governments",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

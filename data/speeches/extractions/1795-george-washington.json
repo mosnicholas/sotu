@@ -68,167 +68,412 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 5
+        },
+        {
+          "form": "our country",
+          "count": 4
+        },
+        {
+          "form": "our favored country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Jay Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a treaty of amity, commerce, and navigation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Morocco",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Emperor of Morocco",
+          "count": 1
+        },
+        {
+          "form": "his father, the late Emperor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dey and Regency of Algiers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Day and Regency of that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Court of Madrid",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Court of Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Indians",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Creek and Cherokee Indians",
+          "count": 1
+        },
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Indians",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Creek and Cherokee Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwest Indian tribes",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "certain Indians northwest of the Ohio",
+          "count": 1
+        },
+        {
+          "form": "the hostile tribes in that region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Mint",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 1
+        },
+        {
+          "form": "our public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "rational liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "rational liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "tranquillity",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "tranquillity",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Whiskey Rebellion",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "disorder and insurrection",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "frontier",
       "type": "region",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "frontier",
+          "count": 2
+        },
+        {
+          "form": "frontiers",
+          "count": 2
+        },
+        {
+          "form": "our frontiers",
+          "count": 1
+        },
+        {
+          "form": "our Western borders",
+          "count": 1
+        },
+        {
+          "form": "that frontier",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western posts",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Western posts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "frigates",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "frigates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national character",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our national character",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Author of all Good",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Author of all Good",
+          "count": 1
+        },
+        {
+          "form": "Heaven",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "the nations of Europe",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

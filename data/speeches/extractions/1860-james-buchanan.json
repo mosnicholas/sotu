@@ -76,257 +76,683 @@
     {
       "name": "James Buchanan",
       "type": "person",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES BUCHANAN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the President-elect",
+          "count": 1
+        },
+        {
+          "form": "President elect",
+          "count": 1
+        },
+        {
+          "form": "the President elect",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Madison",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Carolina",
       "type": "region",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "South Carolina",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 30
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 29
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Supreme Court of the United States",
+          "count": 3
+        },
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 42
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 30
+        },
+        {
+          "form": "Union",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "institution",
-      "mentions": 55
+      "mentions": 39,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 29
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 3
+        },
+        {
+          "form": "Constitution",
+          "count": 4
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        },
+        {
+          "form": "the Chinese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 11
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 15
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "the Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas",
       "type": "region",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Territory of Utah",
+          "count": 1
+        },
+        {
+          "form": "Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slavery",
       "type": "concept",
-      "mentions": 38
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 17
+        },
+        {
+          "form": "the slavery question",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secession",
       "type": "concept",
-      "mentions": 14
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "secession",
+          "count": 4
+        },
+        {
+          "form": "secede from the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Fugitive Slave Law",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the fugitive-slave law",
+          "count": 6
+        },
+        {
+          "form": "the fugitive-slave law enacted for this purpose",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lecompton Constitution",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Lecompton constitution",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Clayton and Bulwer treaty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Articles of Confederation",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the old Articles of Confederation",
+          "count": 1
+        },
+        {
+          "form": "the old Confederation",
+          "count": 1
+        },
+        {
+          "form": "Articles of Confederation and Perpetual Union between the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Tien-tsin",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Tien-tsin",
+          "count": 1
+        },
+        {
+          "form": "The treaty of Tien-tsin of the 18th June, 1858",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri Compromise",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Missouri compromise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our own Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cornelius Vanderbilt",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cornelius Vanderbilt",
+          "count": 1
+        },
+        {
+          "form": "Mr. Vanderbilt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Miramon",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "General Miramon",
+          "count": 2
+        },
+        {
+          "form": "Miramon",
+          "count": 2
+        },
+        {
+          "form": "Miramon's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senor Juarez",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senor Juarez",
+          "count": 1
+        },
+        {
+          "form": "the Juarez Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Marquez",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Marquez",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 1
+        },
+        {
+          "form": "the Republic of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Topeka Constitution",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the \"Topeka constitution\"",
+          "count": 1
+        },
+        {
+          "form": "the \"Topeka government\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prince of Wales",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Prince of Wales",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Napoleon Bonaparte",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first Napoleon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amistad claim",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Amistad claim",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "the books of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Self-preservation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Self-preservation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revolution",
       "type": "concept",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "revolution",
+          "count": 5
+        },
+        {
+          "form": "revolutionary resistance",
+          "count": 3
+        },
+        {
+          "form": "a revolutionary government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wisconsin",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wisconsin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Confederacy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Confederacy",
+          "count": 5
+        }
+      ]
     }
   ],
   "keyPassages": [

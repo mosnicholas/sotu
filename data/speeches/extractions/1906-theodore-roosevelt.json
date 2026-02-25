@@ -88,417 +88,1107 @@
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 49,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 29
+        },
+        {
+          "form": "the Congress",
+          "count": 16
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the present Congress",
+          "count": 2
+        },
+        {
+          "form": "National Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 4
+        },
+        {
+          "form": "the Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 4
+        },
+        {
+          "form": "the Court",
+          "count": 2
+        },
+        {
+          "form": "the court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judge Holt",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Judge Holt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York Central and Hudson River Railroad Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The New York Central and Hudson River Railroad Company",
+          "count": 1
+        },
+        {
+          "form": "the corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pomeroy",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pomeroy",
+          "count": 1
+        },
+        {
+          "form": "the defendant Pomeroy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Howard Taft",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Judge W. H. Taft",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lord Chancellor Parker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great English Lord Chancellor Parker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Candler of Georgia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Candler, of Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bishop Galloway of Mississippi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bishop Galloway, of Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Jelks of Alabama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Jelks, of Alabama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hampton Institute",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hampton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tuskegee Institute",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tuskegee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Standard Oil Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Standard Oil Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "The Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 4
+        },
+        {
+          "form": "provisional governor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Elihu Root",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        },
+        {
+          "form": "Secretary Root",
+          "count": 1
+        },
+        {
+          "form": "Mr. Root",
+          "count": 1
+        },
+        {
+          "form": "our representative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        },
+        {
+          "form": "Secretary Root",
+          "count": 1
+        },
+        {
+          "form": "Mr. Root",
+          "count": 1
+        },
+        {
+          "form": "our representative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Magoon",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Magoon",
+          "count": 1
+        },
+        {
+          "form": "the late minister to Panama and governor of the Canal Zone on the Isthmus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 15
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 9
+        },
+        {
+          "form": "the Island",
+          "count": 4
+        },
+        {
+          "form": "the island",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 20
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 3
+        },
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Philippines",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 3
+        },
+        {
+          "form": "the Isthmus",
+          "count": 2
+        },
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 3
+        },
+        {
+          "form": "the United States of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Argentina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 3
+        },
+        {
+          "form": "the islands",
+          "count": 1
+        },
+        {
+          "form": "this Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        },
+        {
+          "form": "The little Republic of Switzerland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Platt Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the so-called Platt amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the interstate commerce act",
+          "count": 1
+        },
+        {
+          "form": "the interstate commerce law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railway Rate Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the railway rate bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pure Food Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the pure food bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employers Liability Law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an employers' liability law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algeciras Convention",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Algeciras Convention",
+          "count": 1
+        },
+        {
+          "form": "this treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Peace Conference",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Hague Conference",
+          "count": 2
+        },
+        {
+          "form": "the Second Peace Conference at The Hague",
+          "count": 1
+        },
+        {
+          "form": "the Second Hague Conference",
+          "count": 1
+        },
+        {
+          "form": "a second peace conference at The Hague",
+          "count": 1
+        },
+        {
+          "form": "the great World Congress at The Hague",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red Cross Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Red Cross Conference",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of American Republics",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of American Republics",
+          "count": 1
+        },
+        {
+          "form": "the governing board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bering Sea Tribunal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Bering Sea Tribunal",
+          "count": 1
+        },
+        {
+          "form": "the Tribunal of Paris",
+          "count": 2
+        },
+        {
+          "form": "the Tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pribilof Islands",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pribilof Islands",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "General Staff",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the General Staff",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "General Board of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the General Board",
+          "count": 2
+        },
+        {
+          "form": "the General Board in the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy Annapolis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Annapolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Army and Navy War Colleges",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Marine Corps",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Doctor Drago",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Doctor Drago",
+          "count": 1
+        },
+        {
+          "form": "the distinguished former minister of foreign affairs of Argentina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Perry",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Perry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "James Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Mahan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Mahan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Monroe Doctrine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "concept",
-      "mentions": 20
+      "mentions": 44,
+      "referredAs": [
+        {
+          "form": "the National Government",
+          "count": 12
+        },
+        {
+          "form": "the Federal Government",
+          "count": 6
+        },
+        {
+          "form": "the Government",
+          "count": 20
+        },
+        {
+          "form": "this Government",
+          "count": 5
+        },
+        {
+          "form": "the General Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 2
+        },
+        {
+          "form": "popular self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Socialism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "socialism",
+          "count": 2
+        },
+        {
+          "form": "socialistic feeling",
+          "count": 1
+        },
+        {
+          "form": "pure socialism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Plutocracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the plutocracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the war of 1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish-American War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Spanish war",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Quincy Adams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Clay",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Henry Clay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trans-Missouri Case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Trans-Missouri case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Traffic Association Case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Joint Traffic Association case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Salvador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Salvador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Uruguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geological Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geological Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grand Army of the Republic",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Grand Army of the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arlington Cemetery",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arlington",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -88,392 +88,1219 @@
     {
       "name": "Vice-President Hobart",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice-President Hobart",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "region",
-      "mentions": 47
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 8
+        },
+        {
+          "form": "the Philippine Islands",
+          "count": 4
+        },
+        {
+          "form": "Philippines",
+          "count": 2
+        },
+        {
+          "form": "the islands",
+          "count": 1
+        },
+        {
+          "form": "the archipelago",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 28
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 17
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "region",
-      "mentions": 22
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Puerto Rico",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 55
+      "mentions": 52,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 34
+        },
+        {
+          "form": "the Congress",
+          "count": 17
+        },
+        {
+          "form": "The Fifty-sixth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 8
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "Spanish",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Sherman Antitrust Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 1890",
+          "count": 1
+        },
+        {
+          "form": "An act to protect trade and commerce against unlawful restraints and monopolies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Peace with Spain",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the treaty of peace",
+          "count": 5
+        },
+        {
+          "form": "Treaty of Peace with Spain",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Gold Standard",
       "type": "concept",
-      "mentions": 10
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the gold standard",
+          "count": 2
+        },
+        {
+          "form": "existing gold standard",
+          "count": 1
+        },
+        {
+          "form": "gold basis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "German Empire",
       "type": "nation",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 7
+        },
+        {
+          "form": "the German Empire",
+          "count": 1
+        },
+        {
+          "form": "German",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        },
+        {
+          "form": "British",
+          "count": 7
+        },
+        {
+          "form": "England",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 3
+        },
+        {
+          "form": "the Japanese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        },
+        {
+          "form": "Chinese",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "French",
+          "count": 4
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 3
+        },
+        {
+          "form": "Italian",
+          "count": 5
+        },
+        {
+          "form": "the Italian Government",
+          "count": 1
+        },
+        {
+          "form": "the Government of Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "the Government of Russia",
+          "count": 1
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 9
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 5
+        },
+        {
+          "form": "the Hawaiian Islands",
+          "count": 2
+        },
+        {
+          "form": "Hawaiian",
+          "count": 3
+        },
+        {
+          "form": "the Territory of Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "region",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 6
+        },
+        {
+          "form": "Samoan",
+          "count": 2
+        },
+        {
+          "form": "the Samoan Islands",
+          "count": 1
+        },
+        {
+          "form": "the Samoan group",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pago Pago",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pago Pago",
+          "count": 1
+        },
+        {
+          "form": "the harbor of Pago Pago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Dewey",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Admiral Dewey",
+          "count": 2
+        },
+        {
+          "form": "Dewey's fleet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Otis",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Otis",
+          "count": 2
+        },
+        {
+          "form": "Major-General Otis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jacob Gould Schurman",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. Jacob Gould Schurman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles Denby",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hon. Charles Denby",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dean C. Worcester",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prof. Dean C. Worcester",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine Commission (Schurman Commission)",
       "type": "institution",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Commission",
+          "count": 7
+        },
+        {
+          "form": "the Commissioners",
+          "count": 4
+        },
+        {
+          "form": "a commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Harrison",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Harrison",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Cleveland",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Cleveland",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Banking Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Banking Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Industrial Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Industrial Commission",
+          "count": 1
+        },
+        {
+          "form": "the Industrial Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmian Canal Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmian Canal Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rear-Admiral John G. Walker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rear-Admiral John G. Walker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Peace Conference",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Hague",
+          "count": 2
+        },
+        {
+          "form": "the conference",
+          "count": 1
+        },
+        {
+          "form": "The Hague Disarmament Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention for the Pacific Settlement of International Conflicts",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "The Convention for the Pacific Settlement of International Conflicts",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 5
+        },
+        {
+          "form": "the Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew D. White",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hon. Andrew D. White",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Alfred T. Mahan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Alfred T. Mahan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austro-Hungarian Government",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Austro-Hungarian Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ottoman Empire (Turkey)",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        },
+        {
+          "form": "Turkish",
+          "count": 3
+        },
+        {
+          "form": "the Ottoman Porte",
+          "count": 1
+        },
+        {
+          "form": "the Turkish Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 8
+        },
+        {
+          "form": "Nicaraguan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "Mexican",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 3
+        },
+        {
+          "form": "Bolivian",
+          "count": 1
+        },
+        {
+          "form": "the Government of Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 2
+        },
+        {
+          "form": "the Colombian Government",
+          "count": 1
+        },
+        {
+          "form": "the Colombian Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santo Domingo",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Santo Domingo",
+          "count": 1
+        },
+        {
+          "form": "the neighboring island Republic of Santo Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 4
+        },
+        {
+          "form": "Chilean",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "Brazilian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of American Republics",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bureau of the American Republics",
+          "count": 2
+        },
+        {
+          "form": "the bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pan-American Exposition (Buffalo 1901)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pan-Amencan Exposition",
+          "count": 1
+        },
+        {
+          "form": "this exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris World's Exposition",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the World's Exposition to be held in Paris",
+          "count": 1
+        },
+        {
+          "form": "the Paris Exposition",
+          "count": 2
+        },
+        {
+          "form": "the exposition",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tagalo insurgents (Emilio Aguinaldo's forces)",
       "type": "institution",
-      "mentions": 8
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "the insurgents",
+          "count": 10
+        },
+        {
+          "form": "the Tagalo rebellion",
+          "count": 1
+        },
+        {
+          "form": "the Filipino forces",
+          "count": 1
+        },
+        {
+          "form": "the rebel leader",
+          "count": 1
+        },
+        {
+          "form": "the insurgent leader",
+          "count": 1
+        },
+        {
+          "form": "the insurrection",
+          "count": 2
+        },
+        {
+          "form": "the insurrectionary movement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 5
+        },
+        {
+          "form": "the Territory of Alaska",
+          "count": 1
+        },
+        {
+          "form": "the Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dawes Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Dawes Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sulu Islands (Jolo)",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Sulu Islands",
+          "count": 1
+        },
+        {
+          "form": "the archipelago of Jolo",
+          "count": 2
+        },
+        {
+          "form": "the Jolo archipelago",
+          "count": 1
+        },
+        {
+          "form": "the Sulu archipelago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sultan of Sulu",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Sultan",
+          "count": 4
+        },
+        {
+          "form": "the Sultan of Jolo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Island of Negros",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the island of Negros",
+          "count": 3
+        },
+        {
+          "form": "Negros",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Central Pacific Railroad",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central Pacific Railroad",
+          "count": 1
+        },
+        {
+          "form": "Central and Western Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union Pacific Railroad",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Union Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "American Sovereignty",
       "type": "concept",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the sovereignty of the United States",
+          "count": 2
+        },
+        {
+          "form": "American sovereignty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manifest Destiny / Benevolent Imperialism",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": []
     },
     {
       "name": "Self-Government",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 4
+        },
+        {
+          "form": "self-governing",
+          "count": 2
+        },
+        {
+          "form": "local self-government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "George Washington (centenary of death)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the Father of his Country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bellamy Storer",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hon. Bellamy Storer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brig. Gen. J. C. Bates",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brig. Gen. J. C. Bates",
+          "count": 1
+        },
+        {
+          "form": "General Bates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manila",
       "type": "city",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Manila",
+          "count": 12
+        },
+        {
+          "form": "Manila Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine-American War",
       "type": "concept",
-      "mentions": 15
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the insurrection",
+          "count": 2
+        },
+        {
+          "form": "the rebellion",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish-American War",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Spanish War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Grand Army of the Republic",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Grand Army of the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Twelfth Census",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Twelfth Census",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the civil-service law",
+          "count": 2
+        },
+        {
+          "form": "the civil service system",
+          "count": 1
+        },
+        {
+          "form": "the merit system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boer States of South Africa",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Boer States of Africa",
+          "count": 1
+        },
+        {
+          "form": "Boer",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Second Boer War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the unfortunate contest between Great Britain and the Boer States of Africa",
+          "count": 1
+        },
+        {
+          "form": "the quarrel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the precept of avoiding entangling alliances",
+          "count": 1
+        },
+        {
+          "form": "its traditional attitude toward purely American questions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postal Service (domestic and colonial)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the postal service",
+          "count": 5
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        },
+        {
+          "form": "the post-offices",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

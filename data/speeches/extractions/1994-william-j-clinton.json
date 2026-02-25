@@ -60,317 +60,858 @@
     {
       "name": "Tip O'Neill",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Tip O'Neill",
+          "count": 2
+        },
+        {
+          "form": "a man of the House",
+          "count": 1
+        },
+        {
+          "form": "a man of the people",
+          "count": 1
+        },
+        {
+          "form": "a bricklayer's son who helped to build the great American middle class",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hillary Clinton",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the First Lady",
+          "count": 2
+        },
+        {
+          "form": "Hillary",
+          "count": 1
+        },
+        {
+          "form": "Mrs. Clinton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Gore (Vice President)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Vice President",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jim Brady",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jim Brady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Anderson",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Richard Anderson",
+          "count": 2
+        },
+        {
+          "form": "Richard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judy Anderson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Judy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Polly Klaas",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Polly Klaas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jason White",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jason White",
+          "count": 1
+        },
+        {
+          "form": "a brave young man named Jason White",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kevin Jett",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kevin Jett",
+          "count": 2
+        },
+        {
+          "form": "one of those community policemen, a brave, young detective, Kevin Jett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lech Walesa",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lech Walesa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vaclav Havel",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vaclav Havel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yitzhak Rabin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yitzhak Rabin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yasser Arafat",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yasser Arafat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Harry Truman",
+          "count": 1
+        },
+        {
+          "form": "President Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Richard Nixon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Carter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tony Campollo",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tony Campollo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "103rd Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 103d Congress",
+          "count": 1
+        },
+        {
+          "form": "103d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 15
+        },
+        {
+          "form": "this Congress",
+          "count": 5
+        },
+        {
+          "form": "the Congress",
+          "count": 3
+        },
+        {
+          "form": "the United States Congress",
+          "count": 1
+        },
+        {
+          "form": "both Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Federal bureaucracy",
+          "count": 1
+        },
+        {
+          "form": "Government",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Armed Forces",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our Nation's Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "Our forces",
+          "count": 1
+        },
+        {
+          "form": "the best equipped, the best trained, and the best prepared fighting force on the face of the Earth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Bill / Brady Law",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Brady bill",
+          "count": 2
+        },
+        {
+          "form": "the Brady law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NAFTA (North American Free Trade Agreement)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NAFTA",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "GATT (General Agreement on Tariffs and Trade)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "GATT",
+          "count": 2
+        },
+        {
+          "form": "the new GATT accord",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Family and Medical Leave Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "family and medical leave",
+          "count": 1
+        },
+        {
+          "form": "the family and medical leave law",
+          "count": 1
+        },
+        {
+          "form": "the family leave law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Goals 2000",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Goals 2000",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Family Support Act of 1988",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Family Support Act of 1988",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Motor Voter Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the motor voter bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Water Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a revitalized Clean Water Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safe Drinking Water Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Safe Drinking Water Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Superfund",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a reformed Superfund program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Earned Income Tax Credit",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the earned-income tax credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Crime Bill",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the crime bill",
+          "count": 2
+        },
+        {
+          "form": "crime legislation",
+          "count": 1
+        },
+        {
+          "form": "the crime bills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Health Care Reform Plan",
       "type": "legislation",
-      "mentions": 10
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our health care initiative",
+          "count": 1
+        },
+        {
+          "form": "health care reform",
+          "count": 1
+        },
+        {
+          "form": "our own bill",
+          "count": 1
+        },
+        {
+          "form": "legislation that does not guarantee every American private health insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Partnership for Peace",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Partnership For Peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 5
+        },
+        {
+          "form": "Russian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Belarus",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belarus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kazakhstan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kazahkstan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Africa",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Korean Peninsula free of nuclear weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "former Soviet bloc",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the former Soviet bloc",
+          "count": 2
+        },
+        {
+          "form": "the former Communist bloc",
+          "count": 1
+        },
+        {
+          "form": "the other states of the former Soviet bloc",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American middle class",
       "type": "concept",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the great American middle class",
+          "count": 1
+        },
+        {
+          "form": "the middle class",
+          "count": 4
+        },
+        {
+          "form": "middle class working people",
+          "count": 1
+        },
+        {
+          "form": "middle class retired people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American dream",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the American community",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our own American community",
+          "count": 1
+        },
+        {
+          "form": "a new American community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "trickle-down economics",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "trickle-down economics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national information superhighway",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a national information superhighway",
+          "count": 1
+        },
+        {
+          "form": "that information superhighway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "three strikes law",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "three strikes and you are out",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "community policing",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "community policing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "defense conversion",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Defense conversion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "international space station",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the international space station",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "democracy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 4
+        },
+        {
+          "form": "democratic renewal",
+          "count": 1
+        },
+        {
+          "form": "democratic reformers",
+          "count": 1
+        },
+        {
+          "form": "democracies",
+          "count": 2
+        },
+        {
+          "form": "the young democracies",
+          "count": 1
+        },
+        {
+          "form": "democratic leaders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nuclear weapons proliferation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "rampant arms proliferation",
+          "count": 1
+        },
+        {
+          "form": "a comprehensive ban to stop all nuclear testing",
+          "count": 1
+        },
+        {
+          "form": "a treaty to ban chemical weapons worldwide",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bosnia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bosnia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Somalia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Somalia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "community development banks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "community development banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "empowerment zones",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "empowerment zones",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

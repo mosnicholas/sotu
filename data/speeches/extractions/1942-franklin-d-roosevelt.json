@@ -60,227 +60,616 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Adolf Hitler",
       "type": "person",
-      "mentions": 11
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Hitler",
+          "count": 7
+        },
+        {
+          "form": "Hitler himself",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Churchill",
+          "count": 2
+        },
+        {
+          "form": "the British Prime Minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        },
+        {
+          "form": "Japanese",
+          "count": 6
+        },
+        {
+          "form": "the Japanese",
+          "count": 2
+        },
+        {
+          "form": "Japan's",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 3
+        },
+        {
+          "form": "German",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 2
+        },
+        {
+          "form": "Italian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 5
+        },
+        {
+          "form": "United States",
+          "count": 1
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        },
+        {
+          "form": "this Nation",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 1
+        },
+        {
+          "form": "our own continental defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the brave people of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "the Russian people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Britain / British Commonwealth",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Britain",
+          "count": 2
+        },
+        {
+          "form": "the British Commonwealth",
+          "count": 1
+        },
+        {
+          "form": "the British people",
+          "count": 1
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "the indomitable Dutch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 9
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 4
+        },
+        {
+          "form": "United Nations",
+          "count": 3
+        },
+        {
+          "form": "26 Nations united against the Axis powers",
+          "count": 1
+        },
+        {
+          "form": "these 26 Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress / Seventy-seventh Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this Congress",
+          "count": 1
+        },
+        {
+          "form": "the Seventy-seventh Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin-Rome-Tokyo Alliance / Axis Powers",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "his Berlin-Rome-Tokyo alliance",
+          "count": 1
+        },
+        {
+          "form": "the Axis powers",
+          "count": 1
+        },
+        {
+          "form": "the Axis Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gestapo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "his Gestapo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Marine Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "United States Marines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Solidarity of 26 Nations",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the declaration of solidarity signed in Washington on January 1, 1942, by 26 Nations united against the Axis powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pearl Harbor",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pearl Harbor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Wake Island",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Wake Island",
+          "count": 2
+        },
+        {
+          "form": "Wake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manchuria",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Manchuria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abyssinia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Abyssinia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Libya and Tripoli",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Libya and Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Moscow",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Moscow",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mein Kampf",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mein Kampf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Four Freedoms",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom of speech, freedom of religion, freedom from want, and freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Speech",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom of speech",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Religion",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom of religion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Want",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from want",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Fear",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the institution of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nazism / Nazi ideology",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Nazis",
+          "count": 3
+        },
+        {
+          "form": "Nazi",
+          "count": 1
+        },
+        {
+          "form": "their new German, pagan religion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fascism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Fascists",
+          "count": 2
+        },
+        {
+          "form": "Fascist",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japanese Imperialism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japanese imperialism",
+          "count": 1
+        },
+        {
+          "form": "Japan's scheme of conquest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quislings",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Quislings",
+          "count": 1
+        },
+        {
+          "form": "traitors in their own ranks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Book of Genesis",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first chapter of the Book of Genesis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stars and Stripes",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Stars and Stripes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Swastika",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the swastika",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holy Bible",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Holy Bible",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arsenal of Democracy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "British Isles",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British Isles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governments in Exile",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "all the other Governments in exile",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -80,387 +80,956 @@
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        },
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Gore (Vice President)",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Vice President",
+          "count": 3
+        },
+        {
+          "form": "Mr. Vice President",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tipper Gore",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mrs. Gore",
+          "count": 1
+        },
+        {
+          "form": "Tipper",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator John McCain",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "McCain",
+          "count": 1
+        },
+        {
+          "form": "Senators McCain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Russ Feingold",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Feingold",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Representative Christopher Shays",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Shays",
+          "count": 1
+        },
+        {
+          "form": "Representatives Shays",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Representative Martin Meehan",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Meehan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Riley (Secretary of Education)",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Secretary of Education, Dick Riley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colin Powell",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Colin Powell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Cisneros",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "former Housing Secretary Henry Cisneros",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Jim Hunt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Carolina's Governor Jim Hunt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gary Locke",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gary Locke",
+          "count": 1
+        },
+        {
+          "form": "Governor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Frank Tejeda",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Congressman Frank Tejeda",
+          "count": 1
+        },
+        {
+          "form": "Congressman Tejeda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lillie Tejeda",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lillie Tejeda",
+          "count": 1
+        },
+        {
+          "form": "his mother",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mary Alice Tejeda",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mary Alice",
+          "count": 1
+        },
+        {
+          "form": "his sister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reverend Robert Schuller",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Reverend Robert Schuller",
+          "count": 1
+        },
+        {
+          "form": "Reverend Schuller",
+          "count": 1
+        },
+        {
+          "form": "one of our country's best known pastors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kristen Tanner",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kristen Tanner",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chris Getsler",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chris Getsler",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sue Winski",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sue Winski",
+          "count": 2
+        },
+        {
+          "form": "their teacher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dr. Kristen Zarfos",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Dr. Kristen Zarfos",
+          "count": 1
+        },
+        {
+          "form": "Dr. Zarfos",
+          "count": 1
+        },
+        {
+          "form": "a Connecticut surgeon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Truman",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Truman",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senator Arthur Vandenberg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Arthur Vandenberg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President George H.W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Bush",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hillary Clinton (First Lady)",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the First Lady",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "105th Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the 105th Congress",
+          "count": 1
+        },
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 4
+        },
+        {
+          "form": "the new NATO force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a reforming United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institutes of Health (NIH)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Institutes of Health",
+          "count": 1
+        },
+        {
+          "form": "NIH",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 2
+        },
+        {
+          "form": "our national service program, AmeriCorps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Board for Professional Teaching Standards",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Board for Professional Teaching Standards",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Treasury (implied)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Sprint",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sprint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monsanto",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Monsanto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "UPS",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "UPS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burger King",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burger King",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Airlines",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "United Airlines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "McCain-Feingold Campaign Finance Reform",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "McCain-Feingold",
+          "count": 1
+        },
+        {
+          "form": "bipartisan campaign finance reform",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Welfare Reform Legislation (1996)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "landmark welfare reform legislation",
+          "count": 1
+        },
+        {
+          "form": "welfare reform",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Family and Medical Leave Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the family and medical leave law",
+          "count": 1
+        },
+        {
+          "form": "family leave",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chemical Weapons Convention",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Chemical Weapons Convention",
+          "count": 2
+        },
+        {
+          "form": "this convention",
+          "count": 1
+        },
+        {
+          "form": "this treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Brady bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a balanced budget amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Victims' Rights Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the victims' rights amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "America's HOPE Scholarship",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "America's HOPE scholarship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "GI Bill for Workers (proposed)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "My \"GI bill\" for America's workers",
+          "count": 1
+        },
+        {
+          "form": "this bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "America Reads Initiative",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the America Reads initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pell Grant",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pell grant scholarships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Partnership for Peace",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO's Partnership For Peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Genome Project",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the human genome project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internet",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Internet",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Information Age",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the information age",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "One America",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "one America",
+          "count": 3
+        },
+        {
+          "form": "Building one America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Cold War",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 4
+        },
+        {
+          "form": "our democracy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The 21st Century",
       "type": "concept",
-      "mentions": 14
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the 21st century",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "The Global Economy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the global economy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Third International Math and Science Study",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Third International Math and Science Study",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "a democratic Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bosnia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bosnia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Ireland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Northern Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isaiah 58:12",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Isaiah 58:12",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Presidents' Summit of Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Presidents' Summit of Service",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

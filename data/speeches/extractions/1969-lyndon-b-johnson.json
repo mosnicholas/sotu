@@ -80,262 +80,622 @@
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 12
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mr. Nixon",
+          "count": 2
+        },
+        {
+          "form": "President-elect Nixon",
+          "count": 1
+        },
+        {
+          "form": "the President-elect",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hubert Humphrey",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Hubert Humphrey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S. Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harry S. Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight David Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dwight David Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sam Rayburn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Speaker Sam Rayburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John McCormack",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Speaker McCormack",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carl Albert",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Majority Leader Albert",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mike Mansfield",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Mike Mansfield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Brevard Russell",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senator Richard Brevard Russell",
+          "count": 1
+        },
+        {
+          "form": "the President Pro Tem of the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Everett Dirksen",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Dirksen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gerald Ford",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Congressman Gerald Ford",
+          "count": 1
+        },
+        {
+          "form": "the Minority Leader",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Frederick R. Kappel",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Frederick R. Kappel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 39,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "the Congress",
+          "count": 15
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.N. Security Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the U.N. Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on Executive, Legislative and Judicial Salaries",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commission on Executive, Legislative and Judicial Salaries",
+          "count": 1
+        },
+        {
+          "form": "the Kappel Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fair Housing Act of 1968",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fair Housing Act of 1968",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Act of 1968",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Housing Act of 1968",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safe Streets Act of 1968",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Safe Streets Act of 1968",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Social Security Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Nonproliferation Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty against the spread of nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "the nonproliferation treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Partial Nuclear Test Ban Treaty of 1963",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the test ban treaty of 1963",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Outer Space Treaty of 1967",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the outer space treaty of 1967",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "13th Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 13th",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "14th Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "14th",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "15th Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "15th amendments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Model Cities Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the model cities program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apollo 8",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Apollo 8",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "great society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "representative democracy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "representative democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist powers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Communist powers",
+          "count": 1
+        },
+        {
+          "form": "the world's leading Communist power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        },
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Vietnam",
+          "count": 1
+        },
+        {
+          "form": "The North Vietnamese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Vietnam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czechoslovakia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Czechoslovakia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris peace talks",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Paris talks",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Urban Development Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an urban development bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab States",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "all the Arab States",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

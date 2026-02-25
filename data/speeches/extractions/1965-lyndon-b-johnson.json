@@ -88,182 +88,458 @@
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrew Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thomas Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 4
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        },
+        {
+          "form": "colleagues of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        },
+        {
+          "form": "Soviet leaders",
+          "count": 1
+        },
+        {
+          "form": "Soviet people",
+          "count": 1
+        },
+        {
+          "form": "new Soviet leaders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Viet-Nam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Great Society",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alliance for Progress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Communist empire",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Communist empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taft-Hartley Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Housing and Urban Development",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Department of Housing and Urban Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Foundation on the Arts",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Foundation on the Arts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Poverty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the war against poverty",
+          "count": 1
+        },
+        {
+          "form": "doubling the war against poverty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Test Ban Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the test ban treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 2
+        },
+        {
+          "form": "free Republics of Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eastern Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic community",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 12
+        },
+        {
+          "form": "the cause of freedom",
+          "count": 1
+        },
+        {
+          "form": "the freedom of all people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 2
+        },
+        {
+          "form": "Communist aggression",
+          "count": 1
+        },
+        {
+          "form": "Communist",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pedernales River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pedernales River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Far East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Far East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol Hill",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Capitol Hill",
+          "count": 1
+        },
+        {
+          "form": "this Hill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Conference on Natural Beauty",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a White House Conference on Natural Beauty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "American union",
+          "count": 1
+        },
+        {
+          "form": "a more perfect union",
+          "count": 1
+        },
+        {
+          "form": "the compact of union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Electoral College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the electoral college",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wild Rivers Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Wild Rivers bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Potomac River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Potomac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Negro Americans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Negro Americans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Party",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Democratic platforms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southeast Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "southeast Asia",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

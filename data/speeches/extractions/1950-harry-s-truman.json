@@ -88,187 +88,544 @@
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 28
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "our country",
+          "count": 9
+        },
+        {
+          "form": "the United States",
+          "count": 5
+        },
+        {
+          "form": "United States",
+          "count": 3
+        },
+        {
+          "form": "this country",
+          "count": 3
+        },
+        {
+          "form": "our Republic",
+          "count": 1
+        },
+        {
+          "form": "this great Nation",
+          "count": 1
+        },
+        {
+          "form": "this Nation",
+          "count": 1
+        },
+        {
+          "form": "our national life",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 5
+        },
+        {
+          "form": "United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 17
+        },
+        {
+          "form": "Congress",
+          "count": 2
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 2
+        },
+        {
+          "form": "the Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Recovery Program (Marshall Plan)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the European recovery program",
+          "count": 2
+        },
+        {
+          "form": "European recovery",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO / North Atlantic Community",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North Atlantic community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Trade Organization",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Trade Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service System",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Selective Service System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Clayton Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Federal statute now governing labor relations",
+          "count": 1
+        },
+        {
+          "form": "This statute",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Act of 1949",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Housing Act of 1949",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Science Foundation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Science Foundation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia Valley Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Columbia Valley Administration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "St. Lawrence Seaway",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence seaway and power project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security System",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Our Social Security System",
+          "count": 1
+        },
+        {
+          "form": "our system of unemployment insurance",
+          "count": 1
+        },
+        {
+          "form": "the public insurance system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Human Rights",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration of Human Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention on Genocide",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Convention on Genocide",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "80th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Both Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 22
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 11
+        },
+        {
+          "form": "individual freedom",
+          "count": 1
+        },
+        {
+          "form": "democratic freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 10
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "democratic",
+          "count": 8
+        },
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "the democratic faith",
+          "count": 1
+        },
+        {
+          "form": "democratic institutions",
+          "count": 2
+        },
+        {
+          "form": "democratic ideals",
+          "count": 2
+        },
+        {
+          "form": "democratic rights",
+          "count": 1
+        },
+        {
+          "form": "the democratic way of life",
+          "count": 1
+        },
+        {
+          "form": "democratic nations",
+          "count": 2
+        },
+        {
+          "form": "representative government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 14
+        },
+        {
+          "form": "peaceful",
+          "count": 3
+        },
+        {
+          "form": "peace policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Totalitarianism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "totalitarian pressure",
+          "count": 1
+        },
+        {
+          "form": "totalitarian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "atomic energy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Free Enterprise",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "free enterprise",
+          "count": 1
+        },
+        {
+          "form": "a competitive economy",
+          "count": 1
+        },
+        {
+          "form": "free collective bargaining",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indonesia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indonesia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestine",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Palestine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        },
+        {
+          "form": "European",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Far East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Far East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean area",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New England",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caribbean",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Caribbean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "God / Almighty Power",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "God",
+          "count": 2
+        },
+        {
+          "form": "their Creator",
+          "count": 1
+        },
+        {
+          "form": "that Almighty Power",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

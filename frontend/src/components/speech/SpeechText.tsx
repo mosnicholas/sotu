@@ -1,6 +1,6 @@
 import { useState, useMemo, useCallback, type ReactNode } from 'react';
 import { Tooltip } from '@/components/ui/Tooltip';
-import type { SpeechExtraction } from '@/types/data';
+import type { SpeechExtraction, ExtractedEntity } from '@/types/data';
 
 interface SpeechTextProps {
   rawText: string;
@@ -64,6 +64,21 @@ function findKeyPassageOverlap(
   return null;
 }
 
+/** Build the tooltip string for a highlighted entity span. */
+function getEntityTooltip(
+  entity: ExtractedEntity,
+  isClickable: boolean,
+): string {
+  if (isClickable) {
+    return `${entity.name} (${entity.type}) — Click to view in The Web`;
+  }
+  if (entity.referredAs?.length) {
+    const forms = entity.referredAs.map((r) => `"${r.form}" ×${r.count}`).join(', ');
+    return `${entity.name} (${entity.type}): ${forms}`;
+  }
+  return `${entity.name} (${entity.type}, ${entity.mentions} mentions)`;
+}
+
 /**
  * Highlights entity names within text by wrapping them in styled spans.
  * Only matches whole-word entity names (case-insensitive).
@@ -103,11 +118,7 @@ function highlightEntities(
         <span
           key={i}
           className={`speech-entity speech-entity--${entity.type}`}
-          title={
-            onEntityClick
-              ? `${entity.name} (${entity.type}) — Click to view in The Web`
-              : `${entity.name} (${entity.type}, ${entity.mentions} mentions)`
-          }
+          title={getEntityTooltip(entity, !!onEntityClick)}
           role={onEntityClick ? 'button' : undefined}
           tabIndex={onEntityClick ? 0 : undefined}
           onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}

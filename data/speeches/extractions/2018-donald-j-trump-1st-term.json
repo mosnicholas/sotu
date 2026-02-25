@@ -80,392 +80,1020 @@
     {
       "name": "Donald Trump",
       "type": "person",
-      "mentions": 0
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The President",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "This Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steve Scalise",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Steve Scalise",
+          "count": 1
+        },
+        {
+          "form": "Congressman Steve Scalise",
+          "count": 1
+        },
+        {
+          "form": "Steve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ashlee Leppert",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Ashlee",
+          "count": 4
+        },
+        {
+          "form": "Coast Guard Petty Officer Ashlee Leppert",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "David Dahlberg",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "David",
+          "count": 3
+        },
+        {
+          "form": "firefighter David Dahlberg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Preston Sharp",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Preston",
+          "count": 5
+        },
+        {
+          "form": "Preston Sharp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Evelyn Rodriguez",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Evelyn Rodriguez",
+          "count": 1
+        },
+        {
+          "form": "Evelyn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freddy Cuevas",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Freddy Cuevas",
+          "count": 1
+        },
+        {
+          "form": "Freddy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Elizabeth Alvarado",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Elizabeth Alvarado",
+          "count": 1
+        },
+        {
+          "form": "Elizabeth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Robert Mickens",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Robert Mickens",
+          "count": 1
+        },
+        {
+          "form": "Robert",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kayla Cuevas",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kayla Cuevas",
+          "count": 1
+        },
+        {
+          "form": "Kayla",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nisa Mickens",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nisa Mickens",
+          "count": 1
+        },
+        {
+          "form": "Nisa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Celestino Martinez",
       "type": "person",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Homeland Security Investigations Special Agent Celestino Martinez",
+          "count": 1
+        },
+        {
+          "form": "C.J.",
+          "count": 6
+        },
+        {
+          "form": "D.J.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justin Peck",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Justin",
+          "count": 3
+        },
+        {
+          "form": "Army Staff Sergeant Justin Peck",
+          "count": 1
+        },
+        {
+          "form": "Staff Sergeant Peck",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kenton Stacy",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Kenton Stacy",
+          "count": 2
+        },
+        {
+          "form": "Kenton",
+          "count": 2
+        },
+        {
+          "form": "Chief Petty Officer Kenton Stacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Otto Warmbier",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Otto Warmbier",
+          "count": 1
+        },
+        {
+          "form": "Otto",
+          "count": 4
+        },
+        {
+          "form": "this wonderful young man",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fred and Cindy Warmbier",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Fred and Cindy Warmbier",
+          "count": 1
+        },
+        {
+          "form": "Otto's wonderful parents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ji Sung-ho",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mr. Ji Sung-ho",
+          "count": 1
+        },
+        {
+          "form": "Sung-ho",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Ryan Holets",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Ryan Holets",
+          "count": 1
+        },
+        {
+          "form": "Ryan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Rebecca Holets",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Rebecca",
+          "count": 3
+        },
+        {
+          "form": "his wife Rebecca",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steve Staub",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Steve Staub",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sandy Keplinger",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sandy Keplinger",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corey Adams",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Corey Adams",
+          "count": 1
+        },
+        {
+          "form": "Corey",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary Mattis",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary Mattis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Mattis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary Mattis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Melania Trump",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the First Lady of the United States",
+          "count": 1
+        },
+        {
+          "form": "Melania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abu Bakr al-Baghdadi",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "al-Baghdadi",
+          "count": 1
+        },
+        {
+          "form": "the ISIS leader, al-Baghdadi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Martin Luther King Jr.",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "MS-13",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "MS-13",
+          "count": 4
+        },
+        {
+          "form": "the savage MS-13 gang",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ICE",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ICE",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Border Patrol",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Border Patrol",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Veterans Affairs",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "VA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "VA Accountability Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "VA Accountability Act",
+          "count": 1
+        },
+        {
+          "form": "the landmark VA Accountability Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tax Cuts and Jobs Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the biggest tax cuts and reforms in American history",
+          "count": 1
+        },
+        {
+          "form": "tax reform",
+          "count": 1
+        },
+        {
+          "form": "tax cuts",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Affordable Care Act Individual Mandate",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The individual mandate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Obamacare",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Obamacare",
+          "count": 1
+        },
+        {
+          "form": "the disastrous Obamacare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran Nuclear Deal",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the terrible Iran nuclear deal",
+          "count": 1
+        },
+        {
+          "form": "the Iran nuclear deal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ISIS",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "ISIS",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations General Assembly",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations General Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Coast Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol Police",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Capitol Police officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FDA",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FDA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cajun Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cajun Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Staub Manufacturing",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Staub Manufacturing",
+          "count": 1
+        },
+        {
+          "form": "Staub",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Apple",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Apple",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ExxonMobil",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ExxonMobil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chrysler",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chrysler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Toyota",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Toyota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mazda",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mazda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homeland Security Investigations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Homeland Security Investigations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 4
+        },
+        {
+          "form": "the cruel dictatorship in North Korea",
+          "count": 1
+        },
+        {
+          "form": "the North Korean regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 2
+        },
+        {
+          "form": "their corrupt dictatorship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Freedom",
+          "count": 2
+        },
+        {
+          "form": "freedom",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "merit-based immigration",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a merit-based immigration system",
+          "count": 1
+        },
+        {
+          "form": "merit-based",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "chain migration",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "chain migration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "visa lottery",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the visa lottery",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "catch-and-release",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "catch-and-release",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nuclear deterrence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our nuclear arsenal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo Bay",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guantanamo Bay",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jerusalem",
       "type": "city",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jerusalem",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Second Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Right to Try",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the right to try",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "University of Virginia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the University of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Albuquerque Police Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Albuquerque Police Department",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -52,362 +52,906 @@
     {
       "name": "Martin Van Buren",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "M. VAN BUREN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "British Government",
+          "count": 3
+        },
+        {
+          "form": "British Provinces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maine",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Maine",
+          "count": 2
+        },
+        {
+          "form": "State of Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Independent Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "new system established by Congress for the safe-keeping of the public money",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "national bank",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Senate",
+          "count": 2
+        },
+        {
+          "form": "Federal Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        },
+        {
+          "form": "Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        },
+        {
+          "form": "Belgian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hannover",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hanoverian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole Indians",
       "type": "institution",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Seminoles",
+          "count": 2
+        },
+        {
+          "form": "Seminole Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cherokee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Paynes Landing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of Paynes Landing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of 1833",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act of 1833",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Jesup",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Jesup",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Taylor",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Taylor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Scott",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Scott",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Armistead",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Armistead",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Clinch",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Clinch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Eustis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Eustis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Gaines",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Gaines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Call",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Call",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General MacGrab",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General MacGrab",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major Dade",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major Dade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Thompson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Thompson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Wilkes",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lieutenant Wilkes",
+          "count": 2
+        },
+        {
+          "form": "Lieutenants Wilkes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Hudson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hudson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Kearney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Kearney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commander Aulick",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commander Aulick",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Fox",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Fox",
+          "count": 1
+        },
+        {
+          "form": "That minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "my immediate predecessor",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Territory",
       "type": "region",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 5
+        },
+        {
+          "form": "Territory of Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Constellation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "frigate Constellation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Boston",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "sloop of war Boston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Yorktown",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "sloop of war Yorktown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brig Dolphin",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "brig Dolphin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner Grampus",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "schooner Grampus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wilkes Exploring Expedition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "exploring expedition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "union of the States",
+          "count": 1
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Debt",
       "type": "concept",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "national debt",
+          "count": 6
+        },
+        {
+          "form": "public debt",
+          "count": 2
+        },
+        {
+          "form": "permanent debt",
+          "count": 3
+        },
+        {
+          "form": "permanent public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Payments",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 2
+        },
+        {
+          "form": "suspension of specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Constitution",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "African slave trade",
+          "count": 1
+        },
+        {
+          "form": "slave trade",
+          "count": 3
+        },
+        {
+          "form": "this traffic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New Zealand",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Zealand",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sandwich Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sandwich",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Superior",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Superior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake of the Woods",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake of the Woods",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sabine River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sabine River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Red River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 15
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 4
+        },
+        {
+          "form": "army",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republican government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 1
+        },
+        {
+          "form": "republican institutions",
+          "count": 1
+        },
+        {
+          "form": "political institutions like ours",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Panic of 1837",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "general suspension of specie payments by the banks",
+          "count": 1
+        },
+        {
+          "form": "revulsion in the commerce and business of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Governments",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "European Governments",
+          "count": 1
+        },
+        {
+          "form": "governments of foreign creditors",
+          "count": 1
+        },
+        {
+          "form": "subjects of European Governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Macedonia (ship)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Macectonian",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

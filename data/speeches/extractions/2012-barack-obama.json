@@ -88,342 +88,841 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 12
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "my Presidency",
+          "count": 1
+        },
+        {
+          "form": "my Republican predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "Members of Congress",
+          "count": 2
+        },
+        {
+          "form": "this Congress",
+          "count": 5
+        },
+        {
+          "form": "the Senate",
+          "count": 2
+        },
+        {
+          "form": "this Chamber",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Armed Forces",
       "type": "institution",
-      "mentions": 14
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "America's Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our troops",
+          "count": 2
+        },
+        {
+          "form": "our military",
+          "count": 1
+        },
+        {
+          "form": "military leaders",
+          "count": 1
+        },
+        {
+          "form": "the men and women in uniform",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Usama bin Laden",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Usama bin Laden",
+          "count": 1
+        },
+        {
+          "form": "bin Laden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 2
+        },
+        {
+          "form": "Al Qaida's top lieutenants",
+          "count": 1
+        },
+        {
+          "form": "Al Qaida operatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Taliban's",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Motors",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Motors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chrysler",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chrysler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ford",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ford",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Master Lock",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Master Lock",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Siemens",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Siemens",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Warren Buffett",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Warren Buffett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Coburn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tom Coburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Cordray",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Richard Cordray",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bob Gates",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bob Gates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hillary Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hillary Clinton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michelle Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Michelle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jill Biden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steve Jobs",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Steve Jobs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Bush's Defense Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Patton",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Patton's army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jackie Bray",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jackie Bray",
+          "count": 1
+        },
+        {
+          "form": "Jackie",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bryan Ritterby",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Bryan Ritterby",
+          "count": 1
+        },
+        {
+          "form": "Bryan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Muammar Qadhafi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Qadhafi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bashar al-Assad",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Asad regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 3
+        },
+        {
+          "form": "the Iraq war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel's security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Libya",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yemen",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Yemen",
+          "count": 1
+        },
+        {
+          "form": "Sana'a",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        },
+        {
+          "form": "Seoul",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burma",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wall Street",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Wall Street",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Main Street",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Main Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Veterans Affairs (VA)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "VA spending",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Consumer Financial Protection Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a watchdog in Richard Cordray",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "GI Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the GI bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dodd-Frank Wall Street Reform",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The new rules we passed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our health care law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buffett Rule",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Buffett rule",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the basic American promise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SEAL Team Six",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the SEAL team",
+          "count": 1
+        },
+        {
+          "form": "the SEALs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Energetx",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Energetx",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central Piedmont Community College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central Piedmont Community College",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Arab Spring",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a wave of change has washed across the Middle East and North Africa",
+          "count": 1
+        },
+        {
+          "form": "this incredible transformation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American middle class",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "middle class",
+          "count": 4
+        },
+        {
+          "form": "the strongest economy and middle class the world has ever known",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Internet",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Internet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 2
+        },
+        {
+          "form": "one Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 1
+        },
+        {
+          "form": "After World War II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Great Depression",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Great Depression",
+          "count": 1
+        },
+        {
+          "form": "a depression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hoover Dam",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hoover Dam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Golden Gate Bridge",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Golden Gate Bridge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrews Air Force Base",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrews Air Force Base",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

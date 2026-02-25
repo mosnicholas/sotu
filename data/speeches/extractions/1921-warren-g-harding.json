@@ -64,147 +64,418 @@
     {
       "name": "Warren G. Harding",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "MR. SPEAKER AND MEMBERS OF THE CONGRESS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of House and Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 1
+        },
+        {
+          "form": "America",
+          "count": 3
+        },
+        {
+          "form": "this Republic",
+          "count": 1
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Commission",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Tariff Commission",
+          "count": 2
+        },
+        {
+          "form": "this commission",
+          "count": 1
+        },
+        {
+          "form": "the board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Relief Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Relief Administration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 3
+        },
+        {
+          "form": "the Russian State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Government",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the government of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interior Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jones Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Jones Act",
+          "count": 1
+        },
+        {
+          "form": "the existing act",
+          "count": 1
+        },
+        {
+          "form": "the existing shipping law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Naval Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an International Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "normalcy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "normalcy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Republic",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Republic",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "the American merchant marine",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the American merchant marine",
+          "count": 2
+        },
+        {
+          "form": "an American merchant marine",
+          "count": 1
+        },
+        {
+          "form": "a merchant marine",
+          "count": 1
+        },
+        {
+          "form": "our merchant marine",
+          "count": 1
+        },
+        {
+          "form": "our shipping",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the farm bloc",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "political parties",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "political parties",
+          "count": 2
+        },
+        {
+          "form": "the political party",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "labor organizations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "labor organizations",
+          "count": 1
+        },
+        {
+          "form": "a labor organization",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "corporations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "corporations",
+          "count": 2
+        },
+        {
+          "form": "a corporation",
+          "count": 2
+        },
+        {
+          "form": "the corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the public domain",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the public domain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the budget system",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the budget system",
+          "count": 1
+        },
+        {
+          "form": "the first budget",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the awful World War",
+          "count": 1
+        },
+        {
+          "form": "war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Volga",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Valley of the Volga",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "cooperative marketing",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "cooperative marketing programs",
+          "count": 1
+        },
+        {
+          "form": "the cooperative marketing programs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Chief Executive",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Chief Executive",
+          "count": 2
+        },
+        {
+          "form": "the Executive",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Federal Treasury",
+          "count": 1
+        },
+        {
+          "form": "the Public Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Speaker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "MR. SPEAKER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American valuation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "American valuation",
+          "count": 2
+        },
+        {
+          "form": "proclaimed American valuation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nontaxable bonds",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "nontaxable bonds",
+          "count": 1
+        },
+        {
+          "form": "nontaxable investment",
+          "count": 1
+        },
+        {
+          "form": "nontaxable securities",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

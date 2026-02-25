@@ -56,177 +56,483 @@
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MADISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Decatur",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commodore Decatur",
+          "count": 1
+        },
+        {
+          "form": "the American commander",
+          "count": 1
+        },
+        {
+          "form": "he",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Commodore Bainbridge",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commodore Bainbridge",
+          "count": 1
+        },
+        {
+          "form": "the chief in command of the expedition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regency of Algiers",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Regency of Algiers",
+          "count": 1
+        },
+        {
+          "form": "the port of Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dey of Algiers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regency of Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Regencies of Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regency of Tripoli",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "of Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        },
+        {
+          "form": "the treaty of peace with Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the legislative authority",
+          "count": 1
+        },
+        {
+          "form": "the guardians of the public welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American Navy",
+          "count": 1
+        },
+        {
+          "form": "our Navy",
+          "count": 1
+        },
+        {
+          "form": "the ships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American Army",
+          "count": 1
+        },
+        {
+          "form": "the Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "State banks",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National bank",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a national bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quartermaster Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Quartermaster",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissary Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commissary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordnance Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ordnance departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the several tribes",
+          "count": 1
+        },
+        {
+          "form": "The Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "the other tribes",
+          "count": 1
+        },
+        {
+          "form": "the more distant tribes or parts of tribes",
+          "count": 1
+        },
+        {
+          "form": "the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary cruisers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary cruisers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury notes",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "National debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 1
+        },
+        {
+          "form": "the public debt",
+          "count": 3
+        },
+        {
+          "form": "the debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "our extended confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American manufactures",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "manufactures",
+          "count": 2
+        },
+        {
+          "form": "manufacturing establishments",
+          "count": 1
+        },
+        {
+          "form": "manufacturing industry",
+          "count": 1
+        },
+        {
+          "form": "particular manufactures",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a superintending Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Detroit",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Detroit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "that sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the war",
+          "count": 3
+        },
+        {
+          "form": "the late war",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Army Register",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Army Register",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

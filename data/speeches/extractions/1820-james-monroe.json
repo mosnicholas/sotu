@@ -64,312 +64,755 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 16
+        },
+        {
+          "form": "our country",
+          "count": 2
+        },
+        {
+          "form": "this Government",
+          "count": 3
+        },
+        {
+          "form": "the nation",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 5
+        },
+        {
+          "form": "the Government of Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "the Government of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Emperor of Russia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "the last session of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adams-Onís Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cortes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cortes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress of Angostura",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congress of Angostura",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Province of East Florida",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Province of East Florida",
+          "count": 1
+        },
+        {
+          "form": "Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Grenada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Indies",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the West Indies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the powers on the coast of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic coast",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Atlantic coast",
+          "count": 1
+        },
+        {
+          "form": "our Atlantic frontier",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arkansas River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Pontchartrain",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Pontchartrain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belle Point",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belle Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council Bluffs",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Council Bluffs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Green Bay",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Green Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mobile Point",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mobile Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dauphin Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dauphin Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Old Point Comfort",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Old Point Comfort",
+          "count": 1
+        },
+        {
+          "form": "the Old Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the James River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chesapeake Bay",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Washington",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delaware River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Delaware",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Diamond",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Diamond",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York harbor",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the harbor of NY",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boston",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Boston",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Baltimore",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Baltimore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norfolk",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norfolk",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charleston",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Charleston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Niagara",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Carolina",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cape Fear",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cape Fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the coast of Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "our happy Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a National Government",
+          "count": 1
+        },
+        {
+          "form": "the Government of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State governments",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Author of All Good",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Author of All Good",
+          "count": 1
+        },
+        {
+          "form": "our All-merciful Creator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Indians",
+          "count": 1
+        },
+        {
+          "form": "those tribes",
+          "count": 2
+        },
+        {
+          "form": "the several tribes",
+          "count": 1
+        },
+        {
+          "form": "them",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave trade",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "that disgraceful traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madrid",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi stock",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mississippi stock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of 1812 (Spain)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the constitution of 1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -88,222 +88,548 @@
     {
       "name": "Warren G. Harding",
       "type": "person",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Harding",
+          "count": 1
+        },
+        {
+          "form": "him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 10
+        },
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "last Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the League of Nations",
+          "count": 2
+        },
+        {
+          "form": "the League",
+          "count": 2
+        },
+        {
+          "form": "covenant of the League of Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Permanent Court of International Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Permanent Court of International Justice",
+          "count": 1
+        },
+        {
+          "form": "The court",
+          "count": 1
+        },
+        {
+          "form": "such a court",
+          "count": 1
+        },
+        {
+          "form": "a permanent World Court of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Hague Tribunal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Hague Tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 5
+        },
+        {
+          "form": "that great people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet regime",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "another regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Mellon",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Budget System",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Budget System",
+          "count": 1
+        },
+        {
+          "form": "a Budget System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railroad Labor Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Labor Board",
+          "count": 1
+        },
+        {
+          "form": "the Labor Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Investigation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Investigation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Trade Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Trade Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coast Card",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Shipping Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Civil Service Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Finance Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Finance Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Howard University",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Howard University",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Legion",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The American Legion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mixed Claims Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mixed Claims Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coal Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coal Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 2
+        },
+        {
+          "form": "Post. Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscle Shoals",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Muscle Shoals",
+          "count": 1
+        },
+        {
+          "form": "this property",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Monroe doctrine",
+          "count": 1
+        },
+        {
+          "form": "This principle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prohibition amendment",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The prohibition amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "tariff law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The present tariff law",
+          "count": 1
+        },
+        {
+          "form": "the present law",
+          "count": 1
+        },
+        {
+          "form": "The present law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American citizenship",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "good citizenship",
+          "count": 2
+        },
+        {
+          "form": "American citizenship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "the Czar",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Czar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the newly formed Republic of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judicial Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Judicial Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

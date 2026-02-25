@@ -80,262 +80,670 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 12
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 2
+        },
+        {
+          "form": "this body",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vice President Biden",
+          "count": 1
+        },
+        {
+          "form": "Joe",
+          "count": 1
+        },
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paul Ryan",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 2
+        },
+        {
+          "form": "Speaker Ryan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lincoln",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Martin Luther King Jr.",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. King",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pope Francis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Holiness Pope Francis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ISIL",
       "type": "institution",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "ISIL",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Osama bin Laden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Usama bin Laden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 15
+      "mentions": 43,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 33
+        },
+        {
+          "form": "the United States of America",
+          "count": 4
+        },
+        {
+          "form": "United States of America",
+          "count": 1
+        },
+        {
+          "form": "this country",
+          "count": 3
+        },
+        {
+          "form": "the country",
+          "count": 1
+        },
+        {
+          "form": "this incredible country of ours",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 2
+        },
+        {
+          "form": "a nuclear-armed Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Moscow",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "Beijing",
+          "count": 1
+        },
+        {
+          "form": "a Chinese economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        },
+        {
+          "form": "Cuban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "No Child Left Behind",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "No Child Left Behind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trans-Pacific Partnership",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Trans-Pacific Partnership",
+          "count": 1
+        },
+        {
+          "form": "TPP",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institutes of Health",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Institutes of Health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wall Street",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wall Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guantanamo",
+          "count": 1
+        },
+        {
+          "form": "the prison at Guantanamo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Edison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thomas Edison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wright Brothers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wright Brothers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington Carver",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington Carver",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grace Hopper",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Grace Hopper",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Katherine Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Katherine Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sally Ride",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sally Ride",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 1
+        },
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 4
+        },
+        {
+          "form": "our brand of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American exceptionalism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our uniquely American belief",
+          "count": 1
+        },
+        {
+          "form": "American leadership",
+          "count": 3
+        },
+        {
+          "form": "American strength",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Climate change",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "climate change",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Middle class",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Middle class families",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ebola",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ebola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HIV/AIDS",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "HIV/AIDS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Malaria",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "malaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sputnik",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sputnik",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Silicon Valley",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Silicon Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yemen",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benghazi",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Benghazi",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

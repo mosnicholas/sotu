@@ -44,207 +44,521 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 12
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cordell Hull",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. Hull",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Churchill",
+          "count": 1
+        },
+        {
+          "form": "Prime Minister Churchill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joseph Stalin",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Marshal Stalin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chiang Kai-shek",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Generalissimo Chiang Kai-shek",
+          "count": 1
+        },
+        {
+          "form": "the Generalissimo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin Franklin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Benjamin Franklin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 11
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maritime Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Maritime Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Zealand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Zealand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Service Law",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "national service",
+          "count": 6
+        },
+        {
+          "form": "a national service law",
+          "count": 2
+        },
+        {
+          "form": "a National Service Law",
+          "count": 1
+        },
+        {
+          "form": "national service act",
+          "count": 1
+        },
+        {
+          "form": "this win-the-war measure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stabilization Statute of October 1942",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the stabilization statute of October, 1942",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Economic Bill of Rights",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a second Bill of Rights",
+          "count": 1
+        },
+        {
+          "form": "this economic bill of rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isolationism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ostrich isolationism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fascism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fascism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "selective service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        },
+        {
+          "form": "the Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bill of Rights",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a second Bill of Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the first World War",
+          "count": 1
+        },
+        {
+          "form": "the last war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Moscow Conference",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Moscow",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cairo Conference",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cairo",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Tehran Conference",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Teheran",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Stalingrad",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Stalingrad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunisia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunisia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Between the States",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our War Between the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our War of 1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Revolution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our war of the Revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Security",
       "type": "concept",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Security",
+          "count": 1
+        },
+        {
+          "form": "security",
+          "count": 5
+        },
+        {
+          "form": "economic security",
+          "count": 2
+        },
+        {
+          "form": "social security",
+          "count": 1
+        },
+        {
+          "form": "moral security",
+          "count": 1
+        },
+        {
+          "form": "national security",
+          "count": 1
+        },
+        {
+          "form": "physical security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Fear",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Want",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from want",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

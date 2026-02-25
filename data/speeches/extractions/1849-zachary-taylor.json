@@ -76,342 +76,962 @@
     {
       "name": "Zachary Taylor",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Z. TAYLOR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 18
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 20
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "a Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "German Empire",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the German Empire",
+          "count": 3
+        },
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Kingdom of Prussia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 3
+        },
+        {
+          "form": "independent Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the island of Cuba",
+          "count": 2
+        },
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 5
+        },
+        {
+          "form": "the Republic of Mexico",
+          "count": 1
+        },
+        {
+          "form": "Mexican",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New Granada (Colombia)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 3
+        },
+        {
+          "form": "the Government of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Republic of Venezuela",
+          "count": 1
+        },
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "Venezuelan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 4
+        },
+        {
+          "form": "the State of Nicaragua",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of the Papal States",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Papal States",
+          "count": 1
+        },
+        {
+          "form": "Rome",
+          "count": 2
+        },
+        {
+          "form": "those States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 17
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Oregon",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Sandwich Islands (Hawaii)",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Sandwich Islands",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        },
+        {
+          "form": "those islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 2
+        },
+        {
+          "form": "the late treaty with Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of April 20, 1818 (Neutrality Act)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of Congress of the 20th of April, 1818",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of March 1, 1817 (Navigation Reciprocity)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of the 1st of March, 1817",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of August 14, 1848 (California/Oregon postal provision)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress passed August 14, 1848",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1849 (Census Board)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of the 3d of March, 1849",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of 1845 (Postal Rate Reduction)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The act of 1845 reducing postage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of the Interior",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        },
+        {
+          "form": "the home department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 4
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 3
+        },
+        {
+          "form": "the Navy",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the post-office departments",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "Treasury notes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Bureau of Topographical Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Topographical Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George W. Hopkins",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hon. George W. Hopkins",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Donelson (Andrew Jackson Donelson)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Donelson",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "the first and most illustrious of my predecessors",
+          "count": 1
+        },
+        {
+          "form": "him whose immortal name it bears",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        },
+        {
+          "form": "this Union",
+          "count": 2
+        },
+        {
+          "form": "the Union of the States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Neutrality (American foreign policy principle)",
       "type": "concept",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "neutral",
+          "count": 3
+        },
+        {
+          "form": "neutrality",
+          "count": 3
+        },
+        {
+          "form": "neutral obligations",
+          "count": 1
+        },
+        {
+          "form": "neutral position",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Magyar Patriots",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Magyar patriots",
+          "count": 1
+        },
+        {
+          "form": "the struggling Magyars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African Slave Trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "this trade",
+          "count": 1
+        },
+        {
+          "form": "that barbarous traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Panama",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus at Panama",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Tehuantepec",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Tehuantepec",
+          "count": 1
+        },
+        {
+          "form": "Tehuantepec",
+          "count": 2
+        },
+        {
+          "form": "the Isthmus at Tehuantepec",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Frankfort-on-the-Main",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Frankfort-on-the-Main",
+          "count": 1
+        },
+        {
+          "form": "Frankfort",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sub-treasury System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the subtreasury system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schleswig-Holstein War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Schleswig-Holstein war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the city of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Francisco",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "San Francisco",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Panama Railroad",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proposed railroad across the Isthmus at Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "a ship canal through the territory of that State",
+          "count": 1
+        },
+        {
+          "form": "the canal",
+          "count": 3
+        },
+        {
+          "form": "such a canal",
+          "count": 1
+        },
+        {
+          "form": "this great interoceanic communication",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transcontinental Railroad",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a railroad",
+          "count": 2
+        },
+        {
+          "form": "a line of communication",
+          "count": 1
+        },
+        {
+          "form": "such a road",
+          "count": 1
+        },
+        {
+          "form": "the work",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence (Divine)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a kind Providence",
+          "count": 1
+        },
+        {
+          "form": "Him who rules the destinies of nations",
+          "count": 1
+        },
+        {
+          "form": "the Almighty",
+          "count": 1
+        },
+        {
+          "form": "overruling Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 9
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italian States",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Italian States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio de Janeiro",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rio de Janeiro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Washington City (D.C.)",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the city of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lisbon",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lisbon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caracas",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Caracas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bogota",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bogota",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

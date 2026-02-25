@@ -48,152 +48,440 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 24
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 22
+        },
+        {
+          "form": "the Government of Spain",
+          "count": 4
+        },
+        {
+          "form": "Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 30
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 29
+        },
+        {
+          "form": "United States",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Adams-Onís Treaty (Treaty of Amity, Settlement, and Limits)",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 37,
+      "referredAs": [
+        {
+          "form": "the treaty",
+          "count": 33
+        },
+        {
+          "form": "a treaty of amity, settlement, and limits",
+          "count": 1
+        },
+        {
+          "form": "the late treaty",
+          "count": 1
+        },
+        {
+          "form": "this last treaty",
+          "count": 1
+        },
+        {
+          "form": "the last treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "the Imperial Government of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chili",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        },
+        {
+          "form": "the Province of Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        },
+        {
+          "form": "the treaty of peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commercial Convention between the United States and Great Britain (1818)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the commercial convention between the United States and Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the convention concluded on [1818-10-20]",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Oliver Hazard Perry",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Perry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spanish colonies in the Americas",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Spanish Provinces",
+          "count": 1
+        },
+        {
+          "form": "the colonies",
+          "count": 2
+        },
+        {
+          "form": "the Provinces",
+          "count": 1
+        },
+        {
+          "form": "these Provinces",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Neutrality",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "neutrality",
+          "count": 2
+        },
+        {
+          "form": "an impartial neutrality",
+          "count": 1
+        },
+        {
+          "form": "a strict neutrality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Honor",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our national honor",
+          "count": 1
+        },
+        {
+          "form": "the honor of the nation",
+          "count": 1
+        },
+        {
+          "form": "our national character",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Domestic Manufactures",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "domestic manufactures",
+          "count": 2
+        },
+        {
+          "form": "our domestic manufacturers",
+          "count": 1
+        },
+        {
+          "form": "our manufacturing establishments",
+          "count": 1
+        },
+        {
+          "form": "these establishments",
+          "count": 2
+        },
+        {
+          "form": "the domestic manufacturer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Payments",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Capitol",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Capitol",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the squadron heretofore stationed in the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "that trade",
+          "count": 1
+        },
+        {
+          "form": "a commerce so disgraceful to the civilized world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Engineers and Naval Officers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Board, consisting of engineers and naval officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "La Plata Provinces",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the La Plata",
+          "count": 1
+        },
+        {
+          "form": "the Provinces north of the La Plata bordering on it",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

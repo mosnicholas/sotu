@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import type {
   SpeechExtraction,
   ThemeTaxonomy,
@@ -10,7 +10,6 @@ interface SpeechSidebarProps {
   taxonomy: ThemeTaxonomy | null;
   themeMatrix: SpeechThemeMatrix | null;
   speechId: string;
-  rawText?: string;
   onEntityClick?: (entityName: string) => void;
   onThemeClick?: (themeId: string) => void;
 }
@@ -170,20 +169,11 @@ function RhetoricalArc({
 
 // ---- Main Sidebar Component ---------------------------------------------
 
-/** Count case-insensitive occurrences of a name in text. */
-function countOccurrences(text: string, name: string): number {
-  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const regex = new RegExp(escaped, 'gi');
-  const matches = text.match(regex);
-  return matches ? matches.length : 0;
-}
-
 export function SpeechSidebar({
   extraction,
   taxonomy,
   themeMatrix,
   speechId,
-  rawText,
   onEntityClick,
   onThemeClick: _onThemeClick,
 }: SpeechSidebarProps) {
@@ -214,25 +204,17 @@ export function SpeechSidebar({
     return [];
   }, [themeMatrix, speechId, taxonomy, extraction]);
 
-  // Count actual text occurrences for each entity, preserve AI's broader ref count
+  // Sort entities by mention count, take top 15
   const topEntities = useMemo(() => {
     if (!extraction?.entities.length) return [];
-    const lowerText = rawText?.toLowerCase() ?? '';
-    return extraction.entities
-      .map((entity) => {
-        const directCount = rawText
-          ? countOccurrences(lowerText, entity.name.toLowerCase())
-          : entity.mentions;
-        return {
-          ...entity,
-          directCount,
-          aiRefCount: entity.mentions,
-        };
-      })
-      .filter((e) => e.directCount > 0 || e.aiRefCount > 0)
-      .sort((a, b) => (b.directCount || b.aiRefCount) - (a.directCount || a.aiRefCount))
+    return [...extraction.entities]
+      .filter((e) => e.mentions > 0)
+      .sort((a, b) => b.mentions - a.mentions)
       .slice(0, 15);
-  }, [extraction, rawText]);
+  }, [extraction]);
+
+  // Track which entity's referredAs breakdown is expanded
+  const [expandedEntity, setExpandedEntity] = useState<string | null>(null);
 
   if (!extraction) return null;
 
@@ -291,46 +273,65 @@ export function SpeechSidebar({
           <h3 className="speech-sidebar-title">Key Entities</h3>
           <div className="speech-sidebar-entities">
             {topEntities.map((entity) => {
-              const hasIndirect = entity.aiRefCount > entity.directCount;
-              const indirectCount = entity.aiRefCount - entity.directCount;
+              const hasRefs = entity.referredAs && entity.referredAs.length > 0;
+              const isExpanded = expandedEntity === entity.name;
               return (
-                <div
-                  key={entity.name}
-                  className={`speech-sidebar-entity ${onEntityClick ? 'speech-sidebar-entity--clickable' : ''}`}
-                  role={onEntityClick ? 'button' : undefined}
-                  tabIndex={onEntityClick ? 0 : undefined}
-                  onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}
-                  onKeyDown={onEntityClick ? (e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                      e.preventDefault();
-                      onEntityClick(entity.name);
-                    }
-                  } : undefined}
-                  title={onEntityClick ? `View "${entity.name}" in The Web` : undefined}
-                >
-                  <span className="speech-sidebar-entity-name">
-                    <span
-                      className="speech-sidebar-entity-type"
-                      style={{
-                        backgroundColor:
-                          ENTITY_TYPE_COLORS[entity.type] ?? 'var(--color-text-tertiary)',
-                      }}
-                    />
-                    <span className="speech-sidebar-entity-label">{entity.name}</span>
-                  </span>
-                  <span className="speech-sidebar-entity-counts">
-                    <span className="speech-sidebar-entity-count">
-                      {entity.directCount}
-                    </span>
-                    {hasIndirect && (
+                <div key={entity.name} className="speech-sidebar-entity-group">
+                  <div
+                    className={`speech-sidebar-entity ${onEntityClick ? 'speech-sidebar-entity--clickable' : ''}`}
+                    role={onEntityClick ? 'button' : undefined}
+                    tabIndex={onEntityClick ? 0 : undefined}
+                    onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}
+                    onKeyDown={onEntityClick ? (e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        onEntityClick(entity.name);
+                      }
+                    } : undefined}
+                    title={onEntityClick ? `View "${entity.name}" in The Web` : undefined}
+                  >
+                    <span className="speech-sidebar-entity-name">
                       <span
-                        className="speech-sidebar-entity-indirect"
-                        title={`~${indirectCount} indirect references (pronouns, titles, etc.)`}
-                      >
-                        +{indirectCount}
+                        className="speech-sidebar-entity-type"
+                        style={{
+                          backgroundColor:
+                            ENTITY_TYPE_COLORS[entity.type] ?? 'var(--color-text-tertiary)',
+                        }}
+                      />
+                      <span className="speech-sidebar-entity-label">{entity.name}</span>
+                    </span>
+                    <span className="speech-sidebar-entity-counts">
+                      <span className="speech-sidebar-entity-count">
+                        {entity.mentions}
                       </span>
-                    )}
-                  </span>
+                      {hasRefs && (
+                        <button
+                          className={`speech-sidebar-entity-expand ${isExpanded ? 'speech-sidebar-entity-expand--open' : ''}`}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setExpandedEntity(isExpanded ? null : entity.name);
+                          }}
+                          aria-label={isExpanded ? 'Collapse references' : 'Show references'}
+                        >
+                          &#9662;
+                        </button>
+                      )}
+                    </span>
+                  </div>
+                  {hasRefs && isExpanded && (
+                    <div className="speech-sidebar-entity-refs">
+                      {entity.referredAs!.map((ref) => (
+                        <div key={ref.form} className="speech-sidebar-entity-ref">
+                          <span className="speech-sidebar-entity-ref-form">
+                            &ldquo;{ref.form}&rdquo;
+                          </span>
+                          <span className="speech-sidebar-entity-ref-count">
+                            {ref.count}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
               );
             })}

@@ -88,317 +88,847 @@
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madam Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mike Pence",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Dwight D. Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joseph Reilly",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Private First Class Joseph Reilly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Irving Locker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Staff Sergeant Irving Locker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Herman Zeitchik",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Herman Zeitchik",
+          "count": 1
+        },
+        {
+          "form": "Sergeant Herman Zeitchik",
+          "count": 1
+        },
+        {
+          "form": "Herman",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Buzz Aldrin",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Buzz Aldrin",
+          "count": 1
+        },
+        {
+          "form": "Buzz",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alice Johnson",
       "type": "person",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Alice Johnson",
+          "count": 1
+        },
+        {
+          "form": "Alice",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Matthew Charles",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Matthew Charles",
+          "count": 1
+        },
+        {
+          "form": "Matthew",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Debra Bissell",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Debra Bissell",
+          "count": 1
+        },
+        {
+          "form": "Debra",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gerald Bissell",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gerald",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sharon Bissell",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sharon",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Elvin Hernandez",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Elvin",
+          "count": 3
+        },
+        {
+          "form": "ICE Special Agent Elvin Hernandez",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grace Eline",
       "type": "person",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Grace Eline",
+          "count": 1
+        },
+        {
+          "form": "Grace",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Kim Jong Un",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kim Jong Un",
+          "count": 1
+        },
+        {
+          "form": "Chairman Kim",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Juan Guaidó",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Juan Guaidó",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicolás Maduro",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Maduro regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Xi Jinping",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Xi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Wibberley",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tom Wibberley",
+          "count": 1
+        },
+        {
+          "form": "Tom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Craig Wibberley",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Navy Seaman Craig Wibberley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Timothy Matson",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "SWAT Officer Timothy Matson",
+          "count": 1
+        },
+        {
+          "form": "Timothy",
+          "count": 1
+        },
+        {
+          "form": "Officer Matson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judah Samet",
       "type": "person",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Judah Samet",
+          "count": 2
+        },
+        {
+          "form": "Judah",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Joshua Kaufman",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Joshua Kaufman",
+          "count": 1
+        },
+        {
+          "form": "Joshua",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Melania Trump",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Melania",
+          "count": 1
+        },
+        {
+          "form": "the First Lady of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 15
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "Members of Congress",
+          "count": 2
+        },
+        {
+          "form": "the last Congress",
+          "count": 1
+        },
+        {
+          "form": "a new Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ICE (Immigration and Customs Enforcement)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "ICE",
+          "count": 3
+        },
+        {
+          "form": "ICE Special Agent",
+          "count": 1
+        },
+        {
+          "form": "ICE officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        },
+        {
+          "form": "our NATO Allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Military",
       "type": "institution",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our military",
+          "count": 1
+        },
+        {
+          "form": "the United States military",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First Step Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the First Step Act",
+          "count": 2
+        },
+        {
+          "form": "First Step Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USMCA (U.S.-Mexico-Canada Agreement)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our new U.S.-Mexico-Canada Agreement",
+          "count": 1
+        },
+        {
+          "form": "the USMCA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NAFTA",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NAFTA",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "INF Treaty (Intermediate-Range Nuclear Forces Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Intermediate-Range Nuclear Forces Treaty",
+          "count": 1
+        },
+        {
+          "form": "INF Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran Nuclear Deal (JCPOA)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the disastrous Iran nuclear deal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Obamacare (Affordable Care Act)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Obamacare individual mandate penalty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "VA Accountability Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "VA Accountability",
+          "count": 1
+        },
+        {
+          "form": "historic VA reforms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Reciprocal Trade Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Reciprocal Trade Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apollo 11",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Apollo 11",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        },
+        {
+          "form": "the radical regime in Iran",
+          "count": 1
+        },
+        {
+          "form": "this corrupt dictatorship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexican cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taliban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "MS-13",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "MS-13",
+          "count": 2
+        },
+        {
+          "form": "The savage gang, MS-13",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ISIS",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ISIS",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "American Freedom",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "American freedom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Socialism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "socialism",
+          "count": 2
+        },
+        {
+          "form": "socialist policies",
+          "count": 1
+        },
+        {
+          "form": "a socialist country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Greatness",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "greatness",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Illegal Immigration",
       "type": "concept",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "illegal immigration",
+          "count": 3
+        },
+        {
+          "form": "mass illegal immigration",
+          "count": 1
+        },
+        {
+          "form": "illegal crossings",
+          "count": 2
+        },
+        {
+          "form": "illegal border crossings",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Southern Border",
       "type": "region",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "our southern border",
+          "count": 3
+        },
+        {
+          "form": "our very dangerous southern border",
+          "count": 2
+        },
+        {
+          "form": "the southern border",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "D-Day / Normandy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "D-day",
+          "count": 3
+        },
+        {
+          "form": "the beaches of Normandy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Cole",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the USS Cole",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tree of Life Synagogue",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tree of Life synagogue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dachau",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dachau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "St. Jude's Children's Hospital",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Jude's Children's Hospital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jerusalem",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jerusalem",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The American Embassy in Jerusalem",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Embassy in Jerusalem",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

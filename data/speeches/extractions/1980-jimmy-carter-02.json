@@ -64,222 +64,572 @@
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 32
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Soviet Union",
+          "count": 19
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 4
+        },
+        {
+          "form": "Iranian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 18
+      "mentions": 36,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 10
+        },
+        {
+          "form": "United States of America",
+          "count": 3
+        },
+        {
+          "form": "America",
+          "count": 13
+        },
+        {
+          "form": "our Nation",
+          "count": 6
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "our own country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        },
+        {
+          "form": "Members of the 96th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "OPEC",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "OPEC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT I",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "SALT I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT II",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "SALT II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw Pact",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Warsaw Pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Alliance",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic Alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Selective Service System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Olympic Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Olympic Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Armed Forces",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "America's Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our volunteer forces",
+          "count": 1
+        },
+        {
+          "form": "U.S. military forces",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 1
+        },
+        {
+          "form": "an Olympic team",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Walter Lippmann",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Walter Lippmann",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persian Gulf",
       "type": "region",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Persian Gulf",
+          "count": 3
+        },
+        {
+          "form": "Persian Gulf region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 6
+        },
+        {
+          "form": "Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Indian Ocean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Straits of Hormuz",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Straits of Hormuz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Bank",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the West Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gaza",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gaza",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinai",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sinai",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carter Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "An attempt by any outside force to gain control of the Persian Gulf region will be regarded as an assault on the vital interests of the United States of America, and such an assault will be repelled by any means necessary, including military force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "containment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "containment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "détente",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 2
+        },
+        {
+          "form": "one indivisible union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "human rights",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "human rights",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "nuclear arms race",
       "type": "concept",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the nuclear arms race",
+          "count": 1
+        },
+        {
+          "form": "nuclear weapons",
+          "count": 2
+        },
+        {
+          "form": "nuclear war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "equal rights for all citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Five Year Defense Program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Five Year Defense Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Third World",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Third World",
+          "count": 1
+        },
+        {
+          "form": "developing nations",
+          "count": 1
+        },
+        {
+          "form": "the developing world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Islam / Moslem world",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Moslem world",
+          "count": 1
+        },
+        {
+          "form": "Islamic",
+          "count": 2
+        },
+        {
+          "form": "Islam",
+          "count": 1
+        },
+        {
+          "form": "Moslem countries",
+          "count": 1
+        },
+        {
+          "form": "any Islamic nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuban missile crisis",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cuban missile crisis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second World War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Second World War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Korean War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "synthetic fuels",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "synthetic fuels",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "solar power",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "solar power",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

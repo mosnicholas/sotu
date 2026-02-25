@@ -68,372 +68,952 @@
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Madam Speaker",
+          "count": 4
+        },
+        {
+          "form": "Nancy",
+          "count": 1
+        },
+        {
+          "form": "his only daughter",
+          "count": 1
+        },
+        {
+          "form": "Speaker of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas D'Alesandro Jr.",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Congressman Thomas D'Alesandro, Jr.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tim Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Tim Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charlie Norwood",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Congressman Charlie Norwood",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Zarqawi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late terrorist Zarqawi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Usama bin Laden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Usama bin Laden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pierre Gemayel",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pierre Gemayel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dikembe Mutombo",
       "type": "person",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Dikembe Mutombo",
+          "count": 1
+        },
+        {
+          "form": "Dikembe",
+          "count": 2
+        },
+        {
+          "form": "Mutombo",
+          "count": 1
+        },
+        {
+          "form": "this good-hearted man",
+          "count": 1
+        },
+        {
+          "form": "this son of the Congo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Thompson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Coach John Thompson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Julie Aigner-Clark",
       "type": "person",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Julie Aigner-Clark",
+          "count": 1
+        },
+        {
+          "form": "Julie",
+          "count": 4
+        },
+        {
+          "form": "this talented business entrepreneur and generous social entrepreneur",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Walsh",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Walsh",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wesley Autrey",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Wesley Autrey",
+          "count": 1
+        },
+        {
+          "form": "Wesley",
+          "count": 2
+        },
+        {
+          "form": "a brave and humble man like Wesley Autrey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tommy Rieman",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tommy Rieman",
+          "count": 1
+        },
+        {
+          "form": "Sergeant Rieman",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaeda",
       "type": "institution",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Hezbollah",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hizballah",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Taliban",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "the United States Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United States Army",
+          "count": 1
+        },
+        {
+          "form": "active Army",
+          "count": 1
+        },
+        {
+          "form": "Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Marine Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Marine Corps",
+          "count": 1
+        },
+        {
+          "form": "marines",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        },
+        {
+          "form": "the U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        },
+        {
+          "form": "the Alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Health and Human Services",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Health and Human Services",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Border Patrol",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Border Patrol",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgetown University",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgetown University",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baby Einstein Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Baby Einstein Company",
+          "count": 1
+        },
+        {
+          "form": "Baby Einstein",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Walt Disney Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Walt Disney Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Center for Missing and Exploited Children",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Center for Missing and Exploited Children",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "No Child Left Behind Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the No Child Left Behind Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Strategic Petroleum Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Strategic Petroleum Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Millennium Challenge Account",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Millennium Challenge Account",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency Plan for AIDS Relief (PEPFAR)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emergency Plan for AIDS Relief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Choices grants",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Affordable Choices grants",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 28
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 20
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 4
+        },
+        {
+          "form": "the regime in Iran",
+          "count": 1
+        },
+        {
+          "form": "the regime in Tehran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jordan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jordan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saudi Arabia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Saudi Arabia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belarus",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belarus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burma",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Korean Peninsula free of nuclear weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Republic of Congo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestinian state",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a democratic Palestinian state",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the war on terror",
+          "count": 3
+        },
+        {
+          "form": "the War on Terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy promotion",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the cause of liberty",
+          "count": 1
+        },
+        {
+          "form": "the cause of freedom",
+          "count": 1
+        },
+        {
+          "form": "brave voices for democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom and liberty",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "freedom",
+          "count": 3
+        },
+        {
+          "form": "our freedoms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Islamist radical movement",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Islamist radical movement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sectarian violence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "sectarian violence",
+          "count": 1
+        },
+        {
+          "form": "sectarian rage and reprisal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American character",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the character of our people",
+          "count": 1
+        },
+        {
+          "form": "the spirit and character of America",
+          "count": 1
+        },
+        {
+          "form": "the great enterprising spirit of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Global climate change",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "global climate change",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Quartet",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Quartet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cedar Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cedar Revolution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Golden Mosque of Samarra",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Golden Mosque of Samarra",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "September 11 attacks",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "9/11",
+          "count": 2
+        },
+        {
+          "form": "September the 11th",
+          "count": 2
+        },
+        {
+          "form": "that September morning",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sunni extremists",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sunni extremists",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Shi'a extremists",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Shi'a extremists",
+          "count": 2
+        },
+        {
+          "form": "Radical Shi'a elements",
+          "count": 1
+        },
+        {
+          "form": "Iraqi Shi'a",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anbar Province",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Anbar Province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baghdad",
       "type": "city",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Baghdad",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Silver Star",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Silver Star",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the EU",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

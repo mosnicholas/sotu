@@ -72,227 +72,653 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "French",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "British",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "ancient Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sec of War",
+          "count": 1
+        },
+        {
+          "form": "Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 7
+        },
+        {
+          "form": "Sec of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point Military Academy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Military Academy",
+          "count": 2
+        },
+        {
+          "form": "Academy at West Point",
+          "count": 1
+        },
+        {
+          "form": "this institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff of 1816",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "tariff of 1816",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act concerning navigation (May 6 session)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "act of the last session of the 6th of May, concerning navigation",
+          "count": 1
+        },
+        {
+          "form": "act of the last session above recited",
+          "count": 1
+        },
+        {
+          "form": "act of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act to abolish United States trading establishments",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "An act to abolish the United States trading establishments",
+          "count": 1
+        },
+        {
+          "form": "act of the last session",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act regulating the staff of the Army (1818)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "An act regulating the staff of the Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cumberland Road",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Cumberland road",
+          "count": 1
+        },
+        {
+          "form": "the road",
+          "count": 3
+        },
+        {
+          "form": "This road",
+          "count": 1
+        },
+        {
+          "form": "This great work",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia (Alexander I)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Imperial Majesty the Emperor of Russia",
+          "count": 1
+        },
+        {
+          "form": "His Imperial Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Parliament",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "British Parliament",
+          "count": 1
+        },
+        {
+          "form": "act of Parliament",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ordnance Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ordnance Dep't",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Post Office Dep't",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First Comptroller of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "first Comptroller of the Treasury",
+          "count": 1
+        },
+        {
+          "form": "the Comptroller",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sec of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sec of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Territory",
       "type": "region",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "FL",
+          "count": 1
+        },
+        {
+          "form": "Florida",
+          "count": 1
+        },
+        {
+          "form": "that Territory",
+          "count": 2
+        },
+        {
+          "form": "the Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean Squadron",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "squadrons on the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 3
+        },
+        {
+          "form": "liberties",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Union",
+          "count": 6
+        },
+        {
+          "form": "our Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Free Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free governments",
+          "count": 1
+        },
+        {
+          "form": "free people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "neutral position",
+          "count": 1
+        },
+        {
+          "form": "neutral powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes of Florida",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Indians who inhabit that Territory",
+          "count": 1
+        },
+        {
+          "form": "those Indians",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pensacola",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pensacola",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Independent governments of South America",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "independent governments south of the United States in this hemisphere",
+          "count": 1
+        },
+        {
+          "form": "those governments",
+          "count": 1
+        },
+        {
+          "form": "independent governments, her late Provinces, in this hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Piracy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "piracy",
+          "count": 2
+        },
+        {
+          "form": "piratical practice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "slave trade",
+          "count": 1
+        },
+        {
+          "form": "that trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 4
+        },
+        {
+          "form": "military establishment",
+          "count": 2
+        },
+        {
+          "form": "regular force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 2
+        },
+        {
+          "form": "ships of war",
+          "count": 1
+        },
+        {
+          "form": "vessels of war",
+          "count": 1
+        },
+        {
+          "form": "public ships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Constitution",
+          "count": 1
+        },
+        {
+          "form": "constitutional limits",
+          "count": 1
+        },
+        {
+          "form": "constitutional duties",
+          "count": 1
+        },
+        {
+          "form": "constitutional sanction",
+          "count": 1
+        },
+        {
+          "form": "constitutional",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -76,417 +76,1219 @@
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 78
+      "mentions": 71,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 66
+        },
+        {
+          "form": "the Republic of Mexico",
+          "count": 3
+        },
+        {
+          "form": "that country",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 95
+      "mentions": 68,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 56
+        },
+        {
+          "form": "our country",
+          "count": 9
+        },
+        {
+          "form": "United States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "James K. Polk",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES K. POLK",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 38,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 35
+        },
+        {
+          "form": "that body",
+          "count": 2
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 18
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 13
+        }
+      ]
     },
     {
       "name": "Upper California",
       "type": "region",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Upper California",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Californias",
+          "count": 4
+        },
+        {
+          "form": "the Californian coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 5
+        },
+        {
+          "form": "the Territory of Oregon",
+          "count": 2
+        },
+        {
+          "form": "that Territory",
+          "count": 2
+        },
+        {
+          "form": "our Oregon possessions",
+          "count": 1
+        },
+        {
+          "form": "that distant region of country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 4
+        },
+        {
+          "form": "the State of Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "body-of-water",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "General Winfield Scott",
       "type": "person",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Major-General Scott",
+          "count": 3
+        },
+        {
+          "form": "General Scott",
+          "count": 2
+        },
+        {
+          "form": "General Taylor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Zachary Taylor",
       "type": "person",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Taylor",
+          "count": 3
+        },
+        {
+          "form": "Major General Taylor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "That greatest and best of men",
+          "count": 1
+        },
+        {
+          "form": "the first and most illustrious of my predecessors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington's Farewell Address",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "his Farewell Address",
+          "count": 1
+        },
+        {
+          "form": "that address",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1846",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the tariff act of 1846",
+          "count": 4
+        },
+        {
+          "form": "the act of 1846",
+          "count": 3
+        },
+        {
+          "form": "the revenue act of 1846",
+          "count": 1
+        },
+        {
+          "form": "the act of the 30th of July, 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Walker Tariff",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the tariff act of 1846",
+          "count": 4
+        },
+        {
+          "form": "the act of 1846",
+          "count": 3
+        },
+        {
+          "form": "the revenue act of 1846",
+          "count": 1
+        },
+        {
+          "form": "the act of the 30th of July, 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1842",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the tariff act of 1842",
+          "count": 2
+        },
+        {
+          "form": "the act of 1842",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Act of May 13, 1846",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of the 13th of May, 1846",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Independent Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the constitutional treasury",
+          "count": 2
+        },
+        {
+          "form": "this system",
+          "count": 1
+        },
+        {
+          "form": "the financial system established by the constitutional treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the constitutional treasury",
+          "count": 2
+        },
+        {
+          "form": "The constitutional treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mint of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mint",
+          "count": 2
+        },
+        {
+          "form": "a branch of the Mint of the United States",
+          "count": 1
+        },
+        {
+          "form": "a branch mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Buena Vista",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buena Vista",
+          "count": 1
+        },
+        {
+          "form": "the signal victory of Buena Vista",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Vera Cruz",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fall of the city of Vera Cruz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Cerro Gordo",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cerro Gordo",
+          "count": 1
+        },
+        {
+          "form": "another brilliant victory had crowned our arms at Cerro Gordo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Contreras",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Contreras",
+          "count": 1
+        },
+        {
+          "form": "the severely contested battles of Contreras and Churubusco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Churubusco",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Churubusco",
+          "count": 1
+        },
+        {
+          "form": "the severely contested battles of Contreras and Churubusco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "City of Mexico",
       "type": "city",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the City of Mexico",
+          "count": 2
+        },
+        {
+          "form": "the capital",
+          "count": 3
+        },
+        {
+          "form": "their capital",
+          "count": 2
+        },
+        {
+          "form": "the city",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vera Cruz",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vera Cruz",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "San Juan de Ulloa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the strong castle of San Juan de Ulloa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jalapa",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jalapa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Puebla",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Puebla",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bay of San Francisco",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Bay of San Francisco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Tehuantepec",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Tehuantepec",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the principle avowed by President Monroe in 1824, and reaffirmed in my first annual message",
+          "count": 1
+        },
+        {
+          "form": "our established policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Paredes",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Paredes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Herrera",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Herrera's administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Honor",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the national honor",
+          "count": 4
+        },
+        {
+          "form": "our national honor",
+          "count": 2
+        },
+        {
+          "form": "national honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territorial Indemnity",
       "type": "concept",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "territorial indemnity",
+          "count": 2
+        },
+        {
+          "form": "indemnity by refusing to accept a cession of territory",
+          "count": 1
+        },
+        {
+          "form": "a cession of territory",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "our glorious Union of confederated States",
+          "count": 1
+        },
+        {
+          "form": "your national union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Brazilian Government",
+          "count": 1
+        },
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        },
+        {
+          "form": "the Government of Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Spanish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Papal States",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Papal States",
+          "count": 1
+        },
+        {
+          "form": "these States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire (Sublime Porte)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscat",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Muscat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bremen",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bremen",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Amistad Case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amistad case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Spain of 1795",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of the 20th of October, 1795",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 2
+        },
+        {
+          "form": "this tribe",
+          "count": 1
+        },
+        {
+          "form": "that tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Treaty of 1846",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of 1846",
+          "count": 1
+        },
+        {
+          "form": "the treaty of 1846 with the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Treaty of 1835-36",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1835-36",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 18
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 9
+        },
+        {
+          "form": "our own Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warehousing Act of 1846",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of the 6th of August, 1846",
+          "count": 1
+        },
+        {
+          "form": "a warehousing system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Self-Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        },
+        {
+          "form": "the Pacific",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 1
+        },
+        {
+          "form": "the Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nueces River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Nueces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Army",
       "type": "institution",
-      "mentions": 25
+      "mentions": 40,
+      "referredAs": [
+        {
+          "form": "our Army",
+          "count": 13
+        },
+        {
+          "form": "the Army",
+          "count": 12
+        },
+        {
+          "form": "our forces",
+          "count": 3
+        },
+        {
+          "form": "our troops",
+          "count": 3
+        },
+        {
+          "form": "our gallant Army",
+          "count": 3
+        },
+        {
+          "form": "our arms",
+          "count": 3
+        },
+        {
+          "form": "Our Army",
+          "count": 2
+        },
+        {
+          "form": "the land forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Navy",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 5
+        },
+        {
+          "form": "our Navy",
+          "count": 3
+        },
+        {
+          "form": "our squadrons",
+          "count": 1
+        },
+        {
+          "form": "our naval and military forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guerrilla Warfare",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "guerrilla warfare",
+          "count": 2
+        },
+        {
+          "form": "a border warfare of the most savage character",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a free republican government",
+          "count": 1
+        },
+        {
+          "form": "a republican government",
+          "count": 1
+        },
+        {
+          "form": "a free and independent Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence / Divine Protection",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the divine protection",
+          "count": 1
+        },
+        {
+          "form": "An all wise Creator",
+          "count": 1
+        },
+        {
+          "form": "the bounties of Providence",
+          "count": 1
+        },
+        {
+          "form": "the Almighty Ruler of the Universe",
+          "count": 1
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Attorney-General of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Solicitor of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Solicitor of the Treasury",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

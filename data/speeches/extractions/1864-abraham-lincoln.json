@@ -84,417 +84,1011 @@
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ABRAHAM LINCOLN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jefferson Davis",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the insurgent leader",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Sherman",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Sherman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Agricultural Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirteenth Amendment",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a proposed amendment of the Constitution abolishing slavery throughout the United States",
+          "count": 1
+        },
+        {
+          "form": "the measure",
+          "count": 2
+        },
+        {
+          "form": "the proposed amendment",
+          "count": 1
+        },
+        {
+          "form": "such constitutional amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emancipation Proclamation",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the emancipation proclamation",
+          "count": 1
+        },
+        {
+          "form": "that proclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homestead Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the homestead law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banking System",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The national banking system",
+          "count": 1
+        },
+        {
+          "form": "the national system",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Reciprocity Treaty of 1854",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the reciprocity treaty of the 5th June, 1854",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Salvador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "San Salvador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Domingo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "San Domingo",
+          "count": 1
+        },
+        {
+          "form": "the Spanish part of San Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        },
+        {
+          "form": "the Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Asiatic Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 2
+        },
+        {
+          "form": "the Government of the Pasha",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazilian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 2
+        },
+        {
+          "form": "the Canadian border",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nevada",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nevada",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Idaho",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Idaho",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Montana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Montana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Maryland",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Maryland",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Oregon",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 15
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 9
+        },
+        {
+          "form": "Union",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "slavery",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the insurgents",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the insurgents",
+          "count": 2
+        },
+        {
+          "form": "the insurgent lines",
+          "count": 1
+        },
+        {
+          "form": "the insurgent cause",
+          "count": 1
+        },
+        {
+          "form": "insurgent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the rebellion",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The rebellion",
+          "count": 1
+        },
+        {
+          "form": "the rebellion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national authority",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the national authority",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "amnesty and pardon",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "general pardon and amnesty",
+          "count": 1
+        },
+        {
+          "form": "special pardons",
+          "count": 1
+        },
+        {
+          "form": "Pardons and remissions of forfeitures",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hudsons Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puget's Sound Agricultural Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pugets Sound Agricultural Companies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "brig Macedonian",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the brig Macedonian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Juan River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the river San Juan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aves Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Aves Island",
+          "count": 1
+        },
+        {
+          "form": "Aves Island claim",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bering Strait",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Behrings Straits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sierra Nevada",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sierra Nevada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rocky mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Omaha City",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Omaha City",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sacramento",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sacramento",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Truckee River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Truckee River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Almighty God",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Almighty God",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Barbary Powers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary Powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norfolk",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norfolk",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fernandina",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fernandina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pensacola",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pensacola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Aqueduct",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Washington Aqueduct",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Capitol",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Capitol",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

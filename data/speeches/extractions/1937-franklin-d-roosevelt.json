@@ -60,147 +60,417 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 0
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 4
+        },
+        {
+          "form": "President",
+          "count": 2
+        },
+        {
+          "form": "a President",
+          "count": 1
+        },
+        {
+          "form": "the President about to be inaugurated",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "75th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 75th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress of the United States",
+          "count": 2
+        },
+        {
+          "form": "the Congress",
+          "count": 11
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "National Recovery Act (NRA)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Recovery Act",
+          "count": 1
+        },
+        {
+          "form": "N.R.A.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the existing Neutrality Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Constitution",
+          "count": 2
+        },
+        {
+          "form": "our fundamental law",
+          "count": 1
+        },
+        {
+          "form": "an historic constitutional framework",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edmund Randolph",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Edmund Randolph",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inter-American Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Inter-American Conference",
+          "count": 1
+        },
+        {
+          "form": "the Conference in Buenos Aires",
+          "count": 1
+        },
+        {
+          "form": "the Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 22
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 14
+        },
+        {
+          "form": "our democratic form of Government",
+          "count": 1
+        },
+        {
+          "form": "democratic form of government",
+          "count": 2
+        },
+        {
+          "form": "our democratic form of government",
+          "count": 1
+        },
+        {
+          "form": "democracies",
+          "count": 3
+        },
+        {
+          "form": "the largest progressive democracy in the modern world",
+          "count": 1
+        },
+        {
+          "form": "democratic government",
+          "count": 1
+        },
+        {
+          "form": "democratic Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Deal",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Oligarchy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "oligarchy",
+          "count": 1
+        },
+        {
+          "form": "oligarchies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militarism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "militarism",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our social security system",
+          "count": 1
+        },
+        {
+          "form": "security for the aged and the worker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "our national Government",
+          "count": 1
+        },
+        {
+          "form": "the national Government",
+          "count": 1
+        },
+        {
+          "form": "the proposed new Federal Government",
+          "count": 1
+        },
+        {
+          "form": "Government",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Executive Branch",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Executive branch of the Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Judicial Branch",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Judicial branch",
+          "count": 1
+        },
+        {
+          "form": "the Courts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legislative Branch",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Legislative branch of our Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Republics",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American Republics",
+          "count": 1
+        },
+        {
+          "form": "our sister Republics",
+          "count": 1
+        },
+        {
+          "form": "the Americas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Western Hemisphere",
+          "count": 1
+        },
+        {
+          "form": "this Western Hemisphere",
+          "count": 1
+        },
+        {
+          "form": "this Hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Convention of 1787",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Constitutional Convention of one hundred and fifty years ago",
+          "count": 1
+        },
+        {
+          "form": "the Convention",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The World war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Forty-eight States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "forty-eight States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Article I of the Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Article I thereof",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Preamble",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the preamble of the Constitution",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

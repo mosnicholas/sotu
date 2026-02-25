@@ -88,232 +88,660 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a President of the United States",
+          "count": 1
+        },
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Delano Roosevelt",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Franklin Delano Roosevelt",
+          "count": 1
+        },
+        {
+          "form": "another American President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Howard Baker",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senate Majority Leader Howard Baker",
+          "count": 1
+        },
+        {
+          "form": "the Senate majority leader",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tip O'Neill",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Speaker Tip O'Neill",
+          "count": 1
+        },
+        {
+          "form": "the Speaker of the House",
+          "count": 1
+        },
+        {
+          "form": "the Speaker",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bernard Baruch",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bernard Baruch",
+          "count": 1
+        },
+        {
+          "form": "A very wise man",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 8
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        },
+        {
+          "form": "distinguished Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Commission on Social Security",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the bipartisan Commission on Social Security",
+          "count": 2
+        },
+        {
+          "form": "the Commission",
+          "count": 4
+        },
+        {
+          "form": "bipartisan Social Security Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 3
+        },
+        {
+          "form": "Social security",
+          "count": 1
+        },
+        {
+          "form": "the social security system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 4
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Monetary Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PLO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PLO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Task Force on Private Sector Initiatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Task Force on Private Sector Initiatives",
+          "count": 1
+        },
+        {
+          "form": "the Task Force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Task Force on Victims of Crime",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Task Force on Victims of Crime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Civil Rights Commission",
+          "count": 1
+        },
+        {
+          "form": "The Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employment Act of 1983",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Employment Act of 1983",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Job Training Partnership Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the landmark Job Training Partnership Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caribbean Basin Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Caribbean Basin Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "MX missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the MX missile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Camp David accords",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Camp David",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 3
+        },
+        {
+          "form": "all 50 States of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "free trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "free trade",
+          "count": 3
+        },
+        {
+          "form": "freer trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "arms reduction negotiations",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "arms reduction negotiations",
+          "count": 1
+        },
+        {
+          "form": "arms reductions",
+          "count": 2
+        },
+        {
+          "form": "major arms reductions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American pioneer spirit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "America's pioneer spirit",
+          "count": 1
+        },
+        {
+          "form": "the same pioneer spirit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "country",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Beirut",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Beirut",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Middle East",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "southern Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "southern Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Williamsburg, Virginia",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Williamsburg, Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "food stamps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "food stamps",
+          "count": 1
+        },
+        {
+          "form": "the food stamp program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "democracy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 1
+        },
+        {
+          "form": "the infrastructure of democracy",
+          "count": 1
+        },
+        {
+          "form": "democratic initiative",
+          "count": 1
+        },
+        {
+          "form": "democratic systems of self-government",
+          "count": 1
+        },
+        {
+          "form": "common democratic values",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 9
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 6
+        },
+        {
+          "form": "rampant inflation",
+          "count": 1
+        },
+        {
+          "form": "double-digit inflation",
+          "count": 1
+        },
+        {
+          "form": "inflationary disorders",
+          "count": 1
+        },
+        {
+          "form": "inflationary expectations",
+          "count": 1
+        },
+        {
+          "form": "inflationary bracket creep",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the federal deficit",
       "type": "concept",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "deficits",
+          "count": 5
+        },
+        {
+          "form": "the deficit problem",
+          "count": 2
+        },
+        {
+          "form": "the deficits",
+          "count": 1
+        },
+        {
+          "form": "the looming deficits",
+          "count": 1
+        },
+        {
+          "form": "the structural deficit problem",
+          "count": 1
+        },
+        {
+          "form": "the dangerous growth rate in government spending",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gross national product",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the gross national product",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "tuition tax credits",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "tuition tax credits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "school prayer constitutional amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a constitutional amendment to permit voluntary school prayer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Caribbean Basin",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Caribbean Basin",
+          "count": 1
+        },
+        {
+          "form": "Central America and the Caribbean Basin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "the industrialized democracies of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

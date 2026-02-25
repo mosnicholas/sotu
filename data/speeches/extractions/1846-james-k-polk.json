@@ -60,287 +60,864 @@
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 98
+      "mentions": 141,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 86
+        },
+        {
+          "form": "Mexican",
+          "count": 47
+        },
+        {
+          "form": "that Republic",
+          "count": 3
+        },
+        {
+          "form": "sister republic",
+          "count": 2
+        },
+        {
+          "form": "Mexican Republic",
+          "count": 2
+        },
+        {
+          "form": "Mexican Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 85
+      "mentions": 87,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 62
+        },
+        {
+          "form": "United States",
+          "count": 11
+        },
+        {
+          "form": "our country",
+          "count": 7
+        },
+        {
+          "form": "our Union",
+          "count": 3
+        },
+        {
+          "form": "the country",
+          "count": 2
+        },
+        {
+          "form": "our Federal Union",
+          "count": 1
+        },
+        {
+          "form": "the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 72
+      "mentions": 103,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 87
+        },
+        {
+          "form": "Texan",
+          "count": 9
+        },
+        {
+          "form": "the State of Texas",
+          "count": 3
+        },
+        {
+          "form": "the Province of Texas",
+          "count": 2
+        },
+        {
+          "form": "that territory",
+          "count": 1
+        },
+        {
+          "form": "department of Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 44,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 41
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 2
+        },
+        {
+          "form": "the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Paredes",
       "type": "person",
-      "mentions": 18
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Paredes",
+          "count": 17
+        },
+        {
+          "form": "General Paredes",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Santa Anna",
       "type": "person",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Santa Anna",
+          "count": 8
+        },
+        {
+          "form": "his rival",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "body-of-water",
-      "mentions": 22
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 16
+        },
+        {
+          "form": "Rio Grande",
+          "count": 3
+        },
+        {
+          "form": "the Del Norte",
+          "count": 1
+        },
+        {
+          "form": "Rio Bravo",
+          "count": 2
+        },
+        {
+          "form": "the river Bravo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Province of New Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Californias",
+          "count": 3
+        },
+        {
+          "form": "that Province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 1
+        },
+        {
+          "form": "the Territory of Oregon",
+          "count": 1
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        },
+        {
+          "form": "that distant region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Taylor",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Taylor",
+          "count": 2
+        },
+        {
+          "form": "the commanding general",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Jackson",
       "type": "person",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Van Buren",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Van Buren",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Jefferson",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President Jefferson",
+          "count": 1
+        },
+        {
+          "form": "Mr. Jefferson's Administration",
+          "count": 1
+        },
+        {
+          "form": "Mr. Monroe's Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 7
+        },
+        {
+          "form": "Spanish",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Nueces River",
       "type": "body-of-water",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Nueces",
+          "count": 10
+        },
+        {
+          "form": "Nueces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 4
+        },
+        {
+          "form": "the Province of Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Treaty of 1819",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Florida treaty",
+          "count": 3
+        },
+        {
+          "form": "the Florida treaty of 1819",
+          "count": 2
+        },
+        {
+          "form": "the treaty of the 22d of February, 1819",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of April 11 1839",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the convention of the 11th of April, 1839",
+          "count": 3
+        },
+        {
+          "form": "the convention of April 11, 1839",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of January 30 1843",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the convention of the 30th of January, 1843",
+          "count": 2
+        },
+        {
+          "form": "the convention of January, 1843",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Walker Tariff Act of 1846",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the existing law",
+          "count": 5
+        },
+        {
+          "form": "the act passed at your last session \"reducing the duties on imports\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of August 6 Independent Treasury",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The act of the 6th of August last",
+          "count": 1
+        },
+        {
+          "form": "this great measure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1842",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of 1842",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Battle of Palo Alto",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Palo Alto",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Battle of Resaca de la Palma",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Resaca de la Palma",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Battle of Monterey",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Monterey",
+          "count": 2
+        },
+        {
+          "form": "the hard-fought battle of Monterey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manifest Destiny",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "American honor",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the national honor",
+          "count": 3
+        },
+        {
+          "form": "our national honor",
+          "count": 2
+        },
+        {
+          "form": "their country's honor",
+          "count": 1
+        },
+        {
+          "form": "the honor of our country",
+          "count": 1
+        },
+        {
+          "form": "the honor of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 3
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        },
+        {
+          "form": "our Federal Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Republic of Texas",
       "type": "nation",
-      "mentions": 15
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Republic of Texas",
+          "count": 6
+        },
+        {
+          "form": "that Republic",
+          "count": 3
+        },
+        {
+          "form": "the Congress of Texas",
+          "count": 3
+        },
+        {
+          "form": "the Congress of the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Puerto Rico (Porto Rico)",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Havana",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Havana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaw tribe",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Chickasaw tribe of Indians",
+          "count": 1
+        },
+        {
+          "form": "Chickasaw lands",
+          "count": 1
+        },
+        {
+          "form": "that tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Herrera",
       "type": "person",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "General Herrera",
+          "count": 2
+        },
+        {
+          "form": "Herrera",
+          "count": 4
+        },
+        {
+          "form": "the Government of Herrera",
+          "count": 3
+        },
+        {
+          "form": "the Government of General Herrera",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. De Bocanegra",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. De Bocanegra",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Monroe and Pinckney",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Messrs. Monroe and Pinckney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Salas",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Salas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corpus Christi",
       "type": "city",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Corpus Christi",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Vera Cruz",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vera Cruz",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Santa Fe",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Santa Fe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Matamoras",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Matamoras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pensacola",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pensacola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        },
+        {
+          "form": "the Pacific",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 1
+        },
+        {
+          "form": "the Gulf",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mint of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a branch of the Mint of the United States",
+          "count": 1
+        },
+        {
+          "form": "a branch mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Corn Laws",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "her corn laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "continent",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        },
+        {
+          "form": "European",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

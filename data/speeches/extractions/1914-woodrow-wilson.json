@@ -68,157 +68,493 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 4
+        },
+        {
+          "form": "Congress",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sixty-third Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "this great Congress",
+          "count": 2
+        },
+        {
+          "form": "Sixty-third Congress",
+          "count": 1
+        },
+        {
+          "form": "a Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 14
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "America",
+          "count": 3
+        },
+        {
+          "form": "the Nation",
+          "count": 2
+        },
+        {
+          "form": "the people of the United States",
+          "count": 2
+        },
+        {
+          "form": "this great people",
+          "count": 1
+        },
+        {
+          "form": "the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        },
+        {
+          "form": "the older continent of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "war",
+          "count": 4
+        },
+        {
+          "form": "a war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the Parliament of Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the German Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central and South America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South America",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Central and South America",
+          "count": 1
+        },
+        {
+          "form": "our neighbor states of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        },
+        {
+          "form": "a dependent people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        },
+        {
+          "form": "our great Alaskan domain",
+          "count": 1
+        },
+        {
+          "form": "the immense coast line of Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Guard of the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "both Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Merchant Marine",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our merchant marine",
+          "count": 1
+        },
+        {
+          "form": "the merchant marine of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shipping Bill",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the pending shipping bill",
+          "count": 1
+        },
+        {
+          "form": "this exceedingly important bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine Self-Government Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the bill which gives a larger measure of self-government to the people of the Philippines",
+          "count": 1
+        },
+        {
+          "form": "this great measure of constructive justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention for Safety at Sea",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the proposed convention for safety at sea",
+          "count": 1
+        },
+        {
+          "form": "this convention",
+          "count": 2
+        },
+        {
+          "form": "the proposed convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rural Credits Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the great subject of rural credits",
+          "count": 1
+        },
+        {
+          "form": "a bill for passage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "the principles of liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "American Neutrality",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "We are at peace with all the world",
+          "count": 1
+        },
+        {
+          "form": "a war with which we have nothing to do",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Standing Army",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a large standing army",
+          "count": 1
+        },
+        {
+          "form": "a standing army",
+          "count": 2
+        },
+        {
+          "form": "a nation in the field, a nation of men trained to arms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a powerful navy",
+          "count": 1
+        },
+        {
+          "form": "our ships",
+          "count": 1
+        },
+        {
+          "form": "our natural bulwarks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Domain",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the national domain",
+          "count": 2
+        },
+        {
+          "form": "our national domain",
+          "count": 1
+        },
+        {
+          "form": "the resources of the national domain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transcontinental Railroads",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "transcontinental railroads",
+          "count": 1
+        },
+        {
+          "form": "the railroads",
+          "count": 1
+        },
+        {
+          "form": "long lines of railway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 7
+        },
+        {
+          "form": "concord",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Exceptionalism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our greatness",
+          "count": 1
+        },
+        {
+          "form": "the champions of peace and of concord",
+          "count": 1
+        },
+        {
+          "form": "what liberty and the inspirations of an emancipated spirit may do",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Water Power",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "water powers",
+          "count": 1
+        },
+        {
+          "form": "water power",
+          "count": 1
+        },
+        {
+          "form": "the water power of our navigable streams",
+          "count": 1
+        },
+        {
+          "form": "the water power of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Business Regulation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our program of legislation with regard to the regulation of business",
+          "count": 1
+        },
+        {
+          "form": "the regulation of business",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -88,272 +88,703 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 3
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "this Administration",
+          "count": 9
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 28
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 28
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "legislative branches",
+          "count": 1
+        },
+        {
+          "form": "legislative branch",
+          "count": 1
+        },
+        {
+          "form": "92nd Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aid to Families with Dependent Children (AFDC)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "AFDC",
+          "count": 3
+        },
+        {
+          "form": "Aid to Families with Dependent Children (AFDC)",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of Economic Opportunity (OEO)",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "OEO",
+          "count": 3
+        },
+        {
+          "form": "Office of Economic Opportunity",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Revenue Sharing",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Revenue Sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Education Revenue Sharing",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Education Revenue Sharing",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Manpower Revenue Sharing",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Manpower Revenue Sharing",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "VISTA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "VISTA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ACTION",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ACTION",
+          "count": 2
+        },
+        {
+          "form": "ACTION agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Center for Voluntary Action",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Center for Voluntary Action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Employment Opportunity Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Equal Employment Opportunity Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Civil Service Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Small Business Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Small Business Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on Civil Rights",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commission on Civil Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Equal Rights Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bureau of Indian Affairs",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Health, Education, and Welfare (HEW)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "HEW",
+          "count": 1
+        },
+        {
+          "form": "Department of Health, Education, and Welfare",
+          "count": 1
+        },
+        {
+          "form": "Department of Health and Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Interior Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Veterans Administration (VA)",
       "type": "institution",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "VA",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "GI Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GI Bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Supplemental Security Income",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supplemental Security Income",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Foundation on the Arts and the Humanities",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Foundation on the Arts and the Humanities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institute of Education",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "National Institute of Education",
+          "count": 1
+        },
+        {
+          "form": "NIE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hill-Burton hospital grants program",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hill-Burton hospital grants program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Community Action Program",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Community Action",
+          "count": 4
+        },
+        {
+          "form": "Community Action activities",
+          "count": 1
+        },
+        {
+          "form": "Community Action agencies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legal Services Program",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Legal Services Program",
+          "count": 1
+        },
+        {
+          "form": "legal services",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Office of Consumer Affairs",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Office of Consumer Affairs",
+          "count": 1
+        },
+        {
+          "form": "OCA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Administration on Aging",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Administration on Aging",
+          "count": 1
+        },
+        {
+          "form": "AoA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Health Maintenance Organizations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "health maintenance organizations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manpower Development and Training Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Manpower Development and Training Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neighborhood Youth Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Neighborhood Youth Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Concentrated Employment Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Concentrated Employment Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Trust Counsel Authority",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Indian Trust Counsel Authority",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Yakima Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yakima Tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pyramid Lake",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pyramid Lake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 3
+        },
+        {
+          "form": "FULFILLING THE AMERICAN DREAM",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Enterprise",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "free-enterprise economy",
+          "count": 1
+        },
+        {
+          "form": "free enterprise economy",
+          "count": 1
+        },
+        {
+          "form": "American capitalism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 38
+      "mentions": 30,
+      "referredAs": [
+        {
+          "form": "Federal Government",
+          "count": 10
+        },
+        {
+          "form": "the Government",
+          "count": 4
+        },
+        {
+          "form": "Government",
+          "count": 9
+        },
+        {
+          "form": "Washington",
+          "count": 3
+        },
+        {
+          "form": "the Federal role",
+          "count": 2
+        },
+        {
+          "form": "executive branch",
+          "count": 1
+        },
+        {
+          "form": "executive and legislative branches",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carl Sandburg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carl Sandburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Conference on Aging",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "White House Conference on Aging",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Phase III Economic Stabilization Program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Phase III of the Economic Stabilization Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Counsellor to the President for Human Resources",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Counsellor to the President for Human Resources",
+          "count": 1
+        },
+        {
+          "form": "this Counsellor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "92nd Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "92nd Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regional Medical Programs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Regional Medical Programs",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Office of Child Development",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Office of Child Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "more than a decade of war",
+          "count": 1
+        },
+        {
+          "form": "Vietnam-era veterans",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

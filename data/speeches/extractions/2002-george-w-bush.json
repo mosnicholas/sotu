@@ -80,287 +80,816 @@
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 28
+      "mentions": 48,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 30
+        },
+        {
+          "form": "our Nation",
+          "count": 7
+        },
+        {
+          "form": "United States",
+          "count": 3
+        },
+        {
+          "form": "The United States of America",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 4
+        },
+        {
+          "form": "this Nation",
+          "count": 2
+        },
+        {
+          "form": "our homeland",
+          "count": 1
+        },
+        {
+          "form": "our land",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 11
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 1
+        },
+        {
+          "form": "The Iraqi regime",
+          "count": 1
+        },
+        {
+          "form": "This is a regime",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "this Hall",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Hamid Karzai",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chairman Hamid Karzai",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sima Samar",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dr. Sima Samar",
+          "count": 1
+        },
+        {
+          "form": "the new Minister of Women's Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shannon Spann",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Shannon Spann",
+          "count": 1
+        },
+        {
+          "form": "Shannon",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Micheal Spann",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Micheal",
+          "count": 2
+        },
+        {
+          "form": "a CIA officer and marine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laura Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Laura Bush",
+          "count": 1
+        },
+        {
+          "form": "our First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pervez Musharraf",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Musharraf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Boehner",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chairman John Boehner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Miller",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Congressman George Miller",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judd Gregg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Judd Gregg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ted Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ted Kennedy",
+          "count": 1
+        },
+        {
+          "form": "my friend Ted Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hermis Moutardier",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hermis Moutardier",
+          "count": 1
+        },
+        {
+          "form": "flight attendants Hermis Moutardier and Christina Jones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Christina Jones",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Christina Jones",
+          "count": 1
+        },
+        {
+          "form": "flight attendants Hermis Moutardier and Christina Jones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Military",
       "type": "institution",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the United States military",
+          "count": 1
+        },
+        {
+          "form": "our military",
+          "count": 2
+        },
+        {
+          "form": "our troops",
+          "count": 2
+        },
+        {
+          "form": "our Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "The men and women of our Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our men and women in uniform",
+          "count": 1
+        },
+        {
+          "form": "our soldiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USA Freedom Corps",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "USA Freedom Corps",
+          "count": 3
+        },
+        {
+          "form": "the USA Freedom Corps",
+          "count": 1
+        },
+        {
+          "form": "The Freedom Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peace Corps",
+          "count": 1
+        },
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senior Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senior Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamas",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hizballah",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hizballah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Islamic Jihad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Islamic Jihad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jaish-e-Mohammed",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jaish-e-Mohammed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CIA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CIA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bosnia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bosnian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo Bay",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guantanamo Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ground Zero",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ground Zero",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pentagon",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pentagon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "No Child Left Behind",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "no child is left behind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 9
+        },
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "free",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Axis of Evil",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "axis of evil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Weapons of Mass Destruction",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "weapons of mass destruction",
+          "count": 3
+        },
+        {
+          "form": "chemical, biological, or nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "the world's most destructive weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the war on terror",
+          "count": 2
+        },
+        {
+          "form": "our war against terror",
+          "count": 1
+        },
+        {
+          "form": "our war against terrorism",
+          "count": 1
+        },
+        {
+          "form": "war against terror",
+          "count": 1
+        },
+        {
+          "form": "our war on terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homeland Security",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "homeland security",
+          "count": 3
+        },
+        {
+          "form": "our homeland",
+          "count": 1
+        },
+        {
+          "form": "our homeland security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Evil",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "evil",
+          "count": 4
+        },
+        {
+          "form": "axis of evil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American People",
       "type": "concept",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 4
+        },
+        {
+          "form": "Americans",
+          "count": 6
+        },
+        {
+          "form": "fellow citizens",
+          "count": 1
+        },
+        {
+          "form": "my fellow Americans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "September 11",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "September the 11th",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Islam",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Islamic",
+          "count": 3
+        },
+        {
+          "form": "Islam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Let's Roll",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Let's roll",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Dignity",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "human dignity",
+          "count": 1
+        },
+        {
+          "form": "the dignity of every life",
+          "count": 1
+        },
+        {
+          "form": "the dignity of a job",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

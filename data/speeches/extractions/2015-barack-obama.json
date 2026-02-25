@@ -80,282 +80,734 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The President",
+          "count": 3
+        },
+        {
+          "form": "Commander in Chief",
+          "count": 1
+        },
+        {
+          "form": "Mr. Speaker",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Rebekah Erler",
       "type": "person",
-      "mentions": 6
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Rebekah",
+          "count": 8
+        },
+        {
+          "form": "Rebekah and Ben Erler of Minneapolis",
+          "count": 1
+        },
+        {
+          "form": "Rebekah and Ben's story",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ben Erler",
       "type": "person",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Ben",
+          "count": 5
+        },
+        {
+          "form": "Rebekah and Ben Erler of Minneapolis",
+          "count": 1
+        },
+        {
+          "form": "Rebekah and Ben's story",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michelle Obama",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Michelle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Vice President Biden",
+          "count": 1
+        },
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jill Biden",
+          "count": 1
+        },
+        {
+          "form": "Jill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vladimir Putin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Putin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alan Gross",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alan Gross",
+          "count": 1
+        },
+        {
+          "form": "Alan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pope Francis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Holiness Pope Francis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scott Kelly",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Scott Kelly",
+          "count": 1
+        },
+        {
+          "form": "Captain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "this Congress",
+          "count": 7
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 2
+        },
+        {
+          "form": "this body",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 20
+      "mentions": 58,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 38
+        },
+        {
+          "form": "the United States of America",
+          "count": 3
+        },
+        {
+          "form": "our Nation",
+          "count": 3
+        },
+        {
+          "form": "this country",
+          "count": 9
+        },
+        {
+          "form": "our country",
+          "count": 4
+        },
+        {
+          "form": "the Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Russian aggression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ukraine's democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 4
+        },
+        {
+          "form": "a nuclear-armed Iran",
+          "count": 1
+        },
+        {
+          "form": "a nuclear Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        },
+        {
+          "form": "In Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 2
+        },
+        {
+          "form": "In Iraq and Syria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        },
+        {
+          "form": "our NATO allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ISIL",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ISIL",
+          "count": 2
+        },
+        {
+          "form": "this terrorist group",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NASA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NASA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NOAA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NOAA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pentagon",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Pentagon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wall Street",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wall Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their health insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joining Forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joining Forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CVS",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CVS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "UPS",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "UPS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Google",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Google",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "eBay",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "eBay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tesla",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tesla",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Annapolis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Annapolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle class economics",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "middle class economics",
+          "count": 3
+        },
+        {
+          "form": "Middle class economics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Dream",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American exceptionalism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "exceptional",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free and open Internet",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a free and open Internet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Precision medicine initiative",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new precision medicine initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo Bay detention facility",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Gitmo",
+          "count": 2
+        },
+        {
+          "form": "a prison that the world condemns",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "University of Minnesota",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the University of Minnesota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ebola",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ebola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selma to Montgomery marches",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great march from Selma to Montgomery",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ferguson unrest",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ferguson",
+          "count": 1
+        },
+        {
+          "form": "the events of Ferguson and New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "9/11",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "9/11",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Trade promotion authority",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "trade promotion authority",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

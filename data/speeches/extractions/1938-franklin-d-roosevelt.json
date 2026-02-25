@@ -60,147 +60,390 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 8
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Members of the Senate",
+          "count": 1
+        },
+        {
+          "form": "the Senators",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Members of the Senate and of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the two Houses of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 12
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "the Government of the United States",
+          "count": 2
+        },
+        {
+          "form": "government",
+          "count": 1
+        },
+        {
+          "form": "national government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrew Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Woodrow Wilson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Deal",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 9
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "democracies of the world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capital",
       "type": "concept",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "capital",
+          "count": 7
+        },
+        {
+          "form": "outside capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "labor",
+          "count": 5
+        },
+        {
+          "form": "industrial labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Purchasing Power",
       "type": "concept",
-      "mentions": 9
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "purchasing power",
+          "count": 7
+        },
+        {
+          "form": "national purchasing power",
+          "count": 1
+        },
+        {
+          "form": "buying power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Income",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Nation's income",
+          "count": 7
+        },
+        {
+          "form": "national income",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antitrust Laws",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the antitrust laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Acts",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Wage and Hour Legislation",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Wage and hour legislation",
+          "count": 1
+        },
+        {
+          "form": "minimum wage and maximum hour provisions",
+          "count": 1
+        },
+        {
+          "form": "legislation of this type",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Adjustment Act",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Farm Program",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an all-weather farm program",
+          "count": 1
+        },
+        {
+          "form": "a government program for a balanced agriculture",
+          "count": 1
+        },
+        {
+          "form": "a balanced output",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Courts",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Courts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Laws",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "patent laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Authoritarian Nations",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "those nations where democracy has been discarded or has never developed",
+          "count": 1
+        },
+        {
+          "form": "those nations which today know it not",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Representative Government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democratic representative form of government",
+          "count": 1
+        },
+        {
+          "form": "democratic representative governments",
+          "count": 1
+        },
+        {
+          "form": "democratic methods",
+          "count": 2
+        },
+        {
+          "form": "democratic processes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Collective Bargaining",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "collective bargaining",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitalistic System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the capitalistic system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The South",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the South",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Child Labor",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Child labor",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

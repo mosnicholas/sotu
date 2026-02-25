@@ -76,257 +76,651 @@
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 12
+        },
+        {
+          "form": "Members of Congress",
+          "count": 3
+        },
+        {
+          "form": "distinguished Members of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 14
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 18
+        },
+        {
+          "form": "the United States of America",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 8
+        },
+        {
+          "form": "this Nation",
+          "count": 2
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        },
+        {
+          "form": "our beloved country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the former Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia / Russian Federation",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Russian Federation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boris Yeltsin",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Boris Yeltsin",
+          "count": 1
+        },
+        {
+          "form": "President Yeltsin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbara Bush",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Barbara",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Operation Desert Storm",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Operation Desert Storm",
+          "count": 1
+        },
+        {
+          "form": "Desert Storm",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Kuwait",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kuwait",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "communism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 1
+        },
+        {
+          "form": "imperial communism",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Cold War",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "B-2 bomber",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the B - 2 bombers",
+          "count": 1
+        },
+        {
+          "form": "strategic bombers",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peacekeeper missile",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Peacekeeper missile",
+          "count": 2
+        },
+        {
+          "form": "Peacekeeper missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Minuteman missile",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Minuteman missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Defense Initiative (SDI)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Strategic Defense Initiative",
+          "count": 1
+        },
+        {
+          "form": "SDI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Camp David",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Camp David",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commonwealth of Independent States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commonwealth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Chiefs of Staff",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Joint Chiefs of Staff",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense / Secretary of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury / Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "alternative minimum tax",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the alternative minimum tax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "capital gains tax",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the capital gains tax",
+          "count": 2
+        },
+        {
+          "form": "lower capital gains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North American Free Trade Agreement (NAFTA)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North American free trade agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enterprise for the Americas Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Enterprise for the Americas Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "America 2000",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "America 2000",
+          "count": 2
+        },
+        {
+          "form": "my America 2000 strategy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HOPE housing program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our HOPE housing proposal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "enterprise zones",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "enterprise zone legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "individual retirement accounts (IRA)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "IRA's",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "line-item veto",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the line-item veto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on America's Urban Families",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new Commission on America's Urban Families",
+          "count": 1
+        },
+        {
+          "form": "this Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Ashcroft",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor John Ashcroft",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Annette Strauss",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "former Dallas Mayor Annette Strauss",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neil Armstrong",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Neil Armstrong",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joanne Speicher",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joanne Speicher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scott Speicher",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Commander Scott Speicher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Cities",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the League of Cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American taxpayer",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the American taxpayer",
+          "count": 2
+        },
+        {
+          "form": "the American people",
+          "count": 4
+        },
+        {
+          "form": "taxpayers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American family",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the family",
+          "count": 3
+        },
+        {
+          "form": "families",
+          "count": 3
+        },
+        {
+          "form": "the American family",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the welfare state",
       "type": "concept",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the welfare state",
+          "count": 1
+        },
+        {
+          "form": "the welfare system",
+          "count": 1
+        },
+        {
+          "form": "welfare",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Lawrence Welk museum",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Lawrence Welk museum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab world",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arab world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Iraqi desert",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the German stalags",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

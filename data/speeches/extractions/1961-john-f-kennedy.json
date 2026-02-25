@@ -80,222 +80,606 @@
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 0
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "my",
+          "count": 0
+        },
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "a great President",
+          "count": 1
+        },
+        {
+          "form": "this Administration",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 11
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        },
+        {
+          "form": "joint session",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Churchill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jawaharlal Nehru",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nehru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles de Gaulle",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General de Gaulle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a great President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Defense",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of Defense",
+          "count": 1
+        },
+        {
+          "form": "the Defense Secretary",
+          "count": 1
+        },
+        {
+          "form": "Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Communist China",
+          "count": 1
+        },
+        {
+          "form": "the Chinese Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "Cuban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        },
+        {
+          "form": "the U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Monetary Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laos",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Laos",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Viet Nam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congo",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        },
+        {
+          "form": "Polish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Marshall Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marshall Plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lend-Lease",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lend-Lease",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a new alliance for progress",
+          "count": 1
+        },
+        {
+          "form": "alianza para progreso",
+          "count": 1
+        },
+        {
+          "form": "that alliance of neighbors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polaris submarine program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Polaris submarine program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization for Economic Cooperation and Development",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Organization for Economic Cooperation and Development",
+          "count": 1
+        },
+        {
+          "form": "OECD",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization of American States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the OAS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Bogota",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Act of Bogota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mutual Defense Assistance Control Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mutual Defense Assistance Control Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food-for-Peace Program",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Food-for-Peace Program",
+          "count": 1
+        },
+        {
+          "form": "a Food-for-Peace mission",
+          "count": 1
+        },
+        {
+          "form": "this Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing and Urban Affairs Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Housing and Urban Affairs Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Employment Offices",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the U.S. Employment Offices",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the dollar",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the dollar",
+          "count": 3
+        },
+        {
+          "form": "the value of the dollar",
+          "count": 2
+        },
+        {
+          "form": "the dollar price of gold",
+          "count": 1
+        },
+        {
+          "form": "dollars",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Free World",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 1
+        },
+        {
+          "form": "the Free World",
+          "count": 1
+        },
+        {
+          "form": "a Free World force",
+          "count": 1
+        },
+        {
+          "form": "the entire non-communist world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Communism",
+          "count": 1
+        },
+        {
+          "form": "Communist",
+          "count": 4
+        },
+        {
+          "form": "Communist domination",
+          "count": 2
+        },
+        {
+          "form": "Communist agents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 9
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 4
+        },
+        {
+          "form": "Freedom",
+          "count": 2
+        },
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "free",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "the Cold War",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cold War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nigeria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nigeria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eastern European",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mars",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venus",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gross National Product",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gross National Product",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Secretary-General of the United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Depression",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great Depression",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

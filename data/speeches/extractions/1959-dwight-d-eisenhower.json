@@ -68,177 +68,435 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "86th Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "86th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Communism",
+          "count": 1
+        },
+        {
+          "form": "Communist doctrine",
+          "count": 1
+        },
+        {
+          "form": "Communists",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Free World",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Free World",
+          "count": 3
+        },
+        {
+          "form": "free world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlas ICBM",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "ATLAS",
+          "count": 1
+        },
+        {
+          "form": "Arias intercontinental ballistic missile program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "International Monetary Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World Bank",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Export-Import Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Export-Import Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Court of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "International Court of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Atomic Energy Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employment Act of 1946",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Employment Act of 1946",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "McClellan Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "McClellan Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Herbert Hoover",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Hoover",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Committee on Recent Social Trends",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Committee on Recent Social Trends",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet group on Price Stability for Economic Growth",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cabinet group on Price Stability for Economic Growth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Goals Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Committee I plan",
+          "count": 1
+        },
+        {
+          "form": "new Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mutual Security program",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mutual Security program",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taiwan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Taiwan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        },
+        {
+          "form": "Latin American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inter-American Financial Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "inter-American financial institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 11
+        },
+        {
+          "form": "Freedom",
+          "count": 2
+        },
+        {
+          "form": "liberty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "North Polar Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Polar Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marxism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Marxist scripture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rule of Law",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Rule of Law",
+          "count": 1
+        },
+        {
+          "form": "rule of law",
+          "count": 2
+        },
+        {
+          "form": "genuine role of law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Collective Security",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "collective security",
+          "count": 2
+        },
+        {
+          "form": "collective security arrangements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Courts",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

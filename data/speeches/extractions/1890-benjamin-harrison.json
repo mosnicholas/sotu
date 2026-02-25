@@ -88,482 +88,1246 @@
     {
       "name": "Benjamin Harrison",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "BENJ. HARRISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "McKinley Tariff",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the general tariff act",
+          "count": 1
+        },
+        {
+          "form": "the tariff act",
+          "count": 1
+        },
+        {
+          "form": "the recent tariff act",
+          "count": 1
+        },
+        {
+          "form": "the tariff bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Silver Purchase Act",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the act \"directing the purchase of silver bullion and the issue of Treasury notes thereon,\" approved July 14, 1890",
+          "count": 1
+        },
+        {
+          "form": "the silver bill",
+          "count": 1
+        },
+        {
+          "form": "the recent silver legislation",
+          "count": 1
+        },
+        {
+          "form": "the silver legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 3
+        },
+        {
+          "form": "the Attorney-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 3
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International American Conference",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the conference",
+          "count": 4
+        },
+        {
+          "form": "the International American Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Marine Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The International Marine Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Conference of Brussels",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Conference of Brussels",
+          "count": 1
+        },
+        {
+          "form": "the conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Customs Administration Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Customs Administration Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Land Office",
+          "count": 1
+        },
+        {
+          "form": "the Pension Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Salvador",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Salvador",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Salvador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        },
+        {
+          "form": "Santiago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "Peking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "England",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "the Japanese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "the City of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        },
+        {
+          "form": "the Italian Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Danish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "the Venezuela Steam Transportation Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kingdom of Hawaii",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Kingdom of Hawaii",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Independent State of the Kongo",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Independent State of the Kongo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Swiss Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 1
+        },
+        {
+          "form": "Australian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New South Wales",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New South Wales",
+          "count": 1
+        },
+        {
+          "form": "those colonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Zealand",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Zealand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Barrundia",
       "type": "person",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Barrundia",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "General Ezeta",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Ezeta",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Malietoa",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Malietoa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Ericsson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "John Ericsson",
+          "count": 1
+        },
+        {
+          "form": "the great inventor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wilford Woodruff",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Wilford Woodruff",
+          "count": 1
+        },
+        {
+          "form": "President Woodruff",
+          "count": 1
+        },
+        {
+          "form": "president of the Mormon Church",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Mizner",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Mizner",
+          "count": 2
+        },
+        {
+          "form": "the minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sir Edmund Monson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sir Edmund Monson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormon Church",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mormon Church",
+          "count": 1
+        },
+        {
+          "form": "the church",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifty-first Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Fifty-first Congress",
+          "count": 2
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Oceanic Steamship Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Oceanic Steamship Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoan Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Samoan Islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bering Sea",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bering Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delagoa Bay Railway",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Delagoa Bay Railway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Disability Pension Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The disability-pension act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Act of Berlin",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the general act of Berlin of 1884",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the \"National Guard\"",
+          "count": 1
+        },
+        {
+          "form": "the militia of the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux Indians",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sisseton and Wahpeton tribes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sisseton and Wahpeton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sac and Fox tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sac and Fox",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iowa tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iowa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pottawatomies tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pottawatomies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coeur d'Alene tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Coeur d'Alene tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Absentee Shawnees",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Absentee Shawnees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free and Honest Elections",
       "type": "concept",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "free and honest elections",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protective Tariff",
       "type": "concept",
-      "mentions": 8
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a protective-tariff policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity",
       "type": "concept",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the reciprocity clause of the tariff act",
+          "count": 2
+        },
+        {
+          "form": "reciprocity",
+          "count": 1
+        },
+        {
+          "form": "the reciprocity provision",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Workingmen",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our working people",
+          "count": 3
+        },
+        {
+          "form": "American workmen",
+          "count": 1
+        },
+        {
+          "form": "our workmen and workwomen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Supremacy in Elections",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Federal supervision of Congressional elections",
+          "count": 1
+        },
+        {
+          "form": "a Federal election law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carlos Butterfield claim",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Carlos Butterfield claim",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Van Bokkelen claim",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the claim of Mr. Van Bokkelen against Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Nicaragua Canal project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Intercontinental Railway",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the projected intercontinental railway",
+          "count": 1
+        },
+        {
+          "form": "the intercontinental railway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International American Bank",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an international American bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wyoming",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wyoming",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Idaho",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Idaho",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 1
+        },
+        {
+          "form": "the Territory of Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Beet-Sugar Industry",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the beet-sugar industry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lottery Act of September 1890",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act to amend certain sections of the Revised Statutes relating to lotteries, approved September 19, 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Customs Administration Act of June 1890",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of June 10, 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Bankruptcy Law",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a national bankrupt law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Copyright Legislation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "just copyright protection to foreign authors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Favored-Nation Clause",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"favored-nation clause\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baring Crisis",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the recent monetary disturbances in England",
+          "count": 1
+        },
+        {
+          "form": "the surprising and very unfavorable monetary events which have recently taken place in England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revised Statutes",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Revised Statutes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Elections Bill",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the proposed law",
+          "count": 1
+        },
+        {
+          "form": "such a law",
+          "count": 1
+        },
+        {
+          "form": "this legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 1 1889 (Census)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 1, 1889",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Acapulco (steamer)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific mail steamer Acapulco",
+          "count": 1
+        },
+        {
+          "form": "the Acapulco",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

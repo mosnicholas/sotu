@@ -64,217 +64,515 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "Spanish commandant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "French settlements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Meriwether Lewis",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Messrs. Lewis and Clarke",
+          "count": 2
+        },
+        {
+          "form": "Messrs. Lewis, Clarke, and Freeman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Clark",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Messrs. Lewis and Clarke",
+          "count": 2
+        },
+        {
+          "form": "Messrs. Lewis, Clarke, and Freeman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Freeman",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Freeman",
+          "count": 1
+        },
+        {
+          "form": "Messrs. Lewis, Clarke, and Freeman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Pike",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Pike",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lewis and Clark Expedition",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The expedition of Messrs. Lewis and Clarke",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "price of Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sabine River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sabine River",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Red River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Red River",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Missouri River",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 2
+        },
+        {
+          "form": "river Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pacific Ocean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bayou Pierre",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bayou Pierre",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "States on the coast of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mediterranean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean Fund",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mediterranean fund",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Slave Trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "violations of human rights which have been so long continued on the unoffending inhabitants of Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Constitution",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Funded Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "funded debt",
+          "count": 2
+        },
+        {
+          "form": "public debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American Claims (Louisiana Payment)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "American claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Orleans",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Orleans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Mississippi",
       "type": "region",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Native American Tribes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indian neighbors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National University",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "national establishment for education",
+          "count": 1
+        },
+        {
+          "form": "public institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Legislatures",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State legislatures",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "regular government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gunboats",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "gun boats",
+          "count": 1
+        },
+        {
+          "form": "armed vessels",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Volunteer Cavalry",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "volunteer cavalry",
+          "count": 1
+        },
+        {
+          "form": "volunteers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "nations of Europe",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

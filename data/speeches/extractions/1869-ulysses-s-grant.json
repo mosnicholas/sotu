@@ -84,312 +84,848 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        },
+        {
+          "form": "Chief Magistrate of this great nation",
+          "count": 1
+        },
+        {
+          "form": "Chief Magistrate of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "region",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 1
+        },
+        {
+          "form": "the eighth (Georgia)",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mississippi",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Fourteenth Amendment",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the third clause of the fourteenth amendment",
+          "count": 2
+        },
+        {
+          "form": "the fourteenth amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction Acts",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the reconstruction acts of Congress",
+          "count": 2
+        },
+        {
+          "form": "the reconstruction acts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 9
+        },
+        {
+          "form": "a valuable province of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Alabama Claims",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the grave wrongs that had been sustained by this Government",
+          "count": 1
+        },
+        {
+          "form": "the injuries resulting to the United States by reason of the course adopted by Great Britain during our late civil war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Society of Friends (Quakers)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Society of Friends",
+          "count": 1
+        },
+        {
+          "form": "the society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the National Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the supreme court of the State",
+          "count": 1
+        },
+        {
+          "form": "the justices of the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Costa Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia (Republic of the United States of Colombia)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of the United States of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the shores of France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Emperor of France",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty the Emperor of the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Russian hemp",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lizzie Major (schooner)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States schooner Lizzie Major",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mary Lowell (brig)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the brig Mary Lowell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudsons Bay and Puget Sound Agricultural Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hudsons Bay and Puget Sound Agricultural Company",
+          "count": 1
+        },
+        {
+          "form": "the company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of 1795 (Pinckney's Treaty)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1795",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1856 (Northwestern Boundary)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1856",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of April 7, 1862 (slave trade suppression)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of April 7, 1862",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London Convention (Alabama Claims)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a convention was signed at London",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tenure-of-Office Acts",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the so-called \"tenure-of-office acts\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "The Rebellion (Civil War)",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the rebellion",
+          "count": 2
+        },
+        {
+          "form": "a rebellion of gigantic magnitude",
+          "count": 1
+        },
+        {
+          "form": "the late rebellion",
+          "count": 2
+        },
+        {
+          "form": "our late civil war",
+          "count": 1
+        },
+        {
+          "form": "the recent struggle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedmen",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The freedmen",
+          "count": 1
+        },
+        {
+          "form": "the education of freedmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indians (Native Americans)",
       "type": "concept",
-      "mentions": 14
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Indians",
+          "count": 6
+        },
+        {
+          "form": "the Indians",
+          "count": 5
+        },
+        {
+          "form": "the original inhabitants of this continent--the Indians",
+          "count": 1
+        },
+        {
+          "form": "the Indian",
+          "count": 3
+        },
+        {
+          "form": "the aborigines",
+          "count": 1
+        },
+        {
+          "form": "these wards of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 6
+        },
+        {
+          "form": "the entire public debt",
+          "count": 1
+        },
+        {
+          "form": "A national debt",
+          "count": 1
+        },
+        {
+          "form": "the national debt",
+          "count": 1
+        },
+        {
+          "form": "the interest-bearing indebtedness of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Payments",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a return to a specie basis",
+          "count": 1
+        },
+        {
+          "form": "a gradual return to specie payments",
+          "count": 1
+        },
+        {
+          "form": "specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homestead Laws",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the homestead laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Agricultural Bureau",
+          "count": 1
+        },
+        {
+          "form": "this Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dominion of Canada",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dominion of Canada",
+          "count": 1
+        },
+        {
+          "form": "the British Provinces on this continent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General of the Army",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General of the Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine (implied)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "These dependencies are no longer regarded as subject to transfer from one European power to another",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coolie Labor System",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the enslavement of the Chinese upon our soil under the name of coolies",
+          "count": 1
+        },
+        {
+          "form": "the transportation of coolies",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franking Privilege",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the franking privilege",
+          "count": 1
+        },
+        {
+          "form": "the total abolition of the franking privilege",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Darien (Panama)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Darien",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bahama Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bahama Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South American Republics",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the South American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Education",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

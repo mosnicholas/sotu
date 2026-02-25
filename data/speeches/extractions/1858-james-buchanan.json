@@ -68,392 +68,1068 @@
     {
       "name": "Kansas Territory",
       "type": "region",
-      "mentions": 42
+      "mentions": 62,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 37
+        },
+        {
+          "form": "the Territory",
+          "count": 18
+        },
+        {
+          "form": "that Territory",
+          "count": 5
+        },
+        {
+          "form": "that fine Territory",
+          "count": 1
+        },
+        {
+          "form": "the Territory of Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 51
+      "mentions": 55,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 47
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "the Senate",
+          "count": 4
+        },
+        {
+          "form": "House of Representatives",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Lecompton Constitution",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Lecompton constitution",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Topeka Constitution",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Topeka constitution",
+          "count": 3
+        },
+        {
+          "form": "the Topeka organization",
+          "count": 1
+        },
+        {
+          "form": "their revolutionary Topeka organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas-Nebraska Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Kansas and Nebraska act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular Sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "popular sovereignty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 12
+        },
+        {
+          "form": "the Territory of Utah",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brigham Young",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brigham Young",
+          "count": 1
+        },
+        {
+          "form": "Governor Young",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Cumming",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Cumming",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Thomas L. Kane",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Thomas L. Kane",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Daniel H. Wells",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Daniel H. Wells",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Johnston",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Johnston",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nauvoo Legion",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nauvoo Legion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Bridger",
       "type": "region",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Fort Bridger",
+          "count": 3
+        },
+        {
+          "form": "Forts Bridger and Supply",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormons",
       "type": "concept",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Mormons",
+          "count": 5
+        },
+        {
+          "form": "Mormons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 17
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        },
+        {
+          "form": "the British Government",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 16
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 5
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 12
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 9
+        },
+        {
+          "form": "the island",
+          "count": 3
+        },
+        {
+          "form": "that island",
+          "count": 2
+        },
+        {
+          "form": "The island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 10
+        },
+        {
+          "form": "the Republic",
+          "count": 3
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        },
+        {
+          "form": "the central Government of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 9
+        },
+        {
+          "form": "that Government",
+          "count": 2
+        },
+        {
+          "form": "the Nicaraguan Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 3
+        },
+        {
+          "form": "the Government of Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 5
+        },
+        {
+          "form": "the Government of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 4
+        },
+        {
+          "form": "the Government of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Paraguay",
+          "count": 1
+        },
+        {
+          "form": "the Paraguayan Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Clayton and Bulwer treaty of April, 1850",
+          "count": 1
+        },
+        {
+          "form": "the Clayton and Bulwer treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Accessory Transit Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Accessory Transit Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a Pacific railroad",
+          "count": 1
+        },
+        {
+          "form": "the Pacific railroad",
+          "count": 1
+        },
+        {
+          "form": "such a road",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "African Slave Trade",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 3
+        },
+        {
+          "form": "the slave trade",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Echo (slave ship)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the slaver Echo",
+          "count": 1
+        },
+        {
+          "form": "the Echo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American Colonization Society",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Colonization Society",
+          "count": 2
+        },
+        {
+          "form": "the society",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "USS Dolphin",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States brig Dolphin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant J. N. Maffit",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant J. N. Maffit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Sumter",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Sumter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panic of 1857",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "one of those periodical revulsions",
+          "count": 1
+        },
+        {
+          "form": "the late revulsion",
+          "count": 1
+        },
+        {
+          "form": "this revulsion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 9
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tariff of 1857",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the tariff of 1857",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff of 1846",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the tariff of 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 4
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mr. Monroe",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Forsyth",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Forsyth",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mr. Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Polk",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Polk",
+          "count": 1
+        },
+        {
+          "form": "President Polk",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Napoleon",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the great Napoleon",
+          "count": 1
+        },
+        {
+          "form": "Napoleon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 18
+        },
+        {
+          "form": "the Confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Federal Constitution",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Federal Constitution",
+          "count": 2
+        },
+        {
+          "form": "the Constitution",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Arizona Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Arizona",
+          "count": 2
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Washington Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Niagara",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States steamer Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "English Compromise",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the English compromise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of June 14 1858",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of June 14, 1858",
+          "count": 2
+        },
+        {
+          "form": "the act of May 4, 1858",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of December 23 1857",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of December 23, 1857",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of March 3 1819",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of the 3d March, 1819",
+          "count": 1
+        },
+        {
+          "form": "the act of March 3, 1819",
+          "count": 1
+        },
+        {
+          "form": "the second section of the act of March 3, 1819",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amistad case",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amistad case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Water Witch",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States steamer Water Witch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central American Republics",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central American Republics",
+          "count": 1
+        },
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 1
+        },
+        {
+          "form": "the independent State of Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New York",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chihuahua",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chihuahua",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Sonora",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sonora",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Minnesota",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Minnesota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

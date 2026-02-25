@@ -88,362 +88,886 @@
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 40,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 28
+        },
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "the Fifty-eighth Congress",
+          "count": 1
+        },
+        {
+          "form": "the Fifty-seventh Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 2
+        },
+        {
+          "form": "the Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Bureau of Corporations",
+          "count": 3
+        },
+        {
+          "form": "the Bureau",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Labor",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bureau of Labor",
+          "count": 2
+        },
+        {
+          "form": "the Labor Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Bureau",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Indian Bureau",
+          "count": 3
+        },
+        {
+          "form": "the Indian Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Pension Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reclamation Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Signal Corps of the Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Signal Corps of the Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Gallery of Art",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Gallery of Art",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Public Health and Marine-Hospital Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Public Health and Marine-Hospital Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steamboat-Inspection Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Steamboat-Inspection Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interparliamentary Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interparliamentary Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President McKinley",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President McKinley",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Wright",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Wright",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major L'Enfant",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major L'Enfant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Monroe Doctrine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Platt Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Platt amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act to Regulate Commerce",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Act to Regulate Commerce",
+          "count": 1
+        },
+        {
+          "form": "the interstate commerce act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the reclamation act",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Safety-Appliance Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The safety-appliance law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 2, 1903",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 2, 1903",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska Code",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Code of Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of June 4, 1897",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of June 4, 1897",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 15
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 10
+        },
+        {
+          "form": "the Philippines",
+          "count": 3
+        },
+        {
+          "form": "the islands",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japanese",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algeria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algeria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Africa",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sumatra",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sumatra",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 1
+        },
+        {
+          "form": "the Armenians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Macedonia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Macedonia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Java",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Java",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Formosa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Formosa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkestan",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkestan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Navy",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 4
+        },
+        {
+          "form": "the American Navy",
+          "count": 1
+        },
+        {
+          "form": "the Navy of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Army",
       "type": "institution",
-      "mentions": 7
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 10
+        },
+        {
+          "form": "our Army",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "National Live Stock Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Live Stock Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Wool Growers Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Wool Growers' Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Mining Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Mining Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Irrigation Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the national Irrigation Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Board of Trade",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Board of Trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a second Hague conference",
+          "count": 1
+        },
+        {
+          "form": "The Hague",
+          "count": 1
+        },
+        {
+          "form": "the first Hague conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado mining strike",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Colorado mining strike",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellowstone Park",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Yellowstone Park",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jews of Kishinev",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the massacre of the Jews in Kishenef",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil War veterans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The veterans of the Civil War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on the Public Lands",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commission on the Public Lands",
+          "count": 1
+        },
+        {
+          "form": "The Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on Housing and Health Conditions",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commission on Housing and Health Conditions in the National Capital",
+          "count": 1
+        },
+        {
+          "form": "such a special Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boll Weevil",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the boll weevil",
+          "count": 2
+        },
+        {
+          "form": "the weevil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Jose scale",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the San Jose scale",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jamestown tricentennial",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the tricentennial celebration of the settlement at Jamestown, Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Irish Americans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain and Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scandinavian Americans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Scandinavia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmian Canal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmian Canal",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

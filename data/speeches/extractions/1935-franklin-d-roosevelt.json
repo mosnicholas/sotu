@@ -60,122 +60,378 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 5
+        },
+        {
+          "form": "Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of the Senate and of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the chosen legislative representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 6
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 2
+        },
+        {
+          "form": "the Nation",
+          "count": 10
+        },
+        {
+          "form": "America",
+          "count": 3
+        },
+        {
+          "form": "our Nation",
+          "count": 2
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 8
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 4
+        },
+        {
+          "form": "the Government",
+          "count": 8
+        },
+        {
+          "form": "the national Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Industrial Recovery Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Industrial Recovery Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "73rd Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the 73rd Congress",
+          "count": 1
+        },
+        {
+          "form": "the Extraordinary Session of the 73rd Congress",
+          "count": 1
+        },
+        {
+          "form": "the 73d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Emergency Relief Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Emergency Relief Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civilian Conservation Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civilian Conservation Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Resources Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Resources Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civil Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Recovery Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Recovery Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Constitution",
+          "count": 1
+        },
+        {
+          "form": "The Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Security",
       "type": "concept",
-      "mentions": 14
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "security",
+          "count": 10
+        },
+        {
+          "form": "the security",
+          "count": 3
+        },
+        {
+          "form": "security legislation",
+          "count": 1
+        },
+        {
+          "form": "security payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Relief",
       "type": "concept",
-      "mentions": 10
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "relief",
+          "count": 13
+        },
+        {
+          "form": "direct relief",
+          "count": 2
+        },
+        {
+          "form": "the relief rolls",
+          "count": 2
+        },
+        {
+          "form": "relief rolls",
+          "count": 1
+        },
+        {
+          "form": "relief dole",
+          "count": 1
+        },
+        {
+          "form": "relief activities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Order",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a new order of things",
+          "count": 1
+        },
+        {
+          "form": "this new order",
+          "count": 1
+        },
+        {
+          "form": "the new economic order",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Profit Motive",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the profit motive",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Adjustment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "agricultural adjustment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holding Companies",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "holding companies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security (unemployment and old-age insurance)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "unemployment insurance and old age insurance",
+          "count": 1
+        },
+        {
+          "form": "the security legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Works Program",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the program of public works",
+          "count": 1
+        },
+        {
+          "form": "emergency public works",
+          "count": 1
+        },
+        {
+          "form": "this new program of emergency public employment",
+          "count": 1
+        },
+        {
+          "form": "public works",
+          "count": 1
+        },
+        {
+          "form": "emergency public projects",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Depression",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the great depression",
+          "count": 1
+        },
+        {
+          "form": "a nation-wide depression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe (implied fascist states)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "more than one land",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

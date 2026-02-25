@@ -72,287 +72,781 @@
     {
       "name": "Alexander McLeod",
       "type": "person",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Alexander McLeod",
+          "count": 3
+        },
+        {
+          "form": "McLeod",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 7
+        },
+        {
+          "form": "England",
+          "count": 2
+        },
+        {
+          "form": "British Government",
+          "count": 2
+        },
+        {
+          "form": "British Provinces",
+          "count": 1
+        },
+        {
+          "form": "British envoy",
+          "count": 1
+        },
+        {
+          "form": "British subject",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caroline (steamboat)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the steamboat Caroline",
+          "count": 1
+        },
+        {
+          "form": "the Caroline steamer",
+          "count": 1
+        },
+        {
+          "form": "said boat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Upper Canada",
       "type": "region",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Upper Canada",
+          "count": 3
+        },
+        {
+          "form": "Canada",
+          "count": 1
+        },
+        {
+          "form": "that Province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Fox (Henry Stephen Fox)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Fox",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Stevenson (Andrew Stevenson)",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Stevenson",
+          "count": 2
+        },
+        {
+          "form": "the American minister at the Court of St. James",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lord Palmerston",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lord Palmerston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of New York",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the supreme court of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 1
+        },
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African seas",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the African seas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1834 (U.S.-Spain claims)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1834",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        },
+        {
+          "form": "Belgian Majesty",
+          "count": 1
+        },
+        {
+          "form": "Belgian Chambers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Commerce with Belgium (1840)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A treaty of commerce and navigation with Belgium",
+          "count": 1
+        },
+        {
+          "form": "the late treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        },
+        {
+          "form": "this young but growing Republic",
+          "count": 1
+        },
+        {
+          "form": "a sister republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Brazilian Government",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "state",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 2
+        },
+        {
+          "form": "the peninsula of Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole tribes",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Indian tribes on the peninsula of Florida",
+          "count": 1
+        },
+        {
+          "form": "the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        },
+        {
+          "form": "the Department of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 25
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that gallant Navy",
+          "count": 1
+        },
+        {
+          "form": "naval force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Bank of Pennsylvania",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late United States Bank of Pennsylvania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise Act of 1833",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the compromise bill",
+          "count": 1
+        },
+        {
+          "form": "the compromise act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Land-Proceeds Distribution Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the land-proceeds distribution act of the last session",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithson bequest (Smithsonian endowment)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the funds derived under the will of Mr. Smithson",
+          "count": 1
+        },
+        {
+          "form": "the principal of the legacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Smithson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Smithson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the mouth of the Columbia River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council Bluffs",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Council Bluffs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Island",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Navy Island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Schlosser",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Schlosser",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maine",
       "type": "state",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Hampshire",
       "type": "state",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Hampshire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vermont",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vermont",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of Augusta v. Earle",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the case of the Bank of Augusta against Earle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territorial sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "territorial sovereignty and jurisdiction",
+          "count": 1
+        },
+        {
+          "form": "the violation of territorial sovereignty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie payments",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 1
+        },
+        {
+          "form": "resumption of specie payments",
+          "count": 2
+        },
+        {
+          "form": "suspension of specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "our Heavenly Parent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        },
+        {
+          "form": "the United States",
+          "count": 20
+        }
+      ]
     },
     {
       "name": "Civil liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "civil and religious liberty",
+          "count": 1
+        },
+        {
+          "form": "civil liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spoils system / partisan removals",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the exercise of the power of removing incumbents from office in order to substitute others more in favor with the dominant party",
+          "count": 1
+        },
+        {
+          "form": "the removing power",
+          "count": 1
+        },
+        {
+          "form": "the power of removal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grogan (abducted American)",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "one Grogan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. James (Court of)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of St. James",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quito",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Quito",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the seat of government",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

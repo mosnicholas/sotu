@@ -68,327 +68,985 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 38
+      "mentions": 42,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 26
+        },
+        {
+          "form": "British Government",
+          "count": 8
+        },
+        {
+          "form": "the British Government",
+          "count": 5
+        },
+        {
+          "form": "British",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 72
+      "mentions": 82,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 49
+        },
+        {
+          "form": "United States",
+          "count": 12
+        },
+        {
+          "form": "this Government",
+          "count": 13
+        },
+        {
+          "form": "these United States",
+          "count": 2
+        },
+        {
+          "form": "this country",
+          "count": 3
+        },
+        {
+          "form": "the Republic",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 20
+        },
+        {
+          "form": "the Congress",
+          "count": 3
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Convention (1850)",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the convention",
+          "count": 16
+        },
+        {
+          "form": "the convention concluded between the two Governments on the 19th of April, 1850",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 5
+        },
+        {
+          "form": "the State of Nicaragua",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 4
+        },
+        {
+          "form": "the State of Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 2
+        },
+        {
+          "form": "the State of Honduras",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mosquito Coast",
       "type": "region",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Mosquito Coast",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Bay Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bay Islands",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Balize (Belize)",
       "type": "region",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Balize",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Sound dues",
       "type": "concept",
-      "mentions": 5
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Sound dues",
+          "count": 3
+        },
+        {
+          "form": "tolls",
+          "count": 3
+        },
+        {
+          "form": "tribute",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Baltic Sea",
       "type": "body-of-water",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Baltic Sea",
+          "count": 1
+        },
+        {
+          "form": "the Baltic",
+          "count": 3
+        },
+        {
+          "form": "the Sound",
+          "count": 2
+        },
+        {
+          "form": "the Sound or Belts",
+          "count": 1
+        },
+        {
+          "form": "Baltic Sound and Belts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Territory of Kansas",
+          "count": 1
+        },
+        {
+          "form": "Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nebraska Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nebraska",
+          "count": 1
+        },
+        {
+          "form": "the Territories of Nebraska and Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas-Nebraska Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the new Territorial acts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri Compromise",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the act relative to the State of Missouri",
+          "count": 1
+        },
+        {
+          "form": "the restrictive provision",
+          "count": 1
+        },
+        {
+          "form": "the act authorizing the organization of the State of Missouri",
+          "count": 1
+        },
+        {
+          "form": "restrictions proposed in the act relative to the State of Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 22
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 16
+        },
+        {
+          "form": "The Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "the existing Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 28
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 21
+        },
+        {
+          "form": "the integrity of the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "popular sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "popular sovereignty",
+          "count": 1
+        },
+        {
+          "form": "the true principle of leaving each State and Territory to regulate its own laws of labor",
+          "count": 1
+        },
+        {
+          "form": "the great and sound principle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State sovereignty",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the reserved rights of the States",
+          "count": 1
+        },
+        {
+          "form": "local self-government",
+          "count": 2
+        },
+        {
+          "form": "the self-constituting rights of the States",
+          "count": 1
+        },
+        {
+          "form": "independent sovereignty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "slavery",
       "type": "concept",
-      "mentions": 5
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 1
+        },
+        {
+          "form": "servile labor",
+          "count": 1
+        },
+        {
+          "form": "a larger relative colored population",
+          "count": 1
+        },
+        {
+          "form": "a population of this class, held in subjection",
+          "count": 1
+        },
+        {
+          "form": "domestic institutions",
+          "count": 6
+        },
+        {
+          "form": "social institutions",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Fugitive Slave Law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the statute for the extradition of fugitives from service",
+          "count": 1
+        },
+        {
+          "form": "provisions of law for the extradition of fugitives from service",
+          "count": 1
+        },
+        {
+          "form": "law for the extradition of fugitives from service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 5
+        },
+        {
+          "form": "the Republic of Texas",
+          "count": 1
+        },
+        {
+          "form": "the State of Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana (territory)",
       "type": "region",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 6
+        },
+        {
+          "form": "the territory of Louisiana",
+          "count": 2
+        },
+        {
+          "form": "the new province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Territory of Oregon",
+          "count": 1
+        },
+        {
+          "form": "Oregon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Territory of Washington",
+          "count": 2
+        },
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the Territories of Oregon and Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 2
+        },
+        {
+          "form": "the Territory of Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "Havana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Warrior (steamer)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the steamer Black Warrior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Kingdom of Greece",
+          "count": 1
+        },
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kingdom of the Two Sicilies",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kingdom of the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaiian Kingdom",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hawaiian Kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hudsons Bay Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puget's Sound Agricultural Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pugets Sound Agricultural Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Newfoundland",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the colony of Newfoundland",
+          "count": 1
+        },
+        {
+          "form": "Newfoundland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri (state)",
       "type": "region",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 2
+        },
+        {
+          "form": "the State of Missouri",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        },
+        {
+          "form": "the State of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the postmaster-General",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwest Ordinance",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the ordinance which provided for the government of the territory northwest of the river Ohio",
+          "count": 1
+        },
+        {
+          "form": "The ordinance for the government of the territory northwest of the river Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate of the United States",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        },
+        {
+          "form": "the Senate of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Pierce",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "FRANKLIN PIERCE",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "Chief Magistrate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Almighty God",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Almighty God",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Father of his Country (Washington)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Father of his Country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nova Scotia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Halifax, in the British Province of Nova Scotia",
+          "count": 1
+        },
+        {
+          "form": "Nova Scotia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Juan del Norte",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the port of San Juan del Norte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the river Mississippi",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the river Ohio",
+          "count": 2
+        },
+        {
+          "form": "the rivers Ohio and Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Valley of the Mississippi",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Valley of the Mississippi",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

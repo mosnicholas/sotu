@@ -80,207 +80,625 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 12
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "your President",
+          "count": 2
+        },
+        {
+          "form": "President of the United States",
+          "count": 2
+        },
+        {
+          "form": "a President of the United States",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 18
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "my colleagues in the Congress",
+          "count": 1
+        },
+        {
+          "form": "the House and Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        },
+        {
+          "form": "Mainland China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Project Independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Project Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House Judiciary Committee",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House Judiciary Committee",
+          "count": 1
+        },
+        {
+          "form": "the Judiciary Committee",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Special Prosecutor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Special Prosecutor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Watergate",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Watergate",
+          "count": 1
+        },
+        {
+          "form": "the so-called Watergate affair",
+          "count": 1
+        },
+        {
+          "form": "one year of Watergate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harry Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thomas Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lyndon B. Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations Security Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Security Council Resolution 242",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Security Council Resolutions 242",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Security Council Resolution 338",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "338",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw Pact",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Warsaw Pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93rd Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 93d Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American people",
       "type": "concept",
-      "mentions": 15
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 9
+        },
+        {
+          "form": "Americans",
+          "count": 5
+        },
+        {
+          "form": "every American",
+          "count": 4
+        },
+        {
+          "form": "all Americans",
+          "count": 2
+        },
+        {
+          "form": "millions of Americans",
+          "count": 2
+        },
+        {
+          "form": "America's workers",
+          "count": 1
+        },
+        {
+          "form": "America's people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of the Presidency",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Office of the Presidency of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Office of the President of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Office of the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 1
+        },
+        {
+          "form": "this Government",
+          "count": 1
+        },
+        {
+          "form": "Government",
+          "count": 3
+        },
+        {
+          "form": "a Federal bureaucrat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        },
+        {
+          "form": "the Middle Eastern area",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israeli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egyptian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southeast Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Southeast Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indochina",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indochina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "the liberties of its individual citizens",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "peace",
       "type": "concept",
-      "mentions": 24
+      "mentions": 28,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 20
+        },
+        {
+          "form": "lasting peace",
+          "count": 2
+        },
+        {
+          "form": "a structure of peace",
+          "count": 2
+        },
+        {
+          "form": "a just and lasting settlement",
+          "count": 1
+        },
+        {
+          "form": "a just and durable peace",
+          "count": 1
+        },
+        {
+          "form": "a new structure of peace",
+          "count": 1
+        },
+        {
+          "form": "the world's peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "oil embargo",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the oil embargo",
+          "count": 1
+        },
+        {
+          "form": "the embargo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "revenue sharing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "trade bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the trade bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Labor Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "private enterprise",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "private enterprise",
+          "count": 2
+        },
+        {
+          "form": "a free system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "personal privacy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "personal privacy",
+          "count": 2
+        },
+        {
+          "form": "the right of personal privacy",
+          "count": 1
+        },
+        {
+          "form": "the privacy they cherish",
+          "count": 1
+        },
+        {
+          "form": "the basic rights of privacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "welfare system",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Nation's welfare system",
+          "count": 1
+        },
+        {
+          "form": "the discredited present welfare system",
+          "count": 1
+        },
+        {
+          "form": "our welfare program",
+          "count": 1
+        },
+        {
+          "form": "the welfare caseload",
+          "count": 1
+        },
+        {
+          "form": "welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prisoners of war",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our courageous prisoners of war",
+          "count": 1
+        },
+        {
+          "form": "those Americans who are missing in action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO allies",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "this Nation's Capital",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

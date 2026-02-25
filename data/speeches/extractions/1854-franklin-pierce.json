@@ -76,257 +76,619 @@
     {
       "name": "Franklin Pierce",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "FRANKLIN PIERCE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "Mexican Republic",
+          "count": 1
+        },
+        {
+          "form": "Mexican Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "Spanish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King of Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        },
+        {
+          "form": "Empire of Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 2
+        },
+        {
+          "form": "State of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kingdom of the Two Sicilies",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King of the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Argentine Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Uruguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Cyane",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cyane",
+          "count": 4
+        },
+        {
+          "form": "sloop of war Cyane",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greytown",
       "type": "region",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Greytown",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Nicaragua Transit Company",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nicaragua Transit Company",
+          "count": 1
+        },
+        {
+          "form": "Transit Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Punta Arenas",
       "type": "region",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Punta Arenas",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 1
+        },
+        {
+          "form": "Postmaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hudsons Bay Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Puget's Sound Agricultural Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pugets Sound Agricultural Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HMS Bermuda",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Her Britannic Majesty's schooner Bermuda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1850 (Clayton-Bulwer Treaty)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of April 19, 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1846 (Oregon Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty concluded by the United States and Great Britain in 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US-Mexican Treaty of December 30 (Gadsden Purchase Treaty)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty of the 30th of December last",
+          "count": 1
+        },
+        {
+          "form": "treaty between the United States and Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US-British Reciprocity Treaty (Elgin-Marcy Treaty)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty between the United States and Great Britain relative to coast fisheries and to reciprocal trade with the British North American Provinces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1826 with Denmark",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty of 1826 with Denmark",
+          "count": 1
+        },
+        {
+          "form": "fifth article of our treaty of 1826 with Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Neutrality",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "confederacy of armed neutrality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Ships Make Free Goods",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free ships make free goods",
+          "count": 1
+        },
+        {
+          "form": "the rule that free ships make free goods",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine (implied)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the independent powers of this continent may well assert the right to be exempt from all annoying interference on their part",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular Self-Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great doctrine of the inherent right of popular self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "States' Rights",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the reserved rights and powers of the several States and of the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "this Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Independent Treasury System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "independent-treasury system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mosquito Indians (Miskito)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mosquito Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Christendom",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Christendom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War of Independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "War of our Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Crimean War (implied as 'existing war in Europe')",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the existing war in Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Revolution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Francisco",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "San Francisco",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Northern Light (American steamer)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Northern Light",
+          "count": 1
+        },
+        {
+          "form": "American steamer Northern Light",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

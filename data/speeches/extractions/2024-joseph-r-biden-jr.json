@@ -88,517 +88,1331 @@
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        },
+        {
+          "form": "President Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adolf Hitler",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hitler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vladimir Putin",
       "type": "person",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Putin",
+          "count": 5
+        },
+        {
+          "form": "President Putin",
+          "count": 1
+        },
+        {
+          "form": "Putin of Russia",
+          "count": 1
+        },
+        {
+          "form": "a Russian leader",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Donald Trump (unnamed predecessor)",
       "type": "person",
-      "mentions": 22
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 11
+        },
+        {
+          "form": "a former Republican President",
+          "count": 1
+        },
+        {
+          "form": "A former President",
+          "count": 1
+        },
+        {
+          "form": "a Republican President",
+          "count": 1
+        },
+        {
+          "form": "former Republican President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ronald Reagan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mikhail Gorbachev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Gorbachev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kamala Harris",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Vice President Harris",
+          "count": 1
+        },
+        {
+          "form": "Madam Vice President",
+          "count": 1
+        },
+        {
+          "form": "the Vice President",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jill",
+          "count": 2
+        },
+        {
+          "form": "First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mike Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 1
+        },
+        {
+          "form": "Speaker of the House of Representatives J. Michael Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Lewis",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "John Lewis",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Latorya Beasley",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latorya Beasley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kate Cox",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kate Cox",
+          "count": 1
+        },
+        {
+          "form": "Kate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shawn Fain",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Shawn Fain",
+          "count": 1
+        },
+        {
+          "form": "UAW President Shawn Fain",
+          "count": 1
+        },
+        {
+          "form": "Shawn",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dawn Simms",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Dawn Simms",
+          "count": 1
+        },
+        {
+          "form": "Dawn",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Keenan Jones",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Keenan Jones",
+          "count": 1
+        },
+        {
+          "form": "Keenan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bettie Mae Fikes",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bettie Mae Fikes",
+          "count": 1
+        },
+        {
+          "form": "the \"Voice of Selma\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jazmin (sister of Jackie, Uvalde victim)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jazmin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jackie (Uvalde victim)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jackie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laken Riley",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Laken Riley",
+          "count": 1
+        },
+        {
+          "form": "Lanken Riley",
+          "count": 1
+        },
+        {
+          "form": "an innocent young woman who was killed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Martin Luther King Jr.",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dr. King",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Robert F. Kennedy",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bobby Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marjorie Taylor Greene",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Representative Marjorie Taylor Greene",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steven Nikoui",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Steven Nikoui",
+          "count": 1
+        },
+        {
+          "form": "Gold Star father Steven Nikoui",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Evan (American detained by Russia)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Evan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paul (American detained by Russia)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paul",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nancy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lindsey Graham",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lindsey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denis McDonough",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 14
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 7
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Saudi Arabia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Saudi Arabia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Finland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Finland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ireland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada (Toronto, implied drug pricing reference)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Toronto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany (Berlin, implied drug pricing reference)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 4
+        },
+        {
+          "form": "the military alliance of democratic nations created after World War II",
+          "count": 1
+        },
+        {
+          "form": "the strongest military alliance the world has ever seen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "Members of Congress",
+          "count": 2
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 3
+        },
+        {
+          "form": "the United States Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Court majority",
+          "count": 1
+        },
+        {
+          "form": "Justices",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alabama Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Department of Veterans Affairs (VA)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the VA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Office of Gun Violence Prevention",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Office of Gun Violence Prevention in the White House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NRA (National Rifle Association)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the NRA",
+          "count": 3
+        },
+        {
+          "form": "NRA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Auto Workers (UAW)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "UAW",
+          "count": 2
+        },
+        {
+          "form": "the UAW",
+          "count": 1
+        },
+        {
+          "form": "unions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Border Patrol Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Border Patrol union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Chamber of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Federal Chamber of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Business Roundtable",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Business Roundtable",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamas",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Hamas",
+          "count": 4
+        },
+        {
+          "form": "a terrorist group called Hamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Houthis",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Houthi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "AmericaCorps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Climate Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Climate Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ARPA-H",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "ARPA-H",
+          "count": 1
+        },
+        {
+          "form": "our new health research agency called ARPA-H",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Big Pharma",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Big Pharma",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "DuPont",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DuPont",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "IBEW (International Brotherhood of Electrical Workers)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the IBEW workers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roe v. Wade",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Roe v. Wade",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Affordable Care Act (ACA / Obamacare)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 2
+        },
+        {
+          "form": "\"Obamacare\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CHIPS and Science Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our CHIPS and Science Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Infrastructure Law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our bipartisan infrastructure law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Rescue Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my American Rescue Plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Border Security Bill (2024, blocked)",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "a bipartisan bill",
+          "count": 1
+        },
+        {
+          "form": "a bipartisan national security bill",
+          "count": 1
+        },
+        {
+          "form": "That bipartisan bill",
+          "count": 1
+        },
+        {
+          "form": "the bill",
+          "count": 4
+        },
+        {
+          "form": "the border bill",
+          "count": 1
+        },
+        {
+          "form": "the bipartisan bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom to Vote Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Freedom To Vote Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Lewis Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the John Lewis Voting Right Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PACT Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PACT Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PRO Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PRO Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equality Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Equality Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Violence Against Women Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Violence Against Women Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gun Safety Law (Bipartisan, 2022)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the most significant gun safety law in nearly 30 years",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Child Tax Credit",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the child tax credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "2017 Tax Cuts (Trump Tax Cut)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a $2 trillion tax cut",
+          "count": 1
+        },
+        {
+          "form": "another $2 trillion tax cut",
+          "count": 1
+        },
+        {
+          "form": "another $2 trillion for the superwealthy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buy America Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"Buy America\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 10
+        },
+        {
+          "form": "American democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 10
+        },
+        {
+          "form": "reproductive freedom",
+          "count": 2
+        },
+        {
+          "form": "the right to choose",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The American Dream / American Possibility",
       "type": "concept",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "American possibilities",
+          "count": 1
+        },
+        {
+          "form": "the land of possibilities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trickle-Down Economics",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "trickle-down economics",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Middle Class",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the middle class",
+          "count": 4
+        },
+        {
+          "form": "middle class",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Two-State Solution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a two-state solution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Insurrection / January 6",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "January 6",
+          "count": 3
+        },
+        {
+          "form": "insurrectionists",
+          "count": 2
+        },
+        {
+          "form": "that darkest of days",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shrinkflation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"shrink-flation\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Artificial Intelligence (AI)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "AI",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Clean Energy Transition",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "clean energy",
+          "count": 2
+        },
+        {
+          "form": "our clean energy future",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soul of the Nation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the soul of our Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gaza Strip",
       "type": "region",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Gaza",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Red Sea",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Red Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taiwan Strait",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taiwan Straits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Holocaust",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Holocaust",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

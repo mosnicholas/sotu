@@ -56,127 +56,485 @@
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GROVER CLEVELAND",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 6
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Treasury",
       "type": "institution",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 6
+        },
+        {
+          "form": "the public Treasury",
+          "count": 2
+        },
+        {
+          "form": "the National Treasury",
+          "count": 1
+        },
+        {
+          "form": "our National Treasury",
+          "count": 1
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 3
+        },
+        {
+          "form": "sinking-fund act",
+          "count": 1
+        },
+        {
+          "form": "sinking-fund contribution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "3 per cent bonds",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "3 per cent bonds",
+          "count": 3
+        },
+        {
+          "form": "the 3 per cent bonds",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "4 and 4.5 per cent bonds",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "4 and 41/2 per cent interest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Laws",
       "type": "legislation",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "our tariff laws",
+          "count": 5
+        },
+        {
+          "form": "our present tariff laws",
+          "count": 1
+        },
+        {
+          "form": "the present tariff laws",
+          "count": 1
+        },
+        {
+          "form": "present laws",
+          "count": 1
+        },
+        {
+          "form": "tariff laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protective Tariff",
       "type": "concept",
-      "mentions": 8
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "protection",
+          "count": 3
+        },
+        {
+          "form": "a high tariff",
+          "count": 2
+        },
+        {
+          "form": "the present tariff",
+          "count": 2
+        },
+        {
+          "form": "the tariff",
+          "count": 1
+        },
+        {
+          "form": "tariff taxation",
+          "count": 2
+        },
+        {
+          "form": "the present system of tariff taxation",
+          "count": 1
+        },
+        {
+          "form": "a high duty",
+          "count": 1
+        },
+        {
+          "form": "customs duty",
+          "count": 1
+        },
+        {
+          "form": "tariff profit",
+          "count": 3
+        },
+        {
+          "form": "tariff point",
+          "count": 1
+        },
+        {
+          "form": "tariff prices",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Trade",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "free trade",
+          "count": 2
+        },
+        {
+          "form": "free traders",
+          "count": 1
+        },
+        {
+          "form": "the question of free trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trusts",
       "type": "concept",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "trusts",
+          "count": 1
+        },
+        {
+          "form": "combinations",
+          "count": 2
+        },
+        {
+          "form": "combination",
+          "count": 3
+        },
+        {
+          "form": "an organized combination",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Revenue",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "internal-revenue taxes",
+          "count": 1
+        },
+        {
+          "form": "internal-revenue taxation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Labor",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "our laboring people",
+          "count": 1
+        },
+        {
+          "form": "our workingmen",
+          "count": 2
+        },
+        {
+          "form": "the workingman",
+          "count": 1
+        },
+        {
+          "form": "our labor",
+          "count": 1
+        },
+        {
+          "form": "our laborers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Manufacturers",
       "type": "concept",
-      "mentions": 10
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "our manufacturers",
+          "count": 4
+        },
+        {
+          "form": "our manufacturing interests",
+          "count": 2
+        },
+        {
+          "form": "home manufactures",
+          "count": 2
+        },
+        {
+          "form": "our home manufactures",
+          "count": 1
+        },
+        {
+          "form": "our domestic producers",
+          "count": 1
+        },
+        {
+          "form": "our manufactures",
+          "count": 1
+        },
+        {
+          "form": "home manufacturer",
+          "count": 1
+        },
+        {
+          "form": "the manufacturer",
+          "count": 2
+        },
+        {
+          "form": "manufacturers",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American Farmers",
       "type": "concept",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the farmer",
+          "count": 5
+        },
+        {
+          "form": "farmers",
+          "count": 2
+        },
+        {
+          "form": "the agriculturist",
+          "count": 1
+        },
+        {
+          "form": "sheep owners",
+          "count": 1
+        },
+        {
+          "form": "those who have sheep to shear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Party",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Both of the great political parties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Party",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Both of the great political parties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the outstanding bonded indebtedness of the Government",
+          "count": 1
+        },
+        {
+          "form": "the present bonded debt",
+          "count": 1
+        },
+        {
+          "form": "the principal of the debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "pauper labor",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the pauper labor of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Customs Duties",
       "type": "concept",
-      "mentions": 4
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "customs duties",
+          "count": 1
+        },
+        {
+          "form": "a tariff or duty levied upon importations from abroad",
+          "count": 1
+        },
+        {
+          "form": "duties",
+          "count": 4
+        },
+        {
+          "form": "duty",
+          "count": 7
+        },
+        {
+          "form": "our customs duties",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

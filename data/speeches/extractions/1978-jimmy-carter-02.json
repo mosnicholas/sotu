@@ -104,407 +104,1057 @@
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 3
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "JIMMY CARTER",
+          "count": 1
+        },
+        {
+          "form": "my Administration",
+          "count": 18
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 47
+      "mentions": 49,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 33
+        },
+        {
+          "form": "the Congress",
+          "count": 16
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 5
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal Treaties",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Panama Canal Treaties",
+          "count": 1
+        },
+        {
+          "form": "two Panama Canal Treaties",
+          "count": 1
+        },
+        {
+          "form": "the two Panama Canal Treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT II",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the SALT II treaty",
+          "count": 1
+        },
+        {
+          "form": "Strategic Arms Limitation Talks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Humphrey-Hawkins Full Employment and Balanced Growth Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Humphrey-Hawkins Full Employment and Balanced Growth Act",
+          "count": 1
+        },
+        {
+          "form": "This Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CETA (Comprehensive Employment and Training Act)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "CETA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Better Jobs and Income Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Better Jobs and Income Act",
+          "count": 2
+        },
+        {
+          "form": "Better Jobs and Income Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hospital Cost Containment Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Hospital Cost Containment Act",
+          "count": 1
+        },
+        {
+          "form": "Hospital Cost Containment Bill",
+          "count": 1
+        },
+        {
+          "form": "the Hospital Cost Containment Bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Health Insurance",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "National Health Insurance",
+          "count": 3
+        },
+        {
+          "form": "a National Health Insurance proposal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Energy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Energy",
+          "count": 1
+        },
+        {
+          "form": "a new Department of Energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 4
+        },
+        {
+          "form": "NATO Summit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 2
+        },
+        {
+          "form": "Tokyo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "Bonn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 2
+        },
+        {
+          "form": "Tokyo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China (People's Republic)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nigeria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nigeria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Africa",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "South Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Somalia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Somalia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ethiopia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ethiopia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Anwar Sadat",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Sadat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Menachem Begin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Begin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Torrijos",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Torrijos",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arthur Goldberg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ambassador Arthur Goldberg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hubert Humphrey",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Senator Hubert Humphrey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Employment Opportunity Commission (EEOC)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Equal Employment Opportunity Commission",
+          "count": 1
+        },
+        {
+          "form": "EEOC",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Aeronautics Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civil Aeronautics Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Trade Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Trade Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Small Business Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Small Business Administration",
+          "count": 1
+        },
+        {
+          "form": "SBA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Labor Relations Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Labor Relations Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Housing and Urban Development",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Housing and Urban Development",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of Housing and Urban Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farmers Home Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Farmers Home Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FBI",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "FBI",
+          "count": 1
+        },
+        {
+          "form": "the FBI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CIA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CIA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NSA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NSA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "IMF (International Monetary Fund)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the IMF",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "GATT",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the GATT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "OECD",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the OECD",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "UN",
+          "count": 2
+        },
+        {
+          "form": "Union Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food and Agriculture Act (1977)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Food and Agriculture Act",
+          "count": 1
+        },
+        {
+          "form": "the new farm bill",
+          "count": 1
+        },
+        {
+          "form": "the 1977 Food and Agricultural Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Surface Mining Control and Reclamation Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Surface Mining Control and Reclamation Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Air Act Amendments",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Clean Air Act Amendments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Water Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Clean Water Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Equal Rights Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Community Development Block Grants",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Community Development Block Grants",
+          "count": 1
+        },
+        {
+          "form": "the Community Development Block Grant program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban Development Action Grants",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Urban Development Action Grants",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Information Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Freedom of Information Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hatch Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hatch Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Helsinki Final Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Helsinki Final Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Shanghai Communiqué",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Shanghai Communiqué",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Tlatelolco",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treaty of Tlatelolco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Watergate",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Watergate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bakke case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bakke case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Convention on Human Rights",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Convention on Human Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clinch River Breeder Reactor",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Clinch River Breeder Project",
+          "count": 1
+        },
+        {
+          "form": "The Clinch River Plant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Petroleum Reserve",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a strategic petroleum reserve",
+          "count": 1
+        },
+        {
+          "form": "strategic reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ASEAN (Association of Southeast Asian Nations)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Association of Southeast Asian Nations",
+          "count": 1
+        },
+        {
+          "form": "ASEAN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York City",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "New York City",
+          "count": 1
+        },
+        {
+          "form": "the City",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Health Service Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Health Service Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trident submarine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Trident submarine",
+          "count": 1
+        },
+        {
+          "form": "our Trident submarine force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "M-X missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the M-X missile system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Zimbabwe Development Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Zimbabwe Development Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southwest Africa Peoples Organization (SWAPO)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Southwest Africa Peoples Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human rights",
       "type": "concept",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "human rights",
+          "count": 4
+        },
+        {
+          "form": "Human Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The dollar",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the dollar",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Moral leadership",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "moral leadership",
+          "count": 2
+        },
+        {
+          "form": "MORAL LEADERSHIP",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear nonproliferation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Non-Proliferation",
+          "count": 1
+        },
+        {
+          "form": "nonproliferation",
+          "count": 1
+        },
+        {
+          "form": "nuclear nonproliferation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affirmative action",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "affirmative action programs",
+          "count": 2
+        },
+        {
+          "form": "affirmative action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interdependence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "interdependence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Officials Integrity Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Public Officials Integrity Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HEW (Department of Health, Education, and Welfare)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "HEW",
+          "count": 3
+        },
+        {
+          "form": "the Department of Health, Education, and Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "GNMA Tandem program",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the GNMA Tandem program",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Occupational Health and Safety Administration (OSHA)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Occupational Health and Safety Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law Enforcement Assistance Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Law Enforcement Assistance Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Redwood National Park",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Redwood National Park",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Nuclear Fuel Cycle Evaluation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an International Nuclear Fuel Cycle Evaluation",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

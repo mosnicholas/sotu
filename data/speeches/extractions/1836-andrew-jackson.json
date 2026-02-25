@@ -60,342 +60,922 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 14
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 3
+        },
+        {
+          "form": "Bank of the United States",
+          "count": 1
+        },
+        {
+          "form": "United States Bank",
+          "count": 2
+        },
+        {
+          "form": "the United States Bank",
+          "count": 1
+        },
+        {
+          "form": "that bank",
+          "count": 2
+        },
+        {
+          "form": "the bank",
+          "count": 3
+        },
+        {
+          "form": "a national bank",
+          "count": 2
+        },
+        {
+          "form": "the old bank",
+          "count": 4
+        },
+        {
+          "form": "the new bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 4
+        },
+        {
+          "form": "the Texans",
+          "count": 1
+        },
+        {
+          "form": "Texan Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 11
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Seminoles",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Seminole",
+          "count": 2
+        },
+        {
+          "form": "the Seminoles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creeks",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Creek",
+          "count": 2
+        },
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokees",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cherokee",
+          "count": 2
+        },
+        {
+          "form": "the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "British Islands",
+          "count": 1
+        },
+        {
+          "form": "British provinces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naples",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Naples",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscat",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Muscat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Siam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Siam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        },
+        {
+          "form": "the Emperor of Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pennsylvania",
       "type": "state",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pennsylvania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delaware",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Delaware",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        },
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        },
+        {
+          "form": "Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PostMaster General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 3
+        },
+        {
+          "form": "PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of War",
+          "count": 1
+        },
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Regular Army",
+          "count": 1
+        },
+        {
+          "form": "the Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marine Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Engineer Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Engineer Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Topographical Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Topographical Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordnance Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ordnance Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Edmund P. Gaines",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Gaines",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Governor Richard Keith Call",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Governor Call",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Major General Thomas Jesup",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Major General Jesup",
+          "count": 2
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Deposit Act",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the deposit act",
+          "count": 4
+        },
+        {
+          "form": "the deposit bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Circular",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the order",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the late treaty with the Cherokees",
+          "count": 1
+        },
+        {
+          "form": "that treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "institution",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "liberties",
+          "count": 3
+        },
+        {
+          "form": "their liberties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Specie / Precious Metals",
       "type": "concept",
-      "mentions": 14
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "specie",
+          "count": 4
+        },
+        {
+          "form": "the precious metals",
+          "count": 4
+        },
+        {
+          "form": "gold and silver",
+          "count": 4
+        },
+        {
+          "form": "gold",
+          "count": 4
+        },
+        {
+          "form": "silver",
+          "count": 2
+        },
+        {
+          "form": "the constitutional currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paper Currency / Bank Notes",
       "type": "concept",
-      "mentions": 12
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "bank notes",
+          "count": 3
+        },
+        {
+          "form": "bank paper",
+          "count": 3
+        },
+        {
+          "form": "paper currency",
+          "count": 2
+        },
+        {
+          "form": "a paper currency",
+          "count": 1
+        },
+        {
+          "form": "bank issues",
+          "count": 2
+        },
+        {
+          "form": "notes",
+          "count": 5
+        },
+        {
+          "form": "a spurious currency",
+          "count": 2
+        },
+        {
+          "form": "spurious currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Rights",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Improvements",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "internal improvements",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Antwerp",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Antwerp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nacogdoches",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nacogdoches",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New York City",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the city of New York",
+          "count": 2
+        },
+        {
+          "form": "New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sabine River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sabine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary Powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty's Government",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Indies",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the West Indies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Exploring Expedition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the exploring expedition",
+          "count": 1
+        },
+        {
+          "form": "the expedition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Country (West of Mississippi)",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Indian country",
+          "count": 3
+        },
+        {
+          "form": "the country assigned them West of the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Ruler of the Universe / Providence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Supreme Ruler of the Universe",
+          "count": 1
+        },
+        {
+          "form": "that beneficent Being",
+          "count": 1
+        },
+        {
+          "form": "His providential care",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

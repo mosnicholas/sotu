@@ -60,112 +60,287 @@
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Legislature",
+          "count": 2
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Senate and of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwestern frontier tribes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the tribes with whom we are in contest",
+          "count": 1
+        },
+        {
+          "form": "Northwestern frontier",
+          "count": 1
+        },
+        {
+          "form": "tribes north of the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickamaugas",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chickamaugas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cherokee Nation",
+          "count": 1
+        },
+        {
+          "form": "Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Holston",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of Holston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Mint",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our mint",
+          "count": 1
+        },
+        {
+          "form": "the establishment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the post office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        },
+        {
+          "form": "their union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the public debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        },
+        {
+          "form": "Constitution of Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "law of nations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "law of nations",
+          "count": 1
+        },
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "foreign officers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "foreign officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antwerp",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Antwerp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amsterdam",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Amsterdam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "half dimes",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "half dimes",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

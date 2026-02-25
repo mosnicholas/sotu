@@ -44,107 +44,275 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 9
+        },
+        {
+          "form": "Congress",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the Congress",
+          "count": 1
+        },
+        {
+          "form": "gentlemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 5
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        },
+        {
+          "form": "Interstate Commerce Commission's",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sixty-fourth Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sixty-fourth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adamson Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "eight-hour day",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the eight-hour day",
+          "count": 3
+        },
+        {
+          "form": "an eight-hour day",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 2
+        },
+        {
+          "form": "the island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Corrupt Practices Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corrupt Practices Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "locomotive engineers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "locomotive engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "trainmen",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "trainmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Executive",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Executive",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "vocational education bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a bill was passed by the Senate which provides for the promotion of vocational and industrial education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "foreign commerce bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bill which seeks to extend greater freedom of combination to those engaged in promoting the foreign commerce of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Freedom",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "railways of the country",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the railways of the country",
+          "count": 2
+        },
+        {
+          "form": "the railroads of the country",
+          "count": 2
+        },
+        {
+          "form": "the railroads",
+          "count": 2
+        },
+        {
+          "form": "the railways",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public opinion",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the opinion of the nation",
+          "count": 1
+        },
+        {
+          "form": "the public mind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "society",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "society",
+          "count": 3
+        },
+        {
+          "form": "the nation",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

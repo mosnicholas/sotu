@@ -72,152 +72,505 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 10
+        },
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "Members of the Senate and the Congress",
+          "count": 1
+        },
+        {
+          "form": "the appropriating branch of the government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventy-sixth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this Seventy-sixth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 2
+        },
+        {
+          "form": "our nation",
+          "count": 1
+        },
+        {
+          "form": "the Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 16
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 10
+        },
+        {
+          "form": "Democracy",
+          "count": 2
+        },
+        {
+          "form": "a democracy",
+          "count": 2
+        },
+        {
+          "form": "a united democracy",
+          "count": 1
+        },
+        {
+          "form": "a democratic nation",
+          "count": 1
+        },
+        {
+          "form": "God-fearing democracies",
+          "count": 1
+        },
+        {
+          "form": "democratic government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dictatorship",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Dictatorship",
+          "count": 1
+        },
+        {
+          "form": "a dictatorship",
+          "count": 1
+        },
+        {
+          "form": "dictator's power",
+          "count": 1
+        },
+        {
+          "form": "Dictatorships",
+          "count": 1
+        },
+        {
+          "form": "another form of government",
+          "count": 1
+        },
+        {
+          "form": "other forms of government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Religion",
       "type": "concept",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "religion",
+          "count": 7
+        },
+        {
+          "form": "Religion",
+          "count": 2
+        },
+        {
+          "form": "freedom of religion",
+          "count": 2
+        },
+        {
+          "form": "free worship",
+          "count": 1
+        },
+        {
+          "form": "freedom of religion",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "International good faith",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "international good faith",
+          "count": 2
+        },
+        {
+          "form": "International good faith",
+          "count": 1
+        },
+        {
+          "form": "good faith",
+          "count": 3
+        },
+        {
+          "form": "good faith among nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Deal",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our program of social and economic reform",
+          "count": 1
+        },
+        {
+          "form": "our program of social reform",
+          "count": 1
+        },
+        {
+          "form": "the new order of things",
+          "count": 1
+        },
+        {
+          "form": "the pattern of what we have accomplished since 1933",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill of Rights",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bill of Rights",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our social security legislation",
+          "count": 1
+        },
+        {
+          "form": "grants for social and health security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Laws",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "neutrality laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civilian Conservation Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Civilian Conservation Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prince of Peace",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Prince of Peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this Western Hemisphere",
+          "count": 1
+        },
+        {
+          "form": "That Hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Republics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American Republics",
+          "count": 1
+        },
+        {
+          "form": "the Republics",
+          "count": 1
+        },
+        {
+          "form": "the Americas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aggressor nations",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "aggressor",
+          "count": 3
+        },
+        {
+          "form": "an aggressor",
+          "count": 2
+        },
+        {
+          "form": "aggressor governments",
+          "count": 1
+        },
+        {
+          "form": "any other powerful nation",
+          "count": 1
+        },
+        {
+          "form": "any government bristling with implements of war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philosophies of force",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the new philosophies of force",
+          "count": 1
+        },
+        {
+          "form": "policies of force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 8
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "government",
+          "count": 11
+        },
+        {
+          "form": "Federal investment",
+          "count": 1
+        },
+        {
+          "form": "Federal budget",
+          "count": 1
+        },
+        {
+          "form": "Federal Revenues",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "National income (eighty billion dollars)",
       "type": "concept",
-      "mentions": 6
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "national income",
+          "count": 4
+        },
+        {
+          "form": "an eighty billion dollar country",
+          "count": 3
+        },
+        {
+          "form": "eighty billion dollars a year",
+          "count": 1
+        },
+        {
+          "form": "a total national income",
+          "count": 1
+        },
+        {
+          "form": "a sixty billion dollar country",
+          "count": 1
+        },
+        {
+          "form": "only a sixty billion dollar nation",
+          "count": 1
+        },
+        {
+          "form": "an eighty billion dollar nation",
+          "count": 1
+        },
+        {
+          "form": "even a sixty billion dollar nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Concentration camps",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "concentration camps",
+          "count": 1
+        },
+        {
+          "form": "a concentration camp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rendezvous with destiny",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a rendezvous with destiny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monopoly investigation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the so-called \"monopoly investigation\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "God",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "God",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

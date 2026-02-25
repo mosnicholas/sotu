@@ -88,347 +88,965 @@
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 85
+      "mentions": 114,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 47
+        },
+        {
+          "form": "United States",
+          "count": 10
+        },
+        {
+          "form": "this country",
+          "count": 8
+        },
+        {
+          "form": "this Government",
+          "count": 18
+        },
+        {
+          "form": "this Republic",
+          "count": 1
+        },
+        {
+          "form": "the country",
+          "count": 6
+        },
+        {
+          "form": "the National Government",
+          "count": 2
+        },
+        {
+          "form": "the General Government",
+          "count": 2
+        },
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "the Government",
+          "count": 14
+        },
+        {
+          "form": "our Government",
+          "count": 1
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 10
+        },
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 42
+      "mentions": 39,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 29
+        },
+        {
+          "form": "the Congress",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 8
+        },
+        {
+          "form": "the State Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Permanent Court of Arbitration at The Hague",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Permanent Court of Arbitration at The Hague",
+          "count": 2
+        },
+        {
+          "form": "the Arbitral Tribunal at The Hague",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 3
+        },
+        {
+          "form": "the Dominion of Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 5
+        },
+        {
+          "form": "the Japanese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 5
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Zelaya Government",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Zelaya Government",
+          "count": 3
+        },
+        {
+          "form": "the Zelaya Government of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "the Government of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        },
+        {
+          "form": "the Government of Panama",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 2
+        },
+        {
+          "form": "the Dominican tariff",
+          "count": 1
+        },
+        {
+          "form": "the Dominican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 4
+        },
+        {
+          "form": "the Republic of Liberia",
+          "count": 2
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "the Government of Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of 1818",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treaty of 1818",
+          "count": 1
+        },
+        {
+          "form": "the fisheries article of the Treaty of 1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of London",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Declaration of London",
+          "count": 2
+        },
+        {
+          "form": "The declaration of London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conventions of 1907",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Washington Conventions of 1907",
+          "count": 1
+        },
+        {
+          "form": "the Washington Conventions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spooner Act of 1902",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Spooner Act of 1902",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Anti-trust Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the so-called \"Sherman Anti-trust Law\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"Interstate Commerce Law\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of August 5, 1909",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the tariff act of August 5, 1909",
+          "count": 2
+        },
+        {
+          "form": "the Act of August 5, 1909",
+          "count": 1
+        },
+        {
+          "form": "the new tariff act",
+          "count": 1
+        },
+        {
+          "form": "the new tariff law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Monroe Doctrine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Open Door Policy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the open door policy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dollar Diplomacy",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Dollar Diplomacy",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Pan-American policy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pan-American policy",
+          "count": 1
+        },
+        {
+          "form": "Pan-American policy",
+          "count": 1
+        },
+        {
+          "form": "our Pan-American policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United States Civil Service Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bureau of Immigration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Immigration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Sugar Refining Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Sugar Refining Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 3
+        },
+        {
+          "form": "the canal",
+          "count": 3
+        },
+        {
+          "form": "the Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Bureau of American Republics",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The International Bureau of American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedman's Savings and Trust Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Freedman's Savings and Trust Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 3
+        },
+        {
+          "form": "my distinguished predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mehmed V",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty Mehmed V, Sultan of Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edward VII",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Edward VII",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Diaz",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Diaz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prince Kuni",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Imperial Highness Prince Kuni",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pearl Harbor",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pearl Harbor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Philippines",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        },
+        {
+          "form": "the Territory of Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arizona",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arizona",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emancipation Proclamation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emancipation Proclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monetary Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Monetary Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Naval Observatory",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Naval Observatory",
+          "count": 3
+        },
+        {
+          "form": "the present Naval Observatory",
+          "count": 1
+        },
+        {
+          "form": "the observatory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Opium Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Opium Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Light-House Board",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Light-House Board",
+          "count": 1
+        },
+        {
+          "form": "this Board",
+          "count": 1
+        },
+        {
+          "form": "the Board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Public Health",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the \"Bureau of Public Health\"",
+          "count": 1
+        },
+        {
+          "form": "a bureau of health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Bar Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Bar Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Norwegian Government",
+          "count": 1
+        },
+        {
+          "form": "the Government of Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spitzbergen Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Spitzbergen Islands",
+          "count": 2
+        },
+        {
+          "form": "Spitzbergen",
+          "count": 1
+        },
+        {
+          "form": "those islands",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South Manchurian Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the South Manchurian and Antung-Mukden Railroads",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sierra Leone",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sierra Leone",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congo",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congo",
+          "count": 0
+        },
+        {
+          "form": "the Independent State of the Congo",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

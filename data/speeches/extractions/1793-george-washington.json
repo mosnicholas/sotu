@@ -44,137 +44,315 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 17
+        },
+        {
+          "form": "United States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Proclamation",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act \"more effectually to provide for the national defense by establishing an uniform militia throughout the United States\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        },
+        {
+          "form": "the latter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwest Confederacy (Indians north of the Ohio)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indians north of the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive (the presidency)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Executive",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Judiciary",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the judiciary",
+          "count": 1
+        },
+        {
+          "form": "the courts",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Militia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Republic",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Commerce with France",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our treaty of commerce with France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Commissioners (Indian negotiations)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners (interstate accounts)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The commissioners charged with the settlement of accounts between the United States and individual States",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

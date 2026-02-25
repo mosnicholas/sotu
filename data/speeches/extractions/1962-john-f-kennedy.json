@@ -88,292 +88,728 @@
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        },
+        {
+          "form": "Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John McCormack",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "John McCormack",
+          "count": 1
+        },
+        {
+          "form": "your new Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sam Rayburn",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"Mister Sam\" Rayburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nikita Khrushchev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Khrushchev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dag Hammarskjold",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hammarskiold",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "H. G. Wells",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "H. G. Wells",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Woodrow Wilson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles Lindbergh",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Charles Lindbergh",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 11
+        },
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of the 87th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "87th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Members of the 87th Congress",
+          "count": 1
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 5
+        },
+        {
+          "form": "the UN",
+          "count": 4
+        },
+        {
+          "form": "the United Nations",
+          "count": 2
+        },
+        {
+          "form": "a world organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agency for International Development",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Agency for International Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FBI",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FBI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Revenue Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Internal Revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Narcotics",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Narcotics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodity Credit Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CCC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Export-Import Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Export-Import Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Common Market",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the European Common Market",
+          "count": 1
+        },
+        {
+          "form": "the Common Market",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Atlantic Community",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Atlantic Community",
+          "count": 3
+        },
+        {
+          "form": "the united strength of the Atlantic Community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Alliance for Progress",
+          "count": 2
+        },
+        {
+          "form": "the Alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manpower Training and Development Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Manpower Training and Development Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Youth Employment Opportunities Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Youth Employment Opportunities Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Expansion Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new five-year Trade Expansion Action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocal Trade Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Reciprocal Trade Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food and Drug laws",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Food and Drug laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Pay Reform bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Federal Pay Reform bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emancipation Proclamation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emancipation Proclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 1
+        },
+        {
+          "form": "Social security",
+          "count": 1
+        },
+        {
+          "form": "the social security system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Selective Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institutes of Health",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Institutes of Health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polaris submarines",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Polaris submarines",
+          "count": 1
+        },
+        {
+          "form": "Polaris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Minuteman missiles",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Minuteman missiles",
+          "count": 1
+        },
+        {
+          "form": "Minuteman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Kingdom",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist nations",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Communist nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congo",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Congo",
+          "count": 1
+        },
+        {
+          "form": "a united Congo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laos",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Laos",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Viet-Nam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 22
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 10
+        },
+        {
+          "form": "freedom's failure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear deterrence",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our nuclear deterrent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Disarmament",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "disarmament",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iron Curtain",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Iron Curtain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Frontier",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new frontier of science, commerce and cooperation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food for Peace",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Food for Peace",
+          "count": 2
+        },
+        {
+          "form": "Food for Peace Pro-. gram",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "UN Bond issue",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new UN Bond issue",
+          "count": 1
+        },
+        {
+          "form": "the bond issue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Communications Satellite system",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an International Communications Satellite system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reserve and National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Reserve and National Guard",
+          "count": 1
+        },
+        {
+          "form": "Guard Divisions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Urban Affairs and Housing",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Department of Urban Affairs and Housing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rural Electrification Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "REA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vice President's Committee on Equal Employment Opportunity",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Vice President's Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Plans for Progress",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"Plans for progress\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 2
+        },
+        {
+          "form": "West Berliners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Kremlin",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kremlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Red China",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -72,312 +72,744 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 52
+      "mentions": 49,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 28
+        },
+        {
+          "form": "French",
+          "count": 21
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 14
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 5
+        },
+        {
+          "form": "Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 48
+      "mentions": 37,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 37
+        }
+      ]
     },
     {
       "name": "Treaty of 1831 (Franco-American Indemnity Treaty)",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty of 1831",
+          "count": 2
+        },
+        {
+          "form": "the treaty of July 4, 1831",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the French (Louis-Philippe)",
       "type": "person",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the King of the French",
+          "count": 2
+        },
+        {
+          "form": "the King",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chamber of Deputies (France)",
       "type": "institution",
-      "mentions": 7
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Chamber of Deputies",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "French Chambers",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the French Chambers",
+          "count": 1
+        },
+        {
+          "form": "the Chambers",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Engineer Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Engineer Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Topographical Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Topographical Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners of Loans",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commissioners of Loans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sinking Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first President Adams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Directory",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Directory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles X",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Charles X",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Two Sicilies",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Belgian",
+          "count": 2
+        },
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sublime Porte (Ottoman Empire)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise Act (Tariff of 1833)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the compromise act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spirit of Monopoly",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the spirit of monopoly",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Popular Sovereignty / Will of the People",
       "type": "concept",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the will of the people",
+          "count": 2
+        },
+        {
+          "form": "the popular will",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie / Hard Money (gold and silver currency)",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "gold and silver",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "State Banks",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the State banks",
+          "count": 2
+        },
+        {
+          "form": "State institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slavery / Slave Insurrection",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the slaves",
+          "count": 2
+        },
+        {
+          "form": "insurrection",
+          "count": 1
+        },
+        {
+          "form": "a servile war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Removal Policy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The plan of removing the aboriginal people",
+          "count": 1
+        },
+        {
+          "form": "the plan for their removal and reestablishment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 1
+        },
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Archives",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Florida archives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the coast of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Old World",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Old World",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

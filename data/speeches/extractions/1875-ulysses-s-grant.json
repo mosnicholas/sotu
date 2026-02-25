@@ -88,307 +88,780 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 23
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 22
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 8
+        },
+        {
+          "form": "the island",
+          "count": 3
+        },
+        {
+          "form": "her colony",
+          "count": 1
+        },
+        {
+          "form": "the neighboring island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 10
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 65
+      "mentions": 67,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 47
+        },
+        {
+          "form": "this Government",
+          "count": 13
+        },
+        {
+          "form": "the United States of Colombia",
+          "count": 1
+        },
+        {
+          "form": "this country",
+          "count": 5
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 2
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Commissioners of Alabama Claims",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Court of Commissioners of Alabama Claims",
+          "count": 1
+        },
+        {
+          "form": "the court",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the French Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii (Hawaiian Islands)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hawaiian Islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "the Government of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia (United States of Colombia)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Cortes of Portugal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Cortes of Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Cushing",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Cushing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginius (ship)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Virginius",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Good Return (whale ship)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the whale ship Good Return",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Montijo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States steamer Montijo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Direct Cable Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Direct Cable Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Bureau of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Signal-Service Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Signal-Service Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corps of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corps of Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux Reservation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1868 (Fort Laramie Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1868",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Hills",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Black Hills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colorado",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 2
+        },
+        {
+          "form": "the Territory of Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wyoming Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wyoming",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "state",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Centennial Exhibition (1876)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the exhibition",
+          "count": 4
+        },
+        {
+          "form": "the international exhibition",
+          "count": 1
+        },
+        {
+          "form": "this exhibition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Blaine Amendment (implied)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Legal-Tender Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the legal-tender act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Resumption Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of the last Congress, at its last session, to bring about specie resumption",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our national existence",
+          "count": 2
+        },
+        {
+          "form": "our second centennial",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Our liberties",
+          "count": 1
+        },
+        {
+          "form": "a free and independent people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Public Schools",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free public schools",
+          "count": 1
+        },
+        {
+          "form": "the free school",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie (Gold Standard)",
       "type": "concept",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "specie",
+          "count": 4
+        },
+        {
+          "form": "specie resumption",
+          "count": 2
+        },
+        {
+          "form": "a sound currency",
+          "count": 1
+        },
+        {
+          "form": "gold",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 3
+        },
+        {
+          "form": "this unnatural vice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Church Property Taxation",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "untaxed church property",
+          "count": 1
+        },
+        {
+          "form": "the church property of the United States which paid no tax",
+          "count": 1
+        },
+        {
+          "form": "all church property shall bear its own proportion of taxation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio de Janeiro",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rio de Janeiro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madrid",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Madrid",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission of Food Fishes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commission of Food Fishes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adam (biblical)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Adam",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

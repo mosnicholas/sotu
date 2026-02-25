@@ -76,292 +76,776 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the law-making branch of the Government",
+          "count": 1
+        },
+        {
+          "form": "The Forty-first Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the treaty",
+          "count": 7
+        },
+        {
+          "form": "the treaty alluded to",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Arbitration Tribunal",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the tribunal at Geneva",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Germany",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Majesty the Emperor of Germany",
+          "count": 1
+        },
+        {
+          "form": "the Emperor of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of Italy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty the King of Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 2
+        },
+        {
+          "form": "the Kingdom of Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Swiss Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "the great Empire of Brazil",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Brazil",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty the Emperor of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austro-Hungarian Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Austro-Hungarian Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Mr. Catacazy",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. Catacazy",
+          "count": 2
+        },
+        {
+          "form": "the Russian minister at Washington",
+          "count": 1
+        },
+        {
+          "form": "that functionary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mikado",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mikado",
+          "count": 1
+        },
+        {
+          "form": "The cabinet of the Mikado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        },
+        {
+          "form": "the Korean coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Rodgers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral Rodgers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "The Republic of Mexico",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 4
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ku Klux Klan Act (April 20, 1871)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Kuklux law",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress approved April 20, 1871",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 2
+        },
+        {
+          "form": "the above act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Carolina",
       "type": "region",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "South Carolina",
+          "count": 1
+        },
+        {
+          "form": "the State of South Carolina",
+          "count": 2
+        },
+        {
+          "form": "that State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "York County",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spartanburg County",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spartanburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteenth Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fourteenth amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 1
+        },
+        {
+          "form": "the territory of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latter-day Saints (self-styled Saints)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the self-styled Saints",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Indian Commissioners",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the board of commissioners authorized by the law of April 10, 1869",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia Territorial Government",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Territorial government",
+          "count": 1
+        },
+        {
+          "form": "the Territorial officers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a board of gentlemen eminently qualified for the work",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 5
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "this Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Agricultural Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "his Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Southern States",
+          "count": 2
+        },
+        {
+          "form": "the States lately in rebellion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coast Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuelan Claims Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Venezuelan Claims Commission of 1866",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Civil service reform",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a civil-service reform",
+          "count": 1
+        },
+        {
+          "form": "civil-service reform",
+          "count": 1
+        },
+        {
+          "form": "a reform in the civil service of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emancipated class (freed persons)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the emancipated class",
+          "count": 1
+        },
+        {
+          "form": "freed persons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Habeas corpus",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the writ of habeas corpus",
+          "count": 1
+        },
+        {
+          "form": "the privileges of the writ of habeas corpus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The national debt",
+          "count": 1
+        },
+        {
+          "form": "the public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Chicago Fire",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great fire in Chicago",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -76,162 +76,400 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "73rd Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "73d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First Congress of 1789",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the First Congress of 1789",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Industrial Recovery Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Industrial Recovery Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Agricultural Adjustment Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Agricultural Adjustment Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Economy Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Economy Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Twenty-first Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Twenty-first Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Deposit Insurance",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee Valley",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tennessee Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Montevideo Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that conference",
+          "count": 1
+        },
+        {
+          "form": "Montevideo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Finland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Finland",
+          "count": 1
+        },
+        {
+          "form": "One Nation—Finland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Republics",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the other American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the national Government",
+          "count": 2
+        },
+        {
+          "form": "Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Recovery and Reform Program",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "recovery and reform",
+          "count": 1
+        },
+        {
+          "form": "initiate recovery and reform",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Deal",
       "type": "concept",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "new structure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American tradition",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American tradition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "child labor",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Child labor",
+          "count": 1
+        },
+        {
+          "form": "child labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "parity (farm prices)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "parity",
+          "count": 1
+        },
+        {
+          "form": "restoration of farm prices to parity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Good Neighbor Policy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "avoidance of territorial expansion and of interference by one Nation in the internal affairs of another",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the State",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the State",
+          "count": 1
+        },
+        {
+          "form": "State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "organized banditry",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "crimes of organized banditry",
+          "count": 1
+        },
+        {
+          "form": "organized banditry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "lynching",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "lynching",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "monopoly",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "monopoly",
+          "count": 1
+        },
+        {
+          "form": "natural monopolies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gold and silver purchasing authority",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "purchase all American-produced gold and silver and to buy additional gold in the world markets",
+          "count": 1
+        },
+        {
+          "form": "the authority granted me to purchase all American-produced gold and silver",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "war debts",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "debts owed the Government and people of this country by the Governments and peoples of other countries",
+          "count": 1
+        },
+        {
+          "form": "the debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "armaments / rearmament",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "armament",
+          "count": 1
+        },
+        {
+          "form": "armaments",
+          "count": 1
+        },
+        {
+          "form": "the spending of vast sums on armament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the League of Nations",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "public works employment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "publicly supported work",
+          "count": 1
+        },
+        {
+          "form": "useful and remunerative work",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -84,327 +84,904 @@
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ABRAHAM LINCOLN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 32
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 16
+        },
+        {
+          "form": "Union",
+          "count": 7
+        },
+        {
+          "form": "the integrity of the Union",
+          "count": 1
+        },
+        {
+          "form": "disunion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Insurgents / Insurrectionists",
       "type": "concept",
-      "mentions": 22
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the insurgents",
+          "count": 7
+        },
+        {
+          "form": "insurgents",
+          "count": 5
+        },
+        {
+          "form": "insurrectionists",
+          "count": 2
+        },
+        {
+          "form": "the insurgent States",
+          "count": 2
+        },
+        {
+          "form": "insurgent States",
+          "count": 1
+        },
+        {
+          "form": "A disloyal portion of the American people",
+          "count": 1
+        },
+        {
+          "form": "The disloyal citizens of the United States",
+          "count": 1
+        },
+        {
+          "form": "insurgent army",
+          "count": 1
+        },
+        {
+          "form": "insurrectionary cause",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General George B. McClellan",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General McClellan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lieutenant-General Winfield Scott",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lieutenant-General Scott",
+          "count": 1
+        },
+        {
+          "form": "General Scott",
+          "count": 1
+        },
+        {
+          "form": "the retiring chief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 4
+        },
+        {
+          "form": "Supreme bench",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 2
+        },
+        {
+          "form": "the court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Justice Peter V. Daniel",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Justices Daniel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice John McLean",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "McLean",
+          "count": 1
+        },
+        {
+          "form": "Judge McLean",
+          "count": 1
+        },
+        {
+          "form": "Justices Daniel and McLean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice John A. Campbell",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Justice Campbell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Jefferson",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain / Her Britannic Majesty",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Her Britannic Majesty's minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maryland",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Maryland",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "region",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Missouri",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Delaware",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Delaware",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Virginia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "western Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 3
+        },
+        {
+          "form": "the State of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 2
+        },
+        {
+          "form": "east Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Carolina",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "North Carolina",
+          "count": 2
+        },
+        {
+          "form": "western North Carolina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Sumter",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Sumter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mason and Dixon's Line",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mason and Dixon's line",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hatteras",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hatteras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Port Royal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Port Royal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tybee Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tybee Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ship Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ship Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "this District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colorado",
+          "count": 2
+        },
+        {
+          "form": "the Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dakota Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dakota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nevada Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nevada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Regular Army",
+          "count": 1
+        },
+        {
+          "form": "the Army",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 3
+        },
+        {
+          "form": "a navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        },
+        {
+          "form": "Patent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Land Offices",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pension Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Confiscation Act (August 6, 1861)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress to confiscate property used for insurrectionary purposes",
+          "count": 1
+        },
+        {
+          "form": "An act to confiscate property used for insurrectionary purposes",
+          "count": 1
+        },
+        {
+          "form": "the act of the 5th of August last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Blockade of Southern Ports",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the blockade",
+          "count": 2
+        },
+        {
+          "form": "blockading our extensive coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular Government / Democratic Principle",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "popular government",
+          "count": 1
+        },
+        {
+          "form": "popular institutions",
+          "count": 1
+        },
+        {
+          "form": "the popular principle",
+          "count": 1
+        },
+        {
+          "form": "the rights of the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor and Capital",
       "type": "concept",
-      "mentions": 10
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "labor",
+          "count": 10
+        },
+        {
+          "form": "capital",
+          "count": 9
+        },
+        {
+          "form": "Labor",
+          "count": 3
+        },
+        {
+          "form": "Capital",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Slavery / Slave Trade",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "this inhuman traffic",
+          "count": 1
+        },
+        {
+          "form": "slaves",
+          "count": 2
+        },
+        {
+          "form": "slave trade",
+          "count": 1
+        },
+        {
+          "form": "a slaver",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonization of Freed Persons",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "colonizing",
+          "count": 1
+        },
+        {
+          "form": "colonization",
+          "count": 2
+        },
+        {
+          "form": "such colonization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence / God",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "God",
+          "count": 1
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patriotism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "patriotism",
+          "count": 3
+        },
+        {
+          "form": "the patriotism of the people",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Perthshire (British ship)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the British ship Perthshire",
+          "count": 1
+        },
+        {
+          "form": "the vessel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Massachusetts",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States steamer Massachusetts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London International Exhibition (1862)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the exhibition of the industry of all nations to be holden at London in the year 1862",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Accomac and Northampton Counties (Eastern Shore of Virginia)",
       "type": "region",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the counties of Accomac and Northampton",
+          "count": 1
+        },
+        {
+          "form": "Eastern Shore of Virginia",
+          "count": 1
+        },
+        {
+          "form": "the narrow peninsular region",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

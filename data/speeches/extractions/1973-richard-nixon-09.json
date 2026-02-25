@@ -60,192 +60,483 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "this Administration",
+          "count": 8
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 18
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Better Communities Act",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Better Communities Act",
+          "count": 4
+        },
+        {
+          "form": "Better Communities Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Responsive Governments Act",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Responsive Governments Act",
+          "count": 2
+        },
+        {
+          "form": "a new Responsive Governments Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Disaster Assistance Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Disaster Assistance Act",
+          "count": 1
+        },
+        {
+          "form": "a new Disaster Assistance Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Housing and Urban Development",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Housing and Urban Development",
+          "count": 2
+        },
+        {
+          "form": "Departments of Housing and Urban Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Community Development",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Department of Community Development",
+          "count": 3
+        },
+        {
+          "form": "a Department of Community Development",
+          "count": 1
+        },
+        {
+          "form": "the new department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Highway Trust Fund",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Highway Trust Fund",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Urban Mass Transportation Assistance Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Urban Mass Transportation Assistance Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rural Development Act of 1972",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Rural Development Act of 1972",
+          "count": 1
+        },
+        {
+          "form": "the Rural Development Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Airport-Airways Development Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Airport-Airways Development Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rail Passenger Service Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rail Passenger Service Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Act of 1949",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 1949 Housing Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Planning Assistance Program",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Comprehensive Planning Assistance Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reorganization Plan Number 1 of 1973",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Reorganization Plan Number i of 1973",
+          "count": 1
+        },
+        {
+          "form": "Reorganization Plan Number 1",
+          "count": 1
+        },
+        {
+          "form": "my proposal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Committee on Government Operations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Committee on Government Operations of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House",
+          "count": 1
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Transportation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Transportation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tropical Storm Agnes",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tropical Storm Agnes",
+          "count": 1
+        },
+        {
+          "form": "Agues",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Presidential Counsellor on Community Development",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a Presidential Counsellor on Community Development",
+          "count": 1
+        },
+        {
+          "form": "my Counsellor for Community Development",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Interstate Highway System",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Interstate system",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New York City",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New York City",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chicago",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chicago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Francisco",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "San Francisco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Louis",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Louis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Detroit",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Detroit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Miami",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Miami",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington",
       "type": "city",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Buffalo Creek",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buffalo Creek",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rapid City",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rapid City",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Revenue Sharing",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 3
+        },
+        {
+          "form": "revenue sharing funds",
+          "count": 1
+        },
+        {
+          "form": "revenue sharing for community development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93rd Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 93rd Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "92nd Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 92nd Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Flood Insurance Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the national flood insurance program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Office of the President",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive Office of the President",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

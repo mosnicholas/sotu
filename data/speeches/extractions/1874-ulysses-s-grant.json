@@ -84,312 +84,892 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 37,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 36
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 40
+      "mentions": 43,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 20
+        },
+        {
+          "form": "this Government",
+          "count": 6
+        },
+        {
+          "form": "the United States",
+          "count": 5
+        },
+        {
+          "form": "this country",
+          "count": 3
+        },
+        {
+          "form": "the nation",
+          "count": 2
+        },
+        {
+          "form": "the country",
+          "count": 2
+        },
+        {
+          "form": "the American Congress",
+          "count": 1
+        },
+        {
+          "form": "the National Government",
+          "count": 1
+        },
+        {
+          "form": "the General Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commissioner of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "National Government",
+          "count": 2
+        },
+        {
+          "form": "General Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 6
+        },
+        {
+          "form": "American Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Post-Office Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Board of Health",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "board of health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Commissioners of Alabama Claims",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Court of Commissioners of Alabama Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American and Mexican Joint Claims Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "American and Mexican Joint Claims Commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "D. B. Penn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "D. B. Penn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White Leagues",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "White Leagues",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteenth Amendment",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fourteenth amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifteenth Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fifteenth amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of May 31, 1870",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "act of May 31, 1870",
+          "count": 1
+        },
+        {
+          "form": "said act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Specie Payment Resumption",
       "type": "concept",
-      "mentions": 8
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 2
+        },
+        {
+          "form": "return to specie payments",
+          "count": 2
+        },
+        {
+          "form": "return to a specie basis",
+          "count": 2
+        },
+        {
+          "form": "specie basis",
+          "count": 1
+        },
+        {
+          "form": "resumption",
+          "count": 2
+        },
+        {
+          "form": "final resumption",
+          "count": 2
+        },
+        {
+          "form": "specie redemption",
+          "count": 1
+        },
+        {
+          "form": "specie in value",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legal-Tender System",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "legal-tender system",
+          "count": 1
+        },
+        {
+          "form": "legal-tender medium of exchange",
+          "count": 1
+        },
+        {
+          "form": "legal-tender clause",
+          "count": 1
+        },
+        {
+          "form": "legal-tenders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "civil-service reform",
+          "count": 1
+        },
+        {
+          "form": "civil service of the Government",
+          "count": 1
+        },
+        {
+          "form": "civil service of the country",
+          "count": 1
+        },
+        {
+          "form": "this reform",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Policy (Indian Affairs)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "peace policy",
+          "count": 1
+        },
+        {
+          "form": "the policy adopted for the management of Indian affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Banking",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free banking",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "sinking fund",
+          "count": 3
+        },
+        {
+          "form": "commissioners of the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington (1871)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "treaty of Washington",
+          "count": 2
+        },
+        {
+          "form": "treaty of Washington of the 8th day of May, 1871",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of Simonosaki",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "convention of Simonosaki",
+          "count": 1
+        },
+        {
+          "form": "convention of October 22, 1864",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Postal Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "international postal union",
+          "count": 1
+        },
+        {
+          "form": "international postal congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        },
+        {
+          "form": "Belgian vessels",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "Chinese immigrants",
+          "count": 1
+        },
+        {
+          "form": "Chinese women",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 5
+        },
+        {
+          "form": "Japanese language",
+          "count": 1
+        },
+        {
+          "form": "Japanese youths",
+          "count": 1
+        },
+        {
+          "form": "the Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "England",
+          "count": 1
+        },
+        {
+          "form": "British subjects",
+          "count": 2
+        },
+        {
+          "form": "British possessions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Salvador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Salvador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Newfoundland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Newfoundland",
+          "count": 1
+        },
+        {
+          "form": "colony of Newfoundland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 4
+        },
+        {
+          "form": "that State",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "region",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 3
+        },
+        {
+          "form": "that State",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "restored to representation as one of the States of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "District of Columbia",
+          "count": 3
+        },
+        {
+          "form": "the District",
+          "count": 5
+        },
+        {
+          "form": "this District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panic of 1873",
       "type": "concept",
-      "mentions": 0
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "prostration in business and industries",
+          "count": 1
+        },
+        {
+          "form": "this prostration",
+          "count": 4
+        },
+        {
+          "form": "existing prostration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New South Wales",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New South Wales",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        },
+        {
+          "form": "Berne, Switzerland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Centennial Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Centennial",
+          "count": 1
+        },
+        {
+          "form": "this exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Indian Territory",
+          "count": 2
+        },
+        {
+          "form": "this Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Audit",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "board of audit",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

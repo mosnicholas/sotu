@@ -52,227 +52,621 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "a new Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        },
+        {
+          "form": "Government of France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 5
+        },
+        {
+          "form": "Government of Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Netherlands",
+          "count": 1
+        },
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        },
+        {
+          "form": "the King of Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 2
+        },
+        {
+          "form": "Norwegian vessels",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portuguese dominions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colombia (Republic of)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        },
+        {
+          "form": "new Government of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamburg",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hamburg",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lubeck",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lubeck",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oldenburg",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oldenburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bremen",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bremen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1815 (Reciprocal Trade Act)",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "act of [1815-03-03]",
+          "count": 2
+        },
+        {
+          "form": "act of 1815",
+          "count": 1
+        },
+        {
+          "form": "law of [1815-03-03]",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adams-Onís Treaty (Treaty of 1819)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "treaty of [1819-02-22]",
+          "count": 1
+        },
+        {
+          "form": "that treaty",
+          "count": 2
+        },
+        {
+          "form": "the treaty above recited",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1803 (Louisiana Purchase Treaty)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "treaty of 1803",
+          "count": 1
+        },
+        {
+          "form": "8th article of the treaty referred to",
+          "count": 1
+        },
+        {
+          "form": "8th article of the treaty of 1803",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1815 (Anglo-American Commercial Convention)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apollo (vessel)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Apollo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Board of Engineers and Naval Commissioners",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Board of Engineers and Naval Commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson (Governor of Florida, unnamed)",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "governor of the Territory",
+          "count": 1
+        },
+        {
+          "form": "governor of West Florida",
+          "count": 1
+        },
+        {
+          "form": "officer holding the principal station",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia (Alexander I)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Imperial Majesty the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain-General of Cuba",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain-General of Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty (Ferdinand VII of Spain)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "His Most Faithful Majesty (King of Portugal)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Most Faithful Majesty",
+          "count": 1
+        },
+        {
+          "form": "reigning monarch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Territory",
       "type": "region",
-      "mentions": 10
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Territory",
+          "count": 3
+        },
+        {
+          "form": "those Provinces",
+          "count": 5
+        },
+        {
+          "form": "Florida",
+          "count": 2
+        },
+        {
+          "form": "these Provinces",
+          "count": 2
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Florida",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "E and W FL",
+          "count": 1
+        },
+        {
+          "form": "East Florida",
+          "count": 1
+        },
+        {
+          "form": "St. Augustine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "West Florida",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "West Florida",
+          "count": 1
+        },
+        {
+          "form": "Pensacola",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Barbary Powers",
+          "count": 1
+        },
+        {
+          "form": "those powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean Squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "squadron",
+          "count": 3
+        },
+        {
+          "form": "A squadron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 3
+        },
+        {
+          "form": "naval force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity",
       "type": "concept",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "reciprocity",
+          "count": 2
+        },
+        {
+          "form": "reciprocal allowance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Domestic Manufactures",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "domestic manufactures",
+          "count": 5
+        },
+        {
+          "form": "domestic industry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Most Favored Nation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "most favored nation",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "law of nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Slave Trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "slave trade",
+          "count": 2
+        },
+        {
+          "form": "the trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of St. Petersburg",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Court of St. Petersburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Almighty Being",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that Almighty Being",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

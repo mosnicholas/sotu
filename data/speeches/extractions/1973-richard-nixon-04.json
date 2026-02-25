@@ -56,122 +56,406 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "I came into office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "Congress",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "Federal",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Phase III wage and price controls",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Phase III",
+          "count": 1
+        },
+        {
+          "form": "a new system of wage and price controls",
+          "count": 1
+        },
+        {
+          "form": "new system of controls",
+          "count": 1
+        },
+        {
+          "form": "The new system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Phase II wage and price controls",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The old wage and price control system",
+          "count": 1
+        },
+        {
+          "form": "this system",
+          "count": 1
+        },
+        {
+          "form": "controls",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington bureaucracy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Washington bureaucracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American housewife",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American housewife",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the dollar",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the dollar",
+          "count": 1
+        },
+        {
+          "form": "the relative value of the dollar",
+          "count": 1
+        },
+        {
+          "form": "your dollars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 3
+        },
+        {
+          "form": "America",
+          "count": 3
+        },
+        {
+          "form": "a country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American farmers",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "farmers",
+          "count": 3
+        },
+        {
+          "form": "our farmers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "veterans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "veterans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "defense-related industry workers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "defense related jobs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "business and labor",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "business and labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "international monetary system",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a more flexible international monetary system",
+          "count": 1
+        },
+        {
+          "form": "such a system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of the Union",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the taxpayer",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the taxpayer",
+          "count": 1
+        },
+        {
+          "form": "taxpayers",
+          "count": 2
+        },
+        {
+          "form": "the taxpayers'",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prosperity",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "genuine prosperity",
+          "count": 1
+        },
+        {
+          "form": "prosperity",
+          "count": 3
+        },
+        {
+          "form": "this new prosperity",
+          "count": 2
+        },
+        {
+          "form": "responsible prosperity",
+          "count": 1
+        },
+        {
+          "form": "your prosperity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 5
+        },
+        {
+          "form": "runaway inflation",
+          "count": 1
+        },
+        {
+          "form": "rising prices",
+          "count": 2
+        },
+        {
+          "form": "this inflationary spiral",
+          "count": 1
+        },
+        {
+          "form": "the inflation rate",
+          "count": 1
+        },
+        {
+          "form": "the overall inflation rate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the economy",
       "type": "concept",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the economy",
+          "count": 3
+        },
+        {
+          "form": "some vast, complicated machine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "food prices",
       "type": "concept",
-      "mentions": 6
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "food prices",
+          "count": 5
+        },
+        {
+          "form": "retail food prices",
+          "count": 1
+        },
+        {
+          "form": "wholesale food prices",
+          "count": 1
+        },
+        {
+          "form": "retail prices",
+          "count": 1
+        },
+        {
+          "form": "rising food prices",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "human resources budget",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our human resources budget",
+          "count": 1
+        },
+        {
+          "form": "human resources programs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "trade barriers",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "trade barriers",
+          "count": 1
+        },
+        {
+          "form": "our trade barriers",
+          "count": 1
+        },
+        {
+          "form": "trade and investment barriers",
+          "count": 1
+        },
+        {
+          "form": "foreign barriers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "trade imbalance",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "trade imbalance",
+          "count": 2
+        },
+        {
+          "form": "a serious trade imbalance",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

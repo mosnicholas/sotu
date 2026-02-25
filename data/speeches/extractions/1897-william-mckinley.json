@@ -80,352 +80,1064 @@
     {
       "name": "William McKinley",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "WILLIAM MCKINLEY",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifty-fifth Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fifty-fifth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 28
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 13
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 38
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 22
+        },
+        {
+          "form": "the island",
+          "count": 3
+        },
+        {
+          "form": "the Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuban insurgents",
       "type": "concept",
-      "mentions": 10
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the insurgents",
+          "count": 8
+        },
+        {
+          "form": "Cuban insurgents",
+          "count": 1
+        },
+        {
+          "form": "the Cuban insurrection",
+          "count": 1
+        },
+        {
+          "form": "the insurrection",
+          "count": 2
+        },
+        {
+          "form": "the Cuban insurgents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 10
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 2
+        },
+        {
+          "form": "the Hawaiian Islands",
+          "count": 2
+        },
+        {
+          "form": "the Islands",
+          "count": 4
+        },
+        {
+          "form": "the Hawaiian group",
+          "count": 1
+        },
+        {
+          "form": "Hawaiian statehood",
+          "count": 1
+        },
+        {
+          "form": "the Hawaiian State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Hawaii",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of Hawaii",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States notes (greenbacks)",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "United States notes",
+          "count": 5
+        },
+        {
+          "form": "a United States note",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury notes",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gold reserve",
       "type": "concept",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the gold reserve",
+          "count": 7
+        },
+        {
+          "form": "gold reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National banks",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "National banks",
+          "count": 4
+        },
+        {
+          "form": "The banks",
+          "count": 1
+        },
+        {
+          "form": "the banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sagasta",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sagasta",
+          "count": 2
+        },
+        {
+          "form": "the government of Sagasta",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Weyler",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the commander whose brutal orders inflamed the American mind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Woodford",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Woodford",
+          "count": 1
+        },
+        {
+          "form": "the new envoy",
+          "count": 1
+        },
+        {
+          "form": "our new minister to Spain",
+          "count": 1
+        },
+        {
+          "form": "our envoy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Martinez de Campos",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Martinez de Campos",
+          "count": 1
+        },
+        {
+          "form": "the Spanish commander",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Grant",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President Grant",
+          "count": 1
+        },
+        {
+          "form": "General Grant",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 3
+        },
+        {
+          "form": "the Administration of my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dingley Tariff Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tariff legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Act of July 24, 1897",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Revenue Act, approved July 24, 1897",
+          "count": 1
+        },
+        {
+          "form": "the appropriation of May 24, 1897",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Truce of Zanjon",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the truce of Zanjon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaiian-Japanese convention of 1888",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hawaiian-Japanese convention of 1888",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Nicaragua Canal",
+          "count": 2
+        },
+        {
+          "form": "such canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Five Civilized Tribes",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Five Civilized Tribes",
+          "count": 6
+        },
+        {
+          "form": "the Nations or Tribes",
+          "count": 1
+        },
+        {
+          "form": "such Nations or Tribes",
+          "count": 1
+        },
+        {
+          "form": "the several Nations and Tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 2
+        },
+        {
+          "form": "Cherokee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaw Nation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Choctaw Nation",
+          "count": 2
+        },
+        {
+          "form": "the Choctaws",
+          "count": 2
+        },
+        {
+          "form": "Choctaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaw Nation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Chickasaws",
+          "count": 2
+        },
+        {
+          "form": "Chickasaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation (Muscogee)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Creek Nation",
+          "count": 2
+        },
+        {
+          "form": "Muscogee (or Creek)",
+          "count": 1
+        },
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Seminoles",
+          "count": 2
+        },
+        {
+          "form": "Seminole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Commission",
       "type": "institution",
-      "mentions": 4
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Commission",
+          "count": 12
+        },
+        {
+          "form": "three commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry L. Dawes",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hon. Henry L. Dawes",
+          "count": 1
+        },
+        {
+          "form": "Chairman of the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 7
+        },
+        {
+          "form": "the Territory",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 5
+        },
+        {
+          "form": "the Territory of Alaska",
+          "count": 2
+        },
+        {
+          "form": "that Territory",
+          "count": 3
+        },
+        {
+          "form": "that district",
+          "count": 1
+        },
+        {
+          "form": "that vast and remote and yet promising portion of our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union Pacific Railway",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Union Pacific Railway, Main Line",
+          "count": 1
+        },
+        {
+          "form": "the Union Pacific Railway",
+          "count": 1
+        },
+        {
+          "form": "the property",
+          "count": 3
+        },
+        {
+          "form": "the road",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas Pacific Line",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Kansas Pacific Line",
+          "count": 1
+        },
+        {
+          "form": "the Kansas Pacific",
+          "count": 2
+        },
+        {
+          "form": "this division of the Union Pacific Railway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Hospital Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Marine Hospital Service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "The Government of Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the Republic of France",
+          "count": 2
+        },
+        {
+          "form": "the French ambassador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Salvador",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Salvador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 2
+        },
+        {
+          "form": "San Jose, Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greater Republic of Central America",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Greater Republic of Central America",
+          "count": 2
+        },
+        {
+          "form": "the Diet",
+          "count": 2
+        },
+        {
+          "form": "the representative Diet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edward O. Wolcott",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hon. Edward O. Wolcott of Colorado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adlai E. Stevenson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hon. Adlai E. Stevenson of Illinois",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles J. Paine",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hon. Charles J. Paine of Massachusetts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John A. Kasson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hon. John A. Kasson of Iowa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William L. Merry",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. William L. Merry",
+          "count": 1
+        },
+        {
+          "form": "Mr. Merry",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "W. Godfrey Hunter",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. W. Godfrey Hunter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Library of Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Library building",
+          "count": 1
+        },
+        {
+          "form": "the Library",
+          "count": 2
+        },
+        {
+          "form": "this noble treasure-house of knowledge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Civil Service",
+          "count": 1
+        },
+        {
+          "form": "the service",
+          "count": 2
+        },
+        {
+          "form": "the classified service",
+          "count": 2
+        },
+        {
+          "form": "the civil service reform system",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bering Sea",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North Pacific Ocean and Bering Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pribilof Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pribilof Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Concentration policy (reconcentrado)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the cruel policy of concentration",
+          "count": 1
+        },
+        {
+          "form": "the horrible order of concentration",
+          "count": 1
+        },
+        {
+          "form": "The cruel policy of concentration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish Cortes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Spanish Cortes",
+          "count": 1
+        },
+        {
+          "form": "the Cortes",
+          "count": 2
+        },
+        {
+          "form": "the national Cortes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Universal Exposition of 1900",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Universal Exposition of 1900",
+          "count": 1
+        },
+        {
+          "form": "the proposed exposition",
+          "count": 2
+        },
+        {
+          "form": "the coming exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellow fever",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "yellow fever",
+          "count": 2
+        },
+        {
+          "form": "epidemic diseases",
+          "count": 1
+        },
+        {
+          "form": "the disease",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International arbitration",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "International arbitration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spanish sovereignty",
+          "count": 1
+        },
+        {
+          "form": "sovereignty",
+          "count": 1
+        },
+        {
+          "form": "the sovereignty of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant-Colonel Randall",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant-Colonel Randall",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Competitor prisoners",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Competitor prisoners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1887",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of March 3, 1887",
+          "count": 1
+        },
+        {
+          "form": "the act of 1887",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1893 (Dawes Commission authorization)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "section 16, of the act of March 3, 1893",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

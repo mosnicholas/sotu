@@ -52,182 +52,417 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary Powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dey of Algiers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dey of Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Embargo Act",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the several embargo laws",
+          "count": 1
+        },
+        {
+          "form": "the act authorizing a suspension, in whole or in part, of the several embargo laws",
+          "count": 1
+        },
+        {
+          "form": "the embargo",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "British Orders in Council",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "her orders in relation to the United States",
+          "count": 1
+        },
+        {
+          "form": "orders in council",
+          "count": 1
+        },
+        {
+          "form": "the orders in council",
+          "count": 1
+        },
+        {
+          "form": "the British orders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Continental Decrees (French)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Chesapeake",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the frigate Chesapeake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cherokee Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ioway Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ioways",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sac Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sacs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alabamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaw Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Choctaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "neutral rights",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "neutral rights",
+          "count": 1
+        },
+        {
+          "form": "the rights of neutrals",
+          "count": 2
+        },
+        {
+          "form": "the incontestable rights of neutrals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Republic",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national independence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our national independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "militia",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 4
+        },
+        {
+          "form": "the militia",
+          "count": 2
+        },
+        {
+          "form": "volunteers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public factories (arms)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "funded debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the funded debt",
+          "count": 2
+        },
+        {
+          "form": "the public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 11 (arms procurement)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Act of April 23 (arms procurement)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Act of December (gunboats)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "London",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Heaven",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Heaven",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

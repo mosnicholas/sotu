@@ -68,327 +68,857 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 20
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 18
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 14
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "regenerated France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 42
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 22
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "our beloved country",
+          "count": 2
+        },
+        {
+          "form": "our common country",
+          "count": 2
+        },
+        {
+          "form": "our happy country",
+          "count": 1
+        },
+        {
+          "form": "our extended Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sublime Porte",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 3
+        },
+        {
+          "form": "the Porte",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        },
+        {
+          "form": "the neighboring Republic of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louis-Philippe (King of the French)",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the present King of the French",
+          "count": 1
+        },
+        {
+          "form": "the Monarch who now presides over their councils",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. McLane (Louis McLane)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. McLane",
+          "count": 1
+        },
+        {
+          "form": "our minister at the Court of St. James",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Lafayette",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the man whom we so sincerely love and justly admire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the illustrious Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 3
+        },
+        {
+          "form": "the present bank",
+          "count": 2
+        },
+        {
+          "form": "that institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 3
+        },
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General's Office",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Attorney General's Office",
+          "count": 2
+        },
+        {
+          "form": "the Attorney General",
+          "count": 4
+        },
+        {
+          "form": "the office of Attorney General of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Solicitor of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the office of Solicitor of the Treasury",
+          "count": 1
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Cutter Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Revenue Cutter Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Choctaw Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Choctaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaw Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chickasaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Removal Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress",
+          "count": 2
+        },
+        {
+          "form": "the provision made for their removal at the last session of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisville and Portland Canal Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Louisville and Portland Canal Company",
+          "count": 1
+        },
+        {
+          "form": "the Louisville and Portland Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maysville Road",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Maysville",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rockville Road",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rockville road companies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Adrianople",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Adrianople",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of 1794 (Jay Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1794",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark Treaty (1830)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a treaty was in the month of March last concluded between the United States, and Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "institution",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 13
+        },
+        {
+          "form": "that sacred instrument",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "State Sovereignty",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the State sovereignties",
+          "count": 1
+        },
+        {
+          "form": "State governments",
+          "count": 3
+        },
+        {
+          "form": "sovereign power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Improvements",
       "type": "concept",
-      "mentions": 15
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "internal improvements",
+          "count": 5
+        },
+        {
+          "form": "internal improvement",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Tariff",
       "type": "concept",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the tariff",
+          "count": 8
+        },
+        {
+          "form": "the present tariff",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 4
+        },
+        {
+          "form": "the national debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indian Title",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Indian title",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Self-government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the right of self-government",
+          "count": 1
+        },
+        {
+          "form": "self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Sea",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Black Sea",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bosphorus",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bosphorus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West India colonies",
       "type": "region",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "her West India and North American colonies",
+          "count": 1
+        },
+        {
+          "form": "her West India possessions",
+          "count": 1
+        },
+        {
+          "form": "her colonial islands",
+          "count": 1
+        },
+        {
+          "form": "the colonies",
+          "count": 3
+        },
+        {
+          "form": "the colonial ports",
+          "count": 2
+        },
+        {
+          "form": "British West India commodities",
+          "count": 1
+        },
+        {
+          "form": "her colonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of St. James",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of St. James",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Illinois",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi (state)",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alabama",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alabama",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "this District",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Newfoundland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Newfoundland",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

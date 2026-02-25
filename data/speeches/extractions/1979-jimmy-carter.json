@@ -72,187 +72,489 @@
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 12
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 4
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "96th Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "96th Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 4
+        },
+        {
+          "form": "America",
+          "count": 13
+        },
+        {
+          "form": "our country",
+          "count": 4
+        },
+        {
+          "form": "our Nation",
+          "count": 7
+        },
+        {
+          "form": "our beloved country",
+          "count": 2
+        },
+        {
+          "form": "American Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Soviet Union",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Deng Xiaoping",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice Premier Deng Xiaoping",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT II",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "SALT II",
+          "count": 5
+        },
+        {
+          "form": "a responsible SALT agreement",
+          "count": 1
+        },
+        {
+          "form": "A SALT agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT (Strategic Arms Limitation Talks)",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "SALT",
+          "count": 4
+        },
+        {
+          "form": "strategic arms limitations talks",
+          "count": 1
+        },
+        {
+          "form": "the SALT process",
+          "count": 1
+        },
+        {
+          "form": "The first SALT agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal treaties",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama Canal treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taiwan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Taiwan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cyprus",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cyprus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Namibia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Namibia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rhodesia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rhodesia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poseidon submarine",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Poseidon submarines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House Bill 1",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House bill 1",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve / monetary system",
       "type": "institution",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the strength of the American dollar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "American Union",
+          "count": 1
+        },
+        {
+          "form": "state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Foundation",
       "type": "concept",
-      "mentions": 9
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "a new foundation",
+          "count": 3
+        },
+        {
+          "form": "new foundation",
+          "count": 2
+        },
+        {
+          "form": "The new foundation",
+          "count": 1
+        },
+        {
+          "form": "a new and firmer foundation",
+          "count": 1
+        },
+        {
+          "form": "a new and a firm foundation",
+          "count": 1
+        },
+        {
+          "form": "that new foundation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "human rights",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "human rights",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "nuclear deterrent",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "American nuclear deterrent",
+          "count": 1
+        },
+        {
+          "form": "Our deterrent",
+          "count": 1
+        },
+        {
+          "form": "our deterrent force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "equal rights amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the civil service system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "multilateral trade negotiations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "multilateral trade negotiations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "affirmative action",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "affirmative action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "sunset law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "sunshine [sunset] law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "real wage insurance",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "real wage insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab nations",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arab nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Middle East",
+          "count": 1
+        },
+        {
+          "form": "the region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our European allies",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

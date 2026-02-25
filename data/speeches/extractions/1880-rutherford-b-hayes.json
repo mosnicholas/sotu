@@ -88,437 +88,1235 @@
     {
       "name": "Rutherford B. Hayes",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "RUTHERFORD B. HAYES",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 62
+      "mentions": 50,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 28
+        },
+        {
+          "form": "our country",
+          "count": 5
+        },
+        {
+          "form": "the country",
+          "count": 13
+        },
+        {
+          "form": "the United States",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 10
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 7
+        },
+        {
+          "form": "the Senate",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 3
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifteenth Amendment",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "fifteenth amendment",
+          "count": 2
+        },
+        {
+          "form": "the fifteenth amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal-Rights Amendments",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "equal-rights amendments to the Constitution",
+          "count": 1
+        },
+        {
+          "form": "these amendments",
+          "count": 2
+        },
+        {
+          "form": "the amendments",
+          "count": 1
+        },
+        {
+          "form": "the recent amendments to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service",
       "type": "concept",
-      "mentions": 18
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "civil service",
+          "count": 9
+        },
+        {
+          "form": "the civil service",
+          "count": 5
+        },
+        {
+          "form": "civil-service system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spoils System",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the spoils system",
+          "count": 1
+        },
+        {
+          "form": "Congressional patronage",
+          "count": 1
+        },
+        {
+          "form": "the corrupting doctrine that \"to the victors belong the spoils\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "The Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Commissioner of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "The report of the Commissioner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Education",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Commissioner of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Director of the Geological Survey",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Director of the Survey",
+          "count": 1
+        },
+        {
+          "form": "The report of the Director of the Geological Survey",
+          "count": 1
+        },
+        {
+          "form": "The Director of the Geological Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bland-Allison Act (silver coinage act)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act referred to",
+          "count": 1
+        },
+        {
+          "form": "the act now in force requiring the coinage of silver dollars",
+          "count": 1
+        },
+        {
+          "form": "existing legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tenure-of-Office Act of 1867",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the tenure-of-office act of March 2, 1867",
+          "count": 1
+        },
+        {
+          "form": "sections following of the Revised Statutes, comprising the tenure-of-office act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Section 1753 of the Revised Statutes",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Section 1753 of the Revised Statutes",
+          "count": 1
+        },
+        {
+          "form": "the terms of this section",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 2
+        },
+        {
+          "form": "the fishery clauses of the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Treaty with Spain",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Florida treaty with Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordinance of 1787 (Northwest Ordinance)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the ordinance of 1787",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pendleton Civil Service Reform (proposed)",
       "type": "concept",
-      "mentions": 0
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a reformation of the civil-service system",
+          "count": 1
+        },
+        {
+          "form": "reform in the method of appointment and removal",
+          "count": 1
+        },
+        {
+          "form": "reform of the civil service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormonism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mormonism",
+          "count": 1
+        },
+        {
+          "form": "The Mormon sectarian organization",
+          "count": 1
+        },
+        {
+          "form": "the Mormon sect",
+          "count": 2
+        },
+        {
+          "form": "this sect",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Church of Jesus Christ of Latter-day Saints (Mormon Church)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Mormon sectarian organization",
+          "count": 1
+        },
+        {
+          "form": "the Mormon sect",
+          "count": 2
+        },
+        {
+          "form": "this sect",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Government",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "the two Governments",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "German Empire",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the German Empire",
+          "count": 1
+        },
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 2
+        },
+        {
+          "form": "the Colombian Government",
+          "count": 1
+        },
+        {
+          "form": "the United States of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Chile",
+          "count": 1
+        },
+        {
+          "form": "Santiago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        },
+        {
+          "form": "Lima",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "the Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "Mexican soil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "Peking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Austria-Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria-Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "the Kingdom of the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Roumania",
+          "count": 2
+        },
+        {
+          "form": "Bucharest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        },
+        {
+          "form": "the Danish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden and Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco (Empire of Morocco)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Empire of Morocco",
+          "count": 1
+        },
+        {
+          "form": "Morocco",
+          "count": 2
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        },
+        {
+          "form": "Cairo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Khedive of Egypt",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Khedive of Egypt",
+          "count": 1
+        },
+        {
+          "form": "the Khedive",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Brazil",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty the Emperor of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prince Charles of Romania",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Royal Highness Prince Charles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Trescot",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Trescot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Farman (consul-general)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Farman, consul-general",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Armstrong",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Armstrong",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Pratt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Pratt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Victoria (Chief of Southern Apaches)",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Victoria",
+          "count": 1
+        },
+        {
+          "form": "the Chief Victoria",
+          "count": 1
+        },
+        {
+          "form": "that chief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sitting Bull",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sitting Bull",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Malietoa (King of Samoa)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King Malietoa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hampton Normal School (Hampton, Virginia)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the normal school at Hampton, Va.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carlisle Indian School (Carlisle, Pennsylvania)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian school established by the Interior Department in 1879 at Carlisle, Pa.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Forest Grove School (Oregon)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Forest Grove, Oreg.",
+          "count": 1
+        },
+        {
+          "form": "A similar school was established this year at Forest Grove, Oreg.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Public Lands Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geological Survey",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Geological Survey",
+          "count": 2
+        },
+        {
+          "form": "the Geological Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Universal Postal Union",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Universal Postal Union",
+          "count": 1
+        },
+        {
+          "form": "the union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Medical Museum and Library",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Army Medical Museum and Library",
+          "count": 1
+        },
+        {
+          "form": "the Army Medical Museum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railway Companies",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pacific Railway companies",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ute Nation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Utes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apache Nation (Southern Apaches)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Southern Apaches",
+          "count": 1
+        },
+        {
+          "form": "his band of Southern Apaches",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Cherokee",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Eastern Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "the war for the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republican Institutions",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "republican institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Suffrage (Right of Suffrage)",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the right of suffrage",
+          "count": 1
+        },
+        {
+          "form": "universal suffrage",
+          "count": 1
+        },
+        {
+          "form": "free consent",
+          "count": 1
+        },
+        {
+          "form": "the right preservative of all rights--the right of suffrage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Payments / Resumption of Specie",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 1
+        },
+        {
+          "form": "resumption",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Legal-Tender Notes (Greenbacks)",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "United States legal-tender notes",
+          "count": 1
+        },
+        {
+          "form": "United States notes",
+          "count": 2
+        },
+        {
+          "form": "legal-tender paper money",
+          "count": 1
+        },
+        {
+          "form": "paper money",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 2
+        },
+        {
+          "form": "sinking fund for Pacific Railway companies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 1
+        },
+        {
+          "form": "Apia",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New South Wales",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New South Wales",
+          "count": 1
+        },
+        {
+          "form": "Sydney, New South Wales",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "International Commission on Weights and Measures",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The International Commission upon Weights and Measures",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

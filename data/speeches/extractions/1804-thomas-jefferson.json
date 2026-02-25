@@ -48,187 +48,464 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "Government of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 3
+        },
+        {
+          "form": "country of Louisiana",
+          "count": 1
+        },
+        {
+          "form": "district of Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Orleans",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Territory of Orleans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 1
+        },
+        {
+          "form": "barbarians of Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bey of Tunis",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bey of Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "that sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of Paris of April 30, 1803",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "convention of Paris of 1803 April 30",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1802",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "convention of 1802",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of February 28, 1803",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act of Congress of 1803 February 28",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act for Temporary Government of Louisiana",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "act providing for the temporary government of Louisiana",
+          "count": 1
+        },
+        {
+          "form": "act of the last session authorizing the establishment of a district and port of entry on the waters of the Mobile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mobile",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mobile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delaware Tribe",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Delawares",
+          "count": 2
+        },
+        {
+          "form": "That tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Piankeshaw Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Piankeshaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kaskaskia Tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kaskaskias",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wabash River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Wabash",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ohio",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indiana Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vincennes",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vincennes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 2
+        },
+        {
+          "form": "funded debt",
+          "count": 1
+        },
+        {
+          "form": "principal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Neutrality",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "honest neutrality",
+          "count": 1
+        },
+        {
+          "form": "neutral nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "well-ordered society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gun Boats",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "gun boats",
+          "count": 1
+        },
+        {
+          "form": "vessels of this construction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 2
+        },
+        {
+          "form": "militia system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lead Mines (Louisiana District)",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "British Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British and French conventions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British and French conventions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "other powers on the same coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "continent",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        },
+        {
+          "form": "nations of Europe",
+          "count": 1
+        },
+        {
+          "form": "belligerent powers",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

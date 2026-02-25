@@ -88,312 +88,816 @@
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "this Congress",
+          "count": 6
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "the last Congress",
+          "count": 1
+        },
+        {
+          "form": "both Chambers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commander in Chief",
+          "count": 1
+        },
+        {
+          "form": "an American President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        },
+        {
+          "form": "Joe Biden",
+          "count": 1
+        },
+        {
+          "form": "Joe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michelle Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my wife Michelle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dr. Jill Biden",
+          "count": 1
+        },
+        {
+          "form": "Jill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mitt Romney",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Governor Romney",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "John McCain",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John McCain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Lieberman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joe Lieberman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hadiya Pendleton",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hadiya Pendleton",
+          "count": 1
+        },
+        {
+          "form": "Hadiya",
+          "count": 2
+        },
+        {
+          "form": "a young girl named Hadiya Pendleton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gabby Giffords",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gabby Giffords",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aung San Suu Kyi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Aung San Suu Kyi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Menchu Sanchez",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Menchu Sanchez",
+          "count": 1
+        },
+        {
+          "form": "a New York City nurse named Menchu Sanchez",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Desiline Victor",
       "type": "person",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Desiline Victor",
+          "count": 1
+        },
+        {
+          "form": "Desiline",
+          "count": 3
+        },
+        {
+          "form": "a North Miami woman named Desiline Victor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brian Murphy",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Brian Murphy",
+          "count": 1
+        },
+        {
+          "form": "Brian",
+          "count": 2
+        },
+        {
+          "form": "a police officer named Brian Murphy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nate and Cleo Pendleton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nate and Cleo",
+          "count": 1
+        },
+        {
+          "form": "Hadiya's parents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Simpson-Bowles Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan Simpson-Bowles Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 2
+        },
+        {
+          "form": "Social Security benefits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Sequester",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the sequester",
+          "count": 1
+        },
+        {
+          "form": "these cuts—known here in Washington as the sequester",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Jobs Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an American Jobs Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Violence Against Women Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"Violence Against Women's Act\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paycheck Fairness Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"Paycheck Fairness Act\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Higher Education Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Higher Education Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Race to the Top",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Race to the Top",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second Amendment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Second Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaeda",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        },
+        {
+          "form": "The regime in North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        },
+        {
+          "form": "the leaders of Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Syrian",
+          "count": 2
+        },
+        {
+          "form": "a Syrian regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mali",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mali",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yemen",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Libya",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Libya",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Somalia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Somalia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma (Myanmar)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Burma",
+          "count": 2
+        },
+        {
+          "form": "Burmese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trans-Pacific Partnership",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Trans-Pacific Partnership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transatlantic Trade and Investment Partnership",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a comprehensive transatlantic trade and investment partnership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Armed Forces",
       "type": "institution",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the men and women of the United States Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our brave men and women in uniform",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 1
+        },
+        {
+          "form": "our military",
+          "count": 3
+        },
+        {
+          "form": "the best military the world has ever known",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Middle Class",
       "type": "concept",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "middle class",
+          "count": 7
+        },
+        {
+          "form": "a rising, thriving middle class",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        },
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "these United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caterpillar",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Caterpillar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ford",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ford",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apple",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Apple",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Siemens America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the CEO of Siemens America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "IBM",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "IBM",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "P-TECH",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "P-TECH",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "City University of New York",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "City University of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York Public Schools",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New York Public Schools",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Superstorm Sandy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Superstorm Sandy",
+          "count": 1
+        },
+        {
+          "form": "Hurricane Sandy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Newtown",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Newtown",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "September 11 attacks",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "9/11",
+          "count": 1
+        },
+        {
+          "form": "attacked us on 9/11",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fix-It-First Program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Fix-It-First program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Energy Security Trust",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an energy security trust",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "German",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

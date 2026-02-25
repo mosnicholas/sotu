@@ -80,337 +80,863 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Lafayette",
       "type": "person",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Lafayette",
+          "count": 2
+        },
+        {
+          "form": "him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Rodney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Rodney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 4
+        },
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 2
+        },
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corps of Engineers",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Corps of Engineers",
+          "count": 2
+        },
+        {
+          "form": "Corps of Engineers",
+          "count": 1
+        },
+        {
+          "form": "corps of engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corps of Topographical Engineers",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Corps of Topographical Engineers",
+          "count": 1
+        },
+        {
+          "form": "corps of engineers -- the military and topographical",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 1
+        },
+        {
+          "form": "this Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "PostMaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naples",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Naples",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Colombia (Republic of)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        },
+        {
+          "form": "Columbia",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sardinia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sardinia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oldenburg (Dukedom)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dukedom of Oldenburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanseatic Cities",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the free Hanseatic cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of Navigation and Commerce with France (1822)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the convention of navigation and commerce which was concluded on [1822-06-24], between the United States and France",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1815 (US-British Commerce)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1815",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Florida treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anti-Slave Trade Convention (London, March 1824)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A convention to this effect was concluded and signed in London on [1824-03-13]",
+          "count": 1
+        },
+        {
+          "form": "a new convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Russia (St. Petersburg, April 1824)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A convention for the settlement of important questions in relation to the North West coast of this continent and its adjoining seas was concluded and signed at St. Petersburg on the 5th day of April last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Commerce with France (1778)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their first treaty of commerce with France of [1778-02-06]",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1815 (Commercial Reciprocity)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The act of Congress of [1815-03-03]",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Survey Act of April 30 (Roads and Canals)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 30th April last",
+          "count": 1
+        },
+        {
+          "form": "the act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Civilization Fund",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the appropriation for the civilization of the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Indians",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quapaw Indians",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Quaupaw Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "Liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Independence",
       "type": "concept",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "independence",
+          "count": 6
+        },
+        {
+          "form": "Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union",
       "type": "concept",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 5
+        },
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Civilization (applied to Indigenous peoples)",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "civilization",
+          "count": 3
+        },
+        {
+          "form": "civilized life",
+          "count": 2
+        },
+        {
+          "form": "civilized",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity (commercial principle)",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "reciprocity",
+          "count": 4
+        },
+        {
+          "form": "reciprocal advantage",
+          "count": 1
+        },
+        {
+          "form": "reciprocal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Piracy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "piracy",
+          "count": 3
+        },
+        {
+          "form": "piratical",
+          "count": 1
+        },
+        {
+          "form": "piracies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the slave trade",
+          "count": 4
+        },
+        {
+          "form": "that trade",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Carolina (ship of the line)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North Carolina, a ship of the line",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Columbia River",
+          "count": 1
+        },
+        {
+          "form": "the mouth of the Columbia River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        },
+        {
+          "form": "the Pacific",
+          "count": 3
+        },
+        {
+          "form": "that sea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean Squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The squadron in the Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "our squadron",
+          "count": 1
+        },
+        {
+          "form": "that squadron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thompson's Island (Key West)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thompsons Island",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

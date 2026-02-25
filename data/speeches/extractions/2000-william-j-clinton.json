@@ -88,342 +88,853 @@
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 25
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 17
+        },
+        {
+          "form": "this Congress",
+          "count": 3
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Gore",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vice President",
+          "count": 2
+        },
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hillary Clinton",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hillary",
+          "count": 2
+        },
+        {
+          "form": "my wife, Hillary",
+          "count": 1
+        },
+        {
+          "form": "the First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Theodore Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrew Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin Franklin",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Benjamin Franklin",
+          "count": 1
+        },
+        {
+          "form": "Franklin",
+          "count": 1
+        },
+        {
+          "form": "Mr. Franklin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lloyd Bentsen",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lloyd Bentsen",
+          "count": 1
+        },
+        {
+          "form": "Your former colleague, my first Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Mauser",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Tom Mauser",
+          "count": 2
+        },
+        {
+          "form": "his father, Tom",
+          "count": 1
+        },
+        {
+          "form": "Tom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Daniel Mauser",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Daniel Mauser",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carlos Rosas",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Carlos Rosas",
+          "count": 2
+        },
+        {
+          "form": "Carlos",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tipper Gore",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tipper Gore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Cohen",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bill Cohen",
+          "count": 1
+        },
+        {
+          "form": "our Secretary of Defense, Bill Cohen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Janet Cohen",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Janet",
+          "count": 1
+        },
+        {
+          "form": "Janet Cohen",
+          "count": 1
+        },
+        {
+          "form": "his wife, Janet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain John Cherrey",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Captain John Cherrey",
+          "count": 1
+        },
+        {
+          "form": "Captain Cherrey",
+          "count": 2
+        },
+        {
+          "form": "Captain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slobodan Milosevic",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Slobodan Milosevic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hank Aaron",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hank Aaron",
+          "count": 2
+        },
+        {
+          "form": "our all-time home run king",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jesse Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Reverend Jesse Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 4
+        },
+        {
+          "form": "Russian",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Kosovo",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kosovo",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Serbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nigeria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nigeria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indonesia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indonesia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security Trust Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security Trust Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Alcohol Tobacco and Firearms (ATF)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ATF agents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Trade Organization (WTO)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "WTO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pentagon",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pentagon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Children's Health Insurance Program (CHIP)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Children's Health Insurance Program",
+          "count": 1
+        },
+        {
+          "form": "CHIP",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Brady law",
+          "count": 1
+        },
+        {
+          "form": "Brady background check",
+          "count": 1
+        },
+        {
+          "form": "Brady background checks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Deficit Reduction Act of 1993",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Deficit Reduction Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patients' Bill of Rights",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Patients' Bill of Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paycheck Fairness Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paycheck Fairness Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hate Crimes Prevention Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hate Crimes Prevention Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employment Non-Discrimination Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Employment Non-Discrimination Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Violence Against Women Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Violence Against Women Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Nuclear-Test-Ban Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Comprehensive Nuclear-Test-Ban Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anti-Ballistic Missile (ABM) Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ABM missile treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "GEAR UP Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GEAR UP program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Earned Income Tax Credit (EITC)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "earned-income tax credit",
+          "count": 1
+        },
+        {
+          "form": "the EITC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Individual Development Accounts (IDA)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Individual Development Accounts",
+          "count": 1
+        },
+        {
+          "form": "IDA's",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Office of One America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "White House Office of One America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "E-rate Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "E-rate program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Genome Project",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the entire human genome",
+          "count": 1
+        },
+        {
+          "form": "this whole work in the human genome",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "21st Century Research Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "21st century research fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Globalization",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "globalization",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "the more perfect Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Smart Gun Technology",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "smart gun technology",
+          "count": 1
+        },
+        {
+          "form": "smart guns",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbine High School Shooting",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Columbine tragedy",
+          "count": 1
+        },
+        {
+          "form": "Columbine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Balkans",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Balkans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Ireland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Northern Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Timor",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "East Timor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chechnya",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chechnya",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second Chance Homes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Second Chance Homes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Empowerment Zones",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "empowerment zones",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

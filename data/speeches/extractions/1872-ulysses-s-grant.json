@@ -100,307 +100,961 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 7
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 2
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 2
+        },
+        {
+          "form": "Her Majesty",
+          "count": 3
+        },
+        {
+          "form": "Great Britain and its possessions",
+          "count": 2
+        },
+        {
+          "form": "British possessions",
+          "count": 1
+        },
+        {
+          "form": "British North American possessions",
+          "count": 1
+        },
+        {
+          "form": "Her Britannic Majesty and of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Tribunal",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the tribunal",
+          "count": 5
+        },
+        {
+          "form": "the Geneva tribunal",
+          "count": 1
+        },
+        {
+          "form": "tribunal of arbitration",
+          "count": 1
+        },
+        {
+          "form": "the arbitrators",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 3
+        },
+        {
+          "form": "treaty of Washington of May 8, 1871",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Germany",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the German Emperor",
+          "count": 1
+        },
+        {
+          "form": "His Majesty the Emperor of Germany",
+          "count": 2
+        },
+        {
+          "form": "His Majesty the Emperor",
+          "count": 1
+        },
+        {
+          "form": "His Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Charles Francis Adams",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Adams",
+          "count": 1
+        },
+        {
+          "form": "the arbitrator named on the part of this Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Bancroft",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Bancroft",
+          "count": 1
+        },
+        {
+          "form": "the representative of this Government at Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haro Channel",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Haro Channel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "San Juan Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "San Juan",
+          "count": 1
+        },
+        {
+          "form": "the lately disputed territory",
+          "count": 1
+        },
+        {
+          "form": "the important archipelago of islands lying between the continent and Vancouvers Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Territory of Alaska",
+          "count": 1
+        },
+        {
+          "form": "the territory acquired by purchase from Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 4
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "the present liberal Government of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        },
+        {
+          "form": "the neighboring Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "our earliest ally",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "the constant and steady friend of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "the German Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "the Government of Venezuela",
+          "count": 1
+        },
+        {
+          "form": "That Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austro-Hungarian Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Austro-Hungarian Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden and Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "TREASURY",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the report of the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "WAR DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NAVY DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "POST-OFFICE DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "DEPARTMENT OF JUSTICE",
+          "count": 1
+        },
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        },
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interior Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "INTERIOR DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Interior Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "the Department of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedmen's Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Freedmen's Bureau",
+          "count": 1
+        },
+        {
+          "form": "that Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 5
+        },
+        {
+          "form": "PATENTS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bureau of Education",
+          "count": 1
+        },
+        {
+          "form": "EDUCATION",
+          "count": 1
+        },
+        {
+          "form": "That office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enforcement Acts",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the \"enforcement act\"",
+          "count": 1
+        },
+        {
+          "form": "said acts",
+          "count": 1
+        },
+        {
+          "form": "those acts",
+          "count": 1
+        },
+        {
+          "form": "acts referred to",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteenth Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fourteenth amendment to the Constitution of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 3
+        },
+        {
+          "form": "the so-called Indian Territory south of Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Mail Steamship Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific Mail Steamship Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ku Klux Klan",
       "type": "institution",
-      "mentions": 0
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "combinations prohibited by the acts referred to",
+          "count": 1
+        },
+        {
+          "form": "such combinations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 7
+        },
+        {
+          "form": "the principal of the debt",
+          "count": 1
+        },
+        {
+          "form": "the principal of the public debt",
+          "count": 2
+        },
+        {
+          "form": "the nation's certificates of indebtedness",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "CIVIL SERVICE",
+          "count": 1
+        },
+        {
+          "form": "the civil service of the country",
+          "count": 1
+        },
+        {
+          "form": "the civil service of the Government",
+          "count": 1
+        },
+        {
+          "form": "reform in the civil service of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 2
+        },
+        {
+          "form": "the Territory of Utah",
+          "count": 0
+        },
+        {
+          "form": "the legislature of Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 0
+        },
+        {
+          "form": "the District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "the city of Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boston",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Boston",
+          "count": 2
+        },
+        {
+          "form": "the city of Boston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chicago",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chicago",
+          "count": 1
+        },
+        {
+          "form": "the city of Chicago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "1876 Centennial Celebration",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "CENTENNIAL CELEBRATION",
+          "count": 1
+        },
+        {
+          "form": "The Centennial Celebration to be held in 1876",
+          "count": 1
+        },
+        {
+          "form": "the celebration of the one hundredth anniversary of American independence",
+          "count": 1
+        },
+        {
+          "form": "the one hundredth anniversary of American independence",
+          "count": 0
+        },
+        {
+          "form": "the year 1876",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Statistical Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the International Statistical Congress",
+          "count": 2
+        },
+        {
+          "form": "the congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vienna Exposition",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Vienna Exposition",
+          "count": 2
+        },
+        {
+          "form": "the international exposition to be held during the next year in Vienna",
+          "count": 1
+        },
+        {
+          "form": "this exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 1
+        },
+        {
+          "form": "the Mississippi Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Niagara Falls Ship Canal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a ship canal around Niagara Falls",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund established by law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War of 1812",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War of the Rebellion",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War of the Rebellion",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Signal Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Signal Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sutro Tunnel",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sutro Tunnel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Vancouver Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vancouvers Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Petersburg",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Petersburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas Frontier",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Texan frontier",
+          "count": 1
+        },
+        {
+          "form": "depredations on the Texan frontier",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ninth Census",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "THE CENSUS",
+          "count": 1
+        },
+        {
+          "form": "The Ninth Census",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

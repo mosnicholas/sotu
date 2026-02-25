@@ -76,262 +76,698 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 7
+        },
+        {
+          "form": "United States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        },
+        {
+          "form": "these Indians",
+          "count": 1
+        },
+        {
+          "form": "these people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sac and Fox Indians",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Sac and Fox Indians",
+          "count": 1
+        },
+        {
+          "form": "the Indians",
+          "count": 1
+        },
+        {
+          "form": "the disaffected band",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empire of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire (Sublime Porte)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        },
+        {
+          "form": "the Turkish Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naples",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Naples",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        },
+        {
+          "form": "That Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        },
+        {
+          "form": "The Government of Central America",
+          "count": 1
+        },
+        {
+          "form": "this interesting country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Grenada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Aires",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Winfield Scott",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Scott",
+          "count": 1
+        },
+        {
+          "form": "Generals Scott",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Atkinson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Atkinson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington (Father of his Country)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the revered Father of his Country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund Commissioners",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The commissioners of the sinking funds",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "State of Georgia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois militia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the militia of the State of Illinois",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 14
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 4
+        },
+        {
+          "form": "civil liberty",
+          "count": 1
+        },
+        {
+          "form": "public liberty",
+          "count": 1
+        },
+        {
+          "form": "human liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 7
+        },
+        {
+          "form": "the public debt of the United States",
+          "count": 1
+        },
+        {
+          "form": "this great burthen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protective Tariff",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the tariff system",
+          "count": 1
+        },
+        {
+          "form": "a tariff of high duties",
+          "count": 1
+        },
+        {
+          "form": "the policy of protection",
+          "count": 1
+        },
+        {
+          "form": "high duties",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Chile",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A treaty of amity and commerce",
+          "count": 1
+        },
+        {
+          "form": "this commercial convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Ottoman Empire",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our treaty with the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with Denmark",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention with Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Austria",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The treaty concluded with Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Removal",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the removal and preservation of the Indians",
+          "count": 1
+        },
+        {
+          "form": "the wise and humane policy of transferring from the eastern to the western side of the Mississippi the remnants of our aboriginal tribes",
+          "count": 1
+        },
+        {
+          "form": "their removal to the country assigned by the United States for their permanent residence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sumatra pirates",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the inhabitants of a settlement on the west coast of Sumatra",
+          "count": 1
+        },
+        {
+          "form": "a band of lawless pirates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Sea",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Black Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western frontier",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the frontiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands",
       "type": "concept",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the public lands",
+          "count": 6
+        },
+        {
+          "form": "waste lands",
+          "count": 1
+        },
+        {
+          "form": "vacant soil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican simplicity",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "simplicity and economy",
+          "count": 1
+        },
+        {
+          "form": "the simplicity of the Government",
+          "count": 1
+        },
+        {
+          "form": "simple and economical political machines",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

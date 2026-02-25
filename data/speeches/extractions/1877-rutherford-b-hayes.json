@@ -88,372 +88,1192 @@
     {
       "name": "Rutherford B. Hayes",
       "type": "person",
-      "mentions": 12
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "R. B. HAYES",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the legislative and executive departments of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "our whole country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Army",
       "type": "institution",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 10
+        },
+        {
+          "form": "troops",
+          "count": 3
+        },
+        {
+          "form": "our troops",
+          "count": 1
+        },
+        {
+          "form": "our force",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 1
+        },
+        {
+          "form": "military force",
+          "count": 1
+        },
+        {
+          "form": "military aid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Civil Service Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 2
+        },
+        {
+          "form": "this Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the general Treasury",
+          "count": 1
+        },
+        {
+          "form": "the National Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Southern Claims Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Southern Claims Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        },
+        {
+          "form": "Regents of the Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Library of Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Library of Congress",
+          "count": 1
+        },
+        {
+          "form": "this library",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Monument",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Washington Monument",
+          "count": 1
+        },
+        {
+          "form": "the monument",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "General of the Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General of the Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Ord",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Ord",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Porfirio Diaz",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Porfirio Diaz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nez Perce",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Nez Perce' tribe of Indians",
+          "count": 1
+        },
+        {
+          "form": "these Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "the Russian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire (Turkey)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        },
+        {
+          "form": "the Turkish Governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        },
+        {
+          "form": "the Italian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "the Empire of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North German Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North German Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "the two countries",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 5
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        },
+        {
+          "form": "the Mexican authorities",
+          "count": 1
+        },
+        {
+          "form": "the Mexican side of the line",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 1
+        },
+        {
+          "form": "the Government of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa (Samoan Islands)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Samoan Islands",
+          "count": 1
+        },
+        {
+          "form": "these islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "specie resumption",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the resumption of specie payments",
+          "count": 3
+        },
+        {
+          "form": "resumption of specie payment",
+          "count": 1
+        },
+        {
+          "form": "specie payments",
+          "count": 1
+        },
+        {
+          "form": "the policy of resumption",
+          "count": 1
+        },
+        {
+          "form": "resumption",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "silver dollar",
       "type": "concept",
-      "mentions": 12
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the silver dollar",
+          "count": 2
+        },
+        {
+          "form": "silver dollars",
+          "count": 2
+        },
+        {
+          "form": "silver coinage",
+          "count": 6
+        },
+        {
+          "form": "a silver coinage",
+          "count": 3
+        },
+        {
+          "form": "the new silver coinage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gold standard",
       "type": "concept",
-      "mentions": 8
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "gold",
+          "count": 6
+        },
+        {
+          "form": "gold coin",
+          "count": 3
+        },
+        {
+          "form": "the gold coinage",
+          "count": 2
+        },
+        {
+          "form": "gold dollar",
+          "count": 2
+        },
+        {
+          "form": "the present gold coinage",
+          "count": 1
+        },
+        {
+          "form": "the precious metals",
+          "count": 2
+        },
+        {
+          "form": "intrinsic money",
+          "count": 2
+        },
+        {
+          "form": "redeemable paper currency",
+          "count": 1
+        },
+        {
+          "form": "redeemable paper money",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "legal tender",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "legal tender",
+          "count": 5
+        },
+        {
+          "form": "unlimited legal tender",
+          "count": 2
+        },
+        {
+          "form": "legal-tender quality",
+          "count": 1
+        },
+        {
+          "form": "legal-tender value",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 10
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 6
+        },
+        {
+          "form": "the national debt",
+          "count": 1
+        },
+        {
+          "form": "the national indebtedness",
+          "count": 1
+        },
+        {
+          "form": "public debt of the United States",
+          "count": 1
+        },
+        {
+          "form": "the bonded debt",
+          "count": 1
+        },
+        {
+          "form": "their bonded debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "local self-government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "local self-government",
+          "count": 2
+        },
+        {
+          "form": "local governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "civil rights of freedpeople",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the civil and political rights of the colored people",
+          "count": 1
+        },
+        {
+          "form": "the rights and privileges",
+          "count": 1
+        },
+        {
+          "form": "every constitutional right",
+          "count": 1
+        },
+        {
+          "form": "these common and uniform rights",
+          "count": 1
+        },
+        {
+          "form": "the rights they possess",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national harmony",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "national harmony",
+          "count": 2
+        },
+        {
+          "form": "the pacification of the country",
+          "count": 1
+        },
+        {
+          "form": "the restoration of harmony and good will",
+          "count": 1
+        },
+        {
+          "form": "fraternal feeling",
+          "count": 1
+        },
+        {
+          "form": "good understanding",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public credit",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the public credit",
+          "count": 3
+        },
+        {
+          "form": "public credit",
+          "count": 1
+        },
+        {
+          "form": "the public faith",
+          "count": 3
+        },
+        {
+          "form": "public faith",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "sinking fund",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "homestead act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the homestead act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "treaty of Washington",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of March 1869 (Public Credit Act)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March, 1869",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction amendments (13th, 14th, 15th)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the recent amendments to the Constitution",
+          "count": 1
+        },
+        {
+          "form": "the lately emancipated race",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "treaty of April 25, 1866 (Venezuela)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of April 25, 1866",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "treaty of July 4, 1868 (Mexico)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of July 4, 1868",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "treaty of February 22, 1868 (North German Union)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of February 22, 1868",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of 1876 (Washington Monument completion)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act approved 2d of August, 1876",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "February 12, 1873 (Coinage Act / Crime of '73)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "February 12, 1873",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fishery Commission (Halifax)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Fishery Commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Exhibition of 1876",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the International Exhibition of 1876",
+          "count": 1
+        },
+        {
+          "form": "the exhibition",
+          "count": 1
+        },
+        {
+          "form": "the board on behalf of the United States Executive Departments at the International Exhibition of 1876",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Exposition 1878",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Exposition of the Products of Agriculture, Industry, and the Fine Arts to be held at Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 8
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 3
+        },
+        {
+          "form": "the District",
+          "count": 9
+        },
+        {
+          "form": "the capital of the nation",
+          "count": 2
+        },
+        {
+          "form": "the seat of their National Government",
+          "count": 1
+        },
+        {
+          "form": "the capital of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Western frontier",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mexican and Indian frontiers",
+          "count": 1
+        },
+        {
+          "form": "the Indian country",
+          "count": 1
+        },
+        {
+          "form": "that frontier",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the South (former Confederate states)",
       "type": "region",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Southern States",
+          "count": 1
+        },
+        {
+          "form": "those States",
+          "count": 2
+        },
+        {
+          "form": "that section of the country",
+          "count": 1
+        },
+        {
+          "form": "two States of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        },
+        {
+          "form": "free institutions",
+          "count": 1
+        },
+        {
+          "form": "free institutions of government",
+          "count": 1
+        },
+        {
+          "form": "our free institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American experiment (free institutions)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our free institutions of government",
+          "count": 1
+        },
+        {
+          "form": "a free government",
+          "count": 1
+        },
+        {
+          "form": "our institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "institution",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Indian tribes",
+          "count": 3
+        },
+        {
+          "form": "the Indians",
+          "count": 6
+        },
+        {
+          "form": "Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "the Indian service",
+          "count": 1
+        },
+        {
+          "form": "Indian affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian reservations",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "their reservations",
+          "count": 1
+        },
+        {
+          "form": "land assigned to them by compact",
+          "count": 1
+        },
+        {
+          "form": "Indians settled on their reservations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "national university",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a university in all respects in keeping with the national capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central and South America",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the States and sovereignties of the Western Hemisphere",
+          "count": 1
+        },
+        {
+          "form": "Central and South America",
+          "count": 1
+        },
+        {
+          "form": "the Republics of Central and South America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners of the District of Columbia",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Commissioners of the District",
+          "count": 1
+        },
+        {
+          "form": "the Commissioners",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -44,197 +44,463 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 14
+        },
+        {
+          "form": "United States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Captain Perry",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain Perry",
+          "count": 1
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Harrison",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major-General Harrison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Chauncey",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Chauncey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Coffee",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Coffee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major-General Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "British Cabinet",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The British cabinet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lake Ontario",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lake Ontario",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Creek Tribes",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creek tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the distinguished Sovereign who had invited them by his offer of mediation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the union of these States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the militia",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 2
+        },
+        {
+          "form": "the volunteer militia",
+          "count": 2
+        },
+        {
+          "form": "the great bulwark of defense and security for free states",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Upper Canada",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Upper Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwestern Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Northwestern army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        },
+        {
+          "form": "TN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Heaven",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Heaven",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American manufactures",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our manufactures",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our national independence",
+          "count": 1
+        },
+        {
+          "form": "the independence of his country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public credit",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the public credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Meigs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Meigs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sackett's Harbor",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sackett's Harbor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Craney Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Craney Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Detroit",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Detroit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "York",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort George",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Erie",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Erie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Malden",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Malden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Almighty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Almighty",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

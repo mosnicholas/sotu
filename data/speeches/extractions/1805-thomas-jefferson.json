@@ -48,202 +48,518 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 2
+        },
+        {
+          "form": "the Legislature",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        },
+        {
+          "form": "that country",
+          "count": 1
+        },
+        {
+          "form": "the other power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 2
+        },
+        {
+          "form": "that State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Eaton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Eaton",
+          "count": 1
+        },
+        {
+          "form": "our late consul",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ex-Bashaw of Tripoli",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the ex-Bashaw of that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Chickasaws",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chickasaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokees",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creeks",
       "type": "entity",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Piankeshaw",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Piankeshaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Indian Tribes",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Northern tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri River Nations",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "various nations of Indians inhabiting the Missouri and other parts beyond the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutral Rights",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the rights of peaceable nations",
+          "count": 1
+        },
+        {
+          "form": "those rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the republican forms and principles of our Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 2
+        },
+        {
+          "form": "the funded debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 2
+        },
+        {
+          "form": "our militia system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gun Boats",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "gun boats",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        },
+        {
+          "form": "the Territories of Orleans and the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with France (Louisiana Purchase financing)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the convention with France",
+          "count": 1
+        },
+        {
+          "form": "the French convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Treaty and Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British treaty and convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of November 10, 1803",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their act of 1803 November 10",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Peace Establishment Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The law providing for a naval peace establishment",
+          "count": 1
+        },
+        {
+          "form": "our peace establishment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellow Fever",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the fatal fever",
+          "count": 1
+        },
+        {
+          "form": "this fever",
+          "count": 1
+        },
+        {
+          "form": "this disease",
+          "count": 2
+        },
+        {
+          "form": "this endemic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quarantine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "quarantines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Derne (Derna)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the city of Derne",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Georgia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Privateers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "private armed vessels",
+          "count": 1
+        },
+        {
+          "form": "public armed ships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Connecticut Reserve",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Connecticut Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ocmulgee River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ocmulgee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Ohio",
+          "count": 2
+        },
+        {
+          "form": "both banks of the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mobile River",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mobile",
+          "count": 1
+        },
+        {
+          "form": "that river",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

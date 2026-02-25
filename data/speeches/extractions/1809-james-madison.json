@@ -52,137 +52,355 @@
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MADISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Government",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the British Government",
+          "count": 3
+        },
+        {
+          "form": "British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "her Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 7
+        },
+        {
+          "form": "United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "David Erskine",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the disavowed minister",
+          "count": 1
+        },
+        {
+          "form": "its minister plenipotentiary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Francis James Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the new minister",
+          "count": 2
+        },
+        {
+          "form": "a successor",
+          "count": 1
+        },
+        {
+          "form": "this minister",
+          "count": 1
+        },
+        {
+          "form": "its own representative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "British Orders in Council",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the British orders in council",
+          "count": 1
+        },
+        {
+          "form": "its orders in council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Non-Intercourse Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act prohibiting that intercourse",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Erskine Agreement",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the arrangement",
+          "count": 4
+        },
+        {
+          "form": "the rejected arrangement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Chesapeake",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the frigate Chesapeake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the powers on the coast of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American flag",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American flag",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "neutral rights",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our commercial rights",
+          "count": 1
+        },
+        {
+          "form": "a neutral nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our beloved country",
+          "count": 1
+        },
+        {
+          "form": "this rising nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "the same omnipotent source",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American minister at Paris",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our minister at Paris",
+          "count": 1
+        },
+        {
+          "form": "the minister plenipotentiary of the United States in London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian neighbors",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Indian neighbors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Legislature",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "harbor of New York",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the harbor of New York",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

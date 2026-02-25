@@ -84,322 +84,788 @@
     {
       "name": "George W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George W. Bush",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Khalid Sheikh Mohammed",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Khalid Sheik Mohammed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hambali",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hambali",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saddam Hussein",
       "type": "person",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Saddam Hussein",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Adnan Pachachi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Adnan Pachachi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muammar Qadhafi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Qadhafi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Clinton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ashley Pearson",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Ashley Pearson",
+          "count": 2
+        },
+        {
+          "form": "Ashley",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "David Kay",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Al Qaeda",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Taliban",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 50,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 36
+        },
+        {
+          "form": "United States",
+          "count": 4
+        },
+        {
+          "form": "United States of America",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "Nation",
+          "count": 3
+        },
+        {
+          "form": "our Nation",
+          "count": 2
+        },
+        {
+          "form": "this great Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 22
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Libya",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Libya",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thailand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thailand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Romania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "El Salvador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "El Salvador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistani",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "Members of Congress",
+          "count": 3
+        },
+        {
+          "form": "this Chamber",
+          "count": 2
+        },
+        {
+          "form": "this great Chamber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Homeland Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our new Homeland Security Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraqi Governing Council",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iraqi Governing Council",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ba'athist regime",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ba'athist regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voice of America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voice of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Endowment for Democracy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Endowment for Democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USA PATRIOT Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the PATRIOT Act",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "No Child Left Behind Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the No Child Left Behind Act",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Defense of Marriage Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Defense of Marriage Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare Prescription Drug Improvement and Modernization Act",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this measure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kay Report",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kay Report",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jobs for the 21st Century",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jobs for the 21st Century",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "September 11 2001",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "September the 11th",
+          "count": 2
+        },
+        {
+          "form": "September the 11th, 2001",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the war on terror",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "weapons of mass destruction",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "weapons of mass destruction",
+          "count": 3
+        },
+        {
+          "form": "weapons of mass murder",
+          "count": 1
+        },
+        {
+          "form": "nuclear, chemical, or biological weapons",
+          "count": 1
+        },
+        {
+          "form": "weapons-of-mass-destruction-related program activities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 14
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 10
+        },
+        {
+          "form": "free",
+          "count": 10
+        },
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "democracy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "democratic",
+          "count": 2
+        },
+        {
+          "form": "free elections",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American exceptionalism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "forward strategy of freedom",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a forward strategy of freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "marriage",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "marriage",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "faith-based charities",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "faith-based charities",
+          "count": 1
+        },
+        {
+          "form": "faith-based groups",
+          "count": 1
+        },
+        {
+          "form": "America's religious institutions",
+          "count": 1
+        },
+        {
+          "form": "Religious charities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pell grants",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pell grants",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the greater Middle East",
+          "count": 2
+        },
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the civilized world",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the civilized world",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

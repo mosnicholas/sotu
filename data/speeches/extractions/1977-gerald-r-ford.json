@@ -76,287 +76,745 @@
     {
       "name": "Gerald R. Ford",
       "type": "person",
-      "mentions": 35
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 12
+        },
+        {
+          "form": "Commander in Chief",
+          "count": 2
+        },
+        {
+          "form": "your President",
+          "count": 2
+        },
+        {
+          "form": "new President",
+          "count": 3
+        },
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "President-elect Carter",
+          "count": 1
+        },
+        {
+          "form": "new President",
+          "count": 3
+        },
+        {
+          "form": "my successor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Leonid Brezhnev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Secretary Brezhnev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sam Rayburn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Speaker Sam Rayburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charlie Bennett",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Charlie Bennett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Bolling",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dick Bolling",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carl Perkins",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carl Perkins",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pete Rodino",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pete Rodino",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harley Staggers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harley Staggers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Steed",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tom Steed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sid Yates",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sid Yates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clem Zablocki",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Clem Zablocki",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 12
+        },
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "new Congress",
+          "count": 2
+        },
+        {
+          "form": "legislative branch",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "95th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "95th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Presidency",
       "type": "institution",
-      "mentions": 8
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Presidency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        },
+        {
+          "form": "President of the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House",
+          "count": 2
+        },
+        {
+          "form": "Member of the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Forces of the United States",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "military forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        },
+        {
+          "form": "the Alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 10
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Kingdom",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab states",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Arab states",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Constitution",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 3
+        },
+        {
+          "form": "The Constitution",
+          "count": 1
+        },
+        {
+          "form": "our constitutional process",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vladivostok Accord",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Vladivostok Accord",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Revenue Sharing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the renewal of the general revenue sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trident Missile Launching Submarine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Trident missile launching submarine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "B-1 Bomber",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the B-1 bomber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Petroleum Stockpile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a 500-million barrel strategic petroleum stockpile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Energy Independence Authority",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an energy independence authority",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Consumer Price Index",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Consumer Price Index",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Separation of Powers",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the separation of powers",
+          "count": 1
+        },
+        {
+          "form": "checks and balances",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Nuclear Balance",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the strategic nuclear balance",
+          "count": 1
+        },
+        {
+          "form": "strategic balance",
+          "count": 2
+        },
+        {
+          "form": "strategic nuclear forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Détente",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "East-West relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Vietnam war",
+          "count": 1
+        },
+        {
+          "form": "a long, unpopular, and bloody war in Southeast Asia",
+          "count": 1
+        },
+        {
+          "form": "The war in Indochina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Watergate",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Vice President and the President had resigned in disgrace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "the state of the Union",
+          "count": 5
+        },
+        {
+          "form": "our great Republic",
+          "count": 2
+        },
+        {
+          "form": "the Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "freedom",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 15
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Third World",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Third World",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Nonproliferation",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proliferation of nuclear weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Powers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The exclusive right to declare war",
+          "count": 1
+        },
+        {
+          "form": "Presidential responsibilities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southeast Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Southeast Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia and the Pacific Basin",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Asia and the Pacific Basin",
+          "count": 1
+        },
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -88,547 +88,683 @@
     {
       "name": "Benjamin Harrison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "BENJ. HARRISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": []
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Santo Domingo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": []
     },
     {
       "name": "Bering Sea",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "British Guiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "President Fonseca",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Fonseca",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chilean Civil War",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": []
     },
     {
       "name": "Valparaiso",
       "type": "city",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "President Balmaceda",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "President Balmaceda",
+          "count": 1
+        },
+        {
+          "form": "Balmaceda",
+          "count": 2
+        },
+        {
+          "form": "the Government of Balmaceda",
+          "count": 1
+        },
+        {
+          "form": "the Balmaceda Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Itata",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "USS Baltimore",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Rear-Admiral Brown",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "President Montt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Kongo Independent State",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": []
     },
     {
       "name": "Mr. Blair",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Caroline Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "World's Columbian Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Nicaragua Canal",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": []
     },
     {
       "name": "Maritime Canal Company of Nicaragua",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Rio Grande",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Colorado River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "King Kalakaua",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Queen Liliuokalani",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Pearl River harbor",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "International American Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Czar",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Hebrews in Russia",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "McKinley Tariff",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Sherman Silver Purchase Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": []
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": []
     },
     {
       "name": "State Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 30
+      "mentions": 30,
+      "referredAs": []
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Bureau of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Court of Private Land Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Sioux",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "General Miles",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Five Civilized Tribes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Choctaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Chickasaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Cherokees",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Cherokee Strip",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Oklahoma",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Wichita",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Kickapoo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Tonkawa",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Navassa Island",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Navassa Phosphate Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Senator Morgan of Alabama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Secretary Proctor",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Major Ainsworth",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Vermont",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Michigan",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "South Carolina",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Bimetallism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Free Coinage of Silver",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Gerrymander",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": []
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Republican Form of Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Homestead Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "International Copyright Act of March 3, 1891",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Ocean Mail Act of March 3, 1891",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Act of July 14, 1890 (Silver Purchase)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Pension Act of June 27, 1890",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Arizona",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Utah",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Mormons",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Atlantic Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "North German Lloyd",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Brazil Steamship Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "West Indies",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Watervliet Arsenal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     }
   ],
   "keyPassages": [

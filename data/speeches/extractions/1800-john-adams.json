@@ -60,127 +60,336 @@
     {
       "name": "John Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 5
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington, D.C.",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "this place",
+          "count": 1
+        },
+        {
+          "form": "the permanent seat of their Government",
+          "count": 1
+        },
+        {
+          "form": "this city",
+          "count": 1
+        },
+        {
+          "form": "this solemn temple",
+          "count": 1
+        },
+        {
+          "form": "the capital of a great nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Ruler of the Universe",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Ruler of the Universe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great character whose name it bears",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Constitution",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Courts",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal courts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judiciary System of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the judiciary system of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kingdom of Prussia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Amity and Commerce with Prussia",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A treaty of amity and commerce with the King of Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jay Treaty (Article 6)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 6th article of our treaty of amity, commerce, and navigation with Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Napoleon Bonaparte (First Consul)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the First Consul",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy of the United States",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the present Navy of the United States",
+          "count": 1
+        },
+        {
+          "form": "a navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Army (Temporary)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the temporary army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Commerce",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our commerce",
+          "count": 2
+        },
+        {
+          "form": "commerce",
+          "count": 2
+        },
+        {
+          "form": "the protection of commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Self-Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Credit",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "public credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Defense",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the system of defense",
+          "count": 1
+        },
+        {
+          "form": "those measures of self protection",
+          "count": 1
+        },
+        {
+          "form": "defensive war",
+          "count": 1
+        },
+        {
+          "form": "this measure of precaution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "this nation",
+          "count": 1
+        },
+        {
+          "form": "the interior of our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Domestic Arms Manufacturing",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The manufacture of arms within the United States",
+          "count": 1
+        },
+        {
+          "form": "this manufacture",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

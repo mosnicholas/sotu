@@ -108,497 +108,1418 @@
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 120
+      "mentions": 101,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 64
+        },
+        {
+          "form": "this country",
+          "count": 16
+        },
+        {
+          "form": "the United States",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "the country",
+          "count": 12
+        },
+        {
+          "form": "the Nation",
+          "count": 4
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 95
+      "mentions": 56,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 56
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "concept",
-      "mentions": 28
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "Panama Canal",
+          "count": 13
+        },
+        {
+          "form": "the Canal",
+          "count": 14
+        },
+        {
+          "form": "the canal",
+          "count": 5
+        },
+        {
+          "form": "the Isthmian Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Court / Permanent Court of The Hague",
       "type": "institution",
-      "mentions": 14
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Permanent Court of The Hague",
+          "count": 1
+        },
+        {
+          "form": "The Hague",
+          "count": 3
+        },
+        {
+          "form": "the International Prize Court",
+          "count": 5
+        },
+        {
+          "form": "an Arbitral Court of Justice",
+          "count": 1
+        },
+        {
+          "form": "the tribunal",
+          "count": 1
+        },
+        {
+          "form": "the Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 20
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 17
+        },
+        {
+          "form": "the Chinese Government",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "the Empire of Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 5
+        },
+        {
+          "form": "the Dominion of Canada",
+          "count": 2
+        },
+        {
+          "form": "the Dominion Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 6
+        },
+        {
+          "form": "the Republic of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 12
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 5
+        },
+        {
+          "form": "State Department",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 5
+        },
+        {
+          "form": "Treasury Department",
+          "count": 2
+        },
+        {
+          "form": "the Treasury",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 5
+        },
+        {
+          "form": "War Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 10
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 4
+        },
+        {
+          "form": "Navy Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 7
+        },
+        {
+          "form": "the naval department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 3
+        },
+        {
+          "form": "Department of Justice",
+          "count": 1
+        },
+        {
+          "form": "the Attorney-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 14
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 8
+        },
+        {
+          "form": "Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "the postal service",
+          "count": 5
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 8
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Interior Department",
+          "count": 4
+        },
+        {
+          "form": "the Department of the Interior",
+          "count": 2
+        },
+        {
+          "form": "Interior Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 4
+        },
+        {
+          "form": "Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 2
+        },
+        {
+          "form": "Department of Commerce and Labor",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Elihu Root",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mr. Elihu Root",
+          "count": 1
+        },
+        {
+          "form": "Mr. Root",
+          "count": 3
+        },
+        {
+          "form": "Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Goethals",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colonel Goethals",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Robert Edwin Peary",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Robert Edwin Peary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Zelaya",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Zelaya",
+          "count": 1
+        },
+        {
+          "form": "Zelaya",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Lincoln",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Diaz",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Diaz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Moody",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Justice Moody",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arthur T. Hadley",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Arthur T. Hadley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Paul Jones",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Paul Jones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 10
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 4
+        },
+        {
+          "form": "the Supreme Court",
+          "count": 10
+        },
+        {
+          "form": "that Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Tariff Board",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Tariff Board",
+          "count": 4
+        },
+        {
+          "form": "the tariff board",
+          "count": 2
+        },
+        {
+          "form": "the board",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civil Service Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monetary Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Monetary Commission",
+          "count": 1
+        },
+        {
+          "form": "the nonpartisan Monetary Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Forest Service",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Forest Service",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Corporations",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner of Corporations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Immigration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Immigration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 3
+        },
+        {
+          "form": "the Philippines",
+          "count": 5
+        },
+        {
+          "form": "the Philippine archipelago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Manchuria",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Manchuria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Turkey / Ottoman Empire",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        },
+        {
+          "form": "the Ottoman Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "Mexican independence",
+          "count": 1
+        },
+        {
+          "form": "the immediately neighboring Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Argentina",
+          "count": 1
+        },
+        {
+          "form": "the Argentine Republic",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Payne Tariff Act",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Payne tariff act",
+          "count": 2
+        },
+        {
+          "form": "the tariff act",
+          "count": 2
+        },
+        {
+          "form": "the tariff bill",
+          "count": 3
+        },
+        {
+          "form": "the existing tariff bill",
+          "count": 2
+        },
+        {
+          "form": "the Tariff Act of August, 1909",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Convention for the establishment of an International Prize Court",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Hague Convention for the establishment of an International Prize Court",
+          "count": 1
+        },
+        {
+          "form": "the Prize Court Convention",
+          "count": 1
+        },
+        {
+          "form": "the Convention",
+          "count": 3
+        },
+        {
+          "form": "the original convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Law (militia reform)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the so-called Dick law",
+          "count": 1
+        },
+        {
+          "form": "the militia law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eight-Hour Law",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the present eight-hour law",
+          "count": 1
+        },
+        {
+          "form": "this eight-hour law",
+          "count": 1
+        },
+        {
+          "form": "the Eight-Hour Law",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Erdman Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Erdman Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Volunteer Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Volunteer Act",
+          "count": 2
+        },
+        {
+          "form": "the present Volunteer Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postal Savings Banks Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Postal Savings Banks Act",
+          "count": 0
+        },
+        {
+          "form": "savings banks",
+          "count": 2
+        },
+        {
+          "form": "the postal savings bank",
+          "count": 3
+        },
+        {
+          "form": "postal savings banks",
+          "count": 1
+        },
+        {
+          "form": "Postal Savings Banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gillett Bill (civil service retirement)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gillett bill",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Judson Bill (District of Columbia debt)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Judson Bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pan American Union",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pan American Union",
+          "count": 1
+        },
+        {
+          "form": "The International Bureau of American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orinoco Steamship Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Orinoco Steamship Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Suez Canal",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Suez Canal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "North Pole",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North Pole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hukuang Loan",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hukuang Loan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "dollar diplomacy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Nation",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "antitrust law",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the antitrust law",
+          "count": 4
+        },
+        {
+          "form": "the anti-trust law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern Pacific Railroad Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Southern Pacific Railroad Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ellis Island",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ellis Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geological Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geological Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red Cross",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Red Cross",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roumania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Servia (Serbia)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Servia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Montenegro",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Montenegro",
+          "count": 2
+        },
+        {
+          "form": "the new kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "The Government of Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia / Panama",
       "type": "region",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Isthmus",
+          "count": 4
+        },
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Empress Dowager of China",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empress Dowager",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mehemet V",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty Mehemet V, Emperor of the Ottomans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedmen's Bank",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Freedmen's Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Bar Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The American Bar Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comptroller of the Currency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Comptroller of the Currency",
+          "count": 2
+        },
+        {
+          "form": "the present Comptroller",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Engraving and Printing",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Engraving and Printing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Light-Houses",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Light-House Board",
+          "count": 1
+        },
+        {
+          "form": "Bureau of Light-Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Fisheries",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bureau of Fisheries",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast and Geodetic Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Coast and Geodetic Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pribiloff Islands seals",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the seals of the Pribiloff Islands",
+          "count": 1
+        },
+        {
+          "form": "the Pribiloff herd",
+          "count": 1
+        },
+        {
+          "form": "pelagic sealing",
+          "count": 1
+        },
+        {
+          "form": "seal pelts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grand Canyon",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Grand Canyon of the Colorado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guantanamo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pearl Harbor",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pearl Harbor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Corregidor",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Corregidor",
+          "count": 2
+        },
+        {
+          "form": "Corregidor Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fisheries Convention of 1818",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fisheries Convention of 1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1862 (Liberia)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treaty of 1862",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conventions",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Washington Conventions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourth Pan-American Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fourth Pan-American Conference",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

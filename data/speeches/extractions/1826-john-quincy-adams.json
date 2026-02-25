@@ -68,302 +68,874 @@
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JOHN QUINCY ADAMS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor Alexander of Russia",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Emperor Alexander of Russia",
+          "count": 1
+        },
+        {
+          "form": "that monarch",
+          "count": 1
+        },
+        {
+          "form": "the late Emperor Alexander",
+          "count": 1
+        },
+        {
+          "form": "him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor Nicholas of Russia",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Emperor Nicholas",
+          "count": 1
+        },
+        {
+          "form": "the reigning Emperor",
+          "count": 1
+        },
+        {
+          "form": "his new sovereign",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the hand that penned the ever memorable Declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Adams",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the voice that sustained it in debate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the late President of the United States",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        },
+        {
+          "form": "my immediate predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        },
+        {
+          "form": "the Legislature",
+          "count": 3
+        },
+        {
+          "form": "the last session of Congress",
+          "count": 5
+        },
+        {
+          "form": "their last session",
+          "count": 2
+        },
+        {
+          "form": "that Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of War",
+          "count": 3
+        },
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office / PostMaster General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Board of Engineers",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a board of engineers",
+          "count": 1
+        },
+        {
+          "form": "the board of engineers",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 8
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 5
+        },
+        {
+          "form": "the Government of the Netherlands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        },
+        {
+          "form": "the King of Sweden",
+          "count": 1
+        },
+        {
+          "form": "the Swedish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil / Brazilian Government",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Brazilian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Buenos Ayres",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico / United States of Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "the united states of that Confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federation of Central America",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federation of Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 45
+      "mentions": 47,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 28
+        },
+        {
+          "form": "United States",
+          "count": 8
+        },
+        {
+          "form": "our country",
+          "count": 7
+        },
+        {
+          "form": "our Union",
+          "count": 2
+        },
+        {
+          "form": "our land",
+          "count": 1
+        },
+        {
+          "form": "these confederated States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire / Mediterranean Powers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Convention of June 24, 1822 (Franco-American)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the convention of 1822-06-24",
+          "count": 1
+        },
+        {
+          "form": "that convention",
+          "count": 3
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of April 20, 1818",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1818-04-20",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of January 7, 1824",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1824-01-07",
+          "count": 2
+        },
+        {
+          "form": "the act of 1824",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of April 29, 1816 (Naval Expansion)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 1816-04-29",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of April 30, 1824 (Roads and Canals Surveys)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of 1824-04-30",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of May 20, 1825 (Penitentiary, D.C.)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of 1825-05-20",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1817 (Debt Reduction)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of 1817-03-03",
+          "count": 1
+        },
+        {
+          "form": "that act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of March 2, 1821 (Military Peace Establishment)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1821-03-02",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1815 (Anglo-American)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the conventions of 1815",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1818 (Anglo-American)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Parliament Act of July 1825",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "another act of Parliament",
+          "count": 1
+        },
+        {
+          "form": "the act of Parliament of 1825-07",
+          "count": 1
+        },
+        {
+          "form": "an act of Parliament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaties with France and Spain, respectively ceding Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Cession Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Floridas to the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Amity with Denmark",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaties of amity, navigation, and commerce were negotiated and signed at this place with the Government of Denmark",
+          "count": 1
+        },
+        {
+          "form": "the convention with Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Amity with Central America",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federation of Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Amity with Mexico",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A treaty of amity, navigation, and commerce has in the course of the last summer been concluded by our minister plenipotentiary at Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "The congress of ministers",
+          "count": 1
+        },
+        {
+          "form": "the congress",
+          "count": 3
+        },
+        {
+          "form": "the first meeting of the congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "reciprocity",
+          "count": 2
+        },
+        {
+          "form": "equal reciprocity",
+          "count": 1
+        },
+        {
+          "form": "entire reciprocity",
+          "count": 1
+        },
+        {
+          "form": "fair and liberal reciprocity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Providence / Heaven / Giver of All Good",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Giver of All Good",
+          "count": 1
+        },
+        {
+          "form": "Heaven",
+          "count": 2
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        },
+        {
+          "form": "the Judge of All",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gradual Increase of the Navy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the gradual increase of the Navy",
+          "count": 3
+        },
+        {
+          "form": "gradual increase of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 3
+        },
+        {
+          "form": "the debt",
+          "count": 5
+        },
+        {
+          "form": "the capital of the debt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Internal Improvements",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "internal improvements",
+          "count": 2
+        },
+        {
+          "form": "roads and canals",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Independence (American)",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our independence",
+          "count": 1
+        },
+        {
+          "form": "the 50th anniversary of the day when our independence was declared",
+          "count": 1
+        },
+        {
+          "form": "freedom and independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "those unfortunate remnants of another race",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revolutionary War pensioners",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the pensioners of the Revolutionary war",
+          "count": 1
+        },
+        {
+          "form": "pensions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia Penitentiary",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a penitentiary in the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the penitentiary",
+          "count": 3
+        },
+        {
+          "form": "this edifice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West India squadrons / Caribbean naval presence",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the West India seas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "in the Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "our squadron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Brazil",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Brazil",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

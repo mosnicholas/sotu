@@ -76,207 +76,517 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "the President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Speaker Albert (Carl Albert)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Speaker Albert",
+          "count": 1
+        },
+        {
+          "form": "Mr. Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S. Truman",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Truman",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President John Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 16
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "this Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress to act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "92d Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the first session of this 92d Congress",
+          "count": 1
+        },
+        {
+          "form": "This second session of the 92d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican 80th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the newly elected Republican 80th Congress",
+          "count": 1
+        },
+        {
+          "form": "the 80th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cabinet",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cabinet",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Senate",
+          "count": 1
+        },
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Advisory Commission on Intergovernmental Relations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Advisory Commission on Intergovernmental Relations",
+          "count": 1
+        },
+        {
+          "form": "this bipartisan Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marshall Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marshall Plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greek-Turkish aid program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Greek-Turkish aid program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nixon Doctrine",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "revenue sharing",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 1
+        },
+        {
+          "form": "a $17 billion program of Federal revenue sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "welfare reform",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "welfare reform",
+          "count": 1
+        },
+        {
+          "form": "reform of our wasteful and outmoded welfare system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "détente",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "strategic arms limitation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "limitation of strategic arms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nuclear deterrent",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a nuclear deterrent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "freedom",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "peace",
       "type": "concept",
-      "mentions": 14
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "bipartisanship",
       "type": "concept",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "bipartisan",
+          "count": 3
+        },
+        {
+          "form": "bipartisanship",
+          "count": 2
+        },
+        {
+          "form": "partisan",
+          "count": 3
+        },
+        {
+          "form": "partisanship",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Statue of Liberty",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Statue of Liberty",
+          "count": 1
+        },
+        {
+          "form": "This statue",
+          "count": 1
+        },
+        {
+          "form": "one of the most famous statues in the world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spirit of '76",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the old Spirit of '76",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American Bicentennial",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 200th anniversary of its founding as a Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "property tax",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "property taxes",
+          "count": 3
+        },
+        {
+          "form": "the local property tax",
+          "count": 1
+        },
+        {
+          "form": "local property taxes",
+          "count": 1
+        },
+        {
+          "form": "property tax rates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "west coast dock strike",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The west coast dock strike",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Armed Forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "diplomatic corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the diplomatic corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

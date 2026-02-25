@@ -68,302 +68,790 @@
     {
       "name": "George W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colin Powell",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of State Powell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saddam Hussein",
       "type": "person",
-      "mentions": 19
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Saddam Hussein",
+          "count": 13
+        },
+        {
+          "form": "The dictator of Iraq",
+          "count": 1
+        },
+        {
+          "form": "The dictator who is assembling the world's most dangerous weapons",
+          "count": 1
+        },
+        {
+          "form": "A brutal dictator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 28
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 16
+        },
+        {
+          "form": "Iraqi",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 4
+        },
+        {
+          "form": "U.N.",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations Security Council",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "United Nations Security Council",
+          "count": 1
+        },
+        {
+          "form": "U.N. Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Atomic Energy Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "International Atomic Energy Agency",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Homeland Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Homeland Security",
+          "count": 1
+        },
+        {
+          "form": "the Homeland Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FBI",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "FBI",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "CIA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CIA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "the House and the Senate",
+          "count": 1
+        },
+        {
+          "form": "Members of this new Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Armed Forces",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "American Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "United States military",
+          "count": 1
+        },
+        {
+          "form": "members of the American Armed Forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        },
+        {
+          "form": "North Korean regime",
+          "count": 2
+        },
+        {
+          "form": "North Korean Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        },
+        {
+          "form": "Iranian",
+          "count": 2
+        },
+        {
+          "form": "Iranians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestine",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Palestine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 4
+        },
+        {
+          "form": "the continent of Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Africa",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Emergency Plan for AIDS Relief (PEPFAR)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Emergency Plan for AIDS Relief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Project Bio-Shield",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Project Bio-Shield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clear Skies legislation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Clear Skies legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Healthy Forests Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Healthy Forests Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Faith-Based Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Faith-Based Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Citizen Service Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Citizen Service Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USA Freedom Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "USA Freedom Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Terrorist Threat Integration Center",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Terrorist Threat Integration Center",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Healing Place Church",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Healing Place Church",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 10
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 7
+        },
+        {
+          "form": "liberty",
+          "count": 3
+        },
+        {
+          "form": "free",
+          "count": 4
+        },
+        {
+          "form": "liberation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Weapons of Mass Destruction",
       "type": "concept",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "weapons of mass destruction",
+          "count": 3
+        },
+        {
+          "form": "nuclear, chemical, and biological weapons",
+          "count": 1
+        },
+        {
+          "form": "banned weapons",
+          "count": 1
+        },
+        {
+          "form": "hidden weapons",
+          "count": 1
+        },
+        {
+          "form": "ultimate weapons of terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "war on terror",
+          "count": 2
+        },
+        {
+          "form": "this global war against a scattered network of killers",
+          "count": 1
+        },
+        {
+          "form": "war against terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Dignity",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "human dignity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Preemption",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "imminent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hitlerism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hitlerism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "former Soviet Union",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "former Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pentagon",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pentagon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "September 11 attacks",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "September the 11th",
+          "count": 2
+        },
+        {
+          "form": "the September the 11th attacks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.S. Cole",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U.S.S. Cole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HIV/AIDS",
       "type": "concept",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "AIDS",
+          "count": 10
+        },
+        {
+          "form": "HIV/AIDS",
+          "count": 1
+        },
+        {
+          "form": "AIDS virus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "anthrax",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "anthrax",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "botulinum toxin",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "botulinum toxin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "sarin",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "sarin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "VX nerve agent",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "VX nerve agent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "smallpox",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "smallpox",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ebola",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ebola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ballistic missile defense",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a defense to protect this Nation against ballistic missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korean Peninsula",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Korean Peninsula",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Middle East",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Persian Gulf",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persian Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence / God",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "God",
+          "count": 3
+        },
+        {
+          "form": "providence",
+          "count": 1
+        },
+        {
+          "form": "the loving God behind all of life and all of history",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

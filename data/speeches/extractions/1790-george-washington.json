@@ -56,107 +56,268 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the legislature",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        },
+        {
+          "form": "the other branch of the legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Carolina",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Carolina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "free constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commonwealth of Virginia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commonwealth of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Native American Tribes (hostile tribes of Indians)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "certain hostile tribes of Indians",
+          "count": 1
+        },
+        {
+          "form": "aggressors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        },
+        {
+          "form": "government of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "gracious Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Credit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "public credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National University",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "national university",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office and Post-Roads",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "post-office and post-roads",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "spirit of liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Constitution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "free constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern and Western Frontiers",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "southern and western frontiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foreign Nations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "other nations",
+          "count": 1
+        },
+        {
+          "form": "foreign affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naturalization Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "uniform rule of naturalization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminaries of Learning",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "seminaries of learning",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Licentiousness",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "licentiousness",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States (as nation-state)",
       "type": "nation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 3
+        },
+        {
+          "form": "our country",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

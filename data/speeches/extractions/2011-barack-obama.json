@@ -80,342 +80,881 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "John Boehner",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "John Boehner",
+          "count": 1
+        },
+        {
+          "form": "your new Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gabby Giffords",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gabby Giffords",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Vice President",
+          "count": 1
+        },
+        {
+          "form": "a working class kid from Scranton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Robert Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Robert Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Edison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Edison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wright Brothers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wright brothers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dwight Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kathy Proctor",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kathy Proctor",
+          "count": 1
+        },
+        {
+          "form": "Kathy",
+          "count": 1
+        },
+        {
+          "form": "One mother of two, a woman named Kathy Proctor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brandon Fisher",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Brandon Fisher",
+          "count": 1
+        },
+        {
+          "form": "Brandon",
+          "count": 4
+        },
+        {
+          "form": "a small-business owner named Brandon Fisher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Howard",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "James Howard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jim Houser",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jim Houser",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Robert Allen",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Robert and Gary Allen",
+          "count": 1
+        },
+        {
+          "form": "Robert",
+          "count": 1
+        },
+        {
+          "form": "the Allen Brothers",
+          "count": 1
+        },
+        {
+          "form": "Allen Brothers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gary Allen",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Robert and Gary Allen",
+          "count": 1
+        },
+        {
+          "form": "the Allen Brothers",
+          "count": 1
+        },
+        {
+          "form": "Allen Brothers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ms. Waters",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ms. Waters",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 5
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 3
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "both parties in Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "112th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 112th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NASA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NASA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interior Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commerce Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commerce Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California Institute of Technology",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the California Institute of Technology",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oak Ridge National Laboratory",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oak Ridge National Laboratory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Forsyth Tech",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Forsyth Tech",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bruce Randolph School",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bruce Randolph",
+          "count": 1
+        },
+        {
+          "form": "a school like Bruce Randolph in Denver",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Center Rock Inc.",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Center Rock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Taliban",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Google",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Google",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Facebook",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Facebook",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Fiscal Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The bipartisan fiscal commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Race to the Top",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Race to the Top",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "No Child Left Behind",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "No Child Left Behind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our new health care law",
+          "count": 1
+        },
+        {
+          "form": "the health care law",
+          "count": 2
+        },
+        {
+          "form": "The health insurance law we passed last year",
+          "count": 1
+        },
+        {
+          "form": "reform that finally prevents the health insurance industry from exploiting patients",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New START Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the new START Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Don't Ask Don't Tell",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "no American will be forbidden from serving the country they love because of who they love",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tax Code",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Tax Code",
+          "count": 1
+        },
+        {
+          "form": "the individual Tax Code",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.-South Korea Free Trade Agreement",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a trade agreement with South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        },
+        {
+          "form": "In Afghanistan",
+          "count": 1
+        },
+        {
+          "form": "the Afghan border",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 2
+        },
+        {
+          "form": "The Iraq war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        },
+        {
+          "form": "In Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        },
+        {
+          "form": "the Iranian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunisia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tunisia",
+          "count": 1
+        },
+        {
+          "form": "the people of Tunisia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Sudan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "south Sudan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "a Chilean mine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "El Salvador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "El Salvador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviets",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American Dream",
+          "count": 1
+        },
+        {
+          "form": "that American Dream",
+          "count": 1
+        },
+        {
+          "form": "Sustaining the American Dream",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Enterprise System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our free enterprise system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Family",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American family",
+          "count": 1
+        },
+        {
+          "form": "our American family",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sputnik",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sputnik",
+          "count": 1
+        },
+        {
+          "form": "our generation's Sputnik moment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Innovation",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "innovation",
+          "count": 5
+        },
+        {
+          "form": "American innovation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internet",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Internet",
+          "count": 2
+        },
+        {
+          "form": "an Internet connection",
+          "count": 1
+        },
+        {
+          "form": "high-speed Internet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ROTC",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ROTC",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

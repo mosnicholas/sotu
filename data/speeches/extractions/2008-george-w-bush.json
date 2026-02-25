@@ -76,407 +76,969 @@
     {
       "name": "George W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "my administration",
+          "count": 3
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Madam Speaker",
+          "count": 1
+        },
+        {
+          "form": "Speaker Pelosi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Boehner",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Republican Leader Boehner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Petraeus",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Petraeus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Usama bin Laden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Usama bin Laden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bob Dole",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Bob Dole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Donna Shalala",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary Donna Shalala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gouverneur Morris",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gouverneur Morris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "110th Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "110th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 20
+      "mentions": 30,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "Members of Congress",
+          "count": 3
+        },
+        {
+          "form": "this body",
+          "count": 3
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "IRS",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the IRS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fannie Mae",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fannie Mae",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freddie Mac",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Freddie Mac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Housing Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Housing Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HOPE NOW Alliance",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the HOPE NOW Alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 9
+        },
+        {
+          "form": "Al Qaida-Iraq",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taliban",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Taliban",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hizballah",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hizballah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamas",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iranian regime",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Iranian regime",
+          "count": 2
+        },
+        {
+          "form": "Iran's rulers",
+          "count": 1
+        },
+        {
+          "form": "the leaders of Iran",
+          "count": 1
+        },
+        {
+          "form": "the regime in Tehran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Convention of 1787",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "No Child Left Behind Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the No Child Left Behind Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "DC Opportunity Scholarships",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the DC Opportunity Scholarships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Competitiveness Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Competitiveness Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Millennium Challenge Account",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Millennium Challenge Account",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency Plan for AIDS Relief",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Emergency Plan for AIDS Relief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pell Grants for Kids",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pell Grants for Kids",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Adjustment Assistance",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "trade adjustment assistance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FISA surveillance legislation",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "legislation to help us do that",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Articles of Confederation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Articles of Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        },
+        {
+          "form": "our new Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 30
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sudan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sudan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Zimbabwe",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Zimbabwe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belarus",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belarus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burma",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jordan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jordan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 5
+        },
+        {
+          "form": "freedom",
+          "count": 4
+        },
+        {
+          "form": "Liberty",
+          "count": 1
+        },
+        {
+          "form": "Freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 15
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 4
+        },
+        {
+          "form": "Freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trust in the People",
       "type": "concept",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "trust in the people",
+          "count": 2
+        },
+        {
+          "form": "trust the people",
+          "count": 1
+        },
+        {
+          "form": "By trusting the people",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this war on terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Surge",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a surge of American forces",
+          "count": 1
+        },
+        {
+          "form": "the surge",
+          "count": 2
+        },
+        {
+          "form": "surge forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anbar Awakening",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Anbar Awakening",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Doha Round",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a successful Doha round of trade talks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greenhouse Gases",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "greenhouse gases",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "We the People",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "We the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestinian Territories",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Palestinian Territories",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf Coast",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Gulf Coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Persian Gulf",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Persian Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holy Land",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Holy Land",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baghdad",
       "type": "city",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Baghdad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Los Angeles",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Los Angeles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madrid",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ramallah",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ramallah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jerusalem",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jerusalem",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tehran",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tehran",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Washington DC",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Provincial Reconstruction Teams",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Provincial Reconstruction Teams",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

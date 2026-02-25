@@ -88,322 +88,810 @@
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 25
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 8
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Newt Gingrich",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 2
+        },
+        {
+          "form": "the Speaker",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Al Gore",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Gore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Harry Truman",
+          "count": 1
+        },
+        {
+          "form": "Mr. Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ronald Reagan",
+          "count": 1
+        },
+        {
+          "form": "the Reagan administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Roosevelt",
+          "count": 1
+        },
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Theodore Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Woodrow Wilson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bob Dole",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Dole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbara Jordan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "former Congresswoman Barbara Jordan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alexis de Tocqueville",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "de Tocqueville",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lynn Woolsey",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lynn Woolsey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cindy Perry",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cindy Perry",
+          "count": 1
+        },
+        {
+          "form": "Cindy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stephen Bishop",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chief Stephen Bishop",
+          "count": 1
+        },
+        {
+          "form": "Steve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gregory Depestre",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Corporal Gregory Depestre",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Cherry",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Reverend John",
+          "count": 1
+        },
+        {
+          "form": "Reverend Cherry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Diana Cherry",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reverend Diana Cherry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jack Lucas",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jack Lucas",
+          "count": 1
+        },
+        {
+          "form": "Jack",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "104th Congress",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "104th Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 20
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 12
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FEMA",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "FEMA",
+          "count": 1
+        },
+        {
+          "form": "the Federal Emergency Management Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Agriculture Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 3
+        },
+        {
+          "form": "the national service corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "A.M.E. Zion Church",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the A.M.E. Zion Church",
+          "count": 1
+        },
+        {
+          "form": "their church",
+          "count": 1
+        },
+        {
+          "form": "this church",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Deal",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the New Deal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Covenant",
       "type": "concept",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the New Covenant",
+          "count": 5
+        },
+        {
+          "form": "New Covenant",
+          "count": 2
+        },
+        {
+          "form": "this New Covenant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle Class Bill of Rights",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the middle class bill of rights",
+          "count": 2
+        },
+        {
+          "form": "the bill of rights and responsibilities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Brady bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Crime Bill of 1994",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a very tough crime bill",
+          "count": 1
+        },
+        {
+          "form": "the crime bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the balanced budget amendment",
+          "count": 1
+        },
+        {
+          "form": "this amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "START II",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "START II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Non-Proliferation Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Nuclear Non-Proliferation Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Welfare Reform",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "welfare reform",
+          "count": 3
+        },
+        {
+          "form": "our failed welfare system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Global Economy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the global economy",
+          "count": 2
+        },
+        {
+          "form": "the new global economy",
+          "count": 1
+        },
+        {
+          "form": "the new economy",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cold War",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 5
+        },
+        {
+          "form": "post-cold-war",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Russians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "South Africa",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kuwait",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kuwait",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rwanda",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rwanda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Ireland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Northern Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congressional Medal of Honor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congressional Medal of Honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Helium Reserve Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Helium Reserve Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Information Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the information revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "We hold these truths to be self-evident, that all men are created equal, . . . endowed by their Creator with certain unalienable Rights, and among these are Life, Liberty and the pursuit of Happiness.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Habitat for Humanity",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Habitat for Humanity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iwo Jima",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iwo Jima",
+          "count": 1
+        },
+        {
+          "form": "the sands of Iwo Jima",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Trade Center",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World Trade Center",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Political Action Committees (PACs)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "PAC's",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

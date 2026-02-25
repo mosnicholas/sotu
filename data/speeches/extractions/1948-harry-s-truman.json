@@ -80,182 +80,522 @@
     {
       "name": "Harry S Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "80th Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 80th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President's Committee on Civil Rights",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President's Committee on Civil Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 28
+      "mentions": 27,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 10
+        },
+        {
+          "form": "this Nation",
+          "count": 9
+        },
+        {
+          "form": "our Nation",
+          "count": 4
+        },
+        {
+          "form": "this country",
+          "count": 2
+        },
+        {
+          "form": "our land",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "the countries of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Recovery Program",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the European recovery program",
+          "count": 2
+        },
+        {
+          "form": "the program for recovery developed by the countries of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor-Management Relations Act of 1947",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Labor-Management Relations Act of 1947",
+          "count": 1
+        },
+        {
+          "form": "this act",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 1
+        },
+        {
+          "form": "the law of the land",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Security Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Security Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocal Trade Agreements Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reciprocal Trade Agreements Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Trade Organization",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Trade Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee Valley Authority",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Tennessee Valley experience",
+          "count": 1
+        },
+        {
+          "form": "that vast undertaking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee Valley",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "the Government",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 5
+        },
+        {
+          "form": "free",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 6
+        },
+        {
+          "form": "democratic",
+          "count": 3
+        },
+        {
+          "form": "free democracy",
+          "count": 1
+        },
+        {
+          "form": "democratic values",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        },
+        {
+          "form": "the state of the Union",
+          "count": 2
+        },
+        {
+          "form": "the state of our Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Inflation",
       "type": "concept",
-      "mentions": 10
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 8
+        },
+        {
+          "form": "the high cost of living",
+          "count": 3
+        },
+        {
+          "form": "high prices",
+          "count": 1
+        },
+        {
+          "form": "the problem of inflation",
+          "count": 1
+        },
+        {
+          "form": "the spiral of inflation",
+          "count": 1
+        },
+        {
+          "form": "the present danger of inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Dignity",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the dignity of man",
+          "count": 1
+        },
+        {
+          "form": "the dignity of the individual",
+          "count": 1
+        },
+        {
+          "form": "human dignity",
+          "count": 1
+        },
+        {
+          "form": "the worth of each individual",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Western Hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Enterprise System",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our free enterprise system",
+          "count": 1
+        },
+        {
+          "form": "our economic system",
+          "count": 2
+        },
+        {
+          "form": "Free competition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Collective Bargaining",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "collective bargaining",
+          "count": 1
+        },
+        {
+          "form": "our sound system of collective bargaining",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "atomic energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Truman Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my 10-point anti-inflation program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 5
+        },
+        {
+          "form": "the First World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Universal Training",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "universal training",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

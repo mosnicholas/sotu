@@ -60,127 +60,309 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 3
+        },
+        {
+          "form": "Gentlemen of the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 3
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Six Nations of Indians",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Six Nations of Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kentucky Militia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "militia of Kentucky",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Potomac River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "river Potomac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alexandria",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alexandria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgetown",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgetown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Constitution",
+          "count": 2
+        },
+        {
+          "form": "Constitution and laws of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act Laying Certain Duties on Distilled Spirits",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "act laying certain duties on distilled spirits",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 2
+        },
+        {
+          "form": "the law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act Making Provision for the Debt of the United States",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act making provision for the debt of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Frontier",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "western frontiers",
+          "count": 1
+        },
+        {
+          "form": "Western and Northern parts of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Mint",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "mint",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "post office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 2
+        },
+        {
+          "form": "debt of the United States",
+          "count": 2
+        },
+        {
+          "form": "domestic debt of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civilization",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "civilization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Character",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "national character",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "divine protection",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Census",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "census of the inhabitants",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

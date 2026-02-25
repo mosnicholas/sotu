@@ -52,137 +52,363 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "her",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 10
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 14
+        },
+        {
+          "form": "United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        },
+        {
+          "form": "the last session of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Orders in Council",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "orders in council",
+          "count": 2
+        },
+        {
+          "form": "the British orders in council",
+          "count": 1
+        },
+        {
+          "form": "the British orders",
+          "count": 1
+        },
+        {
+          "form": "the orders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Decrees",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the French decrees",
+          "count": 2
+        },
+        {
+          "form": "her decrees",
+          "count": 1
+        },
+        {
+          "form": "the revocation of her decrees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Rodgers",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain Rodgers",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "British Cabinet",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the British cabinet",
+          "count": 2
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indiana Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indiana Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wabash",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wabash",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shawnee tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Shawanese tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tecumseh",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a fanatic of the Shawanese tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty's envoy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American frigate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American frigate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutral commerce",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our neutral commerce",
+          "count": 1
+        },
+        {
+          "form": "our neutral trade",
+          "count": 1
+        },
+        {
+          "form": "our neutral relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National rights",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the national rights",
+          "count": 1
+        },
+        {
+          "form": "the dearest of our national rights",
+          "count": 1
+        },
+        {
+          "form": "rights which no independent nation can relinquish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Floridas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Floridas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military seminaries",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "those military seminaries",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nonimportation Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their nonimportation act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin American independence movements",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the scenes which distinguish this momentous epoch",
+          "count": 1
+        },
+        {
+          "form": "those developing themselves among the great communities which occupy the southern portion of our own hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western hemisphere",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our own hemisphere",
+          "count": 1
+        },
+        {
+          "form": "the southern portion of our own hemisphere",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

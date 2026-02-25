@@ -64,507 +64,1393 @@
     {
       "name": "Andrew Johnson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JOHNSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 38
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "Congress assembled",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 45
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 22
+        },
+        {
+          "form": "United States",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 7
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the two Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Constitution",
       "type": "legislation",
-      "mentions": 18
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 14
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 3
+        },
+        {
+          "form": "the organic law",
+          "count": 2
+        },
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction legislation",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "reconstruction",
+          "count": 2
+        },
+        {
+          "form": "the Congressional plan of reconstruction",
+          "count": 1
+        },
+        {
+          "form": "Congressional enactments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tenure of Office Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the \"tenure-of-office bill\"",
+          "count": 1
+        },
+        {
+          "form": "the tenure-of-office bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Appropriations Act of March 2, 1867",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The act of March 2, 1867, making appropriations for the support of the Army for the year ending June 30, 1868, and for other purposes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 6
+        },
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Southern States",
       "type": "region",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Southern States",
+          "count": 2
+        },
+        {
+          "form": "the South",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banks",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the national banks",
+          "count": 3
+        },
+        {
+          "form": "national banks",
+          "count": 2
+        },
+        {
+          "form": "national-bank notes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of the Rebellion",
       "type": "concept",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the War of the Rebellion",
+          "count": 2
+        },
+        {
+          "form": "the rebellion",
+          "count": 5
+        },
+        {
+          "form": "our civil war",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 1
+        },
+        {
+          "form": "the conflict",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil War",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the civil war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        },
+        {
+          "form": "Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pension Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Patent Office",
+          "count": 1
+        },
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indian Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union Pacific Railroad",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union Pacific Railroad Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homestead Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the homestead law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        },
+        {
+          "form": "The acquisition of Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 2
+        },
+        {
+          "form": "the King of Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Thomas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Thomas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. John",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. John",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Hawaiian",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hawaiian Kingdom",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Hawaiian Kingdom",
+          "count": 1
+        },
+        {
+          "form": "the Hawaiian Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 5
+        },
+        {
+          "form": "the President of Paraguay",
+          "count": 2
+        },
+        {
+          "form": "the capital of Paraguay",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 3
+        },
+        {
+          "form": "The Brazilian commander",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 3
+        },
+        {
+          "form": "the Bolivian Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 4
+        },
+        {
+          "form": "the Congress of Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        },
+        {
+          "form": "the constituent States of Colombia",
+          "count": 1
+        },
+        {
+          "form": "that youthful and vigorous Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "the United States of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hayti",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 2
+        },
+        {
+          "form": "the President of Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Domingo",
       "type": "region",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "St. Domingo",
+          "count": 3
+        },
+        {
+          "form": "the island of St. Domingo",
+          "count": 2
+        },
+        {
+          "form": "the two Republics of the island of St. Domingo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        },
+        {
+          "form": "the provisional government established at Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 3
+        },
+        {
+          "form": "the Italian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Germany",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chinese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        },
+        {
+          "form": "that long-isolated Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Jackson's Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles A. Washburn",
       "type": "person",
-      "mentions": 2
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Charles A. Washburn",
+          "count": 1
+        },
+        {
+          "form": "Mr. Washburn",
+          "count": 4
+        },
+        {
+          "form": "the late United States minister",
+          "count": 1
+        },
+        {
+          "form": "the United States minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. McMahon",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. McMahon",
+          "count": 1
+        },
+        {
+          "form": "the newly appointed minister to Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Daniel Webster",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "one of our profound and most gifted statesmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 6
+        },
+        {
+          "form": "the Federal Union",
+          "count": 1
+        },
+        {
+          "form": "the Federal Unions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "republican government",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 1
+        },
+        {
+          "form": "a republican form of government",
+          "count": 1
+        },
+        {
+          "form": "republican institutions",
+          "count": 3
+        },
+        {
+          "form": "republican principles",
+          "count": 1
+        },
+        {
+          "form": "free principles",
+          "count": 1
+        },
+        {
+          "form": "free government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 3
+        },
+        {
+          "form": "the national debt",
+          "count": 2
+        },
+        {
+          "form": "our public indebtedness",
+          "count": 1
+        },
+        {
+          "form": "the debt",
+          "count": 4
+        },
+        {
+          "form": "the indebtedness of the Government",
+          "count": 1
+        },
+        {
+          "form": "our liabilities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "specie payments",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 2
+        },
+        {
+          "form": "a resumption of specie payments",
+          "count": 1
+        },
+        {
+          "form": "Specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "legal tender notes",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "legal-tenders",
+          "count": 1
+        },
+        {
+          "form": "legal tender",
+          "count": 1
+        },
+        {
+          "form": "legal-tender and bank notes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "moneyed aristocracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a moneyed aristocracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States have on all occasions professed a decided unwillingness that any part of this continent or of its adjacent islands shall be made a theater for a new establishment of monarchical power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Darien",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Darien",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Juan Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the island of San Juan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hudsons Bay Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puget Sound Agricultural Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Puget Sound Agricultural Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War of 1812",
+          "count": 1
+        },
+        {
+          "form": "the war with Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexican War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mexican War",
+          "count": 1
+        },
+        {
+          "form": "the war with Mexico",
+          "count": 2
+        },
+        {
+          "form": "an expensive war with Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of the Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War of the Revolution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana was purchased from France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "la Plata valley",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the valley of the La Plata",
+          "count": 1
+        },
+        {
+          "form": "the La Plata",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the North Pacific Ocean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pacific Coast",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pacific Coast",
+          "count": 1
+        },
+        {
+          "form": "the Pacific States",
+          "count": 1
+        },
+        {
+          "form": "the South Pacific coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Atlantic Squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the South Atlantic Squadron",
+          "count": 1
+        },
+        {
+          "form": "the rear-admiral commanding the South Atlantic Squadron",
+          "count": 1
+        },
+        {
+          "form": "the rear-admiral commanding the United States South Atlantic Squadron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Salvador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "San Salvador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 2
+        },
+        {
+          "form": "the Swiss Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Siam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Siam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wurtemberg",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wurtemberg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bavaria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bavaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Baden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

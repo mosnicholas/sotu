@@ -80,207 +80,545 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        },
+        {
+          "form": "Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 7
+        },
+        {
+          "form": "United States",
+          "count": 2
+        },
+        {
+          "form": "America",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "the Congress",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "86th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 86th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free World",
       "type": "concept",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Free World",
+          "count": 8
+        },
+        {
+          "form": "Free World",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Atlas Intercontinental Ballistic Missile",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Atlas intercontinental ballistic missile",
+          "count": 1
+        },
+        {
+          "form": "Atlas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polaris Missiles",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Polaris missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antarctica Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A multi-lateral treaty",
+          "count": 1
+        },
+        {
+          "form": "The Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Court of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the International Court of Justice",
+          "count": 1
+        },
+        {
+          "form": "the Court",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization for European Economic Cooperation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Organization for European Economic Cooperation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Civil Rights Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Communism",
+          "count": 2
+        },
+        {
+          "form": "The Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "imperialistic Communism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "imperialistic Communism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 20
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 12
+        },
+        {
+          "form": "freedom's banner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 18
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "nuclear war",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "nuclear disaster",
+          "count": 1
+        },
+        {
+          "form": "general nuclear war",
+          "count": 1
+        },
+        {
+          "form": "mutual annihilation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the South Asian region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our American Constitution",
+          "count": 1
+        },
+        {
+          "form": "our own constitutional system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "steel industry",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the steel industry",
+          "count": 1
+        },
+        {
+          "form": "that industry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "States of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal government",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "deterrence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a real deterrent to aggression",
+          "count": 1
+        },
+        {
+          "form": "sentinels for peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nuclear-powered submarines",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "nuclear-powered submarines",
+          "count": 1
+        },
+        {
+          "form": "These remarkable ships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the debt",
+          "count": 1
+        },
+        {
+          "form": "our national debt",
+          "count": 1
+        },
+        {
+          "form": "this debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 4
+        },
+        {
+          "form": "Inflation",
+          "count": 1
+        },
+        {
+          "form": "the threat of inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "balance of payments",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our international balance of payments",
+          "count": 1
+        },
+        {
+          "form": "balance of payments",
+          "count": 1
+        },
+        {
+          "form": "our deficit in balance of payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Army strategic forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Marine Corps divisions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antarctica",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Antarctica",
+          "count": 2
+        },
+        {
+          "form": "that continent",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

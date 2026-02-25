@@ -72,242 +72,630 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 13
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "British Government",
+          "count": 3
+        },
+        {
+          "form": "GB",
+          "count": 1
+        },
+        {
+          "form": "British ports",
+          "count": 1
+        },
+        {
+          "form": "British provinces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "Spanish Gov't",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 19
+        },
+        {
+          "form": "US",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty of Ghent",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of 1783",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty of 1783",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rush-Bagot Agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "arrangement",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Lake Champlain",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Champlain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Ontario",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Ontario",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bay of Passamaquoddy",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "bay of Passamaquoddy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Florida",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "East Florida",
+          "count": 1
+        },
+        {
+          "form": "this Province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amelia Island",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Amelia Island",
+          "count": 1
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Galveston",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Galvezton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 5
+        },
+        {
+          "form": "Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cherokee tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "institution",
-      "mentions": 10
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Indian tribes",
+          "count": 5
+        },
+        {
+          "form": "tribes",
+          "count": 4
+        },
+        {
+          "form": "the tribes",
+          "count": 1
+        },
+        {
+          "form": "Indian tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Barbary States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gulf of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Georgia",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "State of Georgia",
+          "count": 1
+        },
+        {
+          "form": "Georgia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "State of Ohio",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "State of Ohio",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Michigan Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Michigan Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "State of Indiana",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "State of Indiana",
+          "count": 1
+        },
+        {
+          "form": "Indiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Illinois Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Missouri",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Carolina",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Carolina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alabama Territory",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "St. Marys River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Marys River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bay of Fundy",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bay of Fundy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of London",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "convention of London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "sinking fund",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Revolutionary Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Revolutionary army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "metropolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol Building",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Capitol",
+          "count": 1
+        },
+        {
+          "form": "the two wings",
+          "count": 1
+        },
+        {
+          "form": "the middle building",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 3
+        },
+        {
+          "form": "Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our free Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Constitution",
+          "count": 2
+        },
+        {
+          "form": "amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish colonies in the Americas",
       "type": "region",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the colonies",
+          "count": 7
+        },
+        {
+          "form": "Spain and the colonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 2
+        },
+        {
+          "form": "militia force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 2
+        },
+        {
+          "form": "naval force",
+          "count": 2
+        },
+        {
+          "form": "naval establishments",
+          "count": 1
+        },
+        {
+          "form": "naval establishment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "continent",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mobile River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mobile",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

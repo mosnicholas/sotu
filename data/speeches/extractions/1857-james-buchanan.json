@@ -76,307 +76,812 @@
     {
       "name": "James Buchanan",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES BUCHANAN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        }
+      ]
     },
     {
       "name": "Kansas Territory",
       "type": "region",
-      "mentions": 28
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 18
+        },
+        {
+          "form": "Territory of Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brigham Young",
       "type": "person",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Brigham Young",
+          "count": 2
+        },
+        {
+          "form": "Governor Young",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 5
+        },
+        {
+          "form": "Territory of Utah",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 20
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        },
+        {
+          "form": "British Government",
+          "count": 5
+        },
+        {
+          "form": "Great Britain and the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Banks",
       "type": "institution",
-      "mentions": 18
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "State banks",
+          "count": 5
+        },
+        {
+          "form": "1,400 State banks",
+          "count": 1
+        },
+        {
+          "form": "banking institutions",
+          "count": 2
+        },
+        {
+          "form": "banks",
+          "count": 22
+        },
+        {
+          "form": "1,400 banking institutions",
+          "count": 1
+        },
+        {
+          "form": "1,400 irresponsible banking institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Clayton and Bulwer treaty",
+          "count": 2
+        },
+        {
+          "form": "Clayton and Bulwer treaty",
+          "count": 1
+        },
+        {
+          "form": "convention of April 19, 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 22
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 13
+        },
+        {
+          "form": "Constitution",
+          "count": 5
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lecompton Convention",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the convention",
+          "count": 7
+        },
+        {
+          "form": "convention to frame a constitution for Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "The French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 3
+        },
+        {
+          "form": "Paraguayan Government",
+          "count": 1
+        },
+        {
+          "form": "Paraguayan fort",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of England",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bank of England",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Independent Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the independent treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas-Nebraska Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Nebraska and Kansas act",
+          "count": 1
+        },
+        {
+          "form": "the Kansas-Nebraska act",
+          "count": 1
+        },
+        {
+          "form": "organic act of Congress of the 30th May, 1854",
+          "count": 1
+        },
+        {
+          "form": "organic act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dred Scott Decision",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the highest judicial tribunal of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Topeka Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the so-called Topeka constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1846 with New Granada",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our treaty with New Granada of the 12th December, 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Act of 1818",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the present neutrality act of April 20, 1818",
+          "count": 1
+        },
+        {
+          "form": "the act of 1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff of 1857",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the tariff of March 3, 1857",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Walker",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Governor Walker",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Governor Geary",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Geary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Cumming",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Cumming",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major Van Vliet",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Major Van Vliet",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Polk",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Polk",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormon Church",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mormon Church",
+          "count": 2
+        },
+        {
+          "form": "the church called the Latter-day Saints",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latter-day Saints",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Latter-day Saints",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Treasury",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Interior Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Interior Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Bay Islands (Honduras)",
       "type": "region",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Bay Islands",
+          "count": 3
+        },
+        {
+          "form": "Bay Islands",
+          "count": 1
+        },
+        {
+          "form": "the adjacent Bay Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Panama Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular Sovereignty",
       "type": "concept",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "popular sovereignty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "USS Water Witch",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Water Witch",
+          "count": 2
+        },
+        {
+          "form": "the United States steamer Water Witch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Minnesota",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the war steamer Minnesota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amistad case",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amistad case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Persia (1856)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A treaty of friendship and commerce was concluded at Constantinople on the 13th December, 1856, between the United States and Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with China (1844)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty with that Empire of the 3d July, 1844",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the last Bank of the United States",
+          "count": 1
+        },
+        {
+          "form": "a bank of the United States",
+          "count": 2
+        },
+        {
+          "form": "the late bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arizona Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Arizona",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "William Walker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The leader of the recent expedition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaw Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Choctaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaw Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chickasaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Almighty God",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Almighty God",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 8
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 10
+        },
+        {
+          "form": "the Republic of Honduras",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Argentine Confederation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Confederation",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -68,152 +68,435 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 5
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        },
+        {
+          "form": "the Senate of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "House",
+          "count": 2
+        },
+        {
+          "form": "both the Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Victoriano Huerta",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Victoriano Huerta",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 3
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        },
+        {
+          "form": "the archipelago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        },
+        {
+          "form": "the Hawaiian Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 5
+        },
+        {
+          "form": "the Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "The Agricultural Department of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Mines",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bureau of Mines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Treasury of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Antitrust Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sherman anti-trust law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Huerta",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gen. Huerta",
+          "count": 1
+        },
+        {
+          "form": "the usurper",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Filipino peoples",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Filipino peoples",
+          "count": 1
+        },
+        {
+          "form": "the people of the islands",
+          "count": 1
+        },
+        {
+          "form": "native citizens of the archipelago",
+          "count": 1
+        },
+        {
+          "form": "native citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "constitutional government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "constitutional government",
+          "count": 1
+        },
+        {
+          "form": "constitutional order",
+          "count": 1
+        },
+        {
+          "form": "constitutional President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "arbitration treaties",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the several treaties of arbitration",
+          "count": 1
+        },
+        {
+          "form": "treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "currency bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a bill for the reform of our system of banking and currency",
+          "count": 1
+        },
+        {
+          "form": "The pending currency bill",
+          "count": 1
+        },
+        {
+          "form": "the currency bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "rural credit commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a special commission to study the various systems of rural credit",
+          "count": 1
+        },
+        {
+          "form": "this commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "international maritime safety congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "An international congress for the discussion of all questions that affect safety at sea",
+          "count": 1
+        },
+        {
+          "form": "that congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "employers liability act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a fair and effective employers' liability act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "conservation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "conservation",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "social justice",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Nation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "the Nation",
+          "count": 3
+        },
+        {
+          "form": "the country",
+          "count": 14
+        },
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "America",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "the other side of the water",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "federal legislative commission on rural credit systems",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the committees of the Senate and House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine legislative commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the commission",
+          "count": 1
+        },
+        {
+          "form": "their legislative body",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

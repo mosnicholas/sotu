@@ -60,402 +60,1106 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 52
+      "mentions": 38,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 24
+        },
+        {
+          "form": "French",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second Bank of the United States",
       "type": "institution",
-      "mentions": 28
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "the bank",
+          "count": 14
+        },
+        {
+          "form": "Bank of the United States",
+          "count": 5
+        },
+        {
+          "form": "the Bank of the United States",
+          "count": 3
+        },
+        {
+          "form": "national bank",
+          "count": 1
+        },
+        {
+          "form": "this institution",
+          "count": 1
+        },
+        {
+          "form": "that institution",
+          "count": 2
+        },
+        {
+          "form": "this faithless corporation",
+          "count": 1
+        },
+        {
+          "form": "the present bank",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 34
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Chambers",
       "type": "institution",
-      "mentions": 14
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the French Chambers",
+          "count": 4
+        },
+        {
+          "form": "the Chambers",
+          "count": 8
+        },
+        {
+          "form": "Chamber of Deputies",
+          "count": 1
+        },
+        {
+          "form": "legislative Chambers of France",
+          "count": 1
+        },
+        {
+          "form": "the legislative Chambers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "Mexican",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        },
+        {
+          "form": "Belgian",
+          "count": 2
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kingdom of the Two Sicilies",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Two Sicilies",
+          "count": 2
+        },
+        {
+          "form": "the Government of the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire (Sublime Porte)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Argentina (Argentine Republic)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        },
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Grenada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Equador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        },
+        {
+          "form": "Colombia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Puerto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 10
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 3
+        },
+        {
+          "form": "the Treasury",
+          "count": 7
+        },
+        {
+          "form": "the National Treasury",
+          "count": 1
+        },
+        {
+          "form": "the public Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "PostMaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Mint",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Engineer Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Engineer Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pension Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Dodge",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Dodge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Leavenworth",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Leavenworth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Queen of Spain",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Queen of Spain",
+          "count": 1
+        },
+        {
+          "form": "the Queen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Two Sicilies",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of France (Louis-Philippe)",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the King",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Emperor of Morocco",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Seminoles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dragoon Regiment",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the regiment of dragoons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indemnity Treaty of 1831 (U.S.-France)",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the treaty",
+          "count": 13
+        },
+        {
+          "form": "the convention",
+          "count": 2
+        },
+        {
+          "form": "the convention of indemnity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1783 (Northeast Boundary)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1783",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.-Belgium Treaty of Amity and Commerce",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of amity and commerce between the United States and Belgium",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.-Morocco Treaty of 1786",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our first treaty with one of these powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase Treaty (Article 8)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 8th article of the treaty of cession of Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maysville Road Bill",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Maysville road bill",
+          "count": 1
+        },
+        {
+          "form": "the bill authorizing a subscription on the part of the United States for stock in the Maysville and Lexington TurnPike Company",
+          "count": 1
+        },
+        {
+          "form": "the bill authorizing a subscription to the stock of the Maysville and Lexington TurnPike Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maysville and Lexington Turnpike Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Maysville and Lexington TurnPike Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Wabash River Navigation Bill",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the bill entitled \"An act to improve the navigation of the Wabash River\"",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Debt",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 2
+        },
+        {
+          "form": "the public debt",
+          "count": 3
+        },
+        {
+          "form": "the extinguishment of the national debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        },
+        {
+          "form": "the Confederacy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "freedom",
+          "count": 1
+        },
+        {
+          "form": "liberties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Honor",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "national honor",
+          "count": 3
+        },
+        {
+          "form": "national faith",
+          "count": 1
+        },
+        {
+          "form": "national rights",
+          "count": 2
+        },
+        {
+          "form": "the honor of the American people",
+          "count": 1
+        },
+        {
+          "form": "the national faith and honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "concept",
-      "mentions": 14
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 10
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 1
+        },
+        {
+          "form": "constitutional",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Republican system",
       "type": "concept",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the republican system",
+          "count": 1
+        },
+        {
+          "form": "our Republic",
+          "count": 1
+        },
+        {
+          "form": "our free institutions",
+          "count": 1
+        },
+        {
+          "form": "popular governments",
+          "count": 1
+        },
+        {
+          "form": "liberal institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations (International Law)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the laws of nations",
+          "count": 1
+        },
+        {
+          "form": "the international code",
+          "count": 1
+        },
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reprisals (international remedy)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "reprisals",
+          "count": 2
+        },
+        {
+          "form": "redress",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "State banks",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the State banks",
+          "count": 4
+        },
+        {
+          "form": "State banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida Archives",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Florida archives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Havana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Havana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cumberland Road",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cumberland road",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gold coinage",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our gold coinage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff",
       "type": "concept",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the tariff",
+          "count": 3
+        },
+        {
+          "form": "impost rates",
+          "count": 1
+        },
+        {
+          "form": "duties",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Indian Removal",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "removal",
+          "count": 3
+        },
+        {
+          "form": "emigration",
+          "count": 1
+        },
+        {
+          "form": "the colonization of the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Frontier",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the western frontier",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Franking Privilege",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the franking privilege",
+          "count": 2
+        },
+        {
+          "form": "free letters",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "Heaven",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

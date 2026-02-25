@@ -84,322 +84,826 @@
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 32
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 25
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "America",
+          "count": 8
+        },
+        {
+          "form": "United States",
+          "count": 1
+        },
+        {
+          "form": "American Nation",
+          "count": 2
+        },
+        {
+          "form": "this Nation",
+          "count": 5
+        },
+        {
+          "form": "the Nation",
+          "count": 4
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        },
+        {
+          "form": "An America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "a Great Society",
+          "count": 2
+        },
+        {
+          "form": "the Great Society",
+          "count": 3
+        },
+        {
+          "form": "Great Society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 6
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Vietnam",
       "type": "nation",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "North Vietnam",
+          "count": 4
+        },
+        {
+          "form": "the North",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 9
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "South Vietnam",
+          "count": 9
+        },
+        {
+          "form": "the South",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "89th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 89th Congress",
+          "count": 1
+        },
+        {
+          "form": "This Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "Members of the House",
+          "count": 1
+        },
+        {
+          "form": "Members of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Transportation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Department of Transportation",
+          "count": 1
+        },
+        {
+          "form": "a new Cabinet level Department of Transportation",
+          "count": 1
+        },
+        {
+          "form": "A new Department of Transportation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Defense Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alliance for Progress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Teacher Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Teacher Corps",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taft-Hartley Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Section 14(b) of Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "section 14(b) of the Taft-Hartley Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Agreements of 1954",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geneva Agreements of 1954",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Agreements of 1962",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "1962",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Education Act of 1966",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Education Act of 1966",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Health Act of 1966",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Health Act of 1966",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Highway Safety Act of 1966",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Highway Safety Act of 1966",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marshall Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marshall plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S. Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "your President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Communists",
+          "count": 2
+        },
+        {
+          "form": "Communist rule",
+          "count": 1
+        },
+        {
+          "form": "Communist government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist aggression",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Communist aggression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 5
+        },
+        {
+          "form": "the freedom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "national self-determination",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "national independence",
+          "count": 2
+        },
+        {
+          "form": "self-determination",
+          "count": 1
+        },
+        {
+          "form": "support of national independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "war on poverty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our war on poverty",
+          "count": 1
+        },
+        {
+          "form": "the war on poverty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 2
+        },
+        {
+          "form": "the inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "balance of payments",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "balance of payments deficit",
+          "count": 1
+        },
+        {
+          "form": "this balance of payments deficit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "mainland China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "mainland China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Eastern Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanoi",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hanoi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rome",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rome",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Warsaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tokyo",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tokyo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "continent",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "continent",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        },
+        {
+          "form": "this hemisphere",
+          "count": 1
+        },
+        {
+          "form": "a hemisphere of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stalinist empire",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Stalinist empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Formosa Straits",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Formosa Straits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "supersonic transport airplane",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new supersonic transport airplane",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "civil service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our civil service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "your Government",
+          "count": 3
+        },
+        {
+          "form": "your Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "smallpox",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "smallpox",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "malaria",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "malaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "yellow fever",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "yellow fever",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

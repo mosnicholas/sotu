@@ -64,202 +64,498 @@
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 22
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Soviet Union",
+          "count": 8
+        },
+        {
+          "form": "Soviet Russia",
+          "count": 3
+        },
+        {
+          "form": "Soviet dictatorship",
+          "count": 1
+        },
+        {
+          "form": "Soviet communism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 11
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "North Atlantic Treaty Organization (NATO)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "North Atlantic Treaty",
+          "count": 4
+        },
+        {
+          "form": "North Atlantic community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Eisenhower",
+          "count": 2
+        },
+        {
+          "form": "General Dwight D. Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "the Congress",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "82d Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "82d Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Marshall Plan",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Marshall plan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Atlantic Treaty",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "North Atlantic Treaty",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Kremlin",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Kremlin",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russian Communist dictatorship",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Russian Communist dictatorship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet imperialism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Soviet imperialists",
+          "count": 1
+        },
+        {
+          "form": "Soviet communism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "free world",
       "type": "concept",
-      "mentions": 11
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 5
+        },
+        {
+          "form": "free world",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "collective security",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "collective security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Selective Service Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "B-17 bomber",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "B-17",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "B-36 bomber",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "B-36",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Czechoslovakia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Czechoslovakia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indonesia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indonesia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ethiopia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ethiopia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manchuria",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Manchuria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Air Force",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Air Force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 3
+        },
+        {
+          "form": "liberties",
+          "count": 1
+        },
+        {
+          "form": "human liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 10
+        },
+        {
+          "form": "freedoms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "peace",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "our Republic",
+          "count": 2
+        },
+        {
+          "form": "our Nation",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "atomic power",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "atomic power",
+          "count": 1
+        },
+        {
+          "form": "atomic energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "czars",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "czars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Republic of Korea",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

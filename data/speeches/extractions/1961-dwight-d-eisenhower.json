@@ -84,427 +84,1033 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 7
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Congress of both parties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A new President",
+          "count": 1
+        },
+        {
+          "form": "new leadership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Nixon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Foster Dulles",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dulles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Christian Herter",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Herter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Communist China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Communist China",
+          "count": 1
+        },
+        {
+          "form": "Red China",
+          "count": 1
+        },
+        {
+          "form": "this belligerent and unrepentant nation",
+          "count": 1
+        },
+        {
+          "form": "the Communist Chinese",
+          "count": 1
+        },
+        {
+          "form": "Chinese Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the friendly Lebanese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tibet",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tibet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Zealand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Zealand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 3
+        },
+        {
+          "form": "United Nations'",
+          "count": 1
+        },
+        {
+          "form": "the UN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the NATO alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southeast Asia Treaty Organization (SEATO)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Southeast Asia Treaty Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization of American States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Organization of American States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ANZUS Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Anzus treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "CENTO Pact",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the CENTO pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Atomic Energy Agency",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Atomic Energy Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Monetary Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Development Loan Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Development Loan Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Development Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Development Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inter-American Development Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Inter-American Development Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Health, Education, and Welfare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Health, Education, and Welfare",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Aeronautics and Space Administration (NASA)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Aeronautics and Space Administration",
+          "count": 1
+        },
+        {
+          "form": "NASA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Aviation Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the new Federal Aviation Agency",
+          "count": 1
+        },
+        {
+          "form": "the Federal Aviation Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Small Business Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Small Business Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Division",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A new Civil Rights Division",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Civil Rights Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Housing Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Housing Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rural Electrification Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Rural Electrification Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farm Credit Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Farm Credit Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food and Drug Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a strengthened Food and Drug Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Information Agency",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The United States Information Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council of Economic Advisers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Council of Economic Advisers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Reclamation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Reclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corps of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corps of Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ATLAS missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ATLAS missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "POLARIS weapons system",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The POLARIS weapons system",
+          "count": 1
+        },
+        {
+          "form": "POLARIS submarines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "TITAN missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the TITAN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "MINUTEMAN missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the solid propellant MINUTEMAN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "THOR IRBM",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The THOR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "JUPITER IRBM",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JUPITER IRBMs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "B-52 Long Range Jet Bomber",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our B-52 Long Range Jet Bomber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "B-58 Medium Range Jet Bomber",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our B-58 Medium Range Jet Bomber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korean Armistice",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Korean Armistice",
+          "count": 1
+        },
+        {
+          "form": "ending of hostilities in Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Defense Education Act of 1958",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The National Defense Education Act of 1958",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Act of 1957",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal Civil Rights legislation in 85 years was enacted by Congress on recommendation of the Administration in 1957",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Act of 1960",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal Civil Rights legislation in 85 years was enacted by Congress on recommendation of the Administration in 1957 and 1960",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Landrum-Griffin Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Landrum-Griffin Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocal Trade Agreements Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reciprocal Trade Agreements Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railroad Unemployment Insurance Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Railroad Unemployment Insurance Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Social Security Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence Seaway",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a great St. Lawrence Seaway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atoms for Peace",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"Atoms for Peace\" proposal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food-for-Peace Program",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The \"Food-for-Peace\" program",
+          "count": 1
+        },
+        {
+          "form": "the Food-for-Peace program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mission 66",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mission 66",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban Renewal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Urban Renewal",
+          "count": 1
+        },
+        {
+          "form": "urban renewal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tiros I and Tiros II satellites",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tiros I and Tiros II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Echo I satellite",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Echo I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Van Allen Radiation Belt",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Van Allen Radiation Belt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saturn rocket",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the powerful giant Saturn rocket vehicles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist movement",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Communist movement throughout the world",
+          "count": 1
+        },
+        {
+          "form": "communist imperialism",
+          "count": 1
+        },
+        {
+          "form": "the Communists",
+          "count": 1
+        },
+        {
+          "form": "communist propaganda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "collective security",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "collective security",
+          "count": 2
+        },
+        {
+          "form": "mutual security arrangements",
+          "count": 1
+        },
+        {
+          "form": "the mutual security program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the free world",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 2
+        },
+        {
+          "form": "free world nations",
+          "count": 1
+        },
+        {
+          "form": "all free nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amerika magazine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Russian language magazine Amerika",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Berlin",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "West Berlin",
+          "count": 1
+        },
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quemoy",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Quemoy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laos",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Laos",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado River Storage Project",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the billion dollar Colorado River Storage Project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Summit Conference of 1960",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the planned Summit Conference of 1960",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate and Defense Highway System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 41,000 mile national system of Interstate and Defense highways",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

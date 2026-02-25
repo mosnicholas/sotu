@@ -72,172 +72,484 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 17
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "85th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the 85th Congress",
+          "count": 2
+        },
+        {
+          "form": "85th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 10
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the United States of America",
+          "count": 1
+        },
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "America",
+          "count": 5
+        },
+        {
+          "form": "our Nation",
+          "count": 3
+        },
+        {
+          "form": "this Republic",
+          "count": 3
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "the Nation",
+          "count": 3
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Soviet aggression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        },
+        {
+          "form": "Charter of the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Atomic Energy Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Atomic Energy Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization for Trade Cooperation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proposed Organization for Trade Cooperation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Information Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United States Information Agency",
+          "count": 1
+        },
+        {
+          "form": "our Information Agency",
+          "count": 1
+        },
+        {
+          "form": "the Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civil Rights Act",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a bipartisan commission to investigate asserted violations of civil rights and to make recommendations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Assistant Attorney General",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an Assistant Attorney General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the immortal document that proclaimed our independence",
+          "count": 1
+        },
+        {
+          "form": "this declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Constitution of the Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Open Skies Proposal",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "open skies",
+          "count": 1
+        },
+        {
+          "form": "a sound and safeguarded agreement for open skies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Enterprise",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "free enterprise",
+          "count": 2
+        },
+        {
+          "form": "a free enterprise system",
+          "count": 1
+        },
+        {
+          "form": "free business enterprise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 1
+        },
+        {
+          "form": "Communist persecution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nationalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "nationalism",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Inflation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 3
+        },
+        {
+          "form": "inflationary tendencies",
+          "count": 1
+        },
+        {
+          "form": "inflationary factor",
+          "count": 1
+        },
+        {
+          "form": "an inflationary factor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soil Bank",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the soil bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Free World",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 6
+        },
+        {
+          "form": "the Free World",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Weapons",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "ever more devastating nuclear weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "human liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Founding Fathers",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our forefathers",
+          "count": 2
+        },
+        {
+          "form": "our forefathers' struggle for independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet Committee on Water Resources",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Cabinet Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Budget Message",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Budget Message",
+          "count": 2
+        },
+        {
+          "form": "my forthcoming Budget Message",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Common Market",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a common market",
+          "count": 1
+        },
+        {
+          "form": "an integrated community to develop a common market",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungarian Refugees",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hungarian refugees",
+          "count": 1
+        },
+        {
+          "form": "victims of Communist persecution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

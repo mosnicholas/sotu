@@ -68,362 +68,1106 @@
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "ABRAHAM LINCOLN",
+          "count": 1
+        },
+        {
+          "form": "the Chief Magistrate of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 13
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Congress and Executive",
+          "count": 1
+        },
+        {
+          "form": "this Congress and this Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "the Russian Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        },
+        {
+          "form": "the Sultan of Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hayti (Haiti)",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada (Colombia)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanover",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hanover",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rome",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rome",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norwegian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 9
+        },
+        {
+          "form": "union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slavery",
       "type": "concept",
-      "mentions": 28
+      "mentions": 30,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 13
+        },
+        {
+          "form": "slave",
+          "count": 7
+        },
+        {
+          "form": "slaves",
+          "count": 4
+        },
+        {
+          "form": "perpetual slavery",
+          "count": 2
+        },
+        {
+          "form": "the foreign slave trade",
+          "count": 1
+        },
+        {
+          "form": "bondage",
+          "count": 2
+        },
+        {
+          "form": "the suppression of the foreign slave trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Rebellion (Confederate Insurrection)",
       "type": "concept",
-      "mentions": 12
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the rebellion",
+          "count": 4
+        },
+        {
+          "form": "the present rebellion",
+          "count": 1
+        },
+        {
+          "form": "the civil war",
+          "count": 1
+        },
+        {
+          "form": "civil war",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 9
+        },
+        {
+          "form": "the suppression of the rebellion",
+          "count": 1
+        },
+        {
+          "form": "secession",
+          "count": 1
+        },
+        {
+          "form": "disunion",
+          "count": 1
+        },
+        {
+          "form": "separation",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Compensated Emancipation",
       "type": "concept",
-      "mentions": 14
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "compensated emancipation",
+          "count": 3
+        },
+        {
+          "form": "emancipation",
+          "count": 10
+        },
+        {
+          "form": "the proposed emancipation",
+          "count": 1
+        },
+        {
+          "form": "abolishment of slavery",
+          "count": 2
+        },
+        {
+          "form": "abolish the same",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonization of Free Colored Persons",
       "type": "concept",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "colonization",
+          "count": 3
+        },
+        {
+          "form": "colonizing free colored persons",
+          "count": 1
+        },
+        {
+          "form": "colonizing such as may consent",
+          "count": 1
+        },
+        {
+          "form": "deportation",
+          "count": 2
+        },
+        {
+          "form": "emigration",
+          "count": 2
+        },
+        {
+          "form": "colonizing the black laborer out of the country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretaries of War",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        },
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture of the United States",
+          "count": 1
+        },
+        {
+          "form": "this Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        },
+        {
+          "form": "the postal service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the national arms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Proclamation of September 22, 1862 (Preliminary Emancipation Proclamation)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the proclamation of September 22, 1862",
+          "count": 1
+        },
+        {
+          "form": "a proclamation was issued by the Executive",
+          "count": 1
+        },
+        {
+          "form": "that paper",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homestead Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The homestead law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade Suppression Treaty with Great Britain",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The treaty with Great Britain for the suppression of the slave trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of May 15 (Department of Agriculture Act)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of the 15th of May last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Proposed Constitutional Amendments on Emancipation",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the following resolution and articles amendatory to the Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "these proposed articles",
+          "count": 1
+        },
+        {
+          "form": "the plan",
+          "count": 6
+        },
+        {
+          "form": "this plan",
+          "count": 3
+        },
+        {
+          "form": "the plan I propose",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with Hanover (Stade Dues Abolition)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The convention with Hanover for the abolition of the Stade dues",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Notes (Greenbacks)",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "United States notes",
+          "count": 3
+        },
+        {
+          "form": "circulating notes",
+          "count": 1
+        },
+        {
+          "form": "a uniform circulating medium",
+          "count": 1
+        },
+        {
+          "form": "an universal currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Payments",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 1
+        },
+        {
+          "form": "The suspension of specie payments",
+          "count": 1
+        },
+        {
+          "form": "A return to specie payments",
+          "count": 1
+        },
+        {
+          "form": "coin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Banking System",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "banking associations",
+          "count": 1
+        },
+        {
+          "form": "the organization of banking associations",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 1
+        },
+        {
+          "form": "the proposed system",
+          "count": 1
+        },
+        {
+          "form": "the secured uniform national circulation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux Indians (Dakota)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 2
+        },
+        {
+          "form": "the tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Tribes (general)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "The Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "the tribes",
+          "count": 2
+        },
+        {
+          "form": "the Indians",
+          "count": 1
+        },
+        {
+          "form": "our Indian system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chief of the Cherokees",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The chief of the Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norwegian bark Admiral P. Tordenskiold",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Norwegian bark Admiral P. Tordenskiold",
+          "count": 1
+        },
+        {
+          "form": "which vessel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Telegraph",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an Atlantic telegraph",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Telegraph",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Pacific telegraph",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois and Michigan Canal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Illinois and Michigan Canal",
+          "count": 1
+        },
+        {
+          "form": "the Illinois River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Webster",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Webster",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eighth Census of the United States (1860)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Eighth Census of the United States",
+          "count": 1
+        },
+        {
+          "form": "the census of 1860",
+          "count": 1
+        },
+        {
+          "form": "our last census",
+          "count": 1
+        },
+        {
+          "form": "that of 1860",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the District",
+          "count": 3
+        },
+        {
+          "form": "this District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Last Best Hope of Earth",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the last best hope of earth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Disunion",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "disunion",
+          "count": 2
+        },
+        {
+          "form": "separation",
+          "count": 5
+        },
+        {
+          "form": "the folly and evils of disunion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Colored Persons",
       "type": "concept",
-      "mentions": 9
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "free colored persons",
+          "count": 4
+        },
+        {
+          "form": "free Americans of African descent",
+          "count": 1
+        },
+        {
+          "form": "persons of that class",
+          "count": 1
+        },
+        {
+          "form": "colonists of African descent",
+          "count": 1
+        },
+        {
+          "form": "the freed people",
+          "count": 3
+        },
+        {
+          "form": "colored people",
+          "count": 2
+        },
+        {
+          "form": "the freedmen",
+          "count": 1
+        },
+        {
+          "form": "the black laborer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White Labor",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "white labor",
+          "count": 4
+        },
+        {
+          "form": "white laborers",
+          "count": 3
+        },
+        {
+          "form": "white labour",
+          "count": 0
+        }
+      ]
     }
   ],
   "keyPassages": [

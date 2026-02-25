@@ -72,277 +72,709 @@
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JOHN QUINCY ADAMS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        },
+        {
+          "form": "the Legislature",
+          "count": 2
+        },
+        {
+          "form": "Congress of the Confederation",
+          "count": 1
+        },
+        {
+          "form": "Congress of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "the Empire of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ottoman Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        },
+        {
+          "form": "the Austrian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor Nicholas I",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor Nicholas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Netherlands",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Majesty the King of the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "a prince",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "PostMaster General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "West Point Military Academy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Military Academy at West Point",
+          "count": 1
+        },
+        {
+          "form": "the Academy at West Point",
+          "count": 1
+        },
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Board of Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner of the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Tariff of 1828",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the tariff of the last session of Congress",
+          "count": 1
+        },
+        {
+          "form": "the tariff adopted at the last session of Congress",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress, passed at their last session, in alteration of several acts imposing duties on imports",
+          "count": 1
+        },
+        {
+          "form": "the last tariff",
+          "count": 1
+        },
+        {
+          "form": "that act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Convention of 1827",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1827-09-29",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commercial Convention with Austria",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A treaty of amity, navigation, and commerce between the United States and His Majesty the Emperor of Austria, King of Hungary and Bohemia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of April 30, 1824",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1824-04-30",
+          "count": 1
+        },
+        {
+          "form": "the act of 1824-04-30",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Improvement Act of 1827",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1827-03-03, for the gradual improvement of the Navy of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Land Act of 1828",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of 1828-03-21",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American System",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Union",
       "type": "concept",
-      "mentions": 18
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 19
+        },
+        {
+          "form": "our Union",
+          "count": 2
+        },
+        {
+          "form": "the Federal Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 4
+        },
+        {
+          "form": "the present Constitution of the United States",
+          "count": 1
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        },
+        {
+          "form": "the Republics of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Central America",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        },
+        {
+          "form": "the Republics of Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Aires",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Mexican States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greeks",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the suffering Greeks",
+          "count": 1
+        },
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "the Grecian seas",
+          "count": 1
+        },
+        {
+          "form": "the islands of Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baron de Lederer",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Baron de Lederer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delaware and Chesapeake Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Delaware and Chesapeake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisville and Portland Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Louisville and Portland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dismal Swamp Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dismal Swamp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chesapeake and Ohio Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake and Ohio canals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 1
+        },
+        {
+          "form": "the General Governments",
+          "count": 1
+        },
+        {
+          "form": "this Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "civil and religious liberty",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hanseatic cities",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hanseatic cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major General",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Major General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Visitors",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the annual Board of Visitors",
+          "count": 1
+        },
+        {
+          "form": "Boards of Visitors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -44,157 +44,463 @@
     {
       "name": "John Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "me",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "6th Congress of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "6th Congress of the United States of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the Senate",
+          "count": 2
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 3
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 1
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        },
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        },
+        {
+          "form": "His Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pennsylvania",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pennsylvania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fries's Rebellion",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "openly resisted the law directing the valuation of houses and lands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jay Treaty (Treaty of Amity, Commerce, and Navigation with Great Britain)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty of amity, commerce, and navigation with Great Britain",
+          "count": 1
+        },
+        {
+          "form": "his treaty with the United States",
+          "count": 1
+        },
+        {
+          "form": "their treaties with His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District chosen for its permanent seat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "City of Washington",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the city of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saint-Domingue",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the island of St. Domingo",
+          "count": 1
+        },
+        {
+          "form": "those ports",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American envoys to France",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ministers",
+          "count": 1
+        },
+        {
+          "form": "our envoys",
+          "count": 1
+        },
+        {
+          "form": "them",
+          "count": 0
+        },
+        {
+          "form": "The characters of these gentlemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners under Jay Treaty Article 6",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the commissioners at Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "the commissioners appointed by the United States",
+          "count": 1
+        },
+        {
+          "form": "the commission in Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "the commission at Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners under Jay Treaty Article 7",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the commissioners appointed by him under the 7th article of the treaty",
+          "count": 1
+        },
+        {
+          "form": "the board sitting in London",
+          "count": 1
+        },
+        {
+          "form": "the 2 boards",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Minister of Foreign Relations",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their minister of foreign relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 8
+        },
+        {
+          "form": "our country",
+          "count": 4
+        },
+        {
+          "form": "the United States of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Minister at London",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our minister at London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Defense",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a system of national defense",
+          "count": 1
+        },
+        {
+          "form": "the means of maintaining our just rights",
+          "count": 1
+        },
+        {
+          "form": "the measures adopted to secure our country against foreign attacks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        },
+        {
+          "form": "union among our fellow citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judiciary",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the judiciary system",
+          "count": 1
+        },
+        {
+          "form": "the judicial department",
+          "count": 1
+        },
+        {
+          "form": "the judicial power",
+          "count": 1
+        },
+        {
+          "form": "the civil authority",
+          "count": 1
+        },
+        {
+          "form": "judicial process",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regular troops",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "regular troops",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 1
+        },
+        {
+          "form": "volunteers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury / Public Revenue",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the public expenditure",
+          "count": 2
+        },
+        {
+          "form": "the revenue and expenditure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benevolent Deity",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a benevolent Deity",
+          "count": 1
+        },
+        {
+          "form": "His providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our happy frame of government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House and Land Valuation Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the law directing the valuation of houses and lands",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress relative to the seat of the Government",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress on the subject",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

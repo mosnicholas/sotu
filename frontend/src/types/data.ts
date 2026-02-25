@@ -31,10 +31,16 @@ export type EntityType =
   | 'concept'
   | 'region';
 
+export interface EntityReference {
+  form: string;
+  count: number;
+}
+
 export interface ExtractedEntity {
   name: string;
   type: EntityType;
   mentions: number;
+  referredAs?: EntityReference[];
 }
 
 export interface KeyPassage {

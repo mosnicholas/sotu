@@ -88,562 +88,1450 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 3
+        },
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Santo Domingo (San Domingo)",
       "type": "nation",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "San Domingo",
+          "count": 11
+        },
+        {
+          "form": "the Republic of San Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 7
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 3
+        },
+        {
+          "form": "Great Britain and the United States",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "Her Majesty's officers",
+          "count": 1
+        },
+        {
+          "form": "the cabinet of London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada (Dominion of Canada)",
       "type": "nation",
-      "mentions": 9
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 5
+        },
+        {
+          "form": "the Dominion of Canada",
+          "count": 2
+        },
+        {
+          "form": "Canadian",
+          "count": 2
+        },
+        {
+          "form": "the Canadian authorities",
+          "count": 2
+        },
+        {
+          "form": "Canadian Provinces",
+          "count": 1
+        },
+        {
+          "form": "the colonial authority known as the Dominion of Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 6
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "the Spanish minister at Washington",
+          "count": 1
+        },
+        {
+          "form": "Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 6
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 5
+        },
+        {
+          "form": "French",
+          "count": 3
+        },
+        {
+          "form": "the new Government",
+          "count": 1
+        },
+        {
+          "form": "the people of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Germany (Prussia)",
       "type": "nation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "North Germany",
+          "count": 3
+        },
+        {
+          "form": "the Government of North Germany",
+          "count": 1
+        },
+        {
+          "form": "North Germans",
+          "count": 1
+        },
+        {
+          "form": "German",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        },
+        {
+          "form": "the State Department",
+          "count": 2
+        },
+        {
+          "form": "that Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of the Interior",
+          "count": 1
+        },
+        {
+          "form": "the Interior Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that Department",
+          "count": 1
+        },
+        {
+          "form": "the Post-Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Census Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Census Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pension Office",
+          "count": 1
+        },
+        {
+          "form": "the Pension Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a separate Department, that of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"Monroe doctrine\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. John Quincy Adams",
+          "count": 1
+        },
+        {
+          "form": "Mr. Adams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Clay",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. Clay",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamilton Fish",
       "type": "person",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sir Edward Thornton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sir Edward Thornton",
+          "count": 1
+        },
+        {
+          "form": "Her Britannic Majesty's minister at Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1795 (Pinckney's Treaty)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1795",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1818 (Anglo-American Fisheries)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the convention of 1818",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Homestead Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the homestead law",
+          "count": 3
+        },
+        {
+          "form": "the homestead and preemption laws",
+          "count": 2
+        },
+        {
+          "form": "homestead or the preemption laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of July 15, 1870 (Army Reduction)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of the 15th day of July, 1870",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade Suppression Treaty with Great Britain",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty with Great Britain for abolishing the mixed courts for the suppression of the slave trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naturalization Convention with Great Britain",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the naturalization convention between Great Britain and the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama Claims",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the claims against Great Britain growing out of the course adopted by that Government during the rebellion",
+          "count": 1
+        },
+        {
+          "form": "these several claims",
+          "count": 1
+        },
+        {
+          "form": "all the demands against Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the work of reconstruction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a reform in the civil service of the country",
+          "count": 1
+        },
+        {
+          "form": "the civil service of the country",
+          "count": 1
+        },
+        {
+          "form": "Reform in the civil service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence River",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence",
+          "count": 5
+        },
+        {
+          "form": "this river",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caribbean Sea",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Caribbean Sea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bay of Samana",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bay of Samana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Darien (Panama)",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Darien",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus transit of commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bahamas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bahamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antilles",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Antilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "West India Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the West India Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tien-Tsin (Tianjin)",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tien-Tsin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peking (Beijing)",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 3
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Uruguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saxony",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Saxony",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hesse",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hesse",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saxe-Coburg Gotha",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Saxe-Coburg, Gotha",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Confederation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Congress (1826)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the congress of Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Friends (Quakers)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the denomination of Friends",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Reservations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "reservations",
+          "count": 1
+        },
+        {
+          "form": "upon reservations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 2
+        },
+        {
+          "form": "the summit of the Rocky Mountains",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lake of the Woods",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Lake of the Woods",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pembina",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pembina",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hudsons Bay Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Forty-Ninth Parallel",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the forty-ninth parallel",
+          "count": 1
+        },
+        {
+          "form": "the true position of that parallel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lake Michigan",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lake Michigan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lake Ontario",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lakes Ontario",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Huron",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Huron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Superior",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Superior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wabash River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wabash",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois Central Railway",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Illinois Central Railway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Lloyd Aspinwall (vessel)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Colonel Lloyd Aspinwall",
+          "count": 1
+        },
+        {
+          "form": "that vessel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Whaleship Canada (vessel)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the whaleship Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Danube River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Danube",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rhine River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Rhine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Amazon River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Amazon",
+          "count": 2
+        },
+        {
+          "form": "rivers Amazon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Parana River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Parana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Uruguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Douro River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Douro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgia Bay",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Georgian Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Atlantic",
+          "count": 2
+        },
+        {
+          "form": "the Atlantic Seaboard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public debt",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 3
+        },
+        {
+          "form": "the national debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie resumption",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a specie basis",
+          "count": 1
+        },
+        {
+          "form": "the approach to a specie basis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National currency (greenbacks)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "national currency",
+          "count": 1
+        },
+        {
+          "form": "our currency",
+          "count": 1
+        },
+        {
+          "form": "a depreciated and fluctuating currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the tariff",
+          "count": 2
+        },
+        {
+          "form": "a tariff for revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Illinois",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 3
+        },
+        {
+          "form": "this city",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madrid",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mayence (Mainz)",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mayence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of Vienna",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of the congress of Vienna",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Brazil",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Brazil",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

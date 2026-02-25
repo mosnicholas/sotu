@@ -60,207 +60,661 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Richard Russell",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senator Russell",
+          "count": 2
+        },
+        {
+          "form": "a great Senator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carl Albert (Speaker of the House)",
       "type": "person",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the new Speaker of the United States Congress",
+          "count": 1
+        },
+        {
+          "form": "the Speaker",
+          "count": 2
+        },
+        {
+          "form": "Mr. Speaker",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln",
+          "count": 1
+        },
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "92nd Congress",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "this 92d Congress",
+          "count": 3
+        },
+        {
+          "form": "the 92d Congress",
+          "count": 1
+        },
+        {
+          "form": "your Congress",
+          "count": 1
+        },
+        {
+          "form": "our Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "91st Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 91st Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "80th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 80th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 25
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 19
+        },
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "this Congress",
+          "count": 5
+        },
+        {
+          "form": "the House and the Senate",
+          "count": 2
+        },
+        {
+          "form": "the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 20
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 10
+        },
+        {
+          "form": "a stronger central Federal Government",
+          "count": 1
+        },
+        {
+          "form": "the Government in Washington",
+          "count": 1
+        },
+        {
+          "form": "government in Washington, D.C.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the independent Federal Reserve System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Human Resources (proposed)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Human Resources",
+          "count": 1
+        },
+        {
+          "form": "a department dealing with the concerns of people--as individuals, as members of a family--a department focused on human needs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Community Development (proposed)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Community Development",
+          "count": 1
+        },
+        {
+          "form": "a department concerned with the community--rural communities and urban communities--and with all that it takes to make a community function as a community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Natural Resources (proposed)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Natural Resources",
+          "count": 1
+        },
+        {
+          "form": "a department concerned with our physical environment, with the preservation and balanced use of those great natural resources on which our Nation depends",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Economic Development (proposed)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Economic Development",
+          "count": 1
+        },
+        {
+          "form": "a department concerned with our prosperity--with our jobs, our businesses, and those many activities that keep our economy running smoothly and well",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cabinet Departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Family Assistance Plan (welfare reform proposal)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "welfare reform",
+          "count": 1
+        },
+        {
+          "form": "the present welfare system",
+          "count": 2
+        },
+        {
+          "form": "a new one",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Sharing Plan",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 1
+        },
+        {
+          "form": "a plan of revenue sharing",
+          "count": 1
+        },
+        {
+          "form": "The revenue sharing proposals",
+          "count": 1
+        },
+        {
+          "form": "Federal revenue sharing funds",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Full Employment Budget",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a full employment budget",
+          "count": 1
+        },
+        {
+          "form": "the full employment budget",
+          "count": 2
+        },
+        {
+          "form": "the concept of a full employment budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new partnership between the Federal Government and the States and localities",
+          "count": 1
+        },
+        {
+          "form": "a new and more creative balance to our approach to government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Spirit",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American spirit",
+          "count": 1
+        },
+        {
+          "form": "a long, dark night of the American spirit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Open Door",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the open door",
+          "count": 1
+        },
+        {
+          "form": "America's was the open door",
+          "count": 1
+        },
+        {
+          "form": "the door of welcome",
+          "count": 1
+        },
+        {
+          "form": "the door of full and equal opportunity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that first revolution almost 200 years ago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New American Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new American revolution",
+          "count": 1
+        },
+        {
+          "form": "a peaceful revolution in which power was turned back to the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union (National Unity)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "this Nation",
+          "count": 10
+        },
+        {
+          "form": "the Nation",
+          "count": 7
+        },
+        {
+          "form": "America",
+          "count": 15
+        }
+      ]
     },
     {
       "name": "The American People",
       "type": "concept",
-      "mentions": 20
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 4
+        },
+        {
+          "form": "the people",
+          "count": 10
+        },
+        {
+          "form": "people",
+          "count": 7
+        },
+        {
+          "form": "Americans",
+          "count": 4
+        },
+        {
+          "form": "all Americans",
+          "count": 3
+        },
+        {
+          "form": "most Americans",
+          "count": 1
+        },
+        {
+          "form": "my fellow Americans",
+          "count": 1
+        },
+        {
+          "form": "Millions of frustrated young Americans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Americans",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the black American",
+          "count": 1
+        },
+        {
+          "form": "the black man",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Native Americans (the Indian)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexican-Americans",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mexican-American",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam War (longest war in the Nation's history)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the longest war in the Nation's history",
+          "count": 1
+        },
+        {
+          "form": "a long nightmare of war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inflation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 3
+        },
+        {
+          "form": "the tide of inflation",
+          "count": 1
+        },
+        {
+          "form": "The rise in the cost of living",
+          "count": 1
+        },
+        {
+          "form": "runaway inflation",
+          "count": 1
+        },
+        {
+          "form": "the fires of inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Unemployment",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "unemployment",
+          "count": 2
+        },
+        {
+          "form": "the man who is unemployed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cancer",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "cancer",
+          "count": 1
+        },
+        {
+          "form": "this dread disease",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Convention at Philadelphia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "those great Americans who met in Philadelphia almost 190 years ago",
+          "count": 1
+        },
+        {
+          "form": "those men who met at Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirteen Colonies",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Thirteen Colonies",
+          "count": 1
+        },
+        {
+          "form": "a loose confederation of separate States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Diego",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "San Diego",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cleveland",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cleveland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Whittier, California",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my home town of Whittier, California",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [
