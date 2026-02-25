@@ -9,6 +9,7 @@ import SpeechDetailPage from "./pages/SpeechDetailPage";
 import ComparePage from "./pages/ComparePage";
 import StatsPage from "./pages/StatsPage";
 import DataPage from "./pages/DataPage";
+import SpeechesPage from "./pages/SpeechesPage";
 
 function NotFound() {
   return (
@@ -34,6 +35,7 @@ function App() {
           <Route path="map" element={<MapPage />} />
           <Route path="web" element={<WebPage />} />
           <Route path="shape" element={<ShapePage />} />
+          <Route path="speeches" element={<SpeechesPage />} />
           <Route path="speech/:id" element={<SpeechDetailPage />} />
           <Route path="compare" element={<ComparePage />} />
           <Route path="stats" element={<StatsPage />} />
