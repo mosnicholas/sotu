@@ -1,0 +1,626 @@
+{
+  "speechId": "1962-john-f-kennedy",
+  "summary": "Kennedy's 1962 State of the Union, delivered before a joint session of the 87th Congress, is a sweeping programmatic address that simultaneously manages Cold War anxiety and domestic ambition. Delivered thirteen months into his presidency, at a moment when the United States had weathered the Bay of Pigs, was managing a tense Berlin standoff, and was beginning its deepening involvement in Southeast Asia, Kennedy frames domestic strength as the prerequisite for global leadership. The speech is organized into ten numbered sections, revealing a president who thinks architecturally — each domestic pillar (economic growth, anti-inflation, cities, agriculture, civil rights, health, education) is explicitly connected to the nation's capacity to project freedom abroad. Internationally, Kennedy advances the Atlantic Community, defends the United Nations against its critics, argues urgently for a Trade Expansion Act as the Cold War's economic front, and offers the first substantive presidential framing of Vietnam as a war of 'attempted subjugation.' The speech is distinctive for its intellectual density, its invocation of Woodrow Wilson and H.G. Wells, its fusion of Keynesian economics with Cold War idealism, and its remarkable balance between bureaucratic specificity and rhetorical soaring. Kennedy positions American democracy itself as the central argument against Soviet communism — not military power alone, but the capacity of a free society to generate prosperity, justice, and self-determination.",
+  "topics": [
+    {
+      "name": "Economic Recovery, Employment, and Anti-Recession Policy",
+      "relevance": 0.85
+    },
+    {
+      "name": "Trade Expansion and the European Common Market Challenge",
+      "relevance": 0.82
+    },
+    {
+      "name": "Cold War Ideology and the Freedom vs. Coercion Dichotomy",
+      "relevance": 0.78
+    },
+    {
+      "name": "Military Buildup and Nuclear Deterrence Strategy",
+      "relevance": 0.72
+    },
+    {
+      "name": "Civil Rights and Equal Employment Opportunity",
+      "relevance": 0.6
+    },
+    {
+      "name": "Federal Aid to Education and Adult Literacy",
+      "relevance": 0.65
+    },
+    {
+      "name": "Medicare and Health Insurance for the Elderly",
+      "relevance": 0.58
+    },
+    {
+      "name": "Alliance for Progress and Latin American Development",
+      "relevance": 0.62
+    },
+    {
+      "name": "Atlantic Community, NATO, and the Berlin Crisis",
+      "relevance": 0.65
+    },
+    {
+      "name": "United Nations Institutional Integrity and Peacekeeping Financing",
+      "relevance": 0.55
+    },
+    {
+      "name": "Foreign Aid, the Peace Corps, and Development in Emerging Nations",
+      "relevance": 0.58
+    },
+    {
+      "name": "Disarmament, Nuclear Testing, and Arms Control",
+      "relevance": 0.5
+    },
+    {
+      "name": "Space Exploration and International Cooperation in Outer Space",
+      "relevance": 0.48
+    },
+    {
+      "name": "Vietnam Counterinsurgency and Communist Aggression in Southeast Asia",
+      "relevance": 0.45
+    },
+    {
+      "name": "Urban Renewal, Mass Transit, and a Department of Urban Affairs",
+      "relevance": 0.45
+    },
+    {
+      "name": "Agricultural Policy, Farm Surpluses, and Rural Poverty",
+      "relevance": 0.42
+    },
+    {
+      "name": "Balance of Payments and Dollar Stability",
+      "relevance": 0.5
+    },
+    {
+      "name": "Anti-Inflation Policy and Wage-Price Stability",
+      "relevance": 0.4
+    },
+    {
+      "name": "Automation, Workforce Displacement, and Manpower Training",
+      "relevance": 0.55
+    },
+    {
+      "name": "Conservation, Natural Resources, and National Parks",
+      "relevance": 0.28
+    }
+  ],
+  "entities": [
+    {
+      "name": "John F. Kennedy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John McCormack",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Sam Rayburn",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Nikita Khrushchev",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Dag Hammarskjold",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Woodrow Wilson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "H. G. Wells",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Charles Lindbergh",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "87th Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "United Nations",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Alliance for Progress",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Peace Corps",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Agency for International Development",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "European Common Market",
+      "type": "institution",
+      "mentions": 9
+    },
+    {
+      "name": "Soviet Union",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Atlantic Community",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Federal Bureau of Investigation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Internal Revenue Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bureau of Narcotics",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Commodity Credit Corporation",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Export-Import Bank",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Institutes of Health",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Selective Service",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Reserve and National Guard",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Manpower Training and Development Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Youth Employment Opportunities Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Reciprocal Trade Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Trade Expansion Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Federal Pay Reform Bill",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Emancipation Proclamation",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "UN Bond Issue",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Food for Peace Program",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 22
+    },
+    {
+      "name": "Communism",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Nuclear Deterrence",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Iron Curtain",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Cold War",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Democracy",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Polaris submarines",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Minuteman missiles",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Urban Affairs and Housing",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Rural Electrification Administration",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Vice President's Committee on Equal Employment Opportunity",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Plans for Progress",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "International Communications Satellite System",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Dominican Republic",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Congo",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Laos",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Vietnam",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "United Kingdom",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Red China",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Berlin",
+      "type": "city",
+      "mentions": 4
+    },
+    {
+      "name": "Latin American Republics",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "The Kremlin",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "West Berlin",
+      "type": "region",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "For our Nation is commissioned by history to be either an observer of freedom's failure or the cause of its success.",
+      "startIndex": 892,
+      "endIndex": 1010,
+      "significance": "This early framing sentence encapsulates Kennedy's entire Cold War theology — America not as a passive actor but as a providential agent assigned a historical mission. It establishes the moral stakes that justify the massive domestic and international agenda that follows, and reflects the idealism characteristic of the New Frontier rhetoric."
+    },
+    {
+      "text": "We can welcome diversity--the Communists cannot. For we offer a world of choice--they offer the world of coercion.",
+      "startIndex": 14820,
+      "endIndex": 14935,
+      "significance": "A crisp rhetorical crystallization of Kennedy's ideological argument, reducing the Cold War to a choice between pluralism and totalitarianism. This passage elevates the competition beyond military or economic terms into a philosophical contest — one of Kennedy's most effective Cold War formulations, encapsulating the New Frontier's intellectual approach to anti-communism."
+    },
+    {
+      "text": "The systematic aggression now bleeding that country is not a 'war of liberation'--for Viet-Nam is already free. It is a war of attempted subjugation--and it will be resisted.",
+      "startIndex": 22950,
+      "endIndex": 23120,
+      "significance": "A historically significant passage representing one of the clearest early presidential framings of U.S. involvement in Vietnam. Kennedy explicitly rejects the Communist rhetorical framing of 'wars of liberation,' signaling American commitment to resistance. Read retrospectively, it marks a rhetorical Rubicon that would bind subsequent presidents."
+    },
+    {
+      "text": "But peace in space will help us naught once peace on earth is gone.",
+      "startIndex": 21400,
+      "endIndex": 21468,
+      "significance": "A pivotal tonal shift within the space section — Kennedy pivots from the optimism of the space program to the existential urgency of disarmament. The aphoristic compression is characteristic of Kennedy's speechwriting style and links the space race to the broader arms race anxiety."
+    },
+    {
+      "text": "\"Civilization,\" said H. G. Wells, \"is a race between education and catastrophe.\" It is up to you in this Congress to determine the winner of that race.",
+      "startIndex": 12900,
+      "endIndex": 13052,
+      "significance": "Kennedy's invocation of Wells here is more than ornamentation — it connects the legislation he proposes to a civilizational argument. The framing also subtly shifts moral responsibility to Congress, a rhetorical pressure tactic. The Wells quote becomes a microcosm of Kennedy's broader method of elevating policy disputes into philosophical imperatives."
+    },
+    {
+      "text": "It is the fate of this generation--of you in the Congress and of me as President--to live with a struggle we did not start, in a world we did not make.",
+      "startIndex": 27800,
+      "endIndex": 27952,
+      "significance": "The peroration's central formulation, echoing classical Thucydidean notions of generational fate. Kennedy transforms the burden of Cold War leadership into a kind of noble inheritance, closing the speech on a note of somber pride rather than triumphalism. It is one of the most evocative closing passages in mid-twentieth century SOTU history."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Tribute and Civic Partnership — Death of Rayburn and Constitutional Framing",
+      "sentiment": -0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Economic Recovery Narrative — From Recession Valley to Growth, with Caveats",
+      "sentiment": 0.45,
+      "intensity": 0.55
+    },
+    {
+      "section": "Domestic Program Advocacy — Cities, Agriculture, Civil Rights, Health, Education",
+      "sentiment": 0.4,
+      "intensity": 0.65
+    },
+    {
+      "section": "Transition to Foreign Policy — Freedom as America's Commission to History",
+      "sentiment": 0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Military Strength and Nuclear Posture — Factual Inventory of Defense Buildup",
+      "sentiment": 0.1,
+      "intensity": 0.55
+    },
+    {
+      "section": "United Nations Defense and Space Program — Idealism and Multilateral Cooperation",
+      "sentiment": 0.35,
+      "intensity": 0.6
+    },
+    {
+      "section": "Vietnam, Laos, and Communist Aggression — Grave Warning and Commitment",
+      "sentiment": -0.35,
+      "intensity": 0.75
+    },
+    {
+      "section": "Trade Expansion and the Common Market — Urgency, Economic Stakes, and Congressional Challenge",
+      "sentiment": 0.2,
+      "intensity": 0.8
+    },
+    {
+      "section": "Disarmament and Nuclear Existential Threat — Dark Warning on Human Survival",
+      "sentiment": -0.55,
+      "intensity": 0.85
+    },
+    {
+      "section": "Peroration — Generational Destiny, Cold War Burden, and Appeal to Providence",
+      "sentiment": 0.25,
+      "intensity": 0.9
+    }
+  ],
+  "commitments": [
+    "Submit the Manpower Training and Development Act to address workers displaced by automation",
+    "Submit the Youth Employment Opportunities Act to address one million young Americans out of school and out of work",
+    "Propose an 8 percent tax credit for investment in machinery and equipment combined with revised depreciation allowances",
+    "Seek presidential standby authority to adjust personal income tax rates downward to counter economic decline",
+    "Seek presidential standby authority to accelerate federal capital improvement programs upon rising unemployment",
+    "Permanently strengthen the unemployment compensation system",
+    "Submit a balanced federal budget for fiscal year 1963",
+    "Submit a Federal Pay Reform bill to align classified and postal employee wages with private sector comparables",
+    "Propose a new Department of Urban Affairs and Housing",
+    "Submit a new comprehensive farm program tailored to long-range needs of the 1960s",
+    "Propose a new long-range conservation and recreation program including expansion of national parks and wilderness areas",
+    "Recommend a new public welfare program emphasizing services, rehabilitation, and training over prolonged dependency",
+    "Submit legislation to aid medical and dental colleges and provide scholarships and new National Institutes of Health",
+    "Propose a mass immunization program targeting virtual elimination of polio, diphtheria, whooping cough, and tetanus",
+    "Recommend improvements in Food and Drug laws including stronger inspection standards and anti-narcotic provisions",
+    "Urge enactment of health insurance for the elderly under the Social Security system",
+    "Submit bills for Federal aid to public school construction and teachers' salaries",
+    "Recommend plans for a massive attack on adult illiteracy",
+    "Submit legislation to provide Federal loans for college academic facilities and federally financed scholarships",
+    "Propose a special long-term Alliance for Progress fund of $3 billion",
+    "Send Congress a new five-year Trade Expansion Act permitting gradual tariff elimination and reductions up to 50 percent",
+    "Send Congress a measure to govern financing and operation of an International Communications Satellite system",
+    "Urge Congressional approval of U.S. participation in the UN Bond issue",
+    "Urge Federal incentives for construction of public fallout shelters in schools, hospitals, and similar centers",
+    "Continue stepped-up efforts to safeguard the dollar and restore balance of payments equilibrium",
+    "Persist in efforts to break the logjam on disarmament and nuclear testing until the rule of law replaces force"
+  ],
+  "problemsIdentified": [
+    "Persistent unemployment despite recovery, with automation displacing workers whose skills are obsolete",
+    "Twenty-six million young Americans entering the labor market in the decade with inadequate training and job opportunities",
+    "Three recessions in seven years revealing structural vulnerability of the American economy without adequate anti-recession safeguards",
+    "Inflation threatening to follow in the shadow of economic growth, undermining price stability",
+    "The postal system running a deficit requiring a rate increase",
+    "Urban decay, congestion, organized crime, youth delinquency, air pollution, and deteriorating mass transit",
+    "One billion dollars per year in CCC carrying charges under an outdated patchwork farm law that fails to halt rural poverty",
+    "Civil rights denials through arbitrary literacy tests and poll taxes blocking voting rights",
+    "Critical shortage of doctors and dentists nationally",
+    "Elderly Americans facing long illnesses, high medical bills, inadequate private insurance, and insufficient income",
+    "Eight million adult Americans classified as functionally illiterate",
+    "Nearly half of able high school graduates unable to attend college due to cost or lack of facilities",
+    "College enrollment doubling within ten years with costs skyrocketing to an average $1,650 per year",
+    "A serious deficit in UN special assessments caused by members refusing to pay their share while retaining voting rights",
+    "The ongoing threat to West Berlin and the freedom of its two million citizens from Soviet pressure",
+    "Communist aggression in Vietnam characterized by increasing terror tactics against a free nation",
+    "The unresolved question of a workable formula for supervising Laotian independence",
+    "The United States balance of payments deficit and gold outflow threatening economic growth and foreign commitments",
+    "The European Common Market's high external tariff walls threatening to cut off American exports and relocate American jobs",
+    "The impending expiration of the Reciprocal Trade Act without an adequate replacement",
+    "The vast global resources increasingly devoted to means of destroying rather than enriching human life",
+    "The arms race and the absence of progress on disarmament and nuclear test limitations threatening human survival",
+    "Farm surpluses at risk of piling up without access to European markets, threatening agricultural sectors nationwide",
+    "Communist economic offensive advancing at growth rates double that of the United States"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.45,
+    "international": 0.55
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Latin America",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Western Europe",
+      "type": "region"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "West Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Congo",
+      "type": "country"
+    },
+    {
+      "name": "Laos",
+      "type": "country"
+    },
+    {
+      "name": "Viet-Nam",
+      "type": "country"
+    },
+    {
+      "name": "Dominican Republic",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Eastern Europe",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the Moon",
+      "type": "region"
+    },
+    {
+      "name": "outer space",
+      "type": "region"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "the Americas",
+      "type": "region"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Middle West",
+      "type": "region"
+    },
+    {
+      "name": "the South",
+      "type": "region"
+    },
+    {
+      "name": "United Kingdom",
+      "type": "country"
+    }
+  ]
+}

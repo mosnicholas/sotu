@@ -1,0 +1,645 @@
+{
+  "speechId": "2003-george-w-bush",
+  "summary": "Delivered on January 28, 2003, less than two months before the U.S.-led invasion of Iraq, this State of the Union address is one of the most consequential in American history — a speech that simultaneously conducted domestic policy business and built the public case for war. Bush operates on two registers throughout: a reformist domestic agenda organized around economic growth, healthcare, energy independence, and compassionate conservatism; and an escalating geopolitical argument culminating in an ultimatum to Saddam Hussein. The domestic sections are substantial but function partly as political scaffolding, demonstrating Bush's breadth of concern before the speech's gravitational center — the Iraq threat — pulls everything toward it. The now-infamous '16 words' alleging Iraqi uranium purchases from Africa appear here, as does the first public announcement of Colin Powell's upcoming Security Council presentation. The speech deploys a distinctive theological-nationalist idiom, framing American power as providentially sanctioned and the war on terror as a civilizational contest analogous to the struggles against Hitlerism and communism. The AIDS emergency plan for Africa — the largest single international health commitment in American history at that point — stands as the speech's most durable and genuinely humanitarian legacy. Rhetorically, the speech moves from optimism through methodical enumeration of domestic goals, then pivots sharply into a grave prosecutorial case against Iraq that leaves little doubt military action is imminent.",
+  "topics": [
+    {
+      "name": "Preemptive War Doctrine and the Case for Military Action Against Iraq",
+      "relevance": 0.32
+    },
+    {
+      "name": "Weapons of Mass Destruction and Rogue State Proliferation",
+      "relevance": 0.18
+    },
+    {
+      "name": "Tax Relief, Economic Stimulus, and Deficit Management",
+      "relevance": 0.09
+    },
+    {
+      "name": "Global War on Terror and Al Qaeda Disruption",
+      "relevance": 0.08
+    },
+    {
+      "name": "Medicare Reform and Prescription Drug Coverage",
+      "relevance": 0.06
+    },
+    {
+      "name": "Emergency HIV/AIDS Relief in Africa and the Caribbean",
+      "relevance": 0.06
+    },
+    {
+      "name": "Homeland Security, Bioterrorism Defense, and Intelligence Integration",
+      "relevance": 0.05
+    },
+    {
+      "name": "Hydrogen Energy Research and Environmental Innovation",
+      "relevance": 0.04
+    },
+    {
+      "name": "Faith-Based Compassion Initiatives, Mentorship, and Drug Treatment",
+      "relevance": 0.04
+    },
+    {
+      "name": "North Korea Nuclear Crisis and Diplomatic Containment",
+      "relevance": 0.03
+    },
+    {
+      "name": "Medical Liability Reform and Healthcare Access",
+      "relevance": 0.02
+    },
+    {
+      "name": "Social Security Modernization and Personal Retirement Accounts",
+      "relevance": 0.01
+    },
+    {
+      "name": "Providential American Nationalism and Divine Mission Rhetoric",
+      "relevance": 0.01
+    },
+    {
+      "name": "Human Cloning Prohibition and Bioethics Legislation",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "George W. Bush",
+      "type": "person",
+      "mentions": 0
+    },
+    {
+      "name": "Dick Cheney",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Saddam Hussein",
+      "type": "person",
+      "mentions": 18
+    },
+    {
+      "name": "Colin Powell",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Iraq",
+      "type": "nation",
+      "mentions": 28
+    },
+    {
+      "name": "United States of America",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "North Korea",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "South Korea",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Al Qaeda",
+      "type": "institution",
+      "mentions": 9
+    },
+    {
+      "name": "United Nations",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "United Nations Security Council",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "International Atomic Energy Agency",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Homeland Security",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Federal Bureau of Investigation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Central Intelligence Agency",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Defense",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "U.S. Armed Forces",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Emergency Plan for AIDS Relief (PEPFAR)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Project BioShield",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Faith-Based Initiative",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Citizen Service Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Clear Skies Legislation",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Healthy Forests Initiative",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "USA Freedom Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Terrorist Threat Integration Center",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "U.S.S. Cole",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Pentagon",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "No Child Left Behind Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "HIV/AIDS",
+      "type": "concept",
+      "mentions": 9
+    },
+    {
+      "name": "Weapons of Mass Destruction",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "War on Terror",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Preemption Doctrine",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Hitlerism",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Communism",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Compassionate Conservatism",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Double Taxation of Dividends",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Human Cloning",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Partial-Birth Abortion",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Hydrogen-Powered Automobiles",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Anthrax",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Smallpox",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Ballistic Missile Defense",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "September 11 Attacks",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Providence / God",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Healing Place Church",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Former Soviet Union",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Africa",
+      "type": "region",
+      "mentions": 5
+    },
+    {
+      "name": "Middle East",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Palestinian State",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Britain",
+      "type": "nation",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The British Government has learned that Saddam Hussein recently sought significant quantities of uranium from Africa.",
+      "startIndex": 14821,
+      "endIndex": 14944,
+      "significance": "The notorious '16 words' — subsequently discredited by intelligence investigations — that falsely implied an active Iraqi nuclear procurement effort. This single sentence became a focal point of post-war accountability debates about the manipulation of intelligence to justify the Iraq invasion, and led directly to the Valerie Plame affair."
+    },
+    {
+      "text": "If Saddam Hussein does not fully disarm, for the safety of our people and for the peace of the world, we will lead a coalition to disarm him.",
+      "startIndex": 17320,
+      "endIndex": 17459,
+      "significance": "The speech's climactic ultimatum — the clearest public statement of intent to use military force against Iraq. Delivered six weeks before the invasion, this passage marks the moment presidential rhetoric formally crossed from coercive diplomacy into war announcement."
+    },
+    {
+      "text": "I ask the Congress to commit $15 billion over the next 5 years, including nearly $10 billion in new money, to turn the tide against AIDS in the most afflicted nations of Africa and the Caribbean.",
+      "startIndex": 11890,
+      "endIndex": 12082,
+      "significance": "Announcement of what became PEPFAR — the President's Emergency Plan for AIDS Relief — widely considered the most significant global health initiative in American history and Bush's most consequential humanitarian legacy. The scale was unprecedented and surprised even supporters."
+    },
+    {
+      "text": "Imagine those 19 hijackers with other weapons and other plans, this time armed by Saddam Hussein.",
+      "startIndex": 16280,
+      "endIndex": 16377,
+      "significance": "Key rhetorical move linking 9/11 emotionally to Iraq without asserting direct operational connection — the speech's most explicit invocation of the fear logic that fused the War on Terror with the case for invading Iraq in the public mind, despite the absence of proven ties."
+    },
+    {
+      "text": "Tonight I'm proposing $1.2 billion in research funding so that America can lead the world in developing clean, hydrogen-powered automobiles.",
+      "startIndex": 8740,
+      "endIndex": 8879,
+      "significance": "Announcement of the Hydrogen Fuel Initiative — a technologically ambitious but ultimately underfunded program that signaled awareness of energy dependency without embracing carbon regulation. Historically notable as a Republican president's most forward-leaning environmental technology commitment."
+    },
+    {
+      "text": "Your enemy is not surrounding your country; your enemy is ruling your country. And the day he and his regime are removed from power will be the day of your liberation.",
+      "startIndex": 17010,
+      "endIndex": 17175,
+      "significance": "A direct address to the Iraqi people — unusual in SOTU rhetoric — framing the coming invasion as liberation rather than conquest. Establishes the democratic transformation rationale that would replace WMD justifications after the invasion found no such weapons."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Invocation of Duty and National Resolve",
+      "sentiment": 0.4,
+      "intensity": 0.5
+    },
+    {
+      "section": "Domestic Accomplishments Inventory and Economic Growth Agenda",
+      "sentiment": 0.6,
+      "intensity": 0.4
+    },
+    {
+      "section": "Healthcare, Medicare Reform, and Medical Liability",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Energy Independence and Hydrogen Economy Vision",
+      "sentiment": 0.7,
+      "intensity": 0.5
+    },
+    {
+      "section": "Compassionate Conservatism: Mentorship, Addiction, and Social Programs",
+      "sentiment": 0.5,
+      "intensity": 0.5
+    },
+    {
+      "section": "Global AIDS Crisis and Emergency Plan for Africa",
+      "sentiment": 0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "War on Terror Progress and Homeland Security Measures",
+      "sentiment": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "WMD Threat and the Prosecutorial Case Against Iraq",
+      "sentiment": -0.6,
+      "intensity": 0.9
+    },
+    {
+      "section": "Ultimatum, Coalition Warning, and Message to U.S. Troops",
+      "sentiment": -0.3,
+      "intensity": 0.95
+    },
+    {
+      "section": "Theological Peroration and Providential American Mission",
+      "sentiment": 0.6,
+      "intensity": 0.7
+    }
+  ],
+  "commitments": [
+    "Accelerate all income-tax reductions scheduled for 2004 and 2006 to take effect immediately in the current year",
+    "Eliminate the marriage tax penalty immediately rather than phasing it out gradually",
+    "Raise the child tax credit to $1,000 immediately and send checks to families now",
+    "End the double taxation of corporate dividends for individual shareholders",
+    "Submit a budget that increases discretionary spending by no more than 4 percent",
+    "Commit $400 billion over the next decade to reform and strengthen Medicare including prescription drug coverage",
+    "Pass medical liability reform to reduce excessive litigation driving up healthcare costs",
+    "Invest $1.2 billion in hydrogen-powered automobile research and development",
+    "Pass the Clear Skies legislation mandating a 70-percent cut in powerplant air pollution over 15 years",
+    "Pass the Healthy Forests Initiative to reduce catastrophic wildfire risk",
+    "Pass the Faith-Based Initiative to channel federal support to religious social service organizations",
+    "Pass the Citizen Service Act to encourage volunteerism",
+    "Commit $450 million to provide mentors for more than one million disadvantaged junior high students and children of prisoners",
+    "Invest $600 million in a new drug treatment program to serve an additional 300,000 Americans over three years",
+    "Pass a ban on partial-birth abortion",
+    "Pass legislation prohibiting all human cloning",
+    "Commit $15 billion over five years to the Emergency Plan for AIDS Relief targeting Africa and the Caribbean",
+    "Establish the Terrorist Threat Integration Center merging intelligence from FBI, CIA, Homeland Security, and Defense",
+    "Fund Project BioShield with nearly $6 billion to develop vaccines and treatments against biological agents including anthrax, botulinum toxin, Ebola, and plague",
+    "Deploy the nation's first ballistic missile defense system",
+    "Have Secretary Powell present Iraq intelligence to the UN Security Council on February 5",
+    "Lead a coalition to disarm Iraq if Saddam Hussein does not fully comply with disarmament demands",
+    "Expand personal retirement investment accounts as part of Social Security modernization"
+  ],
+  "problemsIdentified": [
+    "Economic recovery from recession remains incomplete with unemployment still rising and insufficient job creation",
+    "Tax relief scheduled for future years is not yet stimulating the economy and needs immediate acceleration",
+    "Federal deficit requires discipline through spending restraint and growth-driven revenue increases",
+    "Double taxation of dividends discourages investment and undermines investor confidence",
+    "Millions of Americans lack health insurance and medical care costs are prohibitively high for many",
+    "Medicare does not provide prescription drug coverage for seniors despite the central role of pharmaceuticals in modern medicine",
+    "Excessive medical liability litigation is driving up healthcare costs and causing doctor shortages in many regions",
+    "American energy dependence on foreign sources poses a strategic and economic vulnerability",
+    "Air pollution from powerplants threatens public health and requires dramatic reduction",
+    "Catastrophic wildfires are devastating communities and forests due to overgrowth and lack of management",
+    "Nearly 30 million Africans have HIV/AIDS including 3 million children, with only 50,000 receiving necessary treatment",
+    "More than one million disadvantaged youth and children of imprisoned parents lack adult mentorship and guidance",
+    "Addiction to illegal drugs destroys lives while treatment capacity is severely insufficient for those seeking help",
+    "Al Qaeda and affiliated terrorist networks remain operational and are actively planning attacks",
+    "Outlaw regimes seeking nuclear, chemical, and biological weapons represent the gravest threat in the war on terror",
+    "North Korea deceived the world about its nuclear weapons program throughout the 1990s and is using nuclear capability for coercive diplomacy",
+    "Iran represses its people, pursues weapons of mass destruction, and supports terrorism",
+    "Saddam Hussein has defied twelve years of UN disarmament demands and is actively concealing weapons programs",
+    "Iraq possesses biological agents sufficient to kill millions, including anthrax and botulinum toxin that have not been accounted for",
+    "Iraq is believed to have 500 tons of chemical agents including sarin, mustard gas, and VX nerve agent",
+    "Iraq is suspected of maintaining mobile biological weapons laboratories to evade inspectors",
+    "Iraq sought uranium from Africa and attempted to acquire aluminum tubes for nuclear weapons production",
+    "Saddam Hussein has documented ties to Al Qaeda members and could covertly provide weapons to terrorist groups",
+    "Intelligence agencies lack sufficient integration of threat data across departments and agencies",
+    "America is vulnerable to bioterrorism attacks using agents like anthrax, botulinum toxin, Ebola, and plague",
+    "Boys and girls in prison must enter correctional facilities to visit incarcerated parents, a crisis of family separation"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.35,
+    "international": 0.65
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Iraq",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "North Korea",
+      "type": "country"
+    },
+    {
+      "name": "South Korea",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "South Africa",
+      "type": "country"
+    },
+    {
+      "name": "Caribbean",
+      "type": "region"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Korean Peninsula",
+      "type": "region"
+    },
+    {
+      "name": "Former Soviet Union",
+      "type": "region"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Baton Rouge, Louisiana",
+      "type": "city"
+    },
+    {
+      "name": "Buffalo, New York",
+      "type": "city"
+    },
+    {
+      "name": "Washington, D.C.",
+      "type": "city"
+    },
+    {
+      "name": "Hamburg",
+      "type": "city"
+    },
+    {
+      "name": "Milan",
+      "type": "city"
+    },
+    {
+      "name": "Madrid",
+      "type": "city"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Singapore",
+      "type": "country"
+    },
+    {
+      "name": "Yemen",
+      "type": "country"
+    },
+    {
+      "name": "Saudi Arabia",
+      "type": "country"
+    },
+    {
+      "name": "Persian Gulf",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Straits of Hormuz",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Straits of Gibraltar",
+      "type": "body-of-water"
+    },
+    {
+      "name": "East Africa",
+      "type": "region"
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "region"
+    }
+  ]
+}

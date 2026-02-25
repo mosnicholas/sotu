@@ -1,0 +1,595 @@
+{
+  "speechId": "1942-franklin-d-roosevelt",
+  "summary": "Delivered on January 6, 1942, less than a month after the Japanese attack on Pearl Harbor, Roosevelt's 1942 State of the Union is a wartime mobilization address of extraordinary urgency and moral clarity. Speaking to a nation that had just been thrust into global conflict, Roosevelt accomplishes several interlocking tasks: he contextualizes Pearl Harbor within a decades-long pattern of Axis aggression stretching back to the 1890s; he announces staggering and specific production targets for planes, tanks, guns, and ships; he articulates the war as a civilizational struggle between democratic freedom and fascist tyranny; and he builds the rhetorical architecture for the United Nations alliance. What makes this speech distinctive is its dual register — simultaneously a hard-nosed industrial procurement directive and a profound moral sermon. Roosevelt frames the war not merely as a response to attack but as a fight for the Four Freedoms and for the dignity of humanity itself. The speech is also notable for its frank admission of early setbacks — Wake Island, the Philippines — combined with defiant confidence. Unlike many wartime addresses that paper over difficulty, Roosevelt demands that Americans face 'a hard war, a long war, a bloody war' with clear eyes. The closing invocation of Genesis and the equality of all men before God elevates the conflict into a contest between divine and pagan orders, making this one of the most theologically charged SOTU addresses in American history.",
+  "topics": [
+    {
+      "name": "Axis Imperial Aggression and Historical Pattern of Conquest",
+      "relevance": 0.82
+    },
+    {
+      "name": "Wartime Industrial Mobilization and Armaments Production Targets",
+      "relevance": 0.9
+    },
+    {
+      "name": "United Nations Alliance Formation and Coalition Warfare Strategy",
+      "relevance": 0.75
+    },
+    {
+      "name": "Pearl Harbor and the Pacific Theater of War",
+      "relevance": 0.65
+    },
+    {
+      "name": "Democratic Freedom vs. Fascist Tyranny as Civilizational Conflict",
+      "relevance": 0.78
+    },
+    {
+      "name": "Wartime Finance, Taxation, and Civilian Economic Sacrifice",
+      "relevance": 0.45
+    },
+    {
+      "name": "Labor and the Workforce in War Production",
+      "relevance": 0.4
+    },
+    {
+      "name": "Global Military Deployment and Offensive War Strategy",
+      "relevance": 0.55
+    },
+    {
+      "name": "Guarding Against Complacency, Defeatism, and Enemy Propaganda",
+      "relevance": 0.5
+    },
+    {
+      "name": "Religious and Moral Foundations of the Allied War Cause",
+      "relevance": 0.6
+    },
+    {
+      "name": "Post-War Peace, Security, and International Order",
+      "relevance": 0.35
+    },
+    {
+      "name": "Racial Discrimination and National Unity as Wartime Vulnerabilities",
+      "relevance": 0.3
+    },
+    {
+      "name": "The Four Freedoms as War Objectives",
+      "relevance": 0.5
+    }
+  ],
+  "entities": [
+    {
+      "name": "Franklin D. Roosevelt",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Adolf Hitler",
+      "type": "person",
+      "mentions": 9
+    },
+    {
+      "name": "Winston Churchill",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 12
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 14
+    },
+    {
+      "name": "Britain / British Commonwealth",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Russia / Soviet Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "United Nations",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Axis Powers",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Berlin-Rome-Tokyo Alliance",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Seventy-seventh Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "United States Marines",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Gestapo",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Nazis / Nazi regime",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Fascists",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Declaration of Solidarity of 26 Nations",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Mein Kampf",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "The Holy Bible",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Book of Genesis",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom of Speech",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom of Religion",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom from Want",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom from Fear",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Four Freedoms",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Democracy",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Liberty / Freedom",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Militarism",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Quislings",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Stars and Stripes",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Pearl Harbor",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Wake Island",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Guam",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Philippine Islands",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Manchuria",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Korea",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Libya",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Tripoli",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Abyssinia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Moscow",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "Washington",
+      "type": "city",
+      "mentions": 3
+    },
+    {
+      "name": "Chungking",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "British Isles",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "God",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "American Labor",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Governments in Exile",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The world is too small to provide adequate \"living room\" for both Hitler and God.",
+      "startIndex": 5420,
+      "endIndex": 5501,
+      "significance": "One of the most rhetorically devastating lines in the speech, inverting Hitler's own Lebensraum ('living room') doctrine against him and casting the war explicitly as a conflict between divine order and Nazi paganism. It crystallizes Roosevelt's strategy of framing WWII as a cosmic moral struggle, not merely a geopolitical contest."
+    },
+    {
+      "text": "Lost ground can always be regained—lost time never. Speed will save lives; speed will save this Nation which is in peril; speed will save our freedom and our civilization.",
+      "startIndex": 8100,
+      "endIndex": 8270,
+      "significance": "A rhythmically powerful mobilization imperative that transforms production urgency into patriotic duty. The anaphoric repetition of 'speed will save' creates a drumbeat cadence characteristic of Roosevelt's fireside-style urgency applied to industrial policy."
+    },
+    {
+      "text": "We must be particularly vigilant against racial discrimination in any of its ugly forms.",
+      "startIndex": 9050,
+      "endIndex": 9137,
+      "significance": "A remarkable and often overlooked passage in which Roosevelt explicitly names racial discrimination as both an internal vulnerability and a weapon of enemy propaganda — an acknowledgment of domestic tension that anticipates later civil rights arguments about the hypocrisy of fighting racism abroad while tolerating it at home."
+    },
+    {
+      "text": "No compromise can end that conflict. There never has been—there never can be—successful compromise between good and evil. Only total victory can reward the champions of tolerance, and decency, and freedom, and faith.",
+      "startIndex": 12800,
+      "endIndex": 13010,
+      "significance": "The speech's moral climax. Roosevelt's rejection of compromise as categorically impossible elevates the war beyond politics into eschatology — a framework that would define American wartime ideology and echo in presidential rhetoric through the Cold War and War on Terror."
+    },
+    {
+      "text": "In this year, 1942, we shall produce 60,000 planes... next year, 1943, we shall produce 125,000 airplanes.",
+      "startIndex": 6800,
+      "endIndex": 6905,
+      "significance": "The specific production targets announced here — planes, tanks, guns, ships — are among the most concrete policy commitments ever made in a State of the Union address, transforming the speech from rhetoric into industrial directive and signaling the full conversion of the American economy to war production."
+    },
+    {
+      "text": "We are fighting today for security, for progress, and for peace, not only for ourselves but for all men, not only for one generation but for all generations.",
+      "startIndex": 11600,
+      "endIndex": 11757,
+      "significance": "Roosevelt explicitly frames the war's aims as universalist and multigenerational, laying the ideological groundwork for a post-war international order — an early articulation of what would become the United Nations and the post-war liberal international framework."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Affirmation of American Spirit and National Unity",
+      "sentiment": 0.7,
+      "intensity": 0.6
+    },
+    {
+      "section": "Historical Indictment of Axis Aggression from 1894 to Pearl Harbor",
+      "sentiment": -0.75,
+      "intensity": 0.75
+    },
+    {
+      "section": "Pearl Harbor's Strategic Failure and Allied Coalition Response",
+      "sentiment": -0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Acknowledgment of Early Defeats and Vow to Retake Lost Territories",
+      "sentiment": -0.4,
+      "intensity": 0.65
+    },
+    {
+      "section": "Announcement of Specific Industrial Production Targets and Economic Mobilization",
+      "sentiment": 0.4,
+      "intensity": 0.85
+    },
+    {
+      "section": "Warning Against Complacency, Defeatism, and Enemy Propaganda",
+      "sentiment": -0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Global Offensive Strategy and Deployment of American Forces",
+      "sentiment": 0.3,
+      "intensity": 0.75
+    },
+    {
+      "section": "Tribute to Allied Nations — Britain, Russia, China, Netherlands",
+      "sentiment": 0.6,
+      "intensity": 0.7
+    },
+    {
+      "section": "Theological and Moral Framing — Democracy vs. Nazi Paganism",
+      "sentiment": 0.5,
+      "intensity": 0.9
+    },
+    {
+      "section": "Closing Declaration of Total Victory as the Only Acceptable End",
+      "sentiment": 0.65,
+      "intensity": 1
+    }
+  ],
+  "commitments": [
+    "Produce 60,000 airplanes in 1942, including 45,000 combat planes, rising to 125,000 airplanes (100,000 combat) in 1943",
+    "Produce 45,000 tanks in 1942, rising to 75,000 tanks in 1943",
+    "Produce 20,000 anti-aircraft guns in 1942, rising to 35,000 in 1943",
+    "Build 6,000,000 deadweight tons of merchant shipping in 1942, rising to 10,000,000 tons in 1943",
+    "Establish and maintain unified command of land, sea, and air forces in the southwestern Pacific theater",
+    "Station American land, air, and sea forces in the British Isles",
+    "Ensure the Stars and Stripes will fly again over Wake Island and Guam",
+    "Ensure the liberation of the Philippine people from Japanese imperialism",
+    "Supply weapons to patriot resistance fighters in Axis-occupied nations",
+    "Carry offensive military action to the enemy on his own home grounds",
+    "Deploy American armed forces at any place in the world where engaging enemy forces is advisable",
+    "Issue a directive to government departments and agencies to immediately increase all production rates",
+    "Maintain coordinated military planning and consultation among all United Nations military staffs",
+    "Pursue not only victory in the war but maintenance of a secure peace afterward"
+  ],
+  "problemsIdentified": [
+    "The Japanese attack on Pearl Harbor as part of a deliberate strategic plan to stun and disorient the United States",
+    "Decades-long pattern of Axis imperial conquest — Japan since 1894, Italy in Libya and Abyssinia, Germany since before 1933",
+    "The Berlin-Rome-Tokyo Alliance's coordinated plan for global domination including conquest of the United States",
+    "Failure to relieve the defenders of Wake Island due to insufficient forces",
+    "Inability to reinforce the Philippine Islands with sufficient troops and ships",
+    "Current production levels dangerously insufficient to achieve overwhelming superiority over Axis powers",
+    "The risk of complacency among the American people regarding the enemy's strength",
+    "The danger of defeatism, identified as a primary weapon of Hitler's propaganda apparatus",
+    "Racial discrimination within the United States as a vulnerability that enemy propaganda can exploit",
+    "Enemy attempts to divide the United Nations alliance through falsehood and rumor-mongering",
+    "The diversion of American industrial and military strength to the Pacific at the expense of the broader war effort — the precise Japanese strategic objective",
+    "The war costing far more than current national defense spending of 15 percent of national income",
+    "The risk of fighting isolated, uncoordinated national wars rather than a unified allied strategy",
+    "Nazi plan to enforce a new German pagan religion globally, displacing the Bible and Christian civilization",
+    "The post-WWI peace settlement as an inadequate model — a world not worth returning to"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.3,
+    "international": 0.7
+  },
+  "geographicReferences": [
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pearl Harbor",
+      "type": "region"
+    },
+    {
+      "name": "Wake Island",
+      "type": "region"
+    },
+    {
+      "name": "Guam",
+      "type": "territory"
+    },
+    {
+      "name": "Philippine Islands",
+      "type": "territory"
+    },
+    {
+      "name": "Far East",
+      "type": "region"
+    },
+    {
+      "name": "North America",
+      "type": "continent"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Korea",
+      "type": "country"
+    },
+    {
+      "name": "Manchuria",
+      "type": "region"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Libya",
+      "type": "country"
+    },
+    {
+      "name": "Tripoli",
+      "type": "city"
+    },
+    {
+      "name": "Abyssinia",
+      "type": "country"
+    },
+    {
+      "name": "North Africa",
+      "type": "region"
+    },
+    {
+      "name": "Egypt",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Rome",
+      "type": "city"
+    },
+    {
+      "name": "Tokyo",
+      "type": "city"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Moscow",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Chungking",
+      "type": "city"
+    },
+    {
+      "name": "British Isles",
+      "type": "region"
+    },
+    {
+      "name": "Britain",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "London",
+      "type": "city"
+    },
+    {
+      "name": "Americas",
+      "type": "region"
+    },
+    {
+      "name": "Southwestern Pacific",
+      "type": "region"
+    },
+    {
+      "name": "Western coasts of North, Central, and South America",
+      "type": "region"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "speechId": "1901-theodore-roosevelt",
+  "summary": "Theodore Roosevelt's First Annual Message arrives under extraordinary circumstances: he is delivering it as an accidental president, having ascended to office following the assassination of William McKinley by anarchist Leon Czolgosz only weeks earlier. The speech is thus simultaneously a eulogy, a policy manifesto, and an assertion of governing legitimacy. Roosevelt opens with a prolonged and deeply personal tribute to McKinley, then pivots to a fierce condemnation of anarchism — using the assassination as both political launching pad and genuine moral argument — before ranging across an enormously broad legislative agenda. The speech is distinctive for its sheer scope and ideological ambition: Roosevelt introduces the core themes of his presidency — trust regulation, conservation, labor protections, naval expansion, imperial administration — all in a single address. He advances the case for federal supervision of corporations doing interstate business, calls for the creation of a Department of Commerce and Labor, advocates federal irrigation projects in the arid West, demands aggressive expansion of the Navy, and articulates an early version of his stewardship philosophy of government. The speech is remarkable for its intellectual seriousness, its willingness to argue multiple sides of complex questions (especially on trusts), and for marking the decisive opening of the Progressive Era in presidential rhetoric.",
+  "topics": [
+    {
+      "name": "McKinley Assassination, Mourning, and Presidential Martyrdom",
+      "relevance": 0.12
+    },
+    {
+      "name": "Anarchism as Criminal Threat and Call for Anti-Anarchist Legislation",
+      "relevance": 0.1
+    },
+    {
+      "name": "Federal Regulation and Supervision of Industrial Corporations and Trusts",
+      "relevance": 0.11
+    },
+    {
+      "name": "Corporate Publicity and Transparency as a Regulatory Tool",
+      "relevance": 0.05
+    },
+    {
+      "name": "Labor Welfare, Wage-Worker Protections, and the Eight-Hour Law",
+      "relevance": 0.06
+    },
+    {
+      "name": "Immigration Reform: Exclusion of Anarchists, Educational and Economic Tests",
+      "relevance": 0.05
+    },
+    {
+      "name": "Tariff Stability and Reciprocity Trade Policy",
+      "relevance": 0.05
+    },
+    {
+      "name": "Merchant Marine Decline and the Case for American Shipping Restoration",
+      "relevance": 0.03
+    },
+    {
+      "name": "Forest Conservation, Water Rights, and Federal Resource Management",
+      "relevance": 0.08
+    },
+    {
+      "name": "Federal Irrigation and Reclamation of Arid Western Lands",
+      "relevance": 0.07
+    },
+    {
+      "name": "Naval Expansion, Training, and the Logic of Peacetime Preparedness",
+      "relevance": 0.08
+    },
+    {
+      "name": "Army Reorganization, Military Efficiency, and the General Staff",
+      "relevance": 0.05
+    },
+    {
+      "name": "Philippine Colonial Administration and the Path to Self-Government",
+      "relevance": 0.07
+    },
+    {
+      "name": "Monroe Doctrine, Western Hemisphere Sovereignty, and the Open Door in Asia",
+      "relevance": 0.04
+    },
+    {
+      "name": "Isthmian Canal Construction and Strategic Maritime Infrastructure",
+      "relevance": 0.04
+    },
+    {
+      "name": "China Policy, Boxer Uprising Settlement, and Commercial Open Door",
+      "relevance": 0.04
+    },
+    {
+      "name": "Indian Policy: Allotment, Assimilation, and Tribal Dissolution",
+      "relevance": 0.03
+    },
+    {
+      "name": "Civil Service Merit System and Anti-Patronage Reform",
+      "relevance": 0.03
+    },
+    {
+      "name": "National Prosperity, Industrial Growth, and the Limits of Legislation",
+      "relevance": 0.04
+    },
+    {
+      "name": "Cuba, Puerto Rico, and Hawaii as Sites of American Colonial Governance",
+      "relevance": 0.03
+    }
+  ],
+  "entities": [
+    {
+      "name": "William McKinley",
+      "type": "person",
+      "mentions": 22
+    },
+    {
+      "name": "Theodore Roosevelt",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Abraham Lincoln",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "James A. Garfield",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Leon Czolgosz",
+      "type": "person",
+      "mentions": 0
+    },
+    {
+      "name": "William Howard Taft",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "William Woodville Rockhill",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Queen Victoria",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Empress Dowager Frederick of Germany",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "President Monroe",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "King Humbert of Italy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Alcibiades",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Hamilcar",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Tromp",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Blake",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 38
+    },
+    {
+      "name": "The Senate",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "The Navy",
+      "type": "institution",
+      "mentions": 28
+    },
+    {
+      "name": "The Army",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Bureau of Forestry",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "United States Geological Survey",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of Commerce and Industries",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Naval Academy (Annapolis)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "West Point",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Smithsonian Institution",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Library of Congress",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "National Zoological Park",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Census Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Museum",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "General Board (Navy)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Guard",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Naval Militia",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Interstate Commerce Act",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "General Allotment Act (Dawes Act)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Clayton-Bulwer Treaty",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of March 14, 1900 (Gold Standard Act)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Chinese Exclusion Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "National Banking Law",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Army Reorganization Act (1901)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Hague Peace Conference",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Pan-American Exposition at Buffalo",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Pan-American Congress",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "St. Louis Exposition",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Charleston Exposition",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Anarchism",
+      "type": "concept",
+      "mentions": 28
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Open Door Policy",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Merit System (Civil Service)",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Trusts (industrial combinations)",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "Protectionism (tariff as protection)",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Reciprocity (trade)",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Forest Conservation",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "Irrigation and Reclamation",
+      "type": "concept",
+      "mentions": 15
+    },
+    {
+      "name": "Self-Government (Filipino capacity for)",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "American Exceptionalism",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Naval Preparedness as Peace Insurance",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "The Union (Civil War legacy)",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 16
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Germany",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Italy",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Philippines",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Hawaii",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Massachusetts",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Macabebes",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Weil and La Abra Awards",
+      "type": "legislation",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "There is a widespread conviction in the minds of the American people that the great corporations known as trusts are in certain of their features and tendencies hurtful to the general welfare...combination and concentration should be, not prohibited, but supervised and within reasonable limits controlled; and in my judgment this conviction is right.",
+      "startIndex": 14200,
+      "endIndex": 14580,
+      "significance": "This is Roosevelt's foundational statement of Progressive Era trust policy — the doctrine that corporate combination is not inherently evil but must be regulated in the public interest. It marks a decisive break from both laissez-faire conservatism and radical trust-busting, defining the regulatory middle ground that would characterize his entire presidency and shape American political economy for decades."
+    },
+    {
+      "text": "The first essential in determining how to deal with the great industrial combinations is knowledge of the facts--publicity. In the interest of the public, the Government should have the right to inspect and examine the workings of the great corporations engaged in interstate business.",
+      "startIndex": 15100,
+      "endIndex": 15380,
+      "significance": "Roosevelt's declaration that 'publicity' — mandatory corporate disclosure and government inspection — is the foundational remedy for trust abuse. This anticipates the Bureau of Corporations (1903) and prefigures modern securities regulation. It is one of the most consequential policy proposals in this speech."
+    },
+    {
+      "text": "The forest and water problems are perhaps the most vital internal questions of the United States.",
+      "startIndex": 23800,
+      "endIndex": 23900,
+      "significance": "A remarkably early and explicit elevation of conservation to the top of the domestic agenda. This statement, in Roosevelt's very first presidential message, signals the conservationist revolution he would pursue through the Newlands Reclamation Act (1902), the creation of the Forest Service, and vast expansions of federal land reserves."
+    },
+    {
+      "text": "Anarchy is a crime against the whole human race; and all mankind should band against the anarchist. His crime should be made an offense against the law of nations, like piracy and that form of man-stealing known as the slave trade.",
+      "startIndex": 5800,
+      "endIndex": 6020,
+      "significance": "Roosevelt's call to internationalize the suppression of anarchism by treating it as a crime against the law of nations alongside piracy and the slave trade. This is a bold legal and moral argument that would have lasting implications for discussions of political violence, terrorism, and international law."
+    },
+    {
+      "text": "No single great material work which remains to be undertaken on this continent is of such consequence to the American people as the building of a canal across the Isthmus connecting North and South America.",
+      "startIndex": 38200,
+      "endIndex": 38400,
+      "significance": "Roosevelt's opening of the canal question, announcing that negotiations with Britain have produced a treaty abrogating the Clayton-Bulwer agreement. This sets in motion what would become the Panama Canal — one of the defining achievements of his presidency and of American engineering history."
+    },
+    {
+      "text": "In my judgment the time has arrived when we should definitely make up our minds to recognize the Indian as an individual and not as a member of a tribe. The General Allotment Act is a mighty pulverizing engine to break up the tribal mass.",
+      "startIndex": 49200,
+      "endIndex": 49440,
+      "significance": "Roosevelt's endorsement of the Dawes Act allotment policy using the striking metaphor of a 'pulverizing engine' reveals the assimilationist ideology driving federal Indian policy at the turn of the century — a policy now recognized as catastrophically destructive of tribal land, culture, and sovereignty."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Eulogy and Moral Condemnation: McKinley's Death and the Meaning of Assassination",
+      "sentiment": -0.7,
+      "intensity": 0.85
+    },
+    {
+      "section": "Anarchism as Existential Threat: Ideological Argument and Legislative Demands",
+      "sentiment": -0.6,
+      "intensity": 0.9
+    },
+    {
+      "section": "Economic Prosperity and the Challenge of Industrial Capitalism",
+      "sentiment": 0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Trust Regulation: Measured Case for Federal Supervision and Publicity",
+      "sentiment": 0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Labor, Immigration, and the Welfare of Wage-Workers",
+      "sentiment": 0.4,
+      "intensity": 0.55
+    },
+    {
+      "section": "Tariff, Reciprocity, and the Merchant Marine",
+      "sentiment": 0.2,
+      "intensity": 0.35
+    },
+    {
+      "section": "Conservation, Forestry, and Western Irrigation: The Land and Water Agenda",
+      "sentiment": 0.5,
+      "intensity": 0.65
+    },
+    {
+      "section": "Empire and Civilization: Philippines, Cuba, Puerto Rico, Hawaii, and China",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "Naval Expansion and the Logic of Military Preparedness",
+      "sentiment": 0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Army Reform, Civil Service, Indian Policy, and Administrative Housekeeping",
+      "sentiment": 0.15,
+      "intensity": 0.35
+    },
+    {
+      "section": "Monroe Doctrine, International Peace, and Closing Expressions of Good Will",
+      "sentiment": 0.6,
+      "intensity": 0.45
+    }
+  ],
+  "commitments": [
+    "Recommend Congress consider legislation to exclude from the United States anarchists or persons professing principles hostile to all government",
+    "Call for prompt deportation of anarchists found in the United States",
+    "Recommend federal court jurisdiction over any man who kills or attempts to kill the President or those in the line of succession",
+    "Propose an international treaty making anarchism a crime against the law of nations, analogous to piracy",
+    "Call for creation of a Cabinet officer to be known as Secretary of Commerce and Industries",
+    "Advocate federal regulation and supervision of all corporations engaged in interstate commerce, with mandatory publicity of their operations",
+    "Support re-enactment and strengthening of Chinese Exclusion Act",
+    "Push for an immigration law requiring educational and economic tests for admission, and excluding anarchists and persons of low moral tendency",
+    "Urge immediate remedial action to restore the American merchant marine, including addressing foreign subsidies",
+    "Call for maintaining the gold standard and improving currency responsiveness to domestic commerce",
+    "Recommend strict economy in federal expenditures and avoidance of revenue deficits",
+    "Urge amendment of the Interstate Commerce Act to make railway rate regulation more effective and enforceable",
+    "Consolidate all federal forest management functions into the Bureau of Forestry under the Department of Agriculture",
+    "Advocate for federal construction and maintenance of irrigation reservoirs in the arid West",
+    "Call for legislation governing land, water rights, transportation, mining, banking, and currency in the Philippines",
+    "Urge immediate construction of a government cable to Hawaii and the Philippines, extending to Asia",
+    "Submit to Senate a treaty abrogating the Clayton-Bulwer Treaty and enabling construction of an Isthmian canal under U.S. sole control",
+    "Propose addition of several battleships and heavy armored cruisers to the Navy, plus 4,000 additional seamen and 1,000 additional marines",
+    "Recommend creation of a National Naval Reserve under Navy Department direction",
+    "Call for creation of an Army General Staff and reforms to officer promotion by merit rather than seniority",
+    "Urge congressional appropriation for field exercises of at least one division of regulars and one of National Guard annually",
+    "Recommend reform of obsolete militia law to align National Guard organization with regular Army standards",
+    "Recommend extension of Civil Service merit system to the District of Columbia and insular possessions",
+    "Call for reform of the consular service to require practical fitness tests and merit-based tenure",
+    "Advocate breaking up tribal funds under the General Allotment Act and ending the ration system on reservations",
+    "Recommend Congress appropriate funds to support the Charleston Exposition",
+    "Support the St. Louis Exposition commemorating the Louisiana Purchase centennial",
+    "Recommend making the Census Office a permanent government bureau",
+    "Urge Congress to return to Mexico funds paid to claimants in the fraudulent Weil and La Abra awards",
+    "Advocate stricter enforcement of second-class mail matter regulations to reduce postal deficits",
+    "Call for continued extension of rural free delivery postal service"
+  ],
+  "problemsIdentified": [
+    "Anarchism as a violent criminal ideology threatening American political institutions, inflamed by demagogues and sensationalist press",
+    "The assassination of three of the last seven elected presidents, representing a unique danger to American democratic governance",
+    "Inadequate federal laws to exclude, deport, or prosecute anarchists and politically dangerous immigrants",
+    "Industrial trusts and large corporate combinations operating outside effective governmental oversight, with potential for abuse through overcapitalization and monopolistic practices",
+    "Absence of federal transparency requirements for corporations engaged in interstate commerce",
+    "Lack of uniformity in state laws governing corporations, making effective regulation through state action impossible",
+    "Immigration of persons of low moral character, anarchistic beliefs, or economically depressed standards who undercut American labor",
+    "Inadequate immigration inspection systems both abroad and at American ports",
+    "Unsatisfactory condition of the American merchant marine — nearly absent from ocean commerce despite national trade volume",
+    "American ships at a competitive disadvantage against subsidized foreign shipping",
+    "Need for better safeguards in the National Banking Law against financial panics and currency inelasticity",
+    "Ineffective enforcement mechanisms in the Interstate Commerce Act, allowing rebates and discriminatory rates to persist",
+    "Fragmented and conflicting management of federal forest reserves across multiple agencies",
+    "Destructive overgrazing by livestock, especially sheep, on forest reserves, depleting vegetation and water storage capacity",
+    "Water rights in arid states resting on uncertain court decisions rather than clear legal doctrine, with private monopolization of public water supplies",
+    "Vast arid Western lands unable to support settlement without federal irrigation infrastructure beyond private capacity",
+    "Continuing Philippine insurrection, now degraded to banditry and marauders, threatening civil order",
+    "Absence of adequate cable communications linking the continental U.S. to Hawaii, Philippines, and Asia",
+    "Clayton-Bulwer Treaty preventing the United States from building an Isthmian canal under sole American control",
+    "Inadequacy of naval officer and enlisted personnel numbers relative to ships authorized and under construction",
+    "Army too small and dispersed to practice large-scale maneuvers, leaving higher officers untrained in mass command",
+    "Obsolete militia law failing to align National Guard with modern Army organization and armament",
+    "Civil Service merit system not yet extended to the District of Columbia and insufficiently applied to insular possessions",
+    "Outdated consular service law (1856) inadequate for the demands of expanding American foreign commerce",
+    "Federal Indian policy perpetuating tribal dependency through ration system and common property arrangements",
+    "Liquor traffic as a particular threat to Indian welfare and physical and moral degradation of aboriginal populations",
+    "Abuses in second-class mail privileges costing the Post Office significant revenue through evasion of legitimate publication standards",
+    "Danger that anti-trust rhetoric driven by envy and ignorance will produce crude legislation that damages the economy without reforming it",
+    "Conditions of inhabited alleys in Washington D.C. as a reproach to the capital, breeding unsanitary and immoral social conditions",
+    "Uncertainty about constitutionality of federal interstate commerce regulation of corporations, potentially requiring a constitutional amendment"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.65,
+    "international": 0.35
+  },
+  "geographicReferences": [
+    {
+      "name": "Buffalo",
+      "type": "city"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Philippines",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Puerto Rico",
+      "type": "territory"
+    },
+    {
+      "name": "Hawaii",
+      "type": "territory"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "Germany",
+      "type": "country"
+    },
+    {
+      "name": "Italy",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "The Isthmus (Central America)",
+      "type": "region"
+    },
+    {
+      "name": "The Hague",
+      "type": "city"
+    },
+    {
+      "name": "Peking",
+      "type": "city"
+    },
+    {
+      "name": "Shanghai",
+      "type": "city"
+    },
+    {
+      "name": "Tientsin",
+      "type": "city"
+    },
+    {
+      "name": "Pacific Coast",
+      "type": "region"
+    },
+    {
+      "name": "Gulf Coast",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic Seaboard",
+      "type": "region"
+    },
+    {
+      "name": "Western United States (arid region)",
+      "type": "region"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Ohio Valley",
+      "type": "region"
+    },
+    {
+      "name": "St. Louis",
+      "type": "city"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "Charleston",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Massachusetts",
+      "type": "state"
+    },
+    {
+      "name": "Yellowstone Park",
+      "type": "region"
+    },
+    {
+      "name": "New England",
+      "type": "region"
+    },
+    {
+      "name": "Manila",
+      "type": "city"
+    },
+    {
+      "name": "Santiago",
+      "type": "city"
+    },
+    {
+      "name": "Western Hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "Old World (Europe)",
+      "type": "region"
+    },
+    {
+      "name": "New World (Americas)",
+      "type": "region"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    },
+    {
+      "name": "Great Lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Annapolis",
+      "type": "city"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "East Indies",
+      "type": "region"
+    },
+    {
+      "name": "South Atlantic States",
+      "type": "region"
+    }
+  ]
+}

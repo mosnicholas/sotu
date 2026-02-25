@@ -64,6 +64,7 @@ export interface GeographicReference {
 export interface SpeechExtraction {
   speechId: string;
   summary: string;
+  analysis: string;
   topics: TopicReference[];
   entities: ExtractedEntity[];
   keyPassages: KeyPassage[];

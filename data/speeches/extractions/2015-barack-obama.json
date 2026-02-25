@@ -1,0 +1,697 @@
+{
+  "speechId": "2015-barack-obama",
+  "summary": "Delivered at the midpoint of Obama's second term, this 2015 State of the Union represents a triumphalist pivot: a president who inherited the worst economic collapse since the Great Depression now claims vindication. The speech is structured around what Obama calls 'middle class economics' — a governing philosophy that asserts broadly shared prosperity, not trickle-down growth, as the proper engine of American strength. Historically, the address marks a moment of genuine macroeconomic recovery (unemployment below pre-crisis levels, 11 million new jobs, halved deficits) coinciding with rising anxieties about inequality, stagnant wages, and the costs of 21st-century life. Obama uses the Erler family of Minneapolis as a narrative anchor — a literary device that personalizes abstract economic forces. The speech is distinctive for its bipartisan appeal paradoxically embedded in an aggressively progressive policy agenda: free community college, paid leave, minimum wage increases, equal pay, childcare subsidies. Internationally, Obama defends a doctrine of 'smart power' — coalition-led counterterrorism, diplomatic engagement with Iran and Cuba, climate leadership, and cyber-security — against what he frames as reflexive militarism. The speech closes with a meditation on political dysfunction and national unity that echoes his famous 2004 DNC keynote, signaling both the continuity and frustration of his presidential project. Its tone is confident, occasionally sardonic, and fundamentally forward-looking.",
+  "topics": [
+    {
+      "name": "Middle Class Economics and Shared Prosperity as Governing Philosophy",
+      "relevance": 0.92
+    },
+    {
+      "name": "Post-Recession Economic Recovery and Job Creation",
+      "relevance": 0.78
+    },
+    {
+      "name": "Working Family Support: Childcare, Paid Leave, and Wage Equity",
+      "relevance": 0.72
+    },
+    {
+      "name": "Higher Education Access and Community College Reform",
+      "relevance": 0.58
+    },
+    {
+      "name": "Tax Code Reform and Corporate Loophole Closure",
+      "relevance": 0.5
+    },
+    {
+      "name": "Counterterrorism Strategy and Anti-ISIL Coalition",
+      "relevance": 0.62
+    },
+    {
+      "name": "Diplomatic Engagement: Iran Nuclear Negotiations and Cuba Normalization",
+      "relevance": 0.55
+    },
+    {
+      "name": "Climate Change, Clean Energy, and Environmental Leadership",
+      "relevance": 0.6
+    },
+    {
+      "name": "Cyber Security and Digital Infrastructure Protection",
+      "relevance": 0.38
+    },
+    {
+      "name": "21st-Century Infrastructure Investment and Trade Promotion",
+      "relevance": 0.45
+    },
+    {
+      "name": "Veterans' Reintegration and Military Workforce Transition",
+      "relevance": 0.35
+    },
+    {
+      "name": "Political Polarization, Partisan Gridlock, and the Call for Civic Unity",
+      "relevance": 0.65
+    },
+    {
+      "name": "Criminal Justice Reform and Racial Equity in Law Enforcement",
+      "relevance": 0.3
+    },
+    {
+      "name": "Guantanamo Closure and Surveillance Reform as Civil Liberties Imperatives",
+      "relevance": 0.32
+    },
+    {
+      "name": "Science, Innovation, and Precision Medicine as National Investment",
+      "relevance": 0.4
+    },
+    {
+      "name": "Russian Aggression, NATO Solidarity, and Ukraine Democracy Support",
+      "relevance": 0.38
+    },
+    {
+      "name": "Ebola Response and Global Pandemic Preparedness",
+      "relevance": 0.22
+    },
+    {
+      "name": "Immigration Reform and National Identity",
+      "relevance": 0.28
+    }
+  ],
+  "entities": [
+    {
+      "name": "Barack Obama",
+      "type": "person",
+      "mentions": 0
+    },
+    {
+      "name": "Rebekah Erler",
+      "type": "person",
+      "mentions": 8
+    },
+    {
+      "name": "Ben Erler",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Joe Biden",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Michelle Obama",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jill Biden",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Vladimir Putin",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Pope Francis",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Alan Gross",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Scott Kelly",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "United States of America",
+      "type": "nation",
+      "mentions": 25
+    },
+    {
+      "name": "ISIL",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Ukraine",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Cuba",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Iraq",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Syria",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Pakistan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Medicaid",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Wall Street",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "NASA",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "NOAA",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Pentagon",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Google",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "eBay",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Tesla",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "CVS",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "UPS",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Guantanamo Bay Detention Facility",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Joining Forces",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "University of Minnesota",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "West Point",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Annapolis",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Voting Rights Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Middle Class Economics",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "American Dream",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "The American Experiment",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Free and Open Internet",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Violent Extremism",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Nuclear-Armed Iran",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Ferguson",
+      "type": "city",
+      "mentions": 1
+    },
+    {
+      "name": "9/11",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The Financial Crisis of 2008",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Ebola",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Precision Medicine Initiative",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Authorization for Use of Military Force Against ISIL",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Selma to Montgomery March",
+      "type": "concept",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The shadow of crisis has passed, and the State of the Union is strong.",
+      "startIndex": 1563,
+      "endIndex": 1630,
+      "significance": "The speech's rhetorical climax of its opening movement — Obama's formal declaration that the post-2008 crisis era has ended. Functions as a deliberate pivot point, transitioning the speech from retrospective accounting to forward-looking agenda-setting. The phrasing echoes the ritualistic 'State of the Union is strong' formula while adding the dramatic metaphor of a shadow lifting, giving it distinctly Obamian cadence."
+    },
+    {
+      "text": "Will we accept an economy where only a few of us do spectacularly well? Or will we commit ourselves to an economy that generates rising incomes and chances for everyone who makes the effort?",
+      "startIndex": 1900,
+      "endIndex": 2089,
+      "significance": "The speech's foundational rhetorical structure — a triptych of binary choices framing the entire address. This inequality framing is historically significant as an explicit embrace of progressive economic populism by a sitting Democratic president, prefiguring the 2016 Sanders-Clinton primary debate about wealth concentration. The word 'spectacularly' is a precise, almost satirical choice."
+    },
+    {
+      "text": "That's what middle class economics is: the idea that this country does best when everyone gets their fair shot, everyone does their fair share, everyone plays by the same set of rules.",
+      "startIndex": 7820,
+      "endIndex": 8002,
+      "significance": "Obama's definitive articulation of his second-term governing philosophy. The tripartite 'fair shot / fair share / same rules' formulation became a rhetorical trademark. Historically, this represents a Democratic attempt to rehabilitate activist government after decades of Reaganite anti-government rhetoric — reframing public investment as the precondition for earned individual success."
+    },
+    {
+      "text": "I know because I won both of them.",
+      "startIndex": 22150,
+      "endIndex": 22184,
+      "significance": "One of the most memorable ad-lib moments in SOTU history. When audience members applauded at Obama's statement 'I have no more campaigns to run,' he departed from prepared remarks with this sardonic riposte, prompting laughter. It reveals Obama's rhetorical comfort with irony and self-possession, and marks his formal declaration of independence from electoral politics — a lame-duck pivot to legacy-building."
+    },
+    {
+      "text": "No challenge—no challenge—poses a greater threat to future generations than climate change.",
+      "startIndex": 18900,
+      "endIndex": 18992,
+      "significance": "Among the strongest unequivocal statements on climate change in SOTU history to that point. The double repetition signals deliberate rhetorical emphasis. Notable for elevating climate above nuclear proliferation, terrorism, and economic instability in the hierarchy of existential threats — a framing that remained contested in American politics and reflects the administration's post-reelection environmental ambitions."
+    },
+    {
+      "text": "When what you're doing doesn't work for 50 years, it's time to try something new.",
+      "startIndex": 17450,
+      "endIndex": 17534,
+      "significance": "Obama's framing of the Cuba policy normalization — announced just weeks earlier — before a joint session of Congress. The casual, almost colloquial phrasing deliberately contrasts with the gravity of ending a 50-year Cold War policy. Historically marks the first SOTU endorsement of Cuba engagement since the embargo era began, a foreign policy legacy move the administration pursued aggressively in its final years."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Crisis Retrospective and Recovery Declaration",
+      "sentiment": 0.55,
+      "intensity": 0.72
+    },
+    {
+      "section": "The Erler Family Narrative: Humanizing the Recovery",
+      "sentiment": 0.65,
+      "intensity": 0.6
+    },
+    {
+      "section": "Policy Vindication: Enumerating Economic Achievements",
+      "sentiment": 0.8,
+      "intensity": 0.7
+    },
+    {
+      "section": "Middle Class Economics Agenda: Childcare, Wages, Paid Leave, Education",
+      "sentiment": 0.5,
+      "intensity": 0.75
+    },
+    {
+      "section": "Infrastructure, Trade, Innovation, and Tax Reform",
+      "sentiment": 0.55,
+      "intensity": 0.6
+    },
+    {
+      "section": "Foreign Policy: Smart Power, ISIL, Russia, Cuba, Iran",
+      "sentiment": 0.3,
+      "intensity": 0.68
+    },
+    {
+      "section": "Climate Change as Existential and National Security Threat",
+      "sentiment": -0.1,
+      "intensity": 0.75
+    },
+    {
+      "section": "Values, Civil Liberties, Gitmo, and the Example of American Leadership",
+      "sentiment": 0.25,
+      "intensity": 0.65
+    },
+    {
+      "section": "Political Polarization, Unity Appeal, and the 2004 Vision Revisited",
+      "sentiment": 0.4,
+      "intensity": 0.8
+    },
+    {
+      "section": "Peroration: National Family Metaphor and Forward Call",
+      "sentiment": 0.85,
+      "intensity": 0.9
+    }
+  ],
+  "commitments": [
+    "Send Congress a budget with practical, bipartisan proposals within two weeks",
+    "Propose a plan making quality childcare more available and affordable for middle class and low-income families with a new tax cut of up to $3,000 per child per year",
+    "Take new executive action to help states adopt paid leave laws",
+    "Urge Congress to pass a bill giving every worker seven days of paid sick leave",
+    "Submit a plan to make two years of community college free and universal",
+    "Work with Congress to allow students burdened with loans to reduce monthly payments",
+    "Ask businesses to offer more educational benefits and paid apprenticeships",
+    "Launch a new Precision Medicine Initiative to target diseases like cancer and diabetes",
+    "Protect a free and open Internet and extend its reach to every classroom and community",
+    "Push for a bipartisan infrastructure plan projected to create more jobs than a single oil pipeline",
+    "Seek trade promotion authority from Congress to negotiate trade deals from Asia to Europe",
+    "Close corporate tax loopholes that allow offshore profit-sheltering and reward companies that invest domestically",
+    "Simplify the tax code and close loopholes allowing the top 1 percent to avoid taxes on accumulated wealth",
+    "Ask Congress to pass authorization for use of force against ISIL",
+    "Veto any new sanctions legislation that would undermine ongoing Iran nuclear negotiations",
+    "Continue working to close the Guantanamo Bay detention facility",
+    "Issue a report the following month on surveillance program reforms and privacy safeguards",
+    "Not relent in determination to shut down Guantanamo",
+    "Double the pace of U.S. carbon pollution reduction as announced in Beijing agreement",
+    "Urge Congress to pass cybersecurity legislation to combat evolving threats and identity theft"
+  ],
+  "problemsIdentified": [
+    "Persistent wage stagnation and income inequality despite broad economic recovery",
+    "Unaffordable childcare costs that exceed mortgage payments for many working families",
+    "43 million American workers lacking any paid sick leave",
+    "Gender wage gap: women not guaranteed equal pay for equal work",
+    "Rising cost of higher education pricing out working and middle class students",
+    "Heavy student loan debt derailing economic mobility and family formation",
+    "Crumbling 21st-century infrastructure — ports, bridges, trains, broadband — falling behind global competitors",
+    "China threatening to set trade rules for the Asia-Pacific region, disadvantaging American workers",
+    "Corporate tax code riddled with loopholes allowing some corporations to pay no taxes while others pay full rates",
+    "Offshore profit-sheltering reducing domestic investment and tax revenue",
+    "ISIL advance in Iraq and Syria threatening regional stability and American security",
+    "Russian aggression in Ukraine threatening European security order and NATO credibility",
+    "Iran's nuclear program and risk of proliferation in the Middle East",
+    "Cyber threats from foreign nations and hackers targeting American networks, trade secrets, and children's privacy",
+    "Ebola epidemic in West Africa as a harbinger of inadequate global pandemic preparedness",
+    "Climate change: 2014 as warmest year on record, with 14 of 15 warmest years falling in the 21st century",
+    "Rising oceans, heat waves, droughts, floods, and climate-driven migration and conflict",
+    "Guantanamo Bay detention facility costing $3 million per prisoner and serving as a terrorist recruitment tool",
+    "Surveillance programs insufficiently transparent and lacking adequate privacy safeguards",
+    "Political polarization and partisan gridlock preventing legislative action on shared priorities",
+    "Racial inequity in law enforcement highlighted by Ferguson and New York events",
+    "Voting rights being denied to too many Americans despite the Voting Rights Act",
+    "Anti-Semitism resurfacing in parts of the world",
+    "Persecution of women, religious minorities, and LGBT individuals globally",
+    "The false choice between military action and retreat in foreign policy",
+    "Too many veterans waiting years to receive earned benefits due to backlog",
+    "Veterans lacking adequate pathways to translate military skills into civilian employment"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "America",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Iraq",
+      "type": "country"
+    },
+    {
+      "name": "Minneapolis",
+      "type": "city"
+    },
+    {
+      "name": "Tennessee",
+      "type": "state"
+    },
+    {
+      "name": "Chicago",
+      "type": "city"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "Israel",
+      "type": "country"
+    },
+    {
+      "name": "Pakistan",
+      "type": "country"
+    },
+    {
+      "name": "Paris",
+      "type": "city"
+    },
+    {
+      "name": "Syria",
+      "type": "country"
+    },
+    {
+      "name": "Ukraine",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Beijing",
+      "type": "city"
+    },
+    {
+      "name": "West Africa",
+      "type": "region"
+    },
+    {
+      "name": "Asia-Pacific",
+      "type": "region"
+    },
+    {
+      "name": "Asia",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "region"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "South Asia",
+      "type": "region"
+    },
+    {
+      "name": "North Africa",
+      "type": "region"
+    },
+    {
+      "name": "Hawaii",
+      "type": "state"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Boston",
+      "type": "city"
+    },
+    {
+      "name": "New York",
+      "type": "city"
+    },
+    {
+      "name": "California",
+      "type": "state"
+    },
+    {
+      "name": "Colorado Springs",
+      "type": "city"
+    },
+    {
+      "name": "New London",
+      "type": "city"
+    },
+    {
+      "name": "Tucson",
+      "type": "city"
+    },
+    {
+      "name": "Newtown",
+      "type": "city"
+    },
+    {
+      "name": "West, Texas",
+      "type": "city"
+    },
+    {
+      "name": "West Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Gulf Coast",
+      "type": "region"
+    },
+    {
+      "name": "Great Plains",
+      "type": "region"
+    },
+    {
+      "name": "Midwest",
+      "type": "region"
+    },
+    {
+      "name": "Mid-Atlantic",
+      "type": "region"
+    },
+    {
+      "name": "Selma",
+      "type": "city"
+    },
+    {
+      "name": "Montgomery",
+      "type": "city"
+    },
+    {
+      "name": "Ferguson",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "Guantanamo Bay",
+      "type": "region"
+    },
+    {
+      "name": "Mars",
+      "type": "region"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "speechId": "1986-ronald-reagan",
+  "summary": "Delivered on February 4, 1986 — just days after the Space Shuttle Challenger disaster — Reagan's sixth State of the Union address is a masterwork of tonal management, pivoting from national grief to renewed optimism while advancing an ambitious domestic and foreign policy agenda. The speech is fundamentally an argument for the continuation and deepening of the Reagan Revolution: lower taxes, reduced federal spending, strong defense, and the exportation of democratic ideals. Reagan frames the economic recovery of 1983-1985 as vindication of his first-term philosophy, then pivots to 'unfinished work': tax reform, a balanced budget via Gramm-Rudman-Hollings, a line-item veto, welfare restructuring, and free trade. Internationally, the speech is notable for its explicit endorsement of anti-communist resistance movements in Afghanistan, Angola, Cambodia, and Nicaragua — a direct articulation of what becomes known as the Reagan Doctrine — and for its defense of the Strategic Defense Initiative as a path to rendering nuclear weapons obsolete. The Challenger tragedy frames the speech's emotional architecture: sacrifice becomes a spur to ambition, and the language of space exploration runs as a leitmotif from opening to close. Reagan's distinctive rhetorical signature — ordinary Americans as heroes, optimism as political philosophy, government as obstacle rather than solution — reaches full maturity here, embodied in four young citizen heroes introduced at the close.",
+  "topics": [
+    {
+      "name": "Federal Deficit Reduction and Balanced Budget Discipline",
+      "relevance": 0.88
+    },
+    {
+      "name": "Tax Reform and Supply-Side Economic Growth",
+      "relevance": 0.82
+    },
+    {
+      "name": "Anti-Communist Insurgency Support and the Reagan Doctrine",
+      "relevance": 0.75
+    },
+    {
+      "name": "Strategic Defense Initiative and Nuclear Arms Reduction",
+      "relevance": 0.7
+    },
+    {
+      "name": "Space Exploration, Challenger Commemoration, and Technological Ambition",
+      "relevance": 0.68
+    },
+    {
+      "name": "Welfare Reform, Family Breakdown, and the Culture of Dependency",
+      "relevance": 0.65
+    },
+    {
+      "name": "Soviet-American Relations and Superpower Negotiation",
+      "relevance": 0.62
+    },
+    {
+      "name": "Free Trade, Currency Stability, and International Economic Coordination",
+      "relevance": 0.52
+    },
+    {
+      "name": "National Defense Spending and Military Readiness",
+      "relevance": 0.55
+    },
+    {
+      "name": "Education Reform, School Discipline, and Parental Choice",
+      "relevance": 0.38
+    },
+    {
+      "name": "Anti-Abortion Politics and the Right to Life",
+      "relevance": 0.32
+    },
+    {
+      "name": "Nicaragua, Central American Security, and Democratic Neighbors",
+      "relevance": 0.5
+    },
+    {
+      "name": "American Optimism, Individualism, and the National Character",
+      "relevance": 0.6
+    },
+    {
+      "name": "Catastrophic Health Insurance and Family Financial Security",
+      "relevance": 0.25
+    },
+    {
+      "name": "Crime Reduction, Drug Culture, and Community Values",
+      "relevance": 0.3
+    }
+  ],
+  "entities": [
+    {
+      "name": "Ronald Reagan",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Space Shuttle Challenger",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Gramm-Rudman-Hollings Act",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "Soviet Union",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Nicaragua",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Afghanistan",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Angola",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Cambodia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Strategic Defense Initiative",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Mikhail Gorbachev",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Jim Baker",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Otis Bowen",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Scoop Jackson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Franklin Roosevelt",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Teddy Roosevelt",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John F. Kennedy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Richard Cavoli",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Tyrone Ford",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Shelby Butler",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Trevor Ferrell",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "White House Domestic Council",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of Health and Human Services",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Grace Commission",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bipartisan Commission on Central America",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 20
+    },
+    {
+      "name": "American Dream",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Federal Government",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Space Station",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Geneva Summit",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Kennedy Center",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Democracy",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Nuclear Weapons",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Mr. Speaker",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Orient Express Hypersonic Aircraft",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Back to the Future",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Hubble Space Telescope",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Welfare System",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "Family",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "Balanced Budget Amendment",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Line-Item Veto",
+      "type": "legislation",
+      "mentions": 2
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Tonight freedom is on the march. The United States is the economic miracle, the model to which the world once again turns.",
+      "startIndex": 1620,
+      "endIndex": 1743,
+      "significance": "Encapsulates Reagan's ideological thesis — American democratic capitalism as universal model — and the phrase 'freedom is on the march' anticipates language that will echo in American presidential rhetoric through George W. Bush. It marks the speech's pivot from domestic recovery to global mission."
+    },
+    {
+      "text": "Give me a line-item veto this year. Give me the authority to veto waste, and I'll take the responsibility, I'll make the cuts, I'll take the heat.",
+      "startIndex": 5820,
+      "endIndex": 5967,
+      "significance": "A direct, confrontational legislative demand to Congress, delivered with Reagan's characteristic personal accountability framing. The line-item veto would remain a contested constitutional issue for decades; Congress would not pass it until 1996, when the Supreme Court struck it down. This is a policy announcement with a long historical tail."
+    },
+    {
+      "text": "We say to you tonight: You are not alone, freedom fighters. America will support with moral and material assistance your right not just to fight and die for freedom but to fight and win freedom—to win freedom in Afghanistan, in Angola, in Cambodia, and in Nicaragua.",
+      "startIndex": 11980,
+      "endIndex": 12243,
+      "significance": "The clearest single articulation of the Reagan Doctrine in any SOTU address — committing U.S. material support to anti-Soviet insurgencies across four continents. This passage has profound consequences for Cold War foreign policy and the Iran-Contra affair, which would engulf the administration within months of this speech."
+    },
+    {
+      "text": "A security shield can one day render nuclear weapons obsolete and free mankind from the prison of nuclear terror.",
+      "startIndex": 10870,
+      "endIndex": 10983,
+      "significance": "Reagan's most visionary and contested defense claim — the Strategic Defense Initiative framed not as a military advantage but as a humanitarian liberation. The phrase 'prison of nuclear terror' is characteristic of Reagan's moral rather than strategic framing of defense policy, and SDI remains one of the most debated legacies of his presidency."
+    },
+    {
+      "text": "As Franklin Roosevelt warned 51 years ago, standing before this Chamber, he said, 'Welfare is a narcotic, a subtle destroyer of the human spirit.'",
+      "startIndex": 9940,
+      "endIndex": 10086,
+      "significance": "Reagan's co-optation of FDR's authority to argue against the New Deal's legacy is a rhetorical masterstroke — using the architect of the modern welfare state to justify its dismantlement. The passage also signals the welfare reform debate that will intensify through the 1990s."
+    },
+    {
+      "text": "We paused together to mourn and honor the valor of our seven Challenger heroes. And I hope that we are now ready to do what they would want us to do: Go forward, America, and reach for the stars.",
+      "startIndex": 142,
+      "endIndex": 338,
+      "significance": "The opening frames the entire speech's emotional architecture: grief transmuted into national resolve. Reagan had already delivered his famous Challenger eulogy; here he converts that mourning into programmatic fuel. The phrase also links Challenger to SDI and space policy later in the speech, making tragedy an argument for technological ambition."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Challenger Mourning and Renewal of National Purpose",
+      "sentiment": 0.3,
+      "intensity": 0.75
+    },
+    {
+      "section": "Triumphant Review of Economic Recovery and American Resurgence",
+      "sentiment": 0.9,
+      "intensity": 0.8
+    },
+    {
+      "section": "Critique of Federal Budget Dysfunction and Deficit Crisis",
+      "sentiment": -0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Legislative Agenda: Gramm-Rudman, Tax Reform, Line-Item Veto",
+      "sentiment": 0.3,
+      "intensity": 0.7
+    },
+    {
+      "section": "Defense, Soviet Threat, and the Imperative of Military Readiness",
+      "sentiment": -0.1,
+      "intensity": 0.72
+    },
+    {
+      "section": "Welfare Dependency, Family Breakdown, and Social Policy Reform",
+      "sentiment": -0.4,
+      "intensity": 0.68
+    },
+    {
+      "section": "Space, Technology, SDI, and the Vision of a Nuclear-Free Future",
+      "sentiment": 0.85,
+      "intensity": 0.88
+    },
+    {
+      "section": "Reagan Doctrine: Support for Freedom Fighters Worldwide",
+      "sentiment": 0.5,
+      "intensity": 0.82
+    },
+    {
+      "section": "Peroration: Young American Heroes and the Dream of the 21st Century",
+      "sentiment": 0.98,
+      "intensity": 0.95
+    }
+  ],
+  "commitments": [
+    "Submit a detailed budget meeting Gramm-Rudman-Hollings deficit reduction targets",
+    "Maintain real growth in defense spending to meet security commitments",
+    "Protect Social Security and benefits for the truly less fortunate",
+    "Not raise taxes",
+    "Push for tax reform with a top personal rate no higher than 35 percent and personal exemptions raised to $2,000",
+    "Direct Treasury Secretary Jim Baker to evaluate whether nations should convene to discuss global currency roles and relationships",
+    "Request a line-item veto from Congress",
+    "Pursue a balanced budget constitutional amendment",
+    "Continue the Space Shuttle program and proceed with building a space station",
+    "Fund research on a hypersonic Orient Express aircraft capable of reaching low Earth orbit or Tokyo within 2 hours",
+    "Advance the Strategic Defense Initiative to render nuclear weapons obsolete",
+    "Provide moral and material assistance to freedom fighters in Afghanistan, Angola, Cambodia, and Nicaragua",
+    "Ask Congress for means to support democracy in Nicaragua",
+    "Direct the White House Domestic Council to present a welfare reform strategy by December 1, 1986",
+    "Direct Secretary Bowen to report by year end on catastrophic illness insurance options",
+    "Continue pursuing freer and fairer trade and opposing protectionist legislation",
+    "Support school vouchers, classroom discipline, and students' right to acknowledge God in classrooms",
+    "Proceed with arms reduction negotiations with the Soviet Union in Geneva"
+  ],
+  "problemsIdentified": [
+    "A broken federal budget process that cannot produce a balanced budget",
+    "Excessive federal deficits driven by government overspending rather than undertaxation",
+    "The ongoing Soviet military threat: conventional, strategic, espionage, and state-sponsored terrorism",
+    "Dangerous gap in U.S. military strength resulting from years of illusion and neglect",
+    "Soviet non-compliance with arms agreements and resistance to genuine nuclear reduction",
+    "Welfare programs that destroy the human spirit, encourage family breakdown, and create dependency",
+    "The breakdown of the family as the basic social support system, including female and child poverty and child abandonment",
+    "Unfair foreign trading practices and closed foreign markets harming American workers and exporters",
+    "Wild currency swings harming American farmers and exporters",
+    "The continuing danger of nuclear weapons and the absence of a strategic defense",
+    "Communist regimes suppressing freedom fighters in Afghanistan, Angola, Cambodia, and Nicaragua",
+    "The threat posed by the Sandinista government to democracy in Nicaragua and regional security",
+    "Drug culture, permissive society, and moral dissolution threatening American youth",
+    "Deteriorating urban schools and the crisis of American education",
+    "Catastrophic illness threatening to destroy the financial security of American families",
+    "Crime and pornography eroding community safety and childhood innocence",
+    "The denial of the right to life to the unborn as a wound in the national conscience",
+    "Wasteful and redundant government programs that drain tax dollars and squander human potential"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.57,
+    "international": 0.43
+  },
+  "geographicReferences": [
+    {
+      "name": "Washington, DC",
+      "type": "city"
+    },
+    {
+      "name": "America",
+      "type": "country"
+    },
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Nicaragua",
+      "type": "country"
+    },
+    {
+      "name": "Afghanistan",
+      "type": "country"
+    },
+    {
+      "name": "Angola",
+      "type": "country"
+    },
+    {
+      "name": "Cambodia",
+      "type": "country"
+    },
+    {
+      "name": "Geneva",
+      "type": "city"
+    },
+    {
+      "name": "Soviet Union",
+      "type": "country"
+    },
+    {
+      "name": "Tokyo",
+      "type": "city"
+    },
+    {
+      "name": "Dulles Airport",
+      "type": "region"
+    },
+    {
+      "name": "Philadelphia",
+      "type": "city"
+    },
+    {
+      "name": "Central America",
+      "type": "region"
+    },
+    {
+      "name": "Moon",
+      "type": "region"
+    },
+    {
+      "name": "planet Earth",
+      "type": "region"
+    },
+    {
+      "name": "hemisphere",
+      "type": "region"
+    }
+  ]
+}

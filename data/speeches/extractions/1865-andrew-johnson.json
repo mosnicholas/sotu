@@ -1,0 +1,625 @@
+{
+  "speechId": "1865-andrew-johnson",
+  "summary": "Delivered in December 1865, Andrew Johnson's first annual message to Congress is a sweeping Reconstruction-era document addressed to a nation raw with grief over Lincoln's assassination, exhausted by four years of civil war, and facing the profound constitutional and social questions of reunification. Johnson speaks from the position of an accidental president attempting to establish legitimacy and outline a coherent governing philosophy. The speech is fundamentally a constitutional treatise dressed as a state of the union: Johnson argues at length that secession was always legally void, that the Confederate states never truly left the Union, and that restoration — not radical reconstruction — is the proper remedy. This framing is not neutral; it is a direct argument against Congressional Republicans who sought a more punitive and transformative approach. On the question of freedpeople, Johnson reveals his essential conservatism, arguing that suffrage is a state matter and that emancipation, now to be codified by constitutional amendment, is the boundary of federal obligation. His handling of the Alabama Claims against Great Britain foreshadows decades of diplomatic tension. The speech closes with an almost liturgical celebration of American republican institutions, weaving together Washington, Madison, and Jefferson to construct a providential national narrative. The tension between Johnson's conciliatory vision for the South and the demands of Reconstruction justice makes this speech a crucial hinge document in American political history.",
+  "topics": [
+    {
+      "name": "Constitutional Theory of Union, Secession, and Federal Supremacy",
+      "relevance": 0.18
+    },
+    {
+      "name": "Reconstruction Policy and Restoration of Southern States",
+      "relevance": 0.17
+    },
+    {
+      "name": "Status of Freedpeople, Emancipation, and the Question of Black Suffrage",
+      "relevance": 0.12
+    },
+    {
+      "name": "Ratification of the Thirteenth Amendment and Abolition of Slavery",
+      "relevance": 0.08
+    },
+    {
+      "name": "National Debt, Currency Reform, and Postwar Fiscal Policy",
+      "relevance": 0.09
+    },
+    {
+      "name": "Military Demobilization and Reduction of Wartime Forces",
+      "relevance": 0.05
+    },
+    {
+      "name": "Presidential Pardon Power and Amnesty for Confederate Participants",
+      "relevance": 0.05
+    },
+    {
+      "name": "The Alabama Claims and Maritime Disputes with Great Britain",
+      "relevance": 0.05
+    },
+    {
+      "name": "Monroe Doctrine, European Intervention, and Republican Government in the Western Hemisphere",
+      "relevance": 0.04
+    },
+    {
+      "name": "Foreign Relations, Commerce, and American Diplomatic Expansion",
+      "relevance": 0.04
+    },
+    {
+      "name": "Homestead Act, Public Lands, and Western Settlement",
+      "relevance": 0.03
+    },
+    {
+      "name": "Pension System and Care for Disabled Soldiers and War Widows",
+      "relevance": 0.03
+    },
+    {
+      "name": "Interstate Commerce, Anti-Monopoly Policy, and Federal Regulatory Power",
+      "relevance": 0.03
+    },
+    {
+      "name": "Postwar Postal and Revenue Administration",
+      "relevance": 0.02
+    },
+    {
+      "name": "Republican Government as a Universal Ideal and American Providential Destiny",
+      "relevance": 0.07
+    },
+    {
+      "name": "Free Labor, Immigration, and Postwar Economic Development of the South",
+      "relevance": 0.05
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andrew Johnson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Abraham Lincoln",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "George Washington",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Thomas Jefferson",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "James Madison",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor of China",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Emperor of Russia",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor of Brazil",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Bey of Tunis",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "United States of America",
+      "type": "nation",
+      "mentions": 40
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Brazil",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Tunis",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Carthage",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Confederate States",
+      "type": "nation",
+      "mentions": 6
+    },
+    {
+      "name": "Congress of the United States",
+      "type": "institution",
+      "mentions": 15
+    },
+    {
+      "name": "Senate",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of the Treasury",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Department of the Navy",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Department of the Interior",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Department of Agriculture",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Pension Bureau",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Supreme Court (circuit courts)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Naval Academy",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "United States Army",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "United States Navy",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "General Government",
+      "type": "institution",
+      "mentions": 22
+    },
+    {
+      "name": "State governments",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "Provisional governors",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Constitution of the United States",
+      "type": "legislation",
+      "mentions": 30
+    },
+    {
+      "name": "Thirteenth Amendment (abolition of slavery)",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Articles of Confederation",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Declaration of Independence",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Homestead Act",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 35
+    },
+    {
+      "name": "Slavery",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Treason",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Secession",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Republican form of government",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Free labor",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Freedmen",
+      "type": "concept",
+      "mentions": 10
+    },
+    {
+      "name": "Sovereignty of the States",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Monopoly",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "National debt",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Irredeemable currency / paper money",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Divine Providence / Invisible Hand",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Monroe Doctrine (noninterference principle)",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Belligerent rights (granted to Confederacy by Britain)",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Alabama Claims",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Elective franchise / suffrage",
+      "type": "concept",
+      "mentions": 7
+    },
+    {
+      "name": "Pacific Railroad",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Transatlantic / trans-Asia telegraph line",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Mediterranean commerce",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Entangling alliances",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Civil War (American)",
+      "type": "concept",
+      "mentions": 12
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "The 'sovereignty of the States' is the language of the Confederacy, and not the language of the Constitution.",
+      "startIndex": 5800,
+      "endIndex": 5900,
+      "significance": "This is Johnson's sharpest constitutional declaration, directly repudiating Confederate ideology while simultaneously anchoring his entire Reconstruction policy in a conservative, states-rights-adjacent framework. The rhetorical sleight of hand — condemning Confederate sovereignty doctrine while defending state prerogatives on suffrage — reveals the fundamental tension in his approach."
+    },
+    {
+      "text": "It is not too much to ask...that on the other the evidence of sincerity...shall be put beyond any doubt by the ratification of the proposed amendment...which provides for the abolition of slavery forever within the limits of our country.",
+      "startIndex": 11200,
+      "endIndex": 11430,
+      "significance": "Johnson's explicit endorsement of the Thirteenth Amendment as the price of readmission is significant — it marks the outer boundary of his Reconstruction demands. By framing abolition as sufficient proof of loyalty, he implicitly rejects further federal intervention regarding civil or political rights for freedpeople, a position that will bring him into catastrophic conflict with Radical Republicans."
+    },
+    {
+      "text": "On the propriety of attempting to make the freedmen electors by the proclamation of the Executive I took for my counsel the Constitution itself...",
+      "startIndex": 13400,
+      "endIndex": 13560,
+      "significance": "Johnson's formal refusal to extend suffrage to freedpeople by executive action, grounding it in constitutional tradition, is one of the most consequential policy statements in this speech. It effectively abandoned four million formerly enslaved people to the mercy of reconstructed Southern state governments — a decision that foreshadowed the collapse of Reconstruction."
+    },
+    {
+      "text": "The formal accordance of belligerent rights to the insurgent States was unprecedented, and has not been justified by the issue.",
+      "startIndex": 22100,
+      "endIndex": 22240,
+      "significance": "Johnson's blunt accusation against Great Britain for recognizing Confederate belligerency and allowing British-built warships to attack U.S. commerce (the Alabama Claims) signals that postwar U.S.-British relations are under serious strain. This dispute will eventually result in the 1872 Treaty of Washington arbitration — a landmark in international law."
+    },
+    {
+      "text": "We should regard it as a great calamity to ourselves, to the cause of good government, and to the peace of the world should any European power challenge the American people...to the defense of republicanism against foreign interference.",
+      "startIndex": 25100,
+      "endIndex": 25340,
+      "significance": "A forceful restatement of the Monroe Doctrine, made with particular urgency given Napoleon III's intervention in Mexico (Maximilian's Empire). Johnson carefully declines to name France directly — the correspondence is deferred to a 'proper time' — but the warning is unmistakable and reflects genuine hemispheric anxiety."
+    },
+    {
+      "text": "It is one of the greatest acts on record to have brought 4,000,000 people into freedom.",
+      "startIndex": 15900,
+      "endIndex": 15990,
+      "significance": "A rare moment of genuine moral acknowledgment in a speech otherwise devoted to minimizing federal obligations to the freedpeople. The statement's isolation from any robust policy commitments makes it simultaneously moving and revealing of Johnson's essential limits as a Reconstruction president."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Invocation: Gratitude, Grief, and Inherited Burden",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Constitutional Theology: The Eternal Union and the Framers' Design",
+      "sentiment": 0.5,
+      "intensity": 0.6
+    },
+    {
+      "section": "Secession as Legal Nullity and the Case Against Military Reconstruction",
+      "sentiment": 0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Restoration Policy: Pardons, Provisional Governments, and the Path Back",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "The Thirteenth Amendment as the Sufficient and Final Condition of Reunion",
+      "sentiment": 0.4,
+      "intensity": 0.6
+    },
+    {
+      "section": "Freedpeople, Suffrage, and the Limits of Federal Power",
+      "sentiment": 0,
+      "intensity": 0.4
+    },
+    {
+      "section": "Free Labor, Economic Development, and the Post-Slavery South",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Fiscal Crisis: National Debt, Currency Inflation, and the Call for Retrenchment",
+      "sentiment": -0.2,
+      "intensity": 0.5
+    },
+    {
+      "section": "Departmental Reports: Military, Naval, Postal, and Administrative Affairs",
+      "sentiment": 0.3,
+      "intensity": 0.2
+    },
+    {
+      "section": "Foreign Relations: British Maritime Grievances, Monroe Doctrine, and Global Commerce",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Peroration: Republican Destiny, National Greatness, and Providential Hope",
+      "sentiment": 0.8,
+      "intensity": 0.8
+    }
+  ],
+  "commitments": [
+    "Support ratification of the Thirteenth Amendment abolishing slavery as a condition for full restoration of Southern states",
+    "Oppose military government over formerly rebellious states and instead pursue gradual, civil restoration",
+    "Use the presidential pardon power to reconnect former Confederates to constitutional obligations, linked to acknowledgment of emancipation",
+    "Refer the question of black suffrage to individual state governments rather than act by executive proclamation",
+    "Insist on frugality and executive economy to reduce the national debt",
+    "Pursue gradual reduction and funding of paper currency to return to gold and silver standard",
+    "Adjust tariff duties to fall most heavily on luxury articles and spare necessities of life",
+    "Promote free and unobstructed interstate commerce and oppose state taxation of interstate transit",
+    "Decline to impose colonization on freedpeople and instead encourage free labor contracts and voluntary settlement",
+    "Seek reopening of federal circuit courts in formerly rebellious states for impartial trials of treason",
+    "Maintain policy of noninterference with European governments while resisting European interference in the Western Hemisphere",
+    "Submit the Alabama Claims dispute with Great Britain to arbitration (already proposed, offer declined)",
+    "Pursue expansion of American commerce with China, Russia, Brazil, South America, and Mediterranean nations",
+    "Ensure adequate provision for disabled soldiers, war widows, and pensioners",
+    "Continue and support the homestead policy for distribution of public lands to industrious settlers"
+  ],
+  "problemsIdentified": [
+    "The constitutional and practical question of how to restore formerly rebellious states to full participation in the Union without establishing indefinite military rule",
+    "The unresolved legal and social status of four million newly freed people, including their labor rights, property rights, and political participation",
+    "Delay in ratification of the Thirteenth Amendment, which Johnson identifies as prolonging uncertainty, division, and potential unrest",
+    "The dangerous expansion of paper currency (from ~$200M to over $700M since the war), threatening financial stability and requiring managed contraction",
+    "The enormous national debt of $2.74 billion, projected to exceed revenue by over $112 million in fiscal year 1866",
+    "The disruption of Southern labor markets following emancipation, with uncertainty about contract enforcement and worker protections threatening economic recovery",
+    "The refusal of Great Britain to submit the Alabama Claims (Confederate raiders built and harbored in British ports) to international arbitration",
+    "The presence of a European-backed monarchy in Mexico (Napoleon III and Maximilian), implicitly threatening the Monroe Doctrine and republican government in the hemisphere",
+    "The risk that restored Southern governments might be dominated by opportunists and patronage seekers rather than genuine Unionists",
+    "Interrupted federal court operations in formerly rebellious districts, leaving treason unindicted and constitutional authority unvindicated",
+    "The tendency toward monopoly in commerce and industry, threatening equal rights and free labor principles",
+    "State taxation of interstate commerce, which could balkanize the national market and obstruct Union",
+    "The need for a uniform militia system and adequate care for wounded and disabled officers",
+    "The danger that concentrated executive power over a large conquered territory would corrupt republican government and endanger civil liberties in loyal states"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.78,
+    "international": 0.22
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Virginia",
+      "type": "state"
+    },
+    {
+      "name": "Southern States",
+      "type": "region"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "South America",
+      "type": "continent"
+    },
+    {
+      "name": "Africa",
+      "type": "continent"
+    },
+    {
+      "name": "Tunis",
+      "type": "country"
+    },
+    {
+      "name": "Mediterranean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Asia",
+      "type": "continent"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "North",
+      "type": "region"
+    },
+    {
+      "name": "Northern States",
+      "type": "region"
+    },
+    {
+      "name": "Middle States",
+      "type": "region"
+    },
+    {
+      "name": "Western States",
+      "type": "region"
+    },
+    {
+      "name": "Southwestern States",
+      "type": "region"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Pacific coast",
+      "type": "region"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "chain of lakes",
+      "type": "body-of-water"
+    },
+    {
+      "name": "the continent (North American)",
+      "type": "continent"
+    },
+    {
+      "name": "Western frontier / western hemisphere",
+      "type": "region"
+    }
+  ]
+}

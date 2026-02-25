@@ -1,0 +1,880 @@
+{
+  "speechId": "2024-joseph-r-biden-jr",
+  "summary": "Delivered on March 7, 2024, Biden's third State of the Union address is a sprawling, combative campaign manifesto wrapped in constitutional ceremony. Delivered against the backdrop of the Ukraine war, the Israel-Gaza conflict, the aftermath of January 6th, and with a presidential election looming, Biden frames his presidency as a civilizational defense of liberal democracy — at home and abroad simultaneously. Drawing an explicit parallel to FDR's 1941 'Four Freedoms' address, Biden positions himself as the inheritor of a tradition of democratic wartime resolve, while casting his unnamed predecessor (Donald Trump) as a Putinesque collaborator and authoritarian threat. The speech is structurally bifurcated: an anxious, grave opening on democratic backsliding and foreign aggression gives way to an extended, optimistic economic inventory — jobs, manufacturing, infrastructure, prescription drug pricing, housing affordability — that reads as a direct rebuttal to voter discontent. The middle section pivots through reproductive rights (Roe v. Wade, IVF), immigration reform, voting rights, gun violence, climate, and racial justice. The speech is unusually combative for the genre, featuring direct exchanges with hecklers, pointed attacks on Republican obstruction, and explicit criticism of Trump by implication throughout. Its distinctiveness lies in this tension: a sitting president simultaneously defending his record, warning of democratic collapse, and running for reelection — all within a single constitutional address.",
+  "topics": [
+    {
+      "name": "Defense of Liberal Democracy Against Authoritarian Threat — Domestic and Foreign",
+      "relevance": 0.92
+    },
+    {
+      "name": "Ukraine War, NATO Solidarity, and Congressional Military Aid",
+      "relevance": 0.78
+    },
+    {
+      "name": "January 6th Insurrection and Electoral Integrity",
+      "relevance": 0.65
+    },
+    {
+      "name": "Economic Recovery, Job Creation, and Middle-Class Revival",
+      "relevance": 0.85
+    },
+    {
+      "name": "Reproductive Rights, IVF Access, and the Post-Roe Landscape",
+      "relevance": 0.72
+    },
+    {
+      "name": "Prescription Drug Pricing Reform and Medicare Negotiation",
+      "relevance": 0.68
+    },
+    {
+      "name": "Immigration Reform, Border Security, and Bipartisan Stalemate",
+      "relevance": 0.65
+    },
+    {
+      "name": "Israel-Gaza War, Palestinian Humanitarian Crisis, and Middle East Diplomacy",
+      "relevance": 0.7
+    },
+    {
+      "name": "Tax Fairness, Corporate Minimum Tax, and Wealth Inequality",
+      "relevance": 0.62
+    },
+    {
+      "name": "Gun Violence Prevention and Assault Weapons Reform",
+      "relevance": 0.52
+    },
+    {
+      "name": "Manufacturing Renaissance, Industrial Policy, and Buy American",
+      "relevance": 0.58
+    },
+    {
+      "name": "Climate Change, Clean Energy Investment, and Environmental Justice",
+      "relevance": 0.5
+    },
+    {
+      "name": "Housing Affordability, Mortgage Relief, and Rental Market Reform",
+      "relevance": 0.42
+    },
+    {
+      "name": "Voting Rights, Racial Justice, and the Legacy of Selma",
+      "relevance": 0.45
+    },
+    {
+      "name": "China Strategic Competition, Trade Policy, and Technological Decoupling",
+      "relevance": 0.4
+    },
+    {
+      "name": "Education Investment, Student Debt Relief, and Workforce Development",
+      "relevance": 0.45
+    },
+    {
+      "name": "Consumer Protection, Junk Fees, Shrinkflation, and Corporate Accountability",
+      "relevance": 0.35
+    },
+    {
+      "name": "Veterans Care, Military Readiness, and the PACT Act",
+      "relevance": 0.3
+    },
+    {
+      "name": "Artificial Intelligence Governance and Online Safety for Children",
+      "relevance": 0.22
+    },
+    {
+      "name": "Presidential Age, Generational Leadership, and the 'Soul of the Nation' Framing",
+      "relevance": 0.38
+    }
+  ],
+  "entities": [
+    {
+      "name": "Joseph R. Biden, Jr.",
+      "type": "person",
+      "mentions": 45
+    },
+    {
+      "name": "Donald Trump (unnamed, referred to as 'my predecessor')",
+      "type": "person",
+      "mentions": 18
+    },
+    {
+      "name": "Vladimir Putin",
+      "type": "person",
+      "mentions": 7
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Ronald Reagan",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Abraham Lincoln",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Kamala Harris (Vice President)",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "Jill Biden (First Lady)",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "John Lewis",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Martin Luther King Jr.",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Robert F. Kennedy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Shawn Fain",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Latorya Beasley",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Kate Cox",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Laken Riley",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Jazmin (Uvalde victim's sister)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Keenan Jones",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Bettie Mae Fikes",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Dawn Simms",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Steven Nikoui",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Nancy Pelosi",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Lindsey Graham",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mikhail Gorbachev",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Mike Johnson (Speaker of the House)",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Hamas",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "NATO",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 18
+    },
+    {
+      "name": "United States Senate",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Supreme Court",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Alabama Supreme Court",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "National Rifle Association (NRA)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "United Auto Workers (UAW)",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Big Pharma",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Medicare",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "Social Security",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Veterans Administration (VA)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Business Roundtable",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Federal Reserve (the Fed)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Border Patrol",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "White House Office of Gun Violence Prevention",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Climate Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "AmeriCorps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Peace Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "ARPA-H (Advanced Research Projects Agency for Health)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "DuPont",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "International Brotherhood of Electrical Workers (IBEW)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Ukraine",
+      "type": "nation",
+      "mentions": 11
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 7
+    },
+    {
+      "name": "Israel",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Finland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Sweden",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Iran",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Saudi Arabia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "India",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Australia",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "South Korea",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Ireland",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Gaza (Palestinian territory)",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "Roe v. Wade",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Affordable Care Act (ACA / Obamacare)",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "CHIPS and Science Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Bipartisan Infrastructure Law",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "American Rescue Plan",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "PACT Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Voting Rights Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Violence Against Women Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Freedom to Vote Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "John Lewis Voting Rights Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "PRO Act (Protecting the Right to Organize)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Equality Act",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Bipartisan Border Security Bill (2024, Senate)",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Democracy",
+      "type": "concept",
+      "mentions": 16
+    },
+    {
+      "name": "Freedom",
+      "type": "concept",
+      "mentions": 14
+    },
+    {
+      "name": "The Middle Class",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "The American Dream / American Possibility",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Trickle-Down Economics",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Two-State Solution",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "Shrinkflation",
+      "type": "concept",
+      "mentions": 1
+    },
+    {
+      "name": "The Soul of the Nation",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Insurrection / January 6th",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Artificial Intelligence (AI)",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Fentanyl",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Houthis",
+      "type": "institution",
+      "mentions": 1
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "Not since President Lincoln and the Civil War have freedom and democracy been under assault at home as they are today.",
+      "startIndex": 620,
+      "endIndex": 728,
+      "significance": "A historically freighted claim that anchors the speech's central thesis — that 2024 represents a civilizational inflection point for American democracy. By invoking Lincoln and the Civil War rather than more recent precedents, Biden elevates the stakes of the 2024 election to existential dimensions, deliberately calibrating the comparison for rhetorical and historical weight."
+    },
+    {
+      "text": "A former President actually said that, bowing down to a Russian leader. I think it's outrageous, it's dangerous, and it's unacceptable.",
+      "startIndex": 1620,
+      "endIndex": 1742,
+      "significance": "Biden's most direct — though still unnamed — attack on Trump, converting a private reported quote into a formal congressional indictment. The phrase 'bowing down' echoes Cold War rhetoric and inverts Reagan's legacy, which Biden had just invoked. This passage crystallizes the speech's effort to fuse foreign policy failure with domestic democratic betrayal."
+    },
+    {
+      "text": "My predecessor came to office determined to see Roe v. Wade overturned. He's the reason it was overturned, and he brags about it.",
+      "startIndex": 7240,
+      "endIndex": 7364,
+      "significance": "One of the most direct causal attributions of the entire speech, assigning personal responsibility to Trump for Dobbs. Strategically positioned after the testimonials of Latorya Beasley and Kate Cox, this links personal suffering to presidential agency, framing reproductive rights as a central 2024 electoral battleground."
+    },
+    {
+      "text": "If you, the American people, send me a Congress that supports the right to choose, I promise you I will restore Roe v. Wade as the law of the land again.",
+      "startIndex": 8100,
+      "endIndex": 8250,
+      "significance": "The most explicit electoral pledge of the speech — a conditional campaign promise delivered from the State of the Union podium. Historically unusual in its directness, it blurs the line between governance address and campaign speech, reflecting the speech's dual function as both a constitutional duty and a reelection manifesto."
+    },
+    {
+      "text": "Showing once again, Wall Street didn't build America. They're not bad guys. They didn't build it, though. The middle class built the country, and unions built the middle class.",
+      "startIndex": 12800,
+      "endIndex": 12972,
+      "significance": "A rhetorically compact distillation of Biden's economic philosophy, echoing decades of Democratic labor-aligned messaging. The hedged acknowledgment of Wall Street ('not bad guys') reveals the speech's attempt to hold together a coalition of working-class and business-moderate voters while firmly centering labor as the engine of prosperity."
+    },
+    {
+      "text": "My fellow Americans, the issue facing our Nation isn't how old we are, it's how old are our ideas.",
+      "startIndex": 26400,
+      "endIndex": 26498,
+      "significance": "The most memorable epigram of the speech and a direct rebuttal to concerns about Biden's age — the defining vulnerability of his reelection campaign. By reframing the 'age question' as an ideological rather than biological contest, Biden attempts to neutralize his greatest political liability through rhetorical judo, converting personal weakness into a generational argument about democratic values."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Invocation of FDR and Declaration of Democratic Emergency",
+      "sentiment": -0.6,
+      "intensity": 0.85
+    },
+    {
+      "section": "Ukraine, NATO Solidarity, and Attack on Predecessor's Foreign Policy",
+      "sentiment": -0.4,
+      "intensity": 0.9
+    },
+    {
+      "section": "January 6th, Insurrection, and Domestic Democratic Threat",
+      "sentiment": -0.7,
+      "intensity": 0.88
+    },
+    {
+      "section": "Reproductive Rights, IVF, and Post-Roe Consequences",
+      "sentiment": -0.3,
+      "intensity": 0.82
+    },
+    {
+      "section": "Economic Comeback — Jobs, Manufacturing, and Infrastructure Achievements",
+      "sentiment": 0.75,
+      "intensity": 0.78
+    },
+    {
+      "section": "Prescription Drugs, Healthcare Expansion, and Women's Health",
+      "sentiment": 0.45,
+      "intensity": 0.65
+    },
+    {
+      "section": "Tax Fairness, Corporate Accountability, and Consumer Protection",
+      "sentiment": 0.2,
+      "intensity": 0.7
+    },
+    {
+      "section": "Immigration, Border Security, and Bipartisan Bill Collapse",
+      "sentiment": -0.25,
+      "intensity": 0.75
+    },
+    {
+      "section": "Voting Rights, Civil Rights Legacy, and Selma Anniversary",
+      "sentiment": -0.15,
+      "intensity": 0.65
+    },
+    {
+      "section": "Israel-Gaza War, Humanitarian Crisis, and Middle East Diplomacy",
+      "sentiment": -0.55,
+      "intensity": 0.8
+    },
+    {
+      "section": "China Competition, Climate, Gun Violence, and Unity Agenda",
+      "sentiment": 0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Peroration — Age, Memory, Soul of the Nation, and Vision for the Future",
+      "sentiment": 0.65,
+      "intensity": 0.85
+    }
+  ],
+  "commitments": [
+    "Urge Congress to pass bipartisan national security supplemental bill to continue military aid to Ukraine",
+    "Guarantee the right to IVF nationwide through federal legislation",
+    "Restore Roe v. Wade as the law of the land if given a supportive Congress",
+    "Expand Medicare's power to negotiate lower prices for 500 drugs over the next decade",
+    "Cap prescription drug costs for all Americans at $2,000 per year",
+    "Cap insulin costs at $35 per month for every American who needs it",
+    "Make the $800 per person per year ACA health care tax credit permanent",
+    "Launch a $12 billion White House Initiative on Women's Health Research",
+    "Provide a $400 per month mortgage tax credit for first-time and move-up homebuyers for two years",
+    "Eliminate title insurance fees on federally backed mortgages",
+    "Pass legislation to build and renovate 2 million affordable housing units",
+    "Raise the corporate minimum tax to at least 21 percent",
+    "Impose a minimum 25 percent federal tax on billionaires",
+    "Expand universal pre-K for 3- and 4-year-olds",
+    "Continue increasing Pell grants and investments in HBCUs and minority-serving institutions",
+    "Give public school teachers a raise",
+    "Cut federal deficit by an additional $3 trillion through corporate and wealth taxation",
+    "Send the bipartisan border security bill to a vote and sign it",
+    "Introduce a comprehensive immigration reform bill including a pathway to citizenship for Dreamers",
+    "Direct the U.S. military to construct a temporary pier off the coast of Gaza to deliver humanitarian aid",
+    "Work toward a six-week ceasefire in Gaza and release of all hostages",
+    "Pursue a two-state solution as the framework for Israeli-Palestinian peace",
+    "Pass the Freedom to Vote Act and the John Lewis Voting Rights Act",
+    "Pass the Equality Act and protect transgender Americans",
+    "Pass the PRO Act and raise the federal minimum wage above $7.25 per hour",
+    "Cut carbon emissions in half by 2030",
+    "Conserve 30 percent of America's lands and waters by 2030",
+    "Triple the Climate Corps to 60,000 participants within a decade",
+    "Demand a federal ban on assault weapons and high-capacity magazines",
+    "Pass universal background checks for firearm purchases",
+    "Strengthen penalties on fentanyl trafficking",
+    "Pass bipartisan legislation to protect children online and regulate AI voice impersonation",
+    "Cap the deductibility of executive compensation at $1 million",
+    "End tax breaks for Big Pharma, Big Oil, and private jets",
+    "Pass Senator Bob Casey's bill to address shrinkflation",
+    "Reduce credit card late fees and eliminate junk fees across industries",
+    "Review federal classification of marijuana and expunge possession convictions",
+    "Protect and strengthen Social Security without raising the retirement age",
+    "Ramp up federal enforcement of the Violence Against Women Act",
+    "Work to bring home Evan and Paul, Americans detained by Russia",
+    "Bring every hostage held by Hamas home"
+  ],
+  "problemsIdentified": [
+    "Vladimir Putin's military aggression against Ukraine threatening European stability and the free world order",
+    "Congressional blockage of military aid to Ukraine, attributed to political pressure from Trump",
+    "The January 6, 2021 insurrection as an ongoing threat to democratic norms and peaceful transfer of power",
+    "Efforts to suppress and rewrite the historical record of January 6th",
+    "The overturning of Roe v. Wade and resulting state laws restricting reproductive health access, including IVF",
+    "State bans criminalizing abortion even in cases of rape, incest, or life-threatening fetal conditions",
+    "Threats of a national federal abortion ban from Republican legislators and the former president",
+    "COVID-19 pandemic legacy: over 1 million American deaths and economic devastation inherited at start of term",
+    "Inflation, though noted as declining — from 9 percent peak — still affecting household budgets",
+    "Prescription drug costs far higher in the United States than in comparable nations",
+    "Big Pharma's resistance to Medicare drug price negotiation",
+    "55 major corporations paying zero federal income tax in 2020",
+    "Billionaires paying an average effective federal tax rate of 8.2 percent",
+    "The $2 trillion Trump-era tax cut disproportionately benefiting the wealthy and increasing the deficit",
+    "Trickle-down economic orthodoxy leaving the middle class behind",
+    "Housing unaffordability driven by elevated mortgage rates and insufficient supply",
+    "Rental price-fixing by large corporate landlords exploiting antitrust gaps",
+    "Corporate price gouging and shrinkflation reducing consumer purchasing power",
+    "Junk fees in banking, cable, travel, ticketing, and utilities obscuring true costs",
+    "A backlog of 2 million immigration cases taking 6 to 8 years to resolve",
+    "Fentanyl smuggling at the southern border killing thousands",
+    "Collapse of bipartisan border security bill due to Trump's political interference",
+    "Undocumented immigrants committing violent crimes, including the killing of Laken Riley",
+    "Voter suppression, election subversion, unlimited dark money, and extreme gerrymandering eroding voting rights",
+    "Book banning and the erasure of American history in schools",
+    "Discrimination against LGBTQ+ Americans and transgender youth",
+    "Workers' rights under threat without passage of the PRO Act",
+    "Federal minimum wage stuck at $7.25 per hour",
+    "Climate change as an existential environmental threat requiring urgent policy action",
+    "Environmental injustice in fenceline communities disproportionately affected by industrial pollution",
+    "Gun violence, mass shootings — specifically invoking the Uvalde elementary school massacre",
+    "NRA obstruction of common-sense gun legislation",
+    "The Hamas attacks of October 7, 2023: 1,200 killed and 250 taken hostage",
+    "Over 30,000 Palestinian civilian deaths in Gaza, including children, and a humanitarian catastrophe",
+    "Near-collapse of the humanitarian aid pipeline into Gaza",
+    "Iranian regional aggression and Houthi attacks on international shipping in the Red Sea",
+    "China's unfair economic practices and the risk of American technological advantage eroding",
+    "Concerns about American global leadership declining — countered but acknowledged as a perceived threat",
+    "Student debt burden suppressing home ownership, family formation, and economic mobility",
+    "Inadequate early childhood education leaving children — especially from low-income homes — behind",
+    "Chronic underfunding of women's health research",
+    "Veteran exposure to toxic burn pits and other environmental hazards causing cancer",
+    "Rise of AI and its potential for misuse, including voice impersonation and disinformation",
+    "Mental health crisis of isolation and loneliness stemming from the pandemic",
+    "Domestic violence and the need for stronger federal enforcement of VAWA",
+    "Murder rate spike of 30 percent in the year before Biden took office",
+    "Cynicism, resentment, revenge, and retribution as an anti-democratic political program"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.62,
+    "international": 0.38
+  },
+  "geographicReferences": [
+    {
+      "name": "Ukraine",
+      "type": "country"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Finland",
+      "type": "country"
+    },
+    {
+      "name": "Sweden",
+      "type": "country"
+    },
+    {
+      "name": "Gaza",
+      "type": "region"
+    },
+    {
+      "name": "Israel",
+      "type": "country"
+    },
+    {
+      "name": "Middle East",
+      "type": "region"
+    },
+    {
+      "name": "Iran",
+      "type": "country"
+    },
+    {
+      "name": "Red Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mediterranean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Saudi Arabia",
+      "type": "country"
+    },
+    {
+      "name": "Taiwan Straits",
+      "type": "body-of-water"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "India",
+      "type": "country"
+    },
+    {
+      "name": "Australia",
+      "type": "country"
+    },
+    {
+      "name": "Japan",
+      "type": "country"
+    },
+    {
+      "name": "South Korea",
+      "type": "country"
+    },
+    {
+      "name": "Pacific Islands",
+      "type": "region"
+    },
+    {
+      "name": "Toronto",
+      "type": "city"
+    },
+    {
+      "name": "Berlin",
+      "type": "city"
+    },
+    {
+      "name": "Moscow",
+      "type": "city"
+    },
+    {
+      "name": "Alabama",
+      "type": "state"
+    },
+    {
+      "name": "Birmingham, Alabama",
+      "type": "city"
+    },
+    {
+      "name": "Selma, Alabama",
+      "type": "city"
+    },
+    {
+      "name": "Edmund Pettus Bridge",
+      "type": "region"
+    },
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Dallas",
+      "type": "city"
+    },
+    {
+      "name": "Uvalde, Texas",
+      "type": "city"
+    },
+    {
+      "name": "Illinois",
+      "type": "state"
+    },
+    {
+      "name": "Belvidere, Illinois",
+      "type": "city"
+    },
+    {
+      "name": "Minnesota",
+      "type": "state"
+    },
+    {
+      "name": "Delaware",
+      "type": "state"
+    },
+    {
+      "name": "Wilmington, Delaware",
+      "type": "city"
+    },
+    {
+      "name": "Scranton, Pennsylvania",
+      "type": "city"
+    },
+    {
+      "name": "Claymont, Delaware",
+      "type": "city"
+    },
+    {
+      "name": "Ireland",
+      "type": "country"
+    },
+    {
+      "name": "America",
+      "type": "country"
+    },
+    {
+      "name": "our southern border",
+      "type": "region"
+    },
+    {
+      "name": "Northern Gaza",
+      "type": "region"
+    },
+    {
+      "name": "the Pacific",
+      "type": "region"
+    }
+  ]
+}

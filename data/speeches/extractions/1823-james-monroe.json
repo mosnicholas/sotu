@@ -1,0 +1,720 @@
+{
+  "speechId": "1823-james-monroe",
+  "summary": "Monroe's Seventh Annual Message, delivered in December 1823, is one of the most consequential State of the Union addresses in American history, primarily because it contains the first articulation of what would become known as the Monroe Doctrine. Delivered at a moment of profound geopolitical flux — the collapse of Spanish colonial authority in Latin America, the reactionary interventionism of the Holy Alliance in Europe, and Russian imperial expansion along the Pacific Northwest coast — Monroe asserts a bold hemispheric principle: the Americas are closed to further European colonization, and any attempt by European powers to extend their political system to this hemisphere will be regarded as a threat to U.S. peace and safety. Yet the speech is far more than a foreign policy declaration. Monroe surveys an impressive panorama of national progress: a Treasury surplus approaching $9 million, an Army and Military Academy in peak condition, a Navy successfully suppressing Caribbean piracy, population growth from 3 to 10 million since the Revolution, and expanding infrastructure including proposals for the Chesapeake-Ohio Canal. He also addresses the suppression of the African slave trade, Greek independence, and postal administration. The speech reflects Monroe's Era of Good Feelings optimism while simultaneously recognizing a world still dangerously unsettled, making it a unique hybrid of triumphalist nationalism and strategic vigilance.",
+  "topics": [
+    {
+      "name": "Hemispheric Non-Colonization and the Monroe Doctrine",
+      "relevance": 0.22
+    },
+    {
+      "name": "European Political Intervention and the Holy Alliance Threat",
+      "relevance": 0.12
+    },
+    {
+      "name": "Recognition of Latin American Independence and Diplomatic Relations",
+      "relevance": 0.08
+    },
+    {
+      "name": "Anglo-American Boundary Disputes and Treaty of Ghent Implementation",
+      "relevance": 0.06
+    },
+    {
+      "name": "Public Finance, Treasury Surplus, and War Debt Reduction",
+      "relevance": 0.07
+    },
+    {
+      "name": "Military Preparedness, Fortifications, and Army Organization",
+      "relevance": 0.07
+    },
+    {
+      "name": "Naval Operations and Caribbean Piracy Suppression",
+      "relevance": 0.08
+    },
+    {
+      "name": "Internal Improvements, Canals, and National Infrastructure",
+      "relevance": 0.06
+    },
+    {
+      "name": "Suppression of the African Slave Trade",
+      "relevance": 0.04
+    },
+    {
+      "name": "Greek Independence and Sympathy for Liberal Nationalism",
+      "relevance": 0.04
+    },
+    {
+      "name": "Militia Organization and National Defense Readiness",
+      "relevance": 0.03
+    },
+    {
+      "name": "Post Office Administration and Postal Route Expansion",
+      "relevance": 0.03
+    },
+    {
+      "name": "Tariff Reform and Domestic Manufacturing Protection",
+      "relevance": 0.03
+    },
+    {
+      "name": "Russian Imperial Claims on the Pacific Northwest Coast",
+      "relevance": 0.04
+    },
+    {
+      "name": "National Progress, Population Growth, and Republican Institutions",
+      "relevance": 0.06
+    },
+    {
+      "name": "Franco-Spanish War and Principles of Maritime Neutrality",
+      "relevance": 0.04
+    },
+    {
+      "name": "Democratic Accountability and Informed Public Sovereignty",
+      "relevance": 0.03
+    }
+  ],
+  "entities": [
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 47
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 8
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 9
+    },
+    {
+      "name": "Russia",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Colombia (Republic of)",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Chile",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 1
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Greece",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Cuba (island of)",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Porto Rico",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 21
+    },
+    {
+      "name": "the Senate",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "House of Representatives",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "the Treasury",
+      "type": "institution",
+      "mentions": 7
+    },
+    {
+      "name": "the Army",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "the Navy",
+      "type": "institution",
+      "mentions": 10
+    },
+    {
+      "name": "Military Academy (West Point)",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Board of Engineers",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Topographical Corps",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Post-Office Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Ordnance Department",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Department of War",
+      "type": "institution",
+      "mentions": 4
+    },
+    {
+      "name": "Corps of Engineers",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Sinking Fund",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Ghent",
+      "type": "legislation",
+      "mentions": 4
+    },
+    {
+      "name": "Treaty with Spain (1819, Adams-Onís Treaty)",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Convention at St. Petersburg (1822)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act reorganizing the staff of the Army (1818)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act creating the Sinking Fund (1817)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act authorizing additional naval force for suppression of piracy",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of May 12, 1820 (militia tactics)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Act of May 7, 1822 (Cape Henlopen piers)",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Commodore David Porter",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Commodore John Rodgers",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Commodore Bainbridge",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Colonel Leavenworth",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "General Ashley",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Colonel McRee",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Colonel Lee",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Captain Talcott",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Emperor of Russia (Alexander I)",
+      "type": "person",
+      "mentions": 4
+    },
+    {
+      "name": "PostMaster-General",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Secretary of War",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Secretary of the Navy",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "First Comptroller of the Treasury",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "The Allied Powers (Holy Alliance)",
+      "type": "institution",
+      "mentions": 6
+    },
+    {
+      "name": "The Ricarees (Arikara Nation)",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 12
+    },
+    {
+      "name": "Liberty",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "The American Revolution",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Republican institutions",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "The Monroe Doctrine (non-colonization principle)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "African slave trade",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Piracy",
+      "type": "concept",
+      "mentions": 6
+    },
+    {
+      "name": "Internal improvements",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Cumberland Road",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Chesapeake and Ohio Canal (proposed)",
+      "type": "concept",
+      "mentions": 3
+    },
+    {
+      "name": "Fort Washington",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Delaware",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Fort Atkinson (Council Bluffs)",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Thompsons Island (Key West)",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "The Western frontier",
+      "type": "region",
+      "mentions": 3
+    },
+    {
+      "name": "The American continents",
+      "type": "concept",
+      "mentions": 4
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "the American continents, by the free and independent condition which they have assumed and maintain, are henceforth not to be considered as subjects for future colonization by any European powers.",
+      "startIndex": 4850,
+      "endIndex": 5040,
+      "significance": "This is the first and most concise statement of the Monroe Doctrine's non-colonization principle — among the most consequential sentences in American diplomatic history, asserting Western hemispheric sovereignty against European imperialism."
+    },
+    {
+      "text": "We owe it, therefore, to candor and to the amicable relations existing between the United States and those powers to declare that we should consider any attempt on their part to extend their system to any portion of this hemisphere as dangerous to our peace and safety.",
+      "startIndex": 18200,
+      "endIndex": 18460,
+      "significance": "The second pillar of the Monroe Doctrine — warning European powers against extending their political (monarchical, reactionary) system to the Western Hemisphere. This passage transforms a geographic claim into an ideological one."
+    },
+    {
+      "text": "It is impossible that the allied powers should extend their political system to any portion of either continent without endangering our peace and happiness; nor can anyone believe that our southern brethren, if left to themselves, would adopt it of their own accord.",
+      "startIndex": 19600,
+      "endIndex": 19860,
+      "significance": "Monroe explicitly frames Latin American republics as ideological kin — 'southern brethren' — whose natural political inclinations align with American republicanism, rhetorically constructing a Pan-American identity against European monarchism."
+    },
+    {
+      "text": "A strong hope has been long entertained, founded on the heroic struggle of the Greeks, that they would succeed in their contest and resume their equal station among the nations of the earth.",
+      "startIndex": 16100,
+      "endIndex": 16290,
+      "significance": "Monroe's expression of sympathy for Greek independence reflects the era's liberal nationalist sentiment and links American republicanism to a broader global struggle for self-determination — an early articulation of American ideological solidarity abroad."
+    },
+    {
+      "text": "If we compare the present condition of our Union with its actual state at the close of our Revolution, the history of the world furnishes no example of a progress in improvement in all the important circumstances which constitute the happiness of a nation which bears any resemblance to it.",
+      "startIndex": 21100,
+      "endIndex": 21390,
+      "significance": "An extraordinary claim of American exceptionalism, positioning the United States as without historical precedent in its rate of progress — rhetorically capping the speech with triumphalist nationalism that would echo through subsequent SOTU addresses."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Preamble: The Duty of Public Transparency and Democratic Accountability",
+      "sentiment": 0.4,
+      "intensity": 0.4
+    },
+    {
+      "section": "Diplomatic Survey: Anglo-American Relations and Treaty of Ghent",
+      "sentiment": 0.3,
+      "intensity": 0.3
+    },
+    {
+      "section": "Pacific Northwest and the First Assertion of Non-Colonization",
+      "sentiment": 0.2,
+      "intensity": 0.6
+    },
+    {
+      "section": "French Indemnity Claims, Atlantic Diplomacy, and Slave Trade Suppression",
+      "sentiment": 0.1,
+      "intensity": 0.35
+    },
+    {
+      "section": "Caribbean Piracy, Naval Operations, and Porto Rico Outrages",
+      "sentiment": -0.1,
+      "intensity": 0.5
+    },
+    {
+      "section": "Public Finance, Army Readiness, and Domestic Administration",
+      "sentiment": 0.6,
+      "intensity": 0.25
+    },
+    {
+      "section": "Internal Improvements: Cumberland Road, Chesapeake-Ohio Canal",
+      "sentiment": 0.5,
+      "intensity": 0.4
+    },
+    {
+      "section": "Greece, Europe, and the Warning Against Holy Alliance Intervention",
+      "sentiment": 0,
+      "intensity": 0.75
+    },
+    {
+      "section": "Full Monroe Doctrine Declaration: Hemispheric Independence Asserted",
+      "sentiment": 0.3,
+      "intensity": 0.85
+    },
+    {
+      "section": "Peroration: American Exceptionalism and National Progress Since the Revolution",
+      "sentiment": 0.9,
+      "intensity": 0.7
+    }
+  ],
+  "commitments": [
+    "A minister will be immediately appointed to proceed to France to resume negotiation on indemnification for property losses suffered by American citizens",
+    "The United States will assert as diplomatic principle that the American continents are no longer subject to future colonization by European powers",
+    "Instructions have been given to ministers in Europe to propose classifying the African slave trade as piracy and imposing equivalent punishments on its perpetrators",
+    "Instructions have been given to ministers with France, Russia, and Great Britain to propose abolition of privateering (private maritime war) as a permanent rule",
+    "A minister will be appointed to Mexico at an early date",
+    "The minister appointed to Chile will sail in a few days",
+    "The United States will not interfere with existing European colonies or dependencies in the hemisphere",
+    "The United States will not interfere in the internal affairs of European powers",
+    "Monroe recommends Congress authorize officers of the Corps of Engineers to survey routes for a Chesapeake-Ohio Canal connection during the next season",
+    "Monroe recommends Congress authorize the Executive to arrange toll systems on the Cumberland Road with relevant states to fund future repairs",
+    "Monroe recommends a review of the tariff to afford additional protection to domestic manufactures and industries connected to national defense",
+    "Monroe recommends Congress consider establishing a Western armory once commissioners report on suitable sites",
+    "Monroe recommends Congress appropriate additional funds for the Cape Henlopen piers in Delaware Bay",
+    "Monroe recommends Congress consider appointing postmasters (above a compensation threshold) by Senate nomination",
+    "Monroe recommends Congress authorize completion of cannon and carriage fabrication for newly completed fortifications"
+  ],
+  "problemsIdentified": [
+    "The Holy Alliance (allied European powers) has demonstrated willingness to intervene by force in the internal affairs of sovereign nations (as in Spain), threatening independent governments in the Western Hemisphere",
+    "Russian Imperial claims on the Northwest coast of the American continent create competing territorial and commercial interests requiring diplomatic resolution",
+    "France has not provided just indemnification to American citizens for property seized or confiscated during the Napoleonic wars",
+    "Pirates operating under abusive Spanish commissions from Porto Rico continue to attack American merchant vessels despite suppression efforts in Cuba",
+    "American merchants and citizens in Porto Rico have suffered outrages including threats of assassination when asserting their legal rights",
+    "The U.S. minister to Spain was denied access to the Spanish court when his frigate was blocked by French naval forces, constituting an infringement of ambassadorial rights",
+    "The Post Office Department has run a deficit of $262,821.46 over the last three years, with $391,994.59 in outstanding uncollected balances",
+    "The militia lacks uniform organization, discipline, and reliable reporting on its arms and readiness — compromising national defense",
+    "The appropriation for Cape Henlopen piers is insufficient to complete the project as planned",
+    "The Cumberland Road requires a permanent funding mechanism for ongoing repairs, which Congress has not yet established",
+    "The African slave trade continues as a criminal practice requiring international treaty cooperation to fully suppress",
+    "The Ricaree (Arikara) attack on General Ashley's trading party on the Missouri River endangered frontier traders and required military response",
+    "Yellow fever at Thompsons Island (Key West) decimated the naval station, killing many officers and men, raising questions about the long-term viability of the post",
+    "Spain and Portugal remain politically unstable, with European settlement unsettled and threatening broader consequences for nations with liberal governments",
+    "The war debt, though manageable, remains substantial with portions of Revolutionary debt still outstanding past 1835"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.45,
+    "international": 0.55
+  },
+  "geographicReferences": [
+    {
+      "name": "United States",
+      "type": "country"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Russia",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "Greece",
+      "type": "country"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Colombia",
+      "type": "country"
+    },
+    {
+      "name": "Chile",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "country"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "territory"
+    },
+    {
+      "name": "Buenos Ayres",
+      "type": "country"
+    },
+    {
+      "name": "Cadiz",
+      "type": "city"
+    },
+    {
+      "name": "St. Petersburg",
+      "type": "city"
+    },
+    {
+      "name": "North West coast of the continent",
+      "type": "region"
+    },
+    {
+      "name": "The American continents",
+      "type": "continent"
+    },
+    {
+      "name": "The Western Hemisphere",
+      "type": "region"
+    },
+    {
+      "name": "Mediterranean Sea",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic coast",
+      "type": "region"
+    },
+    {
+      "name": "West Indies",
+      "type": "region"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "St. Lawrence River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "The lakes (Great Lakes)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Lake Erie",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Ohio River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Delaware Bay",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Cape Henlopen",
+      "type": "region"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "Pennsylvania",
+      "type": "state"
+    },
+    {
+      "name": "Rigolets",
+      "type": "region"
+    },
+    {
+      "name": "Council Bluffs",
+      "type": "region"
+    },
+    {
+      "name": "Thompsons Island (Key West)",
+      "type": "region"
+    },
+    {
+      "name": "Presquille harbor",
+      "type": "region"
+    },
+    {
+      "name": "Fort Washington",
+      "type": "region"
+    },
+    {
+      "name": "Fort Delaware",
+      "type": "region"
+    },
+    {
+      "name": "The Western country",
+      "type": "region"
+    },
+    {
+      "name": "The Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    },
+    {
+      "name": "The Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Cumberland Road",
+      "type": "region"
+    }
+  ]
+}

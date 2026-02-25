@@ -5,14 +5,24 @@
   "type": "module",
   "scripts": {
     "fetch": "tsx src/fetch-speeches.ts",
-    "start": "tsx src/fetch-speeches.ts"
+    "start": "tsx src/fetch-speeches.ts",
+    "pass1": "tsx src/pass1-extraction.ts",
+    "pass2": "tsx src/pass2-taxonomy.ts",
+    "pass3": "tsx src/pass3-scoring.ts",
+    "pass4": "tsx src/pass4-entities.ts",
+    "pass5": "tsx src/pass5-relationships.ts",
+    "validate": "tsx src/validate.ts",
+    "pipeline": "npm run pass1 && npm run pass2 && npm run pass3 && npm run pass4 && npm run pass5 && npm run validate"
   },
   "dependencies": {
-    "cheerio": "^1.0.0"
+    "@anthropic-ai/sdk": "^0.78.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^17.3.1",
+    "p-limit": "^3.1.0"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "tsx": "^4.19.0",
-    "typescript": "^5.9.0",
-    "@types/node": "^22.0.0"
+    "typescript": "^5.9.0"
   }
 }

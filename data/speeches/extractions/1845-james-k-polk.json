@@ -1,0 +1,711 @@
+{
+  "speechId": "1845-james-k-polk",
+  "summary": "Polk's first annual message, delivered in December 1845, is a sweeping manifesto of Jacksonian Democratic expansionism at the precise moment the United States crossed a continental threshold. The speech is fundamentally about consolidating and defending American continental ambitions on three simultaneous fronts: the completed annexation of Texas and the diplomatic rupture with Mexico it produced; the unresolved Oregon boundary dispute with Great Britain; and the ideological framework Polk constructs to justify both — an aggressive reassertion and expansion of the Monroe Doctrine. These foreign affairs consume roughly half the message. Domestically, Polk wages an equally pointed campaign: he attacks the Whig tariff of 1842 as constitutionally illegitimate and economically unjust, advocates for an independent constitutional treasury divorced from banking institutions, proposes land policy reforms favoring frontier settlers over speculators, and calls for a stronger navy suited to a growing commercial empire. The speech is distinctive for the intellectual rigor Polk brings to contested questions — his extended revenue-standard theory of tariffs, his careful constitutional argument for an independent treasury — and for the audacious breadth of its ambitions. It inaugurates a presidency that would acquire more territory than any since Jefferson, and the speech reads as a complete programmatic statement of what historians would later call Manifest Destiny, though Polk never uses that phrase.",
+  "topics": [
+    {
+      "name": "Texas Annexation and Admission to the Union",
+      "relevance": 0.14
+    },
+    {
+      "name": "U.S.-Mexico Diplomatic Crisis and Territorial Grievances",
+      "relevance": 0.12
+    },
+    {
+      "name": "Oregon Territory Boundary Dispute with Great Britain",
+      "relevance": 0.13
+    },
+    {
+      "name": "Monroe Doctrine Reaffirmation and European Non-Interference in the Americas",
+      "relevance": 0.08
+    },
+    {
+      "name": "Tariff Reform: Revenue Standard vs. Protective Tariff",
+      "relevance": 0.1
+    },
+    {
+      "name": "Independent Constitutional Treasury and Separation of Public Funds from Banks",
+      "relevance": 0.07
+    },
+    {
+      "name": "Public Land Policy: Graduation, Preemption, and Frontier Settlement",
+      "relevance": 0.06
+    },
+    {
+      "name": "Naval Expansion and Steam Warfare Modernization",
+      "relevance": 0.05
+    },
+    {
+      "name": "National Finances, Public Debt Retirement, and Fiscal Condition",
+      "relevance": 0.04
+    },
+    {
+      "name": "American Continental Self-Determination and Anti-European Interference",
+      "relevance": 0.05
+    },
+    {
+      "name": "Army Deployment, Military Readiness, and Western Frontier Defense",
+      "relevance": 0.04
+    },
+    {
+      "name": "Indian Tribes: Removal Policy, Western Relations, and Cherokee Factionalism",
+      "relevance": 0.03
+    },
+    {
+      "name": "Post Office Reform and Mail Service Funding",
+      "relevance": 0.02
+    },
+    {
+      "name": "Executive Department Reorganization and Attorney General's Office",
+      "relevance": 0.02
+    },
+    {
+      "name": "Mineral Lands Leasing System Reform",
+      "relevance": 0.02
+    },
+    {
+      "name": "Treaty Obligations with Prussia, Spain, Netherlands, and Portugal",
+      "relevance": 0.02
+    },
+    {
+      "name": "Tribute to Andrew Jackson and Invocation of Democratic Legacy",
+      "relevance": 0.01
+    }
+  ],
+  "entities": [
+    {
+      "name": "Texas",
+      "type": "region",
+      "mentions": 42
+    },
+    {
+      "name": "Mexico",
+      "type": "nation",
+      "mentions": 48
+    },
+    {
+      "name": "Great Britain",
+      "type": "nation",
+      "mentions": 22
+    },
+    {
+      "name": "Oregon Territory",
+      "type": "region",
+      "mentions": 28
+    },
+    {
+      "name": "United States",
+      "type": "nation",
+      "mentions": 85
+    },
+    {
+      "name": "Congress",
+      "type": "institution",
+      "mentions": 55
+    },
+    {
+      "name": "France",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "James K. Polk",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Andrew Jackson",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "James Monroe",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "John Quincy Adams",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "James Madison",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "John Tyler",
+      "type": "person",
+      "mentions": 3
+    },
+    {
+      "name": "Monroe Doctrine",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Joint Resolution for Annexation of Texas",
+      "type": "legislation",
+      "mentions": 5
+    },
+    {
+      "name": "Tariff Act of 1842",
+      "type": "legislation",
+      "mentions": 8
+    },
+    {
+      "name": "Convention of 1818",
+      "type": "legislation",
+      "mentions": 7
+    },
+    {
+      "name": "Convention of 1827",
+      "type": "legislation",
+      "mentions": 6
+    },
+    {
+      "name": "Treaty of April 5, 1831",
+      "type": "legislation",
+      "mentions": 1
+    },
+    {
+      "name": "Treaty of Indemnity with Mexico (April 11, 1839)",
+      "type": "legislation",
+      "mentions": 3
+    },
+    {
+      "name": "Treaty of January 30, 1843",
+      "type": "legislation",
+      "mentions": 2
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water",
+      "mentions": 8
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region",
+      "mentions": 8
+    },
+    {
+      "name": "The Union",
+      "type": "concept",
+      "mentions": 9
+    },
+    {
+      "name": "Self-Government",
+      "type": "concept",
+      "mentions": 8
+    },
+    {
+      "name": "Treasury Department",
+      "type": "institution",
+      "mentions": 12
+    },
+    {
+      "name": "War Department",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "State Department",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "General Land Office",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Bank of the United States",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Hudson's Bay Company",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Patent Office",
+      "type": "institution",
+      "mentions": 3
+    },
+    {
+      "name": "Attorney General",
+      "type": "institution",
+      "mentions": 5
+    },
+    {
+      "name": "Postmaster General",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Captain John C. Fremont",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "Commodore Biddle",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Prussia",
+      "type": "nation",
+      "mentions": 4
+    },
+    {
+      "name": "Spain",
+      "type": "nation",
+      "mentions": 5
+    },
+    {
+      "name": "Netherlands",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "Portugal",
+      "type": "nation",
+      "mentions": 3
+    },
+    {
+      "name": "China",
+      "type": "nation",
+      "mentions": 2
+    },
+    {
+      "name": "South America",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water",
+      "mentions": 1
+    },
+    {
+      "name": "Rio Grande (Del Norte)",
+      "type": "body-of-water",
+      "mentions": 3
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water",
+      "mentions": 3
+    },
+    {
+      "name": "First Regiment of Dragoons",
+      "type": "institution",
+      "mentions": 1
+    },
+    {
+      "name": "Balance of Power",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Manifest Destiny",
+      "type": "concept",
+      "mentions": 0
+    },
+    {
+      "name": "Cherokee Nation",
+      "type": "institution",
+      "mentions": 2
+    },
+    {
+      "name": "Indian tribes",
+      "type": "institution",
+      "mentions": 8
+    },
+    {
+      "name": "Province of Upper Canada",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Vancouver Island",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Justice Joseph Story",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Major Snively",
+      "type": "person",
+      "mentions": 1
+    },
+    {
+      "name": "Louisiana",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water",
+      "mentions": 5
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water",
+      "mentions": 3
+    },
+    {
+      "name": "New Orleans",
+      "type": "city",
+      "mentions": 2
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Popular Liberty",
+      "type": "concept",
+      "mentions": 2
+    },
+    {
+      "name": "Public Debt",
+      "type": "concept",
+      "mentions": 5
+    },
+    {
+      "name": "Revenue Standard",
+      "type": "concept",
+      "mentions": 4
+    },
+    {
+      "name": "Ad Valorem Duties",
+      "type": "concept",
+      "mentions": 3
+    }
+  ],
+  "keyPassages": [
+    {
+      "text": "We can never consent that European powers shall interfere to prevent such a union because it might disturb the \"balance of power\" which they may desire to maintain upon this continent.",
+      "startIndex": 18500,
+      "endIndex": 18685,
+      "significance": "Polk's most aggressive expansion of the Monroe Doctrine, going beyond defensive non-colonization to assert an affirmative American veto over European geopolitical arrangements in the Americas. This passage extends the 1823 doctrine to cover not merely future colonization but any European effort to influence political unions on the continent, laying groundwork for what would become the Polk Corollary."
+    },
+    {
+      "text": "This accession to our territory has been a bloodless achievement. No arm of force has been raised to produce the result. The sword has had no part in the victory.",
+      "startIndex": 5800,
+      "endIndex": 5960,
+      "significance": "Polk's ideological framing of Texas annexation as consensual self-determination rather than conquest — a rhetorical move that simultaneously deflects Mexican grievances and articulates the democratic legitimacy theory underlying American expansionism. The claim would become ironic within months as the Mexican-American War erupted."
+    },
+    {
+      "text": "Oregon is a part of the North American continent, to which, it is confidently affirmed, the title of the United States is the best now in existence.",
+      "startIndex": 22100,
+      "endIndex": 22250,
+      "significance": "Polk's unequivocal assertion of American title to all of Oregon after withdrawing the compromise offer of the 49th parallel — a direct escalation toward confrontation with Britain and a signal to Congress that he demands a firm stance. This passage drove the 'Fifty-Four Forty or Fight' political moment."
+    },
+    {
+      "text": "The object of imposing duties on imports should be to raise revenue to pay the necessary expenses of Government.",
+      "startIndex": 30200,
+      "endIndex": 30312,
+      "significance": "The foundational statement of Polk's revenue tariff doctrine, articulating the Democratic constitutional philosophy that distinguishes legitimate revenue duties from illegitimate protective tariffs. This clear formulation structured the tariff debates that led to the Walker Tariff of 1846, one of the most consequential trade reforms of the 19th century."
+    },
+    {
+      "text": "Entertaining the opinion that 'the separation of the moneys of the Government from banking institutions is indispensable for the safety of the funds of the Government and the rights of the people'",
+      "startIndex": 38500,
+      "endIndex": 38697,
+      "significance": "Polk's direct commitment to re-establishing an independent treasury, reviving the central Jacksonian fiscal reform that Van Buren had passed and Tyler had repealed. This led directly to the Independent Treasury Act of 1846, establishing a constitutional treasury that would govern federal finance until the Federal Reserve era."
+    },
+    {
+      "text": "Near a quarter of a century ago the principle was distinctly announced to the world, in the annual message of one of my predecessors, that the American continents...are henceforth not to be considered as subjects for colonization by any European powers.",
+      "startIndex": 19100,
+      "endIndex": 19350,
+      "significance": "Polk's explicit reaffirmation of the Monroe Doctrine in a new context — citing it as precedent specifically to address British and French interference in Texas annexation and the Oregon dispute, transforming Monroe's defensive doctrine into an active instrument of expansionist foreign policy."
+    }
+  ],
+  "rhetoricalArc": [
+    {
+      "section": "Opening Salutation and National Prosperity",
+      "sentiment": 0.7,
+      "intensity": 0.3
+    },
+    {
+      "section": "Texas Annexation: Triumphant Framing as Democratic Achievement",
+      "sentiment": 0.8,
+      "intensity": 0.6
+    },
+    {
+      "section": "U.S.-Mexico Relations: Grievance, Restraint, and Cautious Diplomacy",
+      "sentiment": -0.3,
+      "intensity": 0.5
+    },
+    {
+      "section": "Oregon Dispute: Escalating Assertion of American Title Against British Intransigence",
+      "sentiment": -0.1,
+      "intensity": 0.7
+    },
+    {
+      "section": "Monroe Doctrine Reaffirmation: Continental Sovereignty and Warning to Europe",
+      "sentiment": 0.3,
+      "intensity": 0.8
+    },
+    {
+      "section": "Bilateral Treaty Matters: Prussia, Spain, Netherlands, Portugal",
+      "sentiment": 0.1,
+      "intensity": 0.2
+    },
+    {
+      "section": "Finances, Tariff Reform, and Attack on the 1842 Protective Tariff",
+      "sentiment": -0.2,
+      "intensity": 0.65
+    },
+    {
+      "section": "Independent Treasury: Constitutional Argument Against Bank Depositories",
+      "sentiment": -0.1,
+      "intensity": 0.6
+    },
+    {
+      "section": "Public Lands, Preemption, Frontier Settlement, and Mineral Lands",
+      "sentiment": 0.3,
+      "intensity": 0.4
+    },
+    {
+      "section": "Military, Navy, Indian Affairs, Post Office, and Executive Reorganization",
+      "sentiment": 0.2,
+      "intensity": 0.3
+    },
+    {
+      "section": "Tribute to Andrew Jackson and Closing Invocation",
+      "sentiment": 0.6,
+      "intensity": 0.5
+    }
+  ],
+  "commitments": [
+    "Recommend that Congress pass an act admitting Texas into the Union upon an equal footing with the original states without unnecessary delay",
+    "Give the required twelve-month notice to Great Britain to terminate the joint occupancy convention of 1827 over the Oregon Territory",
+    "Extend American civil and criminal laws over American citizens residing in Oregon, equivalent to what Britain has done for its subjects there",
+    "Establish an Indian agency and subagencies beyond the Rocky Mountains to cultivate amicable relations with Pacific-slope tribes",
+    "Construct stockade and blockhouse forts along the emigrant route from Missouri to the Rocky Mountains and raise mounted riflemen to protect emigrants",
+    "Establish an overland monthly mail route to Oregon",
+    "Recommend legislation to make land grants to pioneer settlers in Oregon once the joint occupancy convention expires",
+    "Reform the tariff by abolishing the minimum principle and specific duties and substituting ad valorem duties within a revenue standard",
+    "Establish a constitutional independent treasury for safe-keeping of public money, separated from all banking institutions",
+    "Retire the public debt at the earliest practicable period by applying all surplus Treasury revenues to its liquidation",
+    "Reduce the minimum price of unsold public lands through a graduated price scale and restrict purchases to actual settlers",
+    "Extend preemption rights to settlers on both surveyed and unsurveyed public lands",
+    "Abolish the mineral lands leasing system and bring those lands to market under the General Land Office, with royalties to the government",
+    "Provide legislation to give effect to the consular arbitration clause in the treaty with Prussia",
+    "Correct the discriminatory tonnage duties on Spanish vessels coming from third countries",
+    "Equalize treatment of Java coffee imported from the Netherlands with coffee imported from production countries directly",
+    "Correct the inequality in wine duties between Portugal and France",
+    "Pay the liquidated claims of Texas against the United States arising from the Snively Affair and the Red River customs seizure",
+    "Recommend appropriations for the Louisiana artillery companies and Texas volunteers mustered into service during the Texas frontier deployment",
+    "Elevate the Attorney General to cabinet-level status with subordinate staff commensurate with his expanded duties",
+    "Transfer the Patent Office from the State Department to the Attorney General's supervision",
+    "Recommend Congress address by legislation the ongoing factional divisions within the Cherokee Nation",
+    "Recommend authorization of iron steam warships to modernize the Navy in line with global maritime developments",
+    "Recommend modifications to the Post Office Act of March 1845 to bring revenues into balance with expenditures without large Treasury subsidies"
+  ],
+  "problemsIdentified": [
+    "Mexico has severed diplomatic relations following Texas annexation, organized armies on the Texas border, threatened war, and refused to receive the American minister",
+    "Mexico owes American citizens over $3 million in unresolved indemnity claims from the joint commission, with seventeen installments of an agreed debt still unpaid",
+    "Great Britain claims two-thirds of the Oregon Territory including all major Pacific harbors, a position Polk regards as entirely without merit under international law",
+    "American settlers in Oregon have been left without legal protection, civil or criminal, while British subjects in the same territory have enjoyed full legal coverage since 1821",
+    "European powers — specifically Britain and France — have attempted diplomatic interference to prevent Texas annexation and may seek to establish a 'balance of power' in North America hostile to American expansion",
+    "France and Britain attempted to impose a condition on Texas recognition by Mexico that Texas never join the United States — a direct intervention in American continental affairs",
+    "The Tariff of 1842 imposes prohibitory or near-prohibitory duties on many articles, is structured to protect manufacturing capital at the expense of farmers, laborers, and consumers, and imposes duties ranging as high as 200 percent through the minimum principle",
+    "The tariff system unfairly burdens articles of common necessity consumed by working people while exempting luxury goods used by the wealthy",
+    "State banks used as public depositories have proven faithless — as in 1837 — leaving the government unable to access its own funds during a crisis",
+    "Public money deposited in banks is effectively loaned to private parties for profit without interest to the government, and may be unavailable in a national emergency",
+    "Over 106 million acres of public land have been on the market more than five years and remain unsold because the minimum price of $1.25 per acre exceeds their real value",
+    "Land speculators use combinations of capital to outbid frontier settlers at public land auctions, then extort settlers for improvements at double or quadruple the government price",
+    "The mineral lands leasing system costs the government $26,000 annually to administer while generating only $6,000 in rents, with added costs from litigation and timber destruction",
+    "The Post Office faces a deficit of $1-2 million annually following the rate reduction of March 1845",
+    "The Cherokee Nation remains divided into warring factions that the Executive cannot reconcile without Congressional legislation",
+    "The Patent Office remains anomalously subordinate to the State Department despite having become a major independent bureau",
+    "The Attorney General lacks the staff and official standing commensurate with the expanded legal business of the growing federal government",
+    "Residents of the District of Columbia have no legislative representation and must depend entirely on Congress, which is not accountable to them, for their local interests",
+    "The USS Columbus diplomatic mission to China for exchange of treaty ratifications was delayed when the appointed commissioner fell ill at Rio de Janeiro"
+  ],
+  "domesticVsInternational": {
+    "domestic": 0.48,
+    "international": 0.52
+  },
+  "geographicReferences": [
+    {
+      "name": "Texas",
+      "type": "state"
+    },
+    {
+      "name": "Mexico",
+      "type": "country"
+    },
+    {
+      "name": "Oregon Territory",
+      "type": "territory"
+    },
+    {
+      "name": "Great Britain",
+      "type": "country"
+    },
+    {
+      "name": "France",
+      "type": "country"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Columbia River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Pacific Ocean",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Gulf of Mexico",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Nueces River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Del Norte (Rio Grande)",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "North America",
+      "type": "continent"
+    },
+    {
+      "name": "South America",
+      "type": "region"
+    },
+    {
+      "name": "Louisiana",
+      "type": "state"
+    },
+    {
+      "name": "New Orleans",
+      "type": "city"
+    },
+    {
+      "name": "Prussia",
+      "type": "country"
+    },
+    {
+      "name": "Spain",
+      "type": "country"
+    },
+    {
+      "name": "Netherlands",
+      "type": "country"
+    },
+    {
+      "name": "Portugal",
+      "type": "country"
+    },
+    {
+      "name": "China",
+      "type": "country"
+    },
+    {
+      "name": "Cuba",
+      "type": "region"
+    },
+    {
+      "name": "Porto Rico",
+      "type": "region"
+    },
+    {
+      "name": "Java",
+      "type": "region"
+    },
+    {
+      "name": "Brazil",
+      "type": "country"
+    },
+    {
+      "name": "Balearic Islands",
+      "type": "region"
+    },
+    {
+      "name": "Canary Islands",
+      "type": "region"
+    },
+    {
+      "name": "Vancouver Island",
+      "type": "region"
+    },
+    {
+      "name": "Straits of Fuca",
+      "type": "body-of-water"
+    },
+    {
+      "name": "New Bedford",
+      "type": "city"
+    },
+    {
+      "name": "Washington",
+      "type": "city"
+    },
+    {
+      "name": "District of Columbia",
+      "type": "region"
+    },
+    {
+      "name": "Upper Canada",
+      "type": "region"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "city"
+    },
+    {
+      "name": "Red River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Atlantic",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Missouri",
+      "type": "state"
+    },
+    {
+      "name": "St. Marys River",
+      "type": "body-of-water"
+    },
+    {
+      "name": "Mississippi Valley",
+      "type": "region"
+    },
+    {
+      "name": "Western frontier",
+      "type": "region"
+    },
+    {
+      "name": "Balize (below New Orleans)",
+      "type": "region"
+    },
+    {
+      "name": "South Pass of the Rocky Mountains",
+      "type": "region"
+    },
+    {
+      "name": "Europe",
+      "type": "continent"
+    }
+  ]
+}

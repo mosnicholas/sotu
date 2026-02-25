@@ -1,0 +1,271 @@
+/* ============================================================
+   LoadingSequence — Animated Pipeline Visualization
+   Full-screen overlay that simulates the 5-pass data pipeline.
+   ============================================================ */
+
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background-color: var(--color-bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 600ms var(--ease-out);
+}
+
+.loading-overlay--hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------
+   Container
+   ---------------------------------------------------------- */
+
+.loading-container {
+  width: 100%;
+  max-width: 560px;
+  padding: 0 var(--space-6);
+}
+
+/* ----------------------------------------------------------
+   Header
+   ---------------------------------------------------------- */
+
+.loading-header {
+  margin-bottom: var(--space-10);
+  text-align: center;
+}
+
+.loading-title {
+  font-family: var(--font-primary);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-2);
+}
+
+.loading-subtitle {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ----------------------------------------------------------
+   Overall Progress (1/5, 2/5 etc.)
+   ---------------------------------------------------------- */
+
+.loading-progress-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-3);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.loading-progress-step {
+  color: var(--color-accent);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ----------------------------------------------------------
+   Overall Progress Bar
+   ---------------------------------------------------------- */
+
+.loading-progress-track {
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-bg-tertiary);
+  border-radius: 1px;
+  margin-bottom: var(--space-10);
+  overflow: hidden;
+}
+
+.loading-progress-fill {
+  height: 100%;
+  background-color: var(--color-accent);
+  border-radius: 1px;
+  transition: width 300ms var(--ease-out);
+}
+
+/* ----------------------------------------------------------
+   Stage
+   ---------------------------------------------------------- */
+
+.loading-stage {
+  min-height: 120px;
+}
+
+.loading-stage-header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.loading-stage-number {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  min-width: 24px;
+}
+
+.loading-stage-name {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+/* ----------------------------------------------------------
+   Stage Progress Bar
+   ---------------------------------------------------------- */
+
+.loading-stage-track {
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-bg-tertiary);
+  border-radius: 2px;
+  margin-bottom: var(--space-4);
+  overflow: hidden;
+}
+
+.loading-stage-fill {
+  height: 100%;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+  transition: width 80ms linear;
+}
+
+/* ----------------------------------------------------------
+   Processing Messages (terminal-style log lines)
+   ---------------------------------------------------------- */
+
+.loading-messages {
+  min-height: 48px;
+}
+
+.loading-message {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  line-height: var(--leading-relaxed);
+  opacity: 0;
+  animation: message-fade-in 300ms var(--ease-out) forwards;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.loading-message-prefix {
+  color: var(--color-text-tertiary);
+  margin-right: var(--space-1);
+  user-select: none;
+}
+
+.loading-message-highlight {
+  color: var(--color-accent);
+}
+
+.loading-message-counter {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+@keyframes message-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ----------------------------------------------------------
+   Completed Stage Checkmark
+   ---------------------------------------------------------- */
+
+.loading-stage-complete {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-success);
+  opacity: 0;
+  animation: message-fade-in 300ms var(--ease-out) forwards;
+}
+
+/* ----------------------------------------------------------
+   Skip Button
+   ---------------------------------------------------------- */
+
+.loading-skip {
+  position: fixed;
+  bottom: var(--space-8);
+  right: var(--space-8);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-2) var(--space-3);
+  transition: color var(--duration-fast) var(--ease-default);
+  z-index: var(--z-modal);
+  letter-spacing: 0.04em;
+}
+
+.loading-skip:hover {
+  color: var(--color-text-secondary);
+}
+
+/* ----------------------------------------------------------
+   Reduced Motion
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-overlay {
+    transition: none;
+  }
+
+  .loading-progress-fill,
+  .loading-stage-fill {
+    transition: none;
+  }
+
+  .loading-message {
+    animation: none;
+    opacity: 1;
+  }
+
+  .loading-stage-complete {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* ----------------------------------------------------------
+   Responsive
+   ---------------------------------------------------------- */
+
+@media (max-width: 480px) {
+  .loading-container {
+    padding: 0 var(--space-4);
+  }
+
+  .loading-title {
+    font-size: var(--text-xl);
+  }
+
+  .loading-skip {
+    bottom: var(--space-4);
+    right: var(--space-4);
+  }
+}
