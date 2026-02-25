@@ -88,462 +88,1110 @@
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Al Gore",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vice President Gore",
+          "count": 1
+        },
+        {
+          "form": "the Vice President",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tipper Gore",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tipper Gore",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hillary Clinton",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the First Lady",
+          "count": 4
+        },
+        {
+          "form": "Hillary",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dennis Hastert",
       "type": "person",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 4
+        },
+        {
+          "form": "the new Speaker of the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rosa Parks",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Rosa Parks",
+          "count": 1
+        },
+        {
+          "form": "a woman named Rosa Parks",
+          "count": 1
+        },
+        {
+          "form": "Rosa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sammy Sosa",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sammy Sosa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lyn Gibson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lyn Gibson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wenling Chestnut",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wenling Chestnut",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Jeff Taliaferro",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain Jeff Taliaferro",
+          "count": 1
+        },
+        {
+          "form": "Captain Taliaferro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Suzann Wilson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Suzann Wilson",
+          "count": 1
+        },
+        {
+          "form": "Suzann",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saddam Hussein",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Saddam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Usama bin Ladin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Usama bin Ladin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Theodore Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Edison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thomas Edison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harriet Tubman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harriet Tubman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jim Hunt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Jim Hunt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Edward Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kennedy",
+          "count": 1
+        },
+        {
+          "form": "Senators Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Jim Jeffords",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jeffords",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator William Roth",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Daniel Patrick Moynihan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Moynihan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Representative Christopher Shays",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Shays",
+          "count": 1
+        },
+        {
+          "form": "Representatives Shays",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Representative Martin Meehan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Meehan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator John McCain",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "McCain",
+          "count": 1
+        },
+        {
+          "form": "Senators McCain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Russ Feingold",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Feingold",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 18
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 15
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 17
+        },
+        {
+          "form": "this Congress",
+          "count": 2
+        },
+        {
+          "form": "this new Congress",
+          "count": 1
+        },
+        {
+          "form": "Members of Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Justice Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Monetary Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        },
+        {
+          "form": "U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Labor Organization",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Labor Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food and Drug Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FDA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Welfare to Work Partnership",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Welfare to Work Partnership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Overseas Private Investment Corporation (OPIC)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Overseas Private Investment Company",
+          "count": 1
+        },
+        {
+          "form": "OPIC",
+          "count": 1
+        },
+        {
+          "form": "this OPIC",
+          "count": 1
+        },
+        {
+          "form": "Overseas Private Investment Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Habitat for Humanity",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Habitat for Humanity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FEMA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "FEMA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Medicare Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan Medicare Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security Trust Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Trust Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Brady bill",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Family and Medical Leave Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Family and Medical Leave Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Test Ban Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Comprehensive Test Ban Treaty",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "START II Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The START II treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "START III Framework",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the framework we have already agreed to for START III",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wye Agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wye agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Education Accountability Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Education Accountability Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employment Non-Discrimination Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Employment Non-Discrimination Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hate Crimes Prevention Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hate Crimes Prevention Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African Trade and Development Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "African Trade and Development Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safe and Drug-Free School Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Safe and Drug-Free School Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shays-Meehan / McCain-Feingold Campaign Finance Reform",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan campaign finance reform legislation sponsored by Representatives Shays and Meehan and Senators McCain and Feingold",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USA Accounts",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "USA accounts",
+          "count": 4
+        },
+        {
+          "form": "universal savings accounts—USA accounts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Y2K Computer Bug",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Y2K computer problem",
+          "count": 1
+        },
+        {
+          "form": "the so-called Y2K computer problem",
+          "count": 1
+        },
+        {
+          "form": "this Y2K computer bug",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Operation Desert Fox",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Operation Desert Fox",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patients' Bill of Rights",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Patients' Bill of Rights",
+          "count": 1
+        },
+        {
+          "form": "a strong, enforceable Patients' Bill of Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Private Investment Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "American Private Investment Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Radio Democracy for Africa",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Radio Democracy for Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baby Boom Generation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the baby boom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 2
+        },
+        {
+          "form": "the state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Global Warming",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "global warming",
+          "count": 1
+        },
+        {
+          "form": "the threat of global warming",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Internet",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Internet",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bosnia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bosnia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Serbian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kosovo",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kosovo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jordan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jordan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kenya",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kenya",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tanzania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tanzania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nigeria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nigeria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Ireland",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Northern Ireland",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Palestinian National Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Palestinian National Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestine",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Palestinian economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

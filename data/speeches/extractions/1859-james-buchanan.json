@@ -72,342 +72,1072 @@
     {
       "name": "James Buchanan",
       "type": "person",
-      "mentions": 1
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "JAMES BUCHANAN",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 3
+        },
+        {
+          "form": "old public functionary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 41,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 34
+        },
+        {
+          "form": "both Houses",
+          "count": 2
+        },
+        {
+          "form": "the Senate",
+          "count": 4
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 1
+        },
+        {
+          "form": "The supreme judicial tribunal of the country",
+          "count": 1
+        },
+        {
+          "form": "the final decision of the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harpers Ferry",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Harpers Ferry",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "John Brown",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Dred Scott Decision",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Kansas-Nebraska Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kansas and Nebraska act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 11
+        },
+        {
+          "form": "Our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "institution",
-      "mentions": 25
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 19
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Slavery",
       "type": "concept",
-      "mentions": 30
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 7
+        },
+        {
+          "form": "domestic slavery",
+          "count": 2
+        },
+        {
+          "form": "the slavery question",
+          "count": 1
+        },
+        {
+          "form": "the domestic institution",
+          "count": 1
+        },
+        {
+          "form": "slaves",
+          "count": 12
+        },
+        {
+          "form": "slave",
+          "count": 5
+        },
+        {
+          "form": "property in slaves",
+          "count": 2
+        },
+        {
+          "form": "the right of the master",
+          "count": 1
+        },
+        {
+          "form": "domestic slaves",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the African slave trade",
       "type": "concept",
-      "mentions": 12
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 5
+        },
+        {
+          "form": "this trade",
+          "count": 6
+        },
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "the importation of African slaves",
+          "count": 2
+        },
+        {
+          "form": "this unlawful enterprise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Wanderer (slave ship)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wanderer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 35
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 16
+        },
+        {
+          "form": "that Republic",
+          "count": 4
+        },
+        {
+          "form": "the Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Juarez (Benito Juárez)",
       "type": "person",
-      "mentions": 4
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "President Juarez",
+          "count": 1
+        },
+        {
+          "form": "General Juarez",
+          "count": 1
+        },
+        {
+          "form": "the constitutional President",
+          "count": 2
+        },
+        {
+          "form": "the Government of Juarez",
+          "count": 1
+        },
+        {
+          "form": "the constitutional Government",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "General Miramon",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "General Miramon",
+          "count": 1
+        },
+        {
+          "form": "Miramon",
+          "count": 3
+        },
+        {
+          "form": "General Miramort",
+          "count": 1
+        },
+        {
+          "form": "President substitute",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Zuloaga",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Zuloaga",
+          "count": 1
+        },
+        {
+          "form": "Zuloaga",
+          "count": 2
+        },
+        {
+          "form": "the Government of Zuloaga",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Comonfort",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Comonfort",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mr. McLane (Robert McLane, U.S. Minister to Mexico)",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. McLane",
+          "count": 1
+        },
+        {
+          "form": "a distinguished citizen of Maryland",
+          "count": 1
+        },
+        {
+          "form": "a new minister to Mexico",
+          "count": 1
+        },
+        {
+          "form": "our present minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Marquez",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Marquez",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ormond Chase",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ormond Chase",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 12
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 2
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John E. Ward",
       "type": "person",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "John E. Ward",
+          "count": 1
+        },
+        {
+          "form": "Mr. Ward",
+          "count": 1
+        },
+        {
+          "form": "our late minister",
+          "count": 2
+        },
+        {
+          "form": "a distinguished citizen of Georgia",
+          "count": 1
+        },
+        {
+          "form": "our minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Tien-tsin",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "treaty, or general convention, of peace, amity, and commerce",
+          "count": 1
+        },
+        {
+          "form": "this treaty",
+          "count": 4
+        },
+        {
+          "form": "the principal treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "the two Governments",
+          "count": 2
+        },
+        {
+          "form": "the two countries",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 1
+        },
+        {
+          "form": "the cabinet of Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "a neighboring island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Paraguay",
+          "count": 2
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        },
+        {
+          "form": "the Government of Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "the Republics of Honduras and Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Juan Island",
       "type": "region",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "San Juan Island",
+          "count": 1
+        },
+        {
+          "form": "the island of San Juan",
+          "count": 3
+        },
+        {
+          "form": "Bellevue, or San Juan Island",
+          "count": 1
+        },
+        {
+          "form": "the island",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "General Harney (William S. Harney)",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Harney",
+          "count": 1
+        },
+        {
+          "form": "the General",
+          "count": 2
+        },
+        {
+          "form": "the gallant General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain George E. Pickett",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Captain George E. Pickett",
+          "count": 1
+        },
+        {
+          "form": "Captain Pickett",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Winfield Scott",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lieutenant-General Scott",
+          "count": 1
+        },
+        {
+          "form": "General Scott",
+          "count": 1
+        },
+        {
+          "form": "the General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Hudsons Bay Company",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Oregon Treaty of 1846",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Oregon treaty of the 15th June, 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Clayton and Bulwer treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral (British, unnamed)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the admiral on that station",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Shubrick (William B. Shubrick)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Shubrick",
+          "count": 1
+        },
+        {
+          "form": "the veteran and gallant Shubrick",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 6
+        },
+        {
+          "form": "this Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a Pacific railroad",
+          "count": 1
+        },
+        {
+          "form": "this railroad",
+          "count": 1
+        },
+        {
+          "form": "this road",
+          "count": 1
+        },
+        {
+          "form": "this great work",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury notes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 4
+        },
+        {
+          "form": "issues of Treasury notes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vera Cruz",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vera Cruz",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Kweiliang (Chinese Prime Minister)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kweiliang",
+          "count": 1
+        },
+        {
+          "form": "the Emperor's prime minister and the second man in the Empire to the Emperor himself",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Water Witch",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States steamer Water Witch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the city bearing the name of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amistad case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amistad case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arizona Territory",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Arizona",
+          "count": 1
+        },
+        {
+          "form": "the Population of Arizona",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "that Almighty Power",
+          "count": 1
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        },
+        {
+          "form": "divine guidance and protection",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sonora (Mexican state)",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sonora",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chihuahua (Mexican state)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chihuahua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "self-preservation",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Self-preservation",
+          "count": 1
+        },
+        {
+          "form": "the first instinct of nature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "popular sovereignty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "popular sovereignty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Confederacy (as term for the Union of States)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Confederacy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Tacubaya massacre",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the hospital at Tacubaya",
+          "count": 1
+        },
+        {
+          "form": "the brutal massacre in April last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Stevens (Washington Territory)",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Governor Stevens",
+          "count": 1
+        },
+        {
+          "form": "the governor of Washington Territory",
+          "count": 1
+        },
+        {
+          "form": "the governor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Crampton (British Minister)",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Crampton",
+          "count": 1
+        },
+        {
+          "form": "the British minister",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mr. Marcy (Secretary of State William Marcy)",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mr. Marcy",
+          "count": 3
+        },
+        {
+          "form": "the late Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirty-fifth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Thirty-fifth Congress",
+          "count": 1
+        },
+        {
+          "form": "the last Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 4
+        },
+        {
+          "form": "the slave coast",
+          "count": 1
+        },
+        {
+          "form": "that fertile but miserable country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Christianity",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Christianity",
+          "count": 2
+        },
+        {
+          "form": "a Christian and moral nation",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

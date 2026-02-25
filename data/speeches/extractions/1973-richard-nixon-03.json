@@ -60,172 +60,412 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "my Administration",
+          "count": 4
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "92nd Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "92nd Congress",
+          "count": 2
+        },
+        {
+          "form": "the last Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93rd Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "93rd Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 15
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 18
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Environmental Protection Agency",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Environmental Protection Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Oceanic and Atmospheric Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Oceanic and Atmospheric Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council on Environmental Quality",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first Council on Environmental Quality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Environmental Policy Act of 1969",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Environmental Policy Act of 1969",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Act of 1970",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Agricultural Act of 1970",
+          "count": 2
+        },
+        {
+          "form": "the 1970 Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "1872 Mining Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this 1872 Mining Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wilderness Preservation System",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wilderness Preservation System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Highway Trust Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Highway Trust Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Land and Water Conservation Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Land and Water Conservation Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations Environmental Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "United Nations Environmental Fund",
+          "count": 1
+        },
+        {
+          "form": "a special U.N. environmental fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Intergovernmental Maritime Consultative Organization",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Intergovernmental Maritime Consultative Organization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO Committee on the Challenges of Modern Society",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the NATO Committee on the Challenges of Modern Society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate Committee on Agriculture and Forestry",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate Committee on Agriculture and Forestry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House Committee on Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House Committee on Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Agriculture",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U.S.-USSR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Land Use Policy Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Land Use Policy Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legacy of Parks program",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Legacy of Parks program",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "World Heritage Trust",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "World Heritage Trust",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Big Cypress National Fresh Water Preserve",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Big Cypress National Fresh Water Preserve",
+          "count": 1
+        },
+        {
+          "form": "Florida's Big Cypress Swamp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Everglades National Park",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Everglades National Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "environmental degradation",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "environmental degradation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American people",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 1
+        },
+        {
+          "form": "Americans",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "the basic state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "McCormick reaper",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the old McCormick reaper",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

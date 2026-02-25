@@ -44,162 +44,478 @@
     {
       "name": "France",
       "type": "nation",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 9
+        },
+        {
+          "form": "French Government",
+          "count": 2
+        },
+        {
+          "form": "a foreign nation",
+          "count": 1
+        },
+        {
+          "form": "that power",
+          "count": 1
+        },
+        {
+          "form": "foreign power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 14
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 14
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "this country",
+          "count": 2
+        },
+        {
+          "form": "United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Directory",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Directory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "U.S. House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "French cruisers",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "French cruisers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Amity, Commerce, and Navigation (Jay Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty of amity, commerce, and navigation between the United States and His Britannic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the treaty of amity, commerce, and navigation between the United States and Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the 5th article of the treaty of amity, commerce, and navigation between the United States and His Britannic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the 7th article of the treaty of amity, commerce, and navigation between the United States and Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Peace (1783)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of peace",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty between United States and Spain",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty between the United States and Spain",
+          "count": 1
+        },
+        {
+          "form": "the 25th article of the treaty between the United States and Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National honor",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "national honor",
+          "count": 1
+        },
+        {
+          "form": "our rights and honor",
+          "count": 1
+        },
+        {
+          "form": "interest and honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy / Naval establishment",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the naval establishment",
+          "count": 1
+        },
+        {
+          "form": "our Navy",
+          "count": 1
+        },
+        {
+          "form": "naval armament",
+          "count": 1
+        },
+        {
+          "form": "naval force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Army / Military establishment",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the military establishment",
+          "count": 1
+        },
+        {
+          "form": "troops",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern Indians",
       "type": "concept",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Southern Indians",
+          "count": 1
+        },
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "Indian title",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "River St. Croix",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the river St. Croix",
+          "count": 1
+        },
+        {
+          "form": "the St. Croix",
+          "count": 2
+        },
+        {
+          "form": "St. Croix",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scoodiac River",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Scoodiac",
+          "count": 2
+        },
+        {
+          "form": "a river called Scoodiac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Passamaquoddy Bay",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Passamaquoddy Bay",
+          "count": 1
+        },
+        {
+          "form": "the bay of Passamaquoddy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bay of Fundy",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bay of Fundy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Natchez",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Natchez",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Walnut Hills",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Walnut Hills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellow fever / pestilence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "pestilence",
+          "count": 1
+        },
+        {
+          "form": "the alarming and destructive pestilence",
+          "count": 1
+        },
+        {
+          "form": "this fatal disorder",
+          "count": 1
+        },
+        {
+          "form": "this calamity",
+          "count": 1
+        },
+        {
+          "form": "contagious sickness",
+          "count": 1
+        },
+        {
+          "form": "the malady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Direct tax",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a direct tax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Being",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Being",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive authority",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive authority",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legislature of the Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Legislature of the Union",
+          "count": 1
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

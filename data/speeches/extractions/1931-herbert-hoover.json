@@ -76,217 +76,575 @@
     {
       "name": "Herbert Hoover",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "HERBERT HOOVER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 13
+        },
+        {
+          "form": "the Congress",
+          "count": 12
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 2
+        },
+        {
+          "form": "America",
+          "count": 2
+        },
+        {
+          "form": "Nation",
+          "count": 5
+        },
+        {
+          "form": "the Nation",
+          "count": 3
+        },
+        {
+          "form": "country",
+          "count": 5
+        },
+        {
+          "form": "the country",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "German",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Federal reserve system",
+          "count": 2
+        },
+        {
+          "form": "Federal Reserve Banks",
+          "count": 2
+        },
+        {
+          "form": "Federal reserve banks",
+          "count": 1
+        },
+        {
+          "form": "Federal reserve act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Credit Association",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "National Credit Association",
+          "count": 1
+        },
+        {
+          "form": "National Credit Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction Finance Corporation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Reconstruction Corporation",
+          "count": 1
+        },
+        {
+          "form": "emergency Reconstruction Corporation",
+          "count": 1
+        },
+        {
+          "form": "emergency finance corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Finance Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "War Finance Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Farm Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Federal Farm Board",
+          "count": 1
+        },
+        {
+          "form": "Farm Board",
+          "count": 2
+        },
+        {
+          "form": "Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Land Banks",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Federal land banks",
+          "count": 2
+        },
+        {
+          "form": "the banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Home-Loan Discount Banks",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "home-loan discount banks",
+          "count": 2
+        },
+        {
+          "form": "home loan discount banks",
+          "count": 1
+        },
+        {
+          "form": "mortgage-discount banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kellogg-Briand Pact",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kellogg-Briand Pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Power Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal Power Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red Cross",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Red Cross",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Shipping Board",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Commerce",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tariff Commission",
+          "count": 2
+        },
+        {
+          "form": "commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Works Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Public Works Administration",
+          "count": 2
+        },
+        {
+          "form": "Public Works Administrator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 3
+        },
+        {
+          "form": "Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Corps of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Corps of Army Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Health Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Public Health Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Disarmament Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Disarmament Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postal Savings Banks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Postal Savings Banks",
+          "count": 1
+        },
+        {
+          "form": "Postal Savings deposits",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscle Shoals",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Muscle Shoals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "individual initiative",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "individual initiative",
+          "count": 2
+        },
+        {
+          "form": "local initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the dole",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Government dole",
+          "count": 1
+        },
+        {
+          "form": "dole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gold standard",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "gold standard",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "antitrust laws",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "antitrust laws",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "tariff act of 1930",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "tariff act of 1930",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Administrator of Veterans' Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Administrator of Veterans' Affairs",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

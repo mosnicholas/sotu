@@ -76,147 +76,416 @@
     {
       "name": "Harry S Truman",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "your President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "81st Congress",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this 81st Congress",
+          "count": 1
+        },
+        {
+          "form": "the 81st Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "80th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 80th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor-Management Relations Act of 1947",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Labor-Management Relations Act of 1947",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taft-Hartley Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wagner Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Wagner Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employment Act of 1946",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Employment Act of 1946",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocal Trade Agreements Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reciprocal Trade Agreements Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodity Credit Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commodity Credit Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee Valley Authority",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Tennessee Valley experience",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence Seaway and Power project",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence Seaway and Power project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King Solomon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King Solomon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American capitalism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "American capitalism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "free enterprise",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "free enterprise",
+          "count": 3
+        },
+        {
+          "form": "our system of free enterprise",
+          "count": 1
+        },
+        {
+          "form": "our private enterprise system",
+          "count": 1
+        },
+        {
+          "form": "our free enterprise economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Fair Deal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a fair deal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "democratic institutions",
       "type": "concept",
-      "mentions": 2
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "our democratic institutions",
+          "count": 1
+        },
+        {
+          "form": "democratic nations",
+          "count": 1
+        },
+        {
+          "form": "our democratic ideals",
+          "count": 1
+        },
+        {
+          "form": "democratic ideals",
+          "count": 1
+        },
+        {
+          "form": "democratic government",
+          "count": 1
+        },
+        {
+          "form": "democratic freedoms",
+          "count": 1
+        },
+        {
+          "form": "democratic foundation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national debt",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "social security",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 2
+        },
+        {
+          "form": "the social security laws",
+          "count": 1
+        },
+        {
+          "form": "old-age and survivors insurance",
+          "count": 1
+        },
+        {
+          "form": "a system of social security",
+          "count": 1
+        },
+        {
+          "form": "our social security program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European recovery program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European recovery program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "armed forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Almighty God",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Almighty God",
+          "count": 1
+        },
+        {
+          "form": "the Divine Power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 8
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "the United States of America",
+          "count": 1
+        },
+        {
+          "form": "the United States",
+          "count": 3
+        },
+        {
+          "form": "the Nation",
+          "count": 4
+        },
+        {
+          "form": "our Nation",
+          "count": 2
+        },
+        {
+          "form": "this great Republic",
+          "count": 1
+        },
+        {
+          "form": "our Republic",
+          "count": 1
+        },
+        {
+          "form": "this Nation",
+          "count": 1
+        },
+        {
+          "form": "this country",
+          "count": 2
+        },
+        {
+          "form": "this great country",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "business cycle",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The business cycle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prepaid medical insurance",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a system of prepaid medical insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "collective bargaining",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "free collective bargaining",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Deal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     }
   ],
   "keyPassages": [

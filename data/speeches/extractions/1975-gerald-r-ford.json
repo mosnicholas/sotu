@@ -64,212 +64,514 @@
     {
       "name": "Gerald R. Ford",
       "type": "person",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "that freshman Member from Michigan",
+          "count": 1
+        },
+        {
+          "form": "a freshman Congressman",
+          "count": 1
+        },
+        {
+          "form": "that same freshman",
+          "count": 1
+        },
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S. Truman",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "President Truman",
+          "count": 3
+        },
+        {
+          "form": "Mr. Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sam Rayburn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sam Rayburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Franklin D. Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "94th Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "94th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "81st Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "81st Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 13
+        },
+        {
+          "form": "the Congress",
+          "count": 9
+        },
+        {
+          "form": "the last Congress",
+          "count": 2
+        },
+        {
+          "form": "the new Members of this Congress",
+          "count": 1
+        },
+        {
+          "form": "the House and the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 1
+        },
+        {
+          "form": "the United States Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "OPEC oil cartel",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the oil cartel",
+          "count": 1
+        },
+        {
+          "form": "an effective cartel",
+          "count": 1
+        },
+        {
+          "form": "the oil-exporting nations",
+          "count": 1
+        },
+        {
+          "form": "foreign suppliers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Consumer Price Index",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Consumer Price Index",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "social security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Elk Hills Naval Petroleum Reserve",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Elk Hills, California, Naval Petroleum Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Petroleum Reserve No. 4",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Naval Petroleum Reserve No. 4 in Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Outer Continental Shelf",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Outer Continental Shelf",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Energy Supply and Environmental Coordination Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Energy Supply and Environmental Coordination Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Air Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Clean Air [Act] amendments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SALT agreements",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the SALT agreements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Berlin agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vladivostok negotiations",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Vladivostok negotiations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Powers Act",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Jackson-Vanik amendment",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "general revenue sharing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "general revenue sharing",
+          "count": 1
+        },
+        {
+          "form": "additional revenue sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "strip mining legislation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the strip mining legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "investment tax credit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "investment tax credit",
+          "count": 1
+        },
+        {
+          "form": "the 1-year investment tax credit of 12 percent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "windfall profits tax",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a windfall profits tax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "energy independence",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "energy independence",
+          "count": 1
+        },
+        {
+          "form": "the independence we want by 1985",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic community",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Vietnam war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gross national product",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "gross national product",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "stagflation",
       "type": "concept",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Recession and inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michigan",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Michigan",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

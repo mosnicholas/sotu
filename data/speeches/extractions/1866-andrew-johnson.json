@@ -64,232 +64,703 @@
     {
       "name": "Andrew Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ANDREW JOHNSON",
+          "count": 1
+        },
+        {
+          "form": "the President of the United States",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 28
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 2
+        },
+        {
+          "form": "the respective Houses",
+          "count": 2
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the national councils",
+          "count": 1
+        },
+        {
+          "form": "the legislative councils of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Campbell",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Campbell",
+          "count": 1
+        },
+        {
+          "form": "the newly appointed minister of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of France (Napoleon III)",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Emperor of France",
+          "count": 4
+        },
+        {
+          "form": "the Emperor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia (Alexander II)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        },
+        {
+          "form": "that humane and enlightened ruler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirteenth Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The proposition to amend the Federal Constitution, so as to prevent the existence of slavery within the United States or any place subject to their jurisdiction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution of the United States",
       "type": "legislation",
-      "mentions": 18
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 14
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 3
+        },
+        {
+          "form": "the Federal Constitution",
+          "count": 1
+        },
+        {
+          "form": "the organic law of the land",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of American Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration of American Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Homestead Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the homestead act",
+          "count": 1
+        },
+        {
+          "form": "The homestead enactments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "The ten excluded States",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "these ten political communities",
+          "count": 1
+        },
+        {
+          "form": "Ten States",
+          "count": 1
+        },
+        {
+          "form": "the other States",
+          "count": 1
+        },
+        {
+          "form": "the now unrepresented States",
+          "count": 1
+        },
+        {
+          "form": "the States now excluded from Congress",
+          "count": 1
+        },
+        {
+          "form": "these States",
+          "count": 2
+        },
+        {
+          "form": "those States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "the Government of France",
+          "count": 1
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        },
+        {
+          "form": "the British nation",
+          "count": 1
+        },
+        {
+          "form": "the two countries",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 5
+        },
+        {
+          "form": "the Republic of Mexico",
+          "count": 2
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Russian possessions in America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ireland",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Ireland",
+          "count": 3
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada (British North American colonies)",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the British North American colonies",
+          "count": 1
+        },
+        {
+          "form": "the Province of Canada",
+          "count": 1
+        },
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        },
+        {
+          "form": "the post-office department of Great Britain and our own",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme, circuit, and district courts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fenian Brotherhood",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an insurgent party in Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        },
+        {
+          "form": "this great thoroughfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Telegraph",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic telegraph",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "free institutions",
+          "count": 2
+        },
+        {
+          "form": "our free institutions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fraternal feeling / National Unity",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "fraternal feeling",
+          "count": 2
+        },
+        {
+          "form": "the unity of government",
+          "count": 1
+        },
+        {
+          "form": "union of sentiment and action",
+          "count": 1
+        },
+        {
+          "form": "fraternal relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican government / Free institutions",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 2
+        },
+        {
+          "form": "our republican system",
+          "count": 1
+        },
+        {
+          "form": "a domestic and republican form of government",
+          "count": 1
+        },
+        {
+          "form": "our present form of government",
+          "count": 1
+        },
+        {
+          "form": "a government founded upon the will of the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colored race / Freedpeople",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the colored race",
+          "count": 1
+        },
+        {
+          "form": "freedmen of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slavery",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "African slavery",
+          "count": 1
+        },
+        {
+          "form": "the existence of slavery within the United States",
+          "count": 1
+        },
+        {
+          "form": "slavery",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National debt",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 2
+        },
+        {
+          "form": "the debt",
+          "count": 2
+        },
+        {
+          "form": "the principal of the debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League Island",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "League Island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Maximilian (implied French-backed Mexican Emperor)",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Naturalization laws",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our general laws of naturalization",
+          "count": 1
+        },
+        {
+          "form": "naturalization by one state",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality laws",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our neutrality laws",
+          "count": 2
+        },
+        {
+          "form": "those laws",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

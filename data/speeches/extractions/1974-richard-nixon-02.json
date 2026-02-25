@@ -96,372 +96,940 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 45
+      "mentions": 60,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 57
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the 93rd Congress",
+          "count": 1
+        },
+        {
+          "form": "the 98th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Project Independence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Project Independence",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 4
+        },
+        {
+          "form": "USSR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        },
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Henry Kissinger",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary Kissinger",
+          "count": 1
+        },
+        {
+          "form": "Secretary of State Kissinger",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Reform Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Trade Reform Act",
+          "count": 2
+        },
+        {
+          "form": "Trade Reform Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the New Federalism",
+          "count": 4
+        },
+        {
+          "form": "New Federalism",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Revenue Sharing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Revenue Sharing program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Employment and Training Act (CETA)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Comprehensive Employment and Training Act (CETA)",
+          "count": 1
+        },
+        {
+          "form": "CETA",
+          "count": 2
+        },
+        {
+          "form": "The Comprehensive Employment and Training Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Family Assistance Plan",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Family Assistance Plan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Cancer Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Cancer Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Energy Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Federal Energy Administration",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Energy Research and Development Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Energy Research and Development Administration",
+          "count": 2
+        },
+        {
+          "form": "an Energy Research and Development Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Energy and Natural Resources",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a Department of Energy and Natural Resources",
+          "count": 1
+        },
+        {
+          "form": "Department of Energy and Natural Resources",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Law Enforcement Assistance Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Law Enforcement Assistance Administration",
+          "count": 2
+        },
+        {
+          "form": "Law Enforcement Assistance program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Environmental Protection Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Environmental Protection Agency",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the International Monetary Fund",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Development Association",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the International Development Association",
+          "count": 1
+        },
+        {
+          "form": "IDA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 3
+        },
+        {
+          "form": "UN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Better Communities Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Better Communities Act",
+          "count": 1
+        },
+        {
+          "form": "the Better Communities Act",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Agriculture and Consumer Protection Act of 1973",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Agriculture and Consumer Protection Act of 1973",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Air Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Clean Air Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regional Rail Reorganization Act of 1973",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Regional Rail Reorganization Act of 1973",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Equal Rights Amendment",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Aid to Families With Dependent Children (AFDC)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Aid to Families With Dependent Children",
+          "count": 1
+        },
+        {
+          "form": "AFDC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institute of Education",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a National Institute of Education",
+          "count": 1
+        },
+        {
+          "form": "The National Institute of Education",
+          "count": 1
+        },
+        {
+          "form": "the National Institute of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency School Aid Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Emergency School Aid Act of 1972",
+          "count": 1
+        },
+        {
+          "form": "An Emergency School Aid program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Basic Educational Opportunity Grant Program",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Basic Educational Opportunity Grant Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AMTRAK",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "AMTRAK",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Leonid Brezhnev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Secretary Brezhnev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw Pact",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Warsaw Pact nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Peace Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geneva Peace Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Atomic Energy Commission",
+          "count": 2
+        },
+        {
+          "form": "a separate Nuclear Energy Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of Management and Budget",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Office of Management and Budget",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Health, Education and Welfare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Health, Education and Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Menominee tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Menominee tribe",
+          "count": 1
+        },
+        {
+          "form": "the Menominee people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taos Pueblo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taos Pueblo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yakima people",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Yakima people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska Native Claims Settlement Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alaska Native Claims Settlement Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet Committee on Opportunities for the Spanish-speaking",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cabinet Committee on Opportunities for the Spanish-speaking people",
+          "count": 1
+        },
+        {
+          "form": "The Cabinet Committee",
+          "count": 1
+        },
+        {
+          "form": "The Cabinet Committee on Opportunities for the Spanish-speaking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Employment Opportunity Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Equal Employment Opportunity Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Endowment for the Arts",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the National Endowment for the Arts",
+          "count": 2
+        },
+        {
+          "form": "the Arts Endowment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Endowment for the Humanities",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the National Endowment for the Humanities",
+          "count": 2
+        },
+        {
+          "form": "The Humanities Endowment",
+          "count": 1
+        },
+        {
+          "form": "the Humanities Endowment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corporation for Public Broadcasting",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corporation for Public Broadcasting",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Shuttle",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Space Shuttle",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Skylab",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Skylab astronauts",
+          "count": 1
+        },
+        {
+          "form": "Skylab",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organized Crime Control Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 1970 Organized Crime Control Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Flood Disaster Protection Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our proposed Flood Disaster Protection Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Revolution Bicentennial Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new American Revolution Bicentennial Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FHA",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the FHA",
+          "count": 1
+        },
+        {
+          "form": "FHA",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Tax Reform Act of 1969",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tax Reform Act of 1969",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Act of 1971",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Revenue Act of 1971",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council on Environmental Quality",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Council on Environmental Quality",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Oceanic and Atmospheric Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "National Oceanic and Atmospheric Administration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supplemental Security Income",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a program of Supplemental Security Income",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "detente",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "detente",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Defense",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Psychotropic Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Psychotropic Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Food Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a World Food Conference",
+          "count": 1
+        },
+        {
+          "form": "the World Food Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Urban Mass Transportation Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Urban Mass Transportation Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egyptian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israeli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Environmental Policy Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The National Environmental Policy Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Act of 1949",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Housing Act of 1949",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

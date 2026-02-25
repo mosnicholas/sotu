@@ -68,357 +68,1091 @@
     {
       "name": "Andrew Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "ANDREW JOHNSON",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 5
+        },
+        {
+          "form": "President",
+          "count": 3
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 31
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 7
+        },
+        {
+          "form": "the Senate",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction Acts",
       "type": "legislation",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "acts of Congress",
+          "count": 3
+        },
+        {
+          "form": "The so-called reconstruction acts",
+          "count": 1
+        },
+        {
+          "form": "these acts of Congress",
+          "count": 2
+        },
+        {
+          "form": "those acts",
+          "count": 1
+        },
+        {
+          "form": "the acts referred to",
+          "count": 1
+        },
+        {
+          "form": "measures under consideration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tenure of Office Act",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "tenure-of-office bill",
+          "count": 1
+        },
+        {
+          "form": "the law which I have named",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "concept",
-      "mentions": 55
+      "mentions": 46,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 34
+        },
+        {
+          "form": "Constitution",
+          "count": 5
+        },
+        {
+          "form": "the fundamental law",
+          "count": 3
+        },
+        {
+          "form": "the organic law",
+          "count": 1
+        },
+        {
+          "form": "constitution of free government",
+          "count": 1
+        },
+        {
+          "form": "the original compact",
+          "count": 1
+        },
+        {
+          "form": "the constitutional standard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 30
+      "mentions": 28,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 24
+        },
+        {
+          "form": "Union",
+          "count": 3
+        },
+        {
+          "form": "the National Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern States",
       "type": "region",
-      "mentions": 25
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the Southern States",
+          "count": 9
+        },
+        {
+          "form": "Southern States",
+          "count": 3
+        },
+        {
+          "form": "the South",
+          "count": 4
+        },
+        {
+          "form": "the ten States",
+          "count": 1
+        },
+        {
+          "form": "the States lately in rebellion",
+          "count": 1
+        },
+        {
+          "form": "the insurrectionary States",
+          "count": 1
+        },
+        {
+          "form": "ten of the Southern States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Negro suffrage",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Negro suffrage",
+          "count": 1
+        },
+        {
+          "form": "Negro domination",
+          "count": 1
+        },
+        {
+          "form": "the privilege of voting",
+          "count": 1
+        },
+        {
+          "form": "the privilege of the ballot",
+          "count": 1
+        },
+        {
+          "form": "Negro supremacy",
+          "count": 2
+        },
+        {
+          "form": "Negro governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican government",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "a republican form of government",
+          "count": 2
+        },
+        {
+          "form": "free government",
+          "count": 3
+        },
+        {
+          "form": "republican government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Habeas corpus",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "habeas corpus",
+          "count": 1
+        },
+        {
+          "form": "the habeas corpus",
+          "count": 1
+        },
+        {
+          "form": "the privilege of habeas corpus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Reconstruction",
       "type": "concept",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "military masters",
+          "count": 1
+        },
+        {
+          "form": "military government",
+          "count": 1
+        },
+        {
+          "form": "military power",
+          "count": 1
+        },
+        {
+          "form": "military force",
+          "count": 3
+        },
+        {
+          "form": "military despotism",
+          "count": 1
+        },
+        {
+          "form": "military oppression",
+          "count": 1
+        },
+        {
+          "form": "reconstruction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of War ad interim",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banks",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "national banks",
+          "count": 3
+        },
+        {
+          "form": "national-bank notes",
+          "count": 1
+        },
+        {
+          "form": "the national banks",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "National Treasury",
+          "count": 1
+        },
+        {
+          "form": "Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legal-tender notes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "legal-tenders",
+          "count": 1
+        },
+        {
+          "form": "legal-tender notes",
+          "count": 1
+        },
+        {
+          "form": "Treasury notes",
+          "count": 1
+        },
+        {
+          "form": "legal-tender and bank notes",
+          "count": 1
+        },
+        {
+          "form": "irredeemable notes",
+          "count": 1
+        },
+        {
+          "form": "depreciated paper",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        },
+        {
+          "form": "the Pacific Railway",
+          "count": 1
+        },
+        {
+          "form": "the road from Sacramento to Omaha",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        },
+        {
+          "form": "the territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of Denmark",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virgin Islands",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Virgin Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Thomas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Thomas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. John",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. John",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 2
+        },
+        {
+          "form": "the British Crown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama Claims",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our claims for British depredations upon the commerce of the United States",
+          "count": 1
+        },
+        {
+          "form": "these just and reasonable claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Republic of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "San Domingo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "San Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North German Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North German Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Indies",
       "type": "region",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the West Indies",
+          "count": 2
+        },
+        {
+          "form": "West Indian ports",
+          "count": 1
+        },
+        {
+          "form": "the West India islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Amazon River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amazon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Coast",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific Coast",
+          "count": 1
+        },
+        {
+          "form": "the Pacific coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedmen",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "freedmen",
+          "count": 1
+        },
+        {
+          "form": "freemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National debt",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 3
+        },
+        {
+          "form": "the public debt",
+          "count": 2
+        },
+        {
+          "form": "our debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie payments",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 2
+        },
+        {
+          "form": "resumption of specie payments",
+          "count": 1
+        },
+        {
+          "form": "a return to a sound currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirty-Ninth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Thirty-ninth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "July 22 1861 Congressional Resolution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the 22d day of July, 1861",
+          "count": 2
+        },
+        {
+          "form": "this declaration",
+          "count": 1
+        },
+        {
+          "form": "that declaration",
+          "count": 1
+        },
+        {
+          "form": "this promise",
+          "count": 1
+        },
+        {
+          "form": "such an assurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Universal Exposition",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Exposition of Universal Industry at Paris",
+          "count": 1
+        },
+        {
+          "form": "this exhibition of invention and art",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordinances of secession",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "ordinances of secession",
+          "count": 1
+        },
+        {
+          "form": "\"ordinances of secession\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Daniel Webster",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "one of our profound and most gifted statesmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "that trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hong Kong",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hong Kong",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sierra Nevada",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sierra Nevada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Omaha",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Omaha",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sacramento",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sacramento",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arkansas River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Platte River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Platte rivers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dakota Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dakota Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 5
+        },
+        {
+          "form": "the blessings of liberty",
+          "count": 1
+        },
+        {
+          "form": "popular freedom",
+          "count": 1
+        },
+        {
+          "form": "free institutions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Popular sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "popular will",
+          "count": 1
+        },
+        {
+          "form": "the sovereign power",
+          "count": 1
+        },
+        {
+          "form": "general suffrage",
+          "count": 1
+        },
+        {
+          "form": "popular suffrage",
+          "count": 1
+        },
+        {
+          "form": "the ballot",
+          "count": 4
+        },
+        {
+          "form": "the elective franchise",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -68,177 +68,515 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 14
+        },
+        {
+          "form": "Congress",
+          "count": 5
+        },
+        {
+          "form": "a joint session of the Congress",
+          "count": 1
+        },
+        {
+          "form": "my colleagues in the Congress",
+          "count": 1
+        },
+        {
+          "form": "Members of this Congress",
+          "count": 1
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Communist China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Thomas Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guam Doctrine (Nixon Doctrine)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the doctrine I announced at Guam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a New Federalism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Family Assistance Plan (welfare reform proposal)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the program of income support, job training, and work incentives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the Nation's Capital",
+          "count": 1
+        },
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "our European allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        },
+        {
+          "form": "those nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw talks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our talks at Warsaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Arms Limitation Talks (SALT)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "negotiations on strategic arms limitations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 1
+        },
+        {
+          "form": "this dream",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "peace",
       "type": "concept",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 11
+        },
+        {
+          "form": "a just peace",
+          "count": 2
+        },
+        {
+          "form": "peaceful settlement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "freedom",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 5
+        },
+        {
+          "form": "their freedom",
+          "count": 1
+        },
+        {
+          "form": "the defense of freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 2
+        },
+        {
+          "form": "the rise in the cost of living",
+          "count": 1
+        },
+        {
+          "form": "rising prices",
+          "count": 1
+        },
+        {
+          "form": "the rise in prices",
+          "count": 1
+        },
+        {
+          "form": "price increases",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "organized crime",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "organized crime",
+          "count": 2
+        },
+        {
+          "form": "crime",
+          "count": 2
+        },
+        {
+          "form": "the criminal elements",
+          "count": 1
+        },
+        {
+          "form": "street crime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "narcotics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "narcotics",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "pornography",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "pornography",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the automobile",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The automobile",
+          "count": 1
+        },
+        {
+          "form": "smoking automobiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gross national product",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our gross national product",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Society programs (implicit)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the programs of the past",
+          "count": 1
+        },
+        {
+          "form": "bad programs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific (region)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol (building)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this great Chamber",
+          "count": 2
+        },
+        {
+          "form": "the Capitol garage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "rural America",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "rural America",
+          "count": 2
+        },
+        {
+          "form": "the farm",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "federal budget",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a balanced budget",
+          "count": 3
+        },
+        {
+          "form": "the Federal budget",
+          "count": 1
+        },
+        {
+          "form": "our Federal budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American bicentennial (1976)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our 200th anniversary",
+          "count": 1
+        },
+        {
+          "form": "America's 200th birthday",
+          "count": 1
+        },
+        {
+          "form": "1976",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

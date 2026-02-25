@@ -88,322 +88,834 @@
     {
       "name": "Vladimir Putin",
       "type": "person",
-      "mentions": 14
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Putin",
+          "count": 13
+        },
+        {
+          "form": "Russia's Vladimir Putin",
+          "count": 1
+        },
+        {
+          "form": "A Russian dictator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 8
+        },
+        {
+          "form": "their country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 4
+        },
+        {
+          "form": "the NATO alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Volodymyr Zelenskyy",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Zelenskiy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "European Union",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the European Union",
+          "count": 1
+        },
+        {
+          "form": "27 members of the European Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Justice Department",
+          "count": 2
+        },
+        {
+          "form": "The United States Department of Justice",
+          "count": 1
+        },
+        {
+          "form": "the United States—the United States Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Rescue Plan",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the American Rescue Plan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Bipartisan Infrastructure Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan infrastructure law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Intel Corporation",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Intel",
+          "count": 3
+        },
+        {
+          "form": "Intel, the American company that helped build Silicon Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pat Gelsinger",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Pat Gelsinger",
+          "count": 1
+        },
+        {
+          "form": "Intel's CEO, Pat Gelsinger",
+          "count": 1
+        },
+        {
+          "form": "Pat",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Xi Jinping",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Xi Jinping",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ford Motor Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ford",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Motors",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GM",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Affordable Care Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joshua Davis",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Joshua Davis",
+          "count": 1
+        },
+        {
+          "form": "Joshua",
+          "count": 4
+        },
+        {
+          "form": "a 13-year-old boy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ketanji Brown Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ketanji Brown Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Stephen Breyer",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Justice Breyer",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United States Supreme Court",
+          "count": 2
+        },
+        {
+          "form": "Justices of the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom To Vote Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Freedom To Vote act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Lewis Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the John Lewis Act—Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "DISCLOSE Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the DISCLOSE Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roe v. Wade",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roe v. Wade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PRO Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PRO Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paycheck Fairness Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Paycheck Fairness Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Beau Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Major Beau Biden",
+          "count": 1
+        },
+        {
+          "form": "my son",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Danielle Robinson",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Danielle Robinson",
+          "count": 1
+        },
+        {
+          "form": "Danielle",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Sergeant First Class Heath Robinson",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sergeant First Class Heath Robinson",
+          "count": 1
+        },
+        {
+          "form": "Heath",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cancer Moonshot",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cancer Moonshot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ARPA-H",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ARPA-H",
+          "count": 2
+        },
+        {
+          "form": "Advanced Research Projects Agency for Health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "DARPA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "DARPA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Frances Haugen",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Frances Haugen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Officer Wilbert Mora",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Officer Wilbert Mora",
+          "count": 1
+        },
+        {
+          "form": "Officer Mora",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Officer Jason Rivera",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Officer Jason Rivera",
+          "count": 1
+        },
+        {
+          "form": "Officer Rivera",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York City Police Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New York City Police Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Petroleum Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Strategic Petroleum Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "JoJo Burgess",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "JoJo Burgess",
+          "count": 1
+        },
+        {
+          "form": "JoJo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherrod Brown",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Sherrod Brown",
+          "count": 1
+        },
+        {
+          "form": "Sherrod Brown",
+          "count": 1
+        },
+        {
+          "form": "Ohio Senator Sherrod Brown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vice President Kamala Harris",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vice President Harris",
+          "count": 1
+        },
+        {
+          "form": "Kamala",
+          "count": 1
+        },
+        {
+          "form": "Madam Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Speaker Nancy Pelosi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madam Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Jill",
+          "count": 1
+        },
+        {
+          "form": "our First Lady",
+          "count": 2
+        },
+        {
+          "form": "the First Lady",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Obama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pfizer",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pfizer",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Centers for Disease Control and Prevention",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Center for Disease Control and Prevention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "G-7",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the G-7",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Chamber of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the U.S. Chamber of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fraternal Order of Police",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fraternal Order of Police",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 4
+        },
+        {
+          "form": "the citadel of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Autocracy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "autocracies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the United States of America",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 9
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 8
+        },
+        {
+          "form": "liberty",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Trickle-down economics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "trickle-down theory",
+          "count": 1
+        },
+        {
+          "form": "tax breaks for those at the top and benefits would trickle down",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Innovation Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the bipartisan innovation act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Child Tax Credit",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the child tax credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equality Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan Equality Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Violence Against Women Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Violence Against Women Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Parliament",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Parliament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia's Central Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia's Central Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russian ruble",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Russian ruble",
+          "count": 1
+        },
+        {
+          "form": "The ruble",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second Amendment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Second Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HBCUs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "HBCUs",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

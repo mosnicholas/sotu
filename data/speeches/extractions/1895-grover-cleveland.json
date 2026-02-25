@@ -84,302 +84,1014 @@
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 12
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GROVER CLEVELAND",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "the Congress",
+          "count": 10
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the legislative branch of our Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Treasury",
       "type": "institution",
-      "mentions": 30
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 29
+        },
+        {
+          "form": "Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 8
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "Her Britannic Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gold Reserve",
       "type": "concept",
-      "mentions": 28
+      "mentions": 28,
+      "referredAs": [
+        {
+          "form": "gold reserve",
+          "count": 14
+        },
+        {
+          "form": "our gold reserve",
+          "count": 5
+        },
+        {
+          "form": "the reserve",
+          "count": 3
+        },
+        {
+          "form": "the gold reserve",
+          "count": 2
+        },
+        {
+          "form": "this reserve",
+          "count": 2
+        },
+        {
+          "form": "gold fund",
+          "count": 1
+        },
+        {
+          "form": "the reserve fund of gold",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Notes (Greenbacks)",
       "type": "concept",
-      "mentions": 25
+      "mentions": 36,
+      "referredAs": [
+        {
+          "form": "United States notes",
+          "count": 28
+        },
+        {
+          "form": "greenbacks",
+          "count": 2
+        },
+        {
+          "form": "these notes",
+          "count": 5
+        },
+        {
+          "form": "the currency denominated United States notes and commonly known as greenbacks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Silver Purchase Act of 1890",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the law of 1890",
+          "count": 4
+        },
+        {
+          "form": "the act of 1890",
+          "count": 1
+        },
+        {
+          "form": "the act of July 14, 1890",
+          "count": 1
+        },
+        {
+          "form": "the silver-purchasing act of 1890",
+          "count": 1
+        },
+        {
+          "form": "the law for an increased purchase of silver",
+          "count": 1
+        },
+        {
+          "form": "the law compelling an increased purchase of silver by the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Notes (Silver Purchase Notes)",
       "type": "concept",
-      "mentions": 18
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 22
+        },
+        {
+          "form": "the Treasury notes",
+          "count": 2
+        },
+        {
+          "form": "notes issued for silver purchases",
+          "count": 1
+        },
+        {
+          "form": "the outstanding Treasury notes issued by the Government in payment of silver purchases under the act of 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 6
+        },
+        {
+          "form": "the Republic of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 5
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        },
+        {
+          "form": "the Emperor's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "the island",
+          "count": 2
+        },
+        {
+          "form": "the distracted island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        },
+        {
+          "form": "Spanish sovereignty",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 4
+        },
+        {
+          "form": "the Ottoman Empire",
+          "count": 2
+        },
+        {
+          "form": "the Turkish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Silver Coinage",
       "type": "concept",
-      "mentions": 15
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the free coinage of silver",
+          "count": 4
+        },
+        {
+          "form": "free coinage of silver",
+          "count": 2
+        },
+        {
+          "form": "free, unlimited, and independent coinage of both gold and silver dollars",
+          "count": 1
+        },
+        {
+          "form": "our independent free coinage of silver",
+          "count": 1
+        },
+        {
+          "form": "free coinage",
+          "count": 1
+        },
+        {
+          "form": "free coinage upon a ratio",
+          "count": 1
+        },
+        {
+          "form": "a blind and headlong plunge to free coinage",
+          "count": 1
+        },
+        {
+          "form": "the free and unlimited coinage of silver",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bimetallism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "bimetallism",
+          "count": 2
+        },
+        {
+          "form": "a bimetallic currency",
+          "count": 2
+        },
+        {
+          "form": "bimetallic currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the traditional and established policy of this Government is firmly opposed to a forcible increase by any European power of its territorial possessions on this continent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 5
+        },
+        {
+          "form": "the new Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "the German Empire",
+          "count": 1
+        },
+        {
+          "form": "the newer German nationality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 7
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 6
+        },
+        {
+          "form": "the French Government",
+          "count": 2
+        },
+        {
+          "form": "that of France",
+          "count": 1
+        },
+        {
+          "form": "the French ministry",
+          "count": 1
+        },
+        {
+          "form": "the French Chambers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina (Argentine Republic)",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "Russian",
+          "count": 2
+        },
+        {
+          "form": "the Russian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 7
+        },
+        {
+          "form": "Nicaraguan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 2
+        },
+        {
+          "form": "the Government of Hawaii",
+          "count": 1
+        },
+        {
+          "form": "Hawaiian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        },
+        {
+          "form": "Chilean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Guiana",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "British Guiana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "National Banks",
       "type": "institution",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "national banks",
+          "count": 7
+        },
+        {
+          "form": "the existing national banks",
+          "count": 1
+        },
+        {
+          "form": "State banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Resumption Act of 1875",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the resumption act of 1875",
+          "count": 3
+        },
+        {
+          "form": "the law of 1875",
+          "count": 1
+        },
+        {
+          "form": "a law was passed providing for the resumption of specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of 1878 (Greenback Perpetuation)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the law of 1878",
+          "count": 3
+        },
+        {
+          "form": "the act forbidding their further retirement",
+          "count": 1
+        },
+        {
+          "form": "another statute was passed forbidding their further cancellation and retirement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Tribunal of Arbitration (Bering Sea)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Paris Tribunal of Arbitration",
+          "count": 1
+        },
+        {
+          "form": "the Bering Sea Arbitration Tribunal",
+          "count": 1
+        },
+        {
+          "form": "that august body",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bering Sea",
       "type": "body-of-water",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Bering Sea",
+          "count": 3
+        },
+        {
+          "form": "those waters",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        },
+        {
+          "form": "Alaskan boundary",
+          "count": 2
+        },
+        {
+          "form": "the hitherto unexplored wilds of Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yukon",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Yukon",
+          "count": 2
+        },
+        {
+          "form": "the valley of the Yukon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John L. Waller",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "John L. Waller",
+          "count": 1
+        },
+        {
+          "form": "Mr. Waller",
+          "count": 3
+        },
+        {
+          "form": "the accused",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allianca (ship)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Allianca",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Antonio Maximo Mora",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Antonio Maximo Mora",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Thurston (Hawaiian minister)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Thurston",
+          "count": 1
+        },
+        {
+          "form": "the Hawaiian minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canadian Dominion",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dominion of Canada",
+          "count": 1
+        },
+        {
+          "form": "Canadian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Padroni System",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the vicious padroni system",
+          "count": 1
+        },
+        {
+          "form": "the padroni system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kiel Canal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kiel Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Missionary Societies",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the foreign missionary societies in the United States",
+          "count": 1
+        },
+        {
+          "form": "foreign missionary stations",
+          "count": 1
+        },
+        {
+          "form": "American mission stations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Navy (New Navy)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our new Navy",
+          "count": 1
+        },
+        {
+          "form": "vessels of our new Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czar of Russia",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Czar of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sultan of the Ottoman Empire",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Sultan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hovas of Madagascar",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hovas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madison/Passamaquoddy Bay Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The commissioners appointed to mark the international boundary in Passamaquoddy Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Coast and Geodetic Survey",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Coast and Geodetic Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gold Standard",
       "type": "concept",
-      "mentions": 15
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "our present standard of value",
+          "count": 2
+        },
+        {
+          "form": "our present standard",
+          "count": 1
+        },
+        {
+          "form": "a fixed and stable standard",
+          "count": 1
+        },
+        {
+          "form": "gold payments",
+          "count": 2
+        },
+        {
+          "form": "specie payments",
+          "count": 1
+        },
+        {
+          "form": "gold as a standard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mosquito Nation (Nicaragua)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mosquito Nation",
+          "count": 1
+        },
+        {
+          "form": "the Mosquito Indian Strip of Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "the Mosquito Strip",
+          "count": 1
+        },
+        {
+          "form": "the territory reserved to them",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela Steam Transportation Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Venezuela Steam Transportation Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Concert of European Powers",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "certain great European powers",
+          "count": 1
+        },
+        {
+          "form": "the powers",
+          "count": 1
+        },
+        {
+          "form": "other powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American College at Scutari",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an American college for girls at Scutari",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

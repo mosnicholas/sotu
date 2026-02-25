@@ -68,302 +68,846 @@
     {
       "name": "John Tyler",
       "type": "person",
-      "mentions": 1
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "JOHN TYLER",
+          "count": 1
+        },
+        {
+          "form": "the Executive",
+          "count": 8
+        },
+        {
+          "form": "the present Executive",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        },
+        {
+          "form": "the British Government",
+          "count": 4
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "the British authorities at Gibraltar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 16
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 14
+        },
+        {
+          "form": "the Government of Mexico",
+          "count": 2
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 20
+      "mentions": 28,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 20
+        },
+        {
+          "form": "the Senate and House of Representatives of the United States",
+          "count": 1
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 2
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "the last Congress",
+          "count": 3
+        },
+        {
+          "form": "the late session of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Oregon Territory",
+          "count": 1
+        },
+        {
+          "form": "the Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Webster-Ashburton Treaty (Treaty of Washington)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        },
+        {
+          "form": "the treaty lately concluded with Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury notes",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a bank of the United States",
+          "count": 1
+        },
+        {
+          "form": "the late United States Bank",
+          "count": 1
+        },
+        {
+          "form": "a bank",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "German Customs Union (Zollverein)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Germanic Association of Customs and Commerce",
+          "count": 1
+        },
+        {
+          "form": "the German union",
+          "count": 1
+        },
+        {
+          "form": "that great body",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "her",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "the Government of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Aires",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        },
+        {
+          "form": "that Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of New Granada",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Caleb Cushing",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Cushing",
+          "count": 1
+        },
+        {
+          "form": "the American minister to China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nova Scotia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nova Scotia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        },
+        {
+          "form": "the coast of Africa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gibraltar",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gibraltar",
+          "count": 1
+        },
+        {
+          "form": "the Bay of Gibraltar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santa Fe",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Santa Fe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 2
+        },
+        {
+          "form": "that beautiful Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this District",
+          "count": 1
+        },
+        {
+          "form": "The seat of Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution (bequest)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Smithsonian bequest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Missouri (steamship)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the steamship the Missouri",
+          "count": 1
+        },
+        {
+          "form": "her",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "HMS Malabar",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British ship of the line the Malabar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Providence / Divine Providence",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "an overruling Providence",
+          "count": 1
+        },
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "a dispensation of Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Being",
+          "count": 1
+        },
+        {
+          "form": "Him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 1
+        },
+        {
+          "form": "a republic",
+          "count": 1
+        },
+        {
+          "form": "our free system of government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manifest Destiny (implicit)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "new republics are destined to spring up at no distant day on the shores of the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Preemption rights",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "rights of preemption",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 2
+        },
+        {
+          "form": "the militia of the several States",
+          "count": 1
+        },
+        {
+          "form": "the volunteer companies of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        },
+        {
+          "form": "the report of the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary's report",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department",
+          "count": 1
+        },
+        {
+          "form": "the report of the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole War (war in Florida)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the war in Florida",
+          "count": 1
+        },
+        {
+          "form": "a war of several years' continuance with the savage tribes of Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of San Jacinto",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the battle of San Jacinto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Lima",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lima",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Suez / Egypt",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Suez, in Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alexandria",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alexandria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York (State)",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner William and Francis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the William and Francis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brig Tygris",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tygris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner Seamew",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Seamew",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ship Jones",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Jones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ship Douglas",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Douglas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner John S. Bryan",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the schooner John S. Bryan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ship Macedonian",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Macedonian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner By Chance",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the schooner By Chance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia (historical)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

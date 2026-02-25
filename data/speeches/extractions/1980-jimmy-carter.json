@@ -128,397 +128,1099 @@
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 47
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "Soviet Union",
+          "count": 16
+        },
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        },
+        {
+          "form": "USSR",
+          "count": 0
+        },
+        {
+          "form": "Soviets",
+          "count": 3
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 118
+      "mentions": 95,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 93
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 12
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "SALT II Treaty",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "SALT II",
+          "count": 7
+        },
+        {
+          "form": "the SALT II Treaty",
+          "count": 3
+        },
+        {
+          "form": "the Treaty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 14
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 10
+        },
+        {
+          "form": "the NATO Alliance",
+          "count": 2
+        },
+        {
+          "form": "the Atlantic Alliance",
+          "count": 2
+        },
+        {
+          "form": "the Alliance",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JIMMY CARTER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 7
+        },
+        {
+          "form": "the People's Republic of China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Energy Security Corporation",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Energy Security Corporation",
+          "count": 4
+        },
+        {
+          "form": "the Corporation",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Energy Mobilization Board",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Energy Mobilization Board",
+          "count": 4
+        },
+        {
+          "form": "the Board",
+          "count": 2
+        },
+        {
+          "form": "EMB",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Windfall Profits Tax",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Windfall Profits Tax",
+          "count": 3
+        },
+        {
+          "form": "windfall profits tax",
+          "count": 3
+        },
+        {
+          "form": "windfall tax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Energy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Department of Energy",
+          "count": 3
+        },
+        {
+          "form": "a Department of Energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Education",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Department of Education",
+          "count": 4
+        },
+        {
+          "form": "a new Department of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Regulatory Commission",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Nuclear Regulatory Commission",
+          "count": 3
+        },
+        {
+          "form": "the NRC",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "OPEC",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "OPEC",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Three Mile Island",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Three Mile Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kemeny Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kemeny Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Camp David Summit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Camp David Summit",
+          "count": 1
+        },
+        {
+          "form": "Camp David",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Humphrey-Hawkins Full Employment Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Humphrey-Hawkins Full Employment Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Comprehensive Employment and Training Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Comprehensive Employment and Training Act",
+          "count": 1
+        },
+        {
+          "form": "CETA",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Equal Rights Amendment",
+          "count": 4
+        },
+        {
+          "form": "ERA",
+          "count": 1
+        },
+        {
+          "form": "the Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 3
+        },
+        {
+          "form": "Europe",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Persian Gulf",
       "type": "region",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Persian Gulf",
+          "count": 4
+        },
+        {
+          "form": "the Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "MX missile",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "MX missile",
+          "count": 1
+        },
+        {
+          "form": "the MX",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trident submarine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Trident submarine",
+          "count": 1
+        },
+        {
+          "form": "Trident",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Martin Luther King Jr.",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Martin Luther King, Jr.",
+          "count": 1
+        },
+        {
+          "form": "Dr. Martin Luther King, Jr.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anwar Sadat",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Sadat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Menachem Begin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Begin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Walter Mondale",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Vice President Mondale",
+          "count": 3
+        },
+        {
+          "form": "the Vice President",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Frank Press",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. Frank Press",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rosalynn Carter",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mrs. Carter",
+          "count": 1
+        },
+        {
+          "form": "the First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pope John Paul II",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pope John Paul II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ASEAN",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "ASEAN",
+          "count": 4
+        },
+        {
+          "form": "the Association of South East Asian Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rhodesia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Rhodesia",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Zimbabwe",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Zimbabwe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Namibia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Namibia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "World Bank",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "World Bank",
+          "count": 2
+        },
+        {
+          "form": "the World Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "International Monetary Fund",
+          "count": 1
+        },
+        {
+          "form": "IMF",
+          "count": 2
+        },
+        {
+          "form": "the Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Civil Service Reform",
+          "count": 1
+        },
+        {
+          "form": "the reform act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food Stamp Program",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Food Stamp Program",
+          "count": 1
+        },
+        {
+          "form": "Food Stamp program",
+          "count": 1
+        },
+        {
+          "form": "the Program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security System",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Social Security System",
+          "count": 2
+        },
+        {
+          "form": "the Social Security System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Small Business Administration",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Small Business Administration",
+          "count": 2
+        },
+        {
+          "form": "SBA",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Office of Management and Budget",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Office of Management and Budget",
+          "count": 1
+        },
+        {
+          "form": "OMB",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Community Development Block Grant",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Community Development Block Grant",
+          "count": 1
+        },
+        {
+          "form": "CDBG",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Urban Development Action Grant",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Urban Development Action Grant",
+          "count": 1
+        },
+        {
+          "form": "UDAG",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Health Plan",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "National Health Plan",
+          "count": 3
+        },
+        {
+          "form": "my Plan",
+          "count": 2
+        },
+        {
+          "form": "my plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Airline Deregulation Act of 1978",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Airline Deregulation Act of 1978",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indian Ocean",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Indian Ocean",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Love Canal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Love Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sol Linowitz",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sol Linowitz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal Treaties",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama Canal Treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cambodia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cambodia",
+          "count": 2
+        },
+        {
+          "form": "Kampuchea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thailand",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Thailand",
+          "count": 1
+        },
+        {
+          "form": "Thai",
+          "count": 2
+        },
+        {
+          "form": "the Thais",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 2
+        },
+        {
+          "form": "Republic of Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Non-Proliferation Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Non-Proliferation Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Genocide Convention",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Genocide Convention",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hospital Cost Containment",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hospital Cost Containment",
+          "count": 3
+        },
+        {
+          "form": "Cost Containment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council on Wage and Price Stability",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Council on Wage and Price Stability",
+          "count": 1
+        },
+        {
+          "form": "the Council",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "state",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "State of the Union",
+          "count": 3
+        },
+        {
+          "form": "State of the Union Address",
+          "count": 3
+        },
+        {
+          "form": "State of the Union Message",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "liberties",
+          "count": 3
+        },
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "human rights",
       "type": "concept",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "human rights",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Warsaw Pact",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Warsaw Pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Deng Xiaoping",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice Premier Deng",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Philippines",
+          "count": 1
+        },
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Economic Development Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Economic Development Administration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Development Cooperation Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "International Development Cooperation Agency",
+          "count": 1
+        },
+        {
+          "form": "IDCA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Regulation Reform Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Regulation Reform Act",
+          "count": 2
+        },
+        {
+          "form": "regulatory reform bill",
+          "count": 1
+        },
+        {
+          "form": "regulatory process reform bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "96th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "96th Congress",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -52,137 +52,338 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 0
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "President",
+          "count": 1
+        },
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Abraham Lincoln",
+          "count": 1
+        },
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 7
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "92d Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 92d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93d Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 93d Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Environmental Protection Agency",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 4
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 1
+        },
+        {
+          "form": "America",
+          "count": 7
+        },
+        {
+          "form": "this country",
+          "count": 1
+        },
+        {
+          "form": "this beautiful country of ours",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.-Soviet Environmental Cooperation Agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The United States-Soviet environmental cooperation agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S.-Canada Great Lakes Agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Another agreement which we concluded last year with Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ocean Dumping Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The ocean-dumping curbs passed by the Congress at my urging",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of the Union",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "State of the Union",
+          "count": 2
+        },
+        {
+          "form": "State of the Union message",
+          "count": 1
+        },
+        {
+          "form": "State of our American Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "Government",
+          "count": 2
+        },
+        {
+          "form": "the Federal budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chinese Army Band",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chinese Army Band",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "America the Beautiful",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "America the Beautiful",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the American earth",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American earth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the free marketplace",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the free marketplace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "doomsday mentality",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the doomsday mentality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prisoners of war",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our prisoners of war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indochina",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indochina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great Lakes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

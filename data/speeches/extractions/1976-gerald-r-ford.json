@@ -84,237 +84,556 @@
     {
       "name": "Gerald R. Ford",
       "type": "person",
-      "mentions": 12
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 5
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "the Congress",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "94th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "94th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Paine",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tom Paine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Dwight D. Eisenhower",
+          "count": 1
+        },
+        {
+          "form": "President Eisenhower",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Lincoln",
+          "count": 1
+        },
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security Trust Fund",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Social Security Trust Fund",
+          "count": 1
+        },
+        {
+          "form": "the Social Security Trust Fund",
+          "count": 1
+        },
+        {
+          "form": "the trust fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Angola",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Angola",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic community",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clark Amendment",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Revenue Sharing",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "revenue sharing legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Intelligence Community",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our intelligence community",
+          "count": 1
+        },
+        {
+          "form": "our foreign intelligence services",
+          "count": 1
+        },
+        {
+          "form": "our United States intelligence capabilities",
+          "count": 1
+        },
+        {
+          "form": "an effective, responsible, and responsive intelligence capability",
+          "count": 1
+        },
+        {
+          "form": "effective intelligence capability",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Bureau of Investigation",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Valley Forge",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Valley Forge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "a more perfect Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American exceptionalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "New Realism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new realism",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Free Market",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Federalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "federalism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bicentennial",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Bicentennial",
+          "count": 1
+        },
+        {
+          "form": "our Bicentennial",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "All-Volunteer Force",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the all-volunteer force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judicial Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Judicial Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Energy Independence Authority",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new national energy independence authority",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foreign Oil Cartel",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the foreign oil cartel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "OPEC",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "intercontinental ballistic missiles",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "intercontinental ballistic missiles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "nuclear arms",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "nuclear arms",
+          "count": 1
+        },
+        {
+          "form": "nuclear confrontation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "In God We Trust",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "In God We Trust",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "food stamp program",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the food stamp program",
+          "count": 1
+        },
+        {
+          "form": "food stamps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States marshals",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "United States marshals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The longest, most divisive war in our history",
+          "count": 1
+        },
+        {
+          "form": "that foreign war of men and machines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 2
+        },
+        {
+          "form": "our Constitution",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

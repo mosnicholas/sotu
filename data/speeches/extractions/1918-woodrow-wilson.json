@@ -64,217 +64,591 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "the servant of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General John J. Pershing",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pershing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral William S. Sims",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 7
+        },
+        {
+          "form": "GENTLEMEN OF THE CONGRESS",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        },
+        {
+          "form": "the members of the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Industries Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Industries Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Trade Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Trade Board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Labor Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Labor Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Food Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fuel Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fuel Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the navy",
+          "count": 1
+        },
+        {
+          "form": "our fleets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our returning armies",
+          "count": 1
+        },
+        {
+          "form": "our armed forces",
+          "count": 1
+        },
+        {
+          "form": "our armies",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied Governments",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "The Allied governments",
+          "count": 1
+        },
+        {
+          "form": "the associated governments",
+          "count": 2
+        },
+        {
+          "form": "the governments with which we have been associated in the war against the Central Empires",
+          "count": 1
+        },
+        {
+          "form": "the French and English governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central Empires",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central Empires",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the German terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "northern France",
+          "count": 1
+        },
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "English",
+          "count": 1
+        },
+        {
+          "form": "English transport",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 15
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 1
+        },
+        {
+          "form": "our nation",
+          "count": 1
+        },
+        {
+          "form": "the country",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "The Armistice",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the armistice",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Peace",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of peace",
+          "count": 1
+        },
+        {
+          "form": "the formal conclusion of the war by treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the unratified treaty of friendship and adjustment with the Republic of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteen Points",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bases of peace which I outlined to the Congress on the eighth of January last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 1
+        },
+        {
+          "form": "the ranks of freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Justice",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "international justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Peace Conference",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "in Paris",
+          "count": 1
+        },
+        {
+          "form": "in conference with the other working heads of the associated governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of St. Mihiel",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Mihiel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Château-Thierry",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thierry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orkney Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Orkney Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Women",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the women",
+          "count": 1
+        },
+        {
+          "form": "the women of the country",
+          "count": 1
+        },
+        {
+          "form": "American womanhood",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Women's Suffrage",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "equals of men in political rights",
+          "count": 1
+        },
+        {
+          "form": "that act of justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Railroads",
       "type": "institution",
-      "mentions": 15
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "the railroads",
+          "count": 10
+        },
+        {
+          "form": "the railways",
+          "count": 8
+        },
+        {
+          "form": "the roads",
+          "count": 4
+        },
+        {
+          "form": "the several roads",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Railroad Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the federal administration",
+          "count": 1
+        },
+        {
+          "form": "the present control",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War Profits Tax",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the taxes to be paid in 1920",
+          "count": 1
+        },
+        {
+          "form": "taxes be confined to the war profits accruing in 1918, or in 1919 from business originating in war contracts",
+          "count": 1
+        },
+        {
+          "form": "the two billions needed in addition to the four billions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Shakespeare",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "accurs'd we were not there, and hold our manhoods cheap while any speaks that fought",
+          "count": 1
+        },
+        {
+          "form": "Old men forget; yet all shall be forgot, but he'll remember with advantages what feats he did that day!",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -56,172 +56,480 @@
     {
       "name": "John Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 2
+        },
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "the two Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Envoys Extraordinary to the French Republic",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Our envoys extraordinary to the French Republic",
+          "count": 1
+        },
+        {
+          "form": "their colleague",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jay Treaty",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty of amity, commerce, and navigation between the United States and Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the treaty with Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the same treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of San Lorenzo (Pinckney's Treaty)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our treaty with His Catholic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 1
+        },
+        {
+          "form": "our treaty with Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Peace (1783)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of peace",
+          "count": 1
+        },
+        {
+          "form": "the peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty (King of Spain)",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indian Nations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Indian nations",
+          "count": 1
+        },
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "River St. Croix",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the river St. Croix",
+          "count": 1
+        },
+        {
+          "form": "the river",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Passamaquoddy Bay",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Passamaquoddy Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philadelphia",
       "type": "city",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Philadelphia",
+          "count": 3
+        },
+        {
+          "form": "the city of Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "this city",
+          "count": 2
+        },
+        {
+          "form": "this place",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Paris",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boston",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Boston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence, Rhode Island",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of 1794",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of 1794",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Consular Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the consular act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Providence (Divine)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the source of benevolence and influence",
+          "count": 1
+        },
+        {
+          "form": "a beneficent Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Honor",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "national honor",
+          "count": 1
+        },
+        {
+          "form": "the honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commerce",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "commerce",
+          "count": 5
+        },
+        {
+          "form": "our commerce",
+          "count": 1
+        },
+        {
+          "form": "the commerce of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Defense",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "national defense",
+          "count": 2
+        },
+        {
+          "form": "the public defense",
+          "count": 1
+        },
+        {
+          "form": "posture of defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "public debts",
+          "count": 2
+        },
+        {
+          "form": "the national debts",
+          "count": 1
+        },
+        {
+          "form": "debts contracted",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Seamen",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our sea men",
+          "count": 2
+        },
+        {
+          "form": "sea men",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Consuls",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the consuls of the United States",
+          "count": 1
+        },
+        {
+          "form": "the consuls",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "London Claims Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the commissioners in London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Frontier",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our western frontier",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Yellow Fever",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the contagious sickness which afflicted the city of Philadelphia",
+          "count": 1
+        },
+        {
+          "form": "the sickness",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

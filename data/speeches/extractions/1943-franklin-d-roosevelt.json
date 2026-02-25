@@ -64,252 +64,664 @@
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventy-eighth Congress",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Seventy-eighth Congress",
+          "count": 2
+        },
+        {
+          "form": "this Seventy-eighth Congress",
+          "count": 1
+        },
+        {
+          "form": "this Seventy-eight Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "concept",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 7
+        },
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Axis Powers",
       "type": "concept",
-      "mentions": 9
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Axis",
+          "count": 4
+        },
+        {
+          "form": "Axis",
+          "count": 3
+        },
+        {
+          "form": "The Axis powers",
+          "count": 1
+        },
+        {
+          "form": "the Axis powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 9
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        },
+        {
+          "form": "Japanese",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Russian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "Chinese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Kingdom",
       "type": "nation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "French",
+          "count": 2
+        },
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "Frenchmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Winston Churchill",
+          "count": 1
+        },
+        {
+          "form": "Mr. Churchill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joseph Stalin",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joseph Stalin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chiang Kai-shek",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chiang Kai-shek",
+          "count": 1
+        },
+        {
+          "form": "the Generalissimo Chiang Kai-shek",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hitler",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hitler",
+          "count": 3
+        },
+        {
+          "form": "Hitlerism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mussolini",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mussolini",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tojo",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tojo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Eighth Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British Eighth Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Midway",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Battle of Midway",
+          "count": 1
+        },
+        {
+          "form": "the air and naval battle off Midway Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stalingrad",
       "type": "city",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Stalingrad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Africa",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "North Africa",
+          "count": 2
+        },
+        {
+          "form": "French North Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunisia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunisia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma Road",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Burma Road",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Four Freedoms",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "four freedoms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Want",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freedom from want",
+          "count": 2
+        },
+        {
+          "form": "the third freedom—freedom from want",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Fear",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freedom from fear",
+          "count": 2
+        },
+        {
+          "form": "the fourth freedom- freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Speech",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom of speech",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Religion",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom of religion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lend-Lease",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "lend-lease material",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arsenal of Democracy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the arsenal of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nazism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nazis",
+          "count": 2
+        },
+        {
+          "form": "the Nazis",
+          "count": 1
+        },
+        {
+          "form": "Nazi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fascism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Fascists",
+          "count": 1
+        },
+        {
+          "form": "the Fascists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First World War",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the first World War",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Second World War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the second World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American armed forces",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our armed forces",
+          "count": 2
+        },
+        {
+          "form": "our fighting men",
+          "count": 1
+        },
+        {
+          "form": "our fighting ships and planes",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tenth Commandment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tenth Commandment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wake Island",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bataan",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bataan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guadalcanal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guadalcanal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yokohama",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yokohama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Solomon Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Solomon Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coral Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coral Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "the City of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rome",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Rome",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tokyo",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tokyo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "American submarines",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our American submarines",
+          "count": 1
+        },
+        {
+          "form": "the gallant crews of our American submarines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free enterprise",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free enterprise",
+          "count": 1
+        },
+        {
+          "form": "our system of free enterprise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black market",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the black market",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

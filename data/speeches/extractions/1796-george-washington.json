@@ -68,152 +68,403 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 13
+        },
+        {
+          "form": "our country",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 1
+        },
+        {
+          "form": "the Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Creek Nation",
+          "count": 1
+        },
+        {
+          "form": "the Creeks",
+          "count": 1
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jay's Treaty",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty of amity, commerce, and navigation between the United States and His Brittanic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the treaty with Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the 7th article of the treaty with Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the 6th article of the treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pinckney's Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The treaty with Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dey and Regency of Algiers",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dey and Regency of Algiers",
+          "count": 1
+        },
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regency of Tunis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regency of Tripoli",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egbert Benson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egbert Benson, esq., of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Trumbull",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Trumbull, esq.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor-General of Canada",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Governor-General of Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National University",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a national university",
+          "count": 1
+        },
+        {
+          "form": "such a national institution",
+          "count": 1
+        },
+        {
+          "form": "the institution contemplated",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a military academy",
+          "count": 2
+        },
+        {
+          "form": "an academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a naval force",
+          "count": 3
+        },
+        {
+          "form": "a navy",
+          "count": 1
+        },
+        {
+          "form": "a protecting force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Peace of 1783",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of peace of 1783",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Britannic Majesty",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Brittanic Majesty",
+          "count": 1
+        },
+        {
+          "form": "His Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "permanent union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our public debt",
+          "count": 1
+        },
+        {
+          "form": "the debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the militia of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Ruler of the Universe",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Ruler of the Universe",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Ruler of the Universe and Sovereign Arbiter of Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Minister of the United States in London",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the minister of the United States in London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proper Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our Government",
+          "count": 1
+        },
+        {
+          "form": "the Government",
+          "count": 3
+        },
+        {
+          "form": "a republic",
+          "count": 1
+        },
+        {
+          "form": "Republican Government",
+          "count": 0
+        }
+      ]
     }
   ],
   "keyPassages": [

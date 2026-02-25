@@ -80,292 +80,715 @@
     {
       "name": "Harry S Truman",
       "type": "person",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrei Vishinsky",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vishinsky",
+          "count": 2
+        },
+        {
+          "form": "that fellow",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joseph Stalin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Stalin's representative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Churchill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Bennett",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. Henry Bennett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 3
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        },
+        {
+          "form": "our country",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        },
+        {
+          "form": "the Soviet leaders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "region",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Republic of Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of Korea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chinese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "German Federal Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the German Federal Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indochina",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Indochina",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Malaya",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Malaya",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Australia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Australia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Zealand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Zealand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "North Atlantic Treaty Organization",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the North Atlantic Treaty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "the Congress",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bureau of Internal Revenue",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Internal Revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Forces",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Armed Forces",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Voice of America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voice of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schuman Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Schuman plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Atlantic Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the North Atlantic Treaty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japanese Peace Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Japanese peace treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taft-Hartley Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Taft-Hartley Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Point Four Program",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "point 4 program",
+          "count": 1
+        },
+        {
+          "form": "point 4",
+          "count": 1
+        },
+        {
+          "form": "a point 4 mission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iron Curtain",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Iron Curtain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "communism",
+          "count": 2
+        },
+        {
+          "form": "Communist",
+          "count": 7
+        },
+        {
+          "form": "Communist aggression",
+          "count": 1
+        },
+        {
+          "form": "Communist imperialism",
+          "count": 1
+        },
+        {
+          "form": "Communist advance",
+          "count": 1
+        },
+        {
+          "form": "Communist invasion",
+          "count": 1
+        },
+        {
+          "form": "Communist armies",
+          "count": 1
+        },
+        {
+          "form": "Communist attack",
+          "count": 1
+        },
+        {
+          "form": "Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free World",
       "type": "concept",
-      "mentions": 8
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 4
+        },
+        {
+          "form": "the whole free world",
+          "count": 2
+        },
+        {
+          "form": "the free nations",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Cold War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Appeasement",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "appeasement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pearl Harbor",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pearl Harbor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Valley Forge",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Valley Forge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fair Deal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a fair deal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Health Insurance",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "national health insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Old-Age and Survivors Insurance",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "old-age and survivors insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Far East",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Far East",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Pacific",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific region",
+          "count": 1
+        },
+        {
+          "form": "the Pacific countries",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        },
+        {
+          "form": "In Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

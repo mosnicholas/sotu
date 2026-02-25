@@ -80,297 +80,799 @@
     {
       "name": "Daniel Webster",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Daniel Webster",
+          "count": 1
+        },
+        {
+          "form": "the late Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        },
+        {
+          "form": "the island",
+          "count": 2
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "Madrid",
+          "count": 1
+        },
+        {
+          "form": "Her Catholic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        },
+        {
+          "form": "Mexican",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 20
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        },
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Department of State",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Department of the Interior",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Convention of 1818",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the convention of 1818",
+          "count": 2
+        },
+        {
+          "form": "the first article of the convention of 1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty (convention of April 19, 1850)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention between the United States and Great Britain of the 19th of April, 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Law of 1846",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the revenue law of 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripartite Convention (proposed Anglo-French-American)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a tripartite convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Tehuantepec",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Tehuantepec",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        },
+        {
+          "form": "Costs Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mosquito Indians",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mosquito Indians",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Aires / Argentine Confederation",
       "type": "nation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        },
+        {
+          "form": "the Argentine Confederation",
+          "count": 1
+        },
+        {
+          "form": "the new confederacy",
+          "count": 1
+        },
+        {
+          "form": "the newly organized confederation",
+          "count": 1
+        },
+        {
+          "form": "the Confederated States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay (Oriental Republic of Uruguay)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Oriental Republic of Uruguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 3
+        },
+        {
+          "form": "Peruvian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lobos Islands",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Lobos Islands",
+          "count": 1
+        },
+        {
+          "form": "the Lobos",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands (King of the Netherlands)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux Indians of Minnesota",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux Indians of Minnesota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole Indians",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Seminole Indians",
+          "count": 1
+        },
+        {
+          "form": "the tribe of Seminole Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "state",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 3
+        },
+        {
+          "form": "that State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "California",
       "type": "state",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Oregon",
       "type": "state",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Naval Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office / Postmaster General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington (George Washington)",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jefferson (Thomas Jefferson)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamilton (Alexander Hamilton)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hamilton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Madison (James Madison)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe (James Monroe)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "non-interventionism / neutrality",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "neutrality",
+          "count": 1
+        },
+        {
+          "form": "abstain from all interference in the domestic affairs of other nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "institution",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 3
+        },
+        {
+          "form": "this charter of our liberties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican liberty / free institutions",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "republican liberty",
+          "count": 1
+        },
+        {
+          "form": "republican institutions",
+          "count": 1
+        },
+        {
+          "form": "free institutions",
+          "count": 1
+        },
+        {
+          "form": "free principles",
+          "count": 1
+        },
+        {
+          "form": "a republican form of government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise of 1850 (implied)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "those conflicts of opinion between the different sections of the country which lately shook the Union to its center, and which have been so happily compromised",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amazon River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amazon River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "La Plata River",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the La Plata",
+          "count": 1
+        },
+        {
+          "form": "the tributaries of the river La Plata",
+          "count": 1
+        },
+        {
+          "form": "the tributaries of the La Plata",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Juan de Nicaragua (port)",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the port of San Juan de Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "San Juan de Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "the important port of San Juan de Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bay of Fundy",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bay of Fundy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of March 3, 1851 (postal rate reduction)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 3, 1851",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of September 1850 (abolishing corporal punishment in Navy)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the law of September, 1850, abolishing corporal punishment",
+          "count": 1
+        },
+        {
+          "form": "the act of 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Disturnell's Map",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Disturnell's map",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Convention (French Revolutionary)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the continent of Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Potomac River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Potomac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bering Straits",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Behrings Straits",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

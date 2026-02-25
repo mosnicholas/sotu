@@ -68,162 +68,391 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 22
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 9
+        },
+        {
+          "form": "her",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Austria-Hungary",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Austria-Hungary",
+          "count": 4
+        },
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 3
+        },
+        {
+          "form": "the Turkish Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "northern France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Serbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The German Empire",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the German Empire",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The German People",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the German people",
+          "count": 4
+        },
+        {
+          "form": "the people of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Central Powers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central Powers",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Congress of the United States",
       "type": "institution",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 6
+        },
+        {
+          "form": "Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Departments",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive Departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Prussian Military Autocracy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Prussian military and commercial autocracy",
+          "count": 1
+        },
+        {
+          "form": "the Prussian conquest and the Prussian menace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Congress of Vienna",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congress of Vienna",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Autocracy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "autocracy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union of the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Allies",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Balkans",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Balkans",
+          "count": 1
+        },
+        {
+          "form": "the Balkan peninsula",
+          "count": 1
+        },
+        {
+          "form": "Balkan states",
+          "count": 1
+        },
+        {
+          "form": "the peoples of the Balkans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Revised Statutes (section 4067)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "section 4067 of the Revised Statutes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Espionage Act",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "The Russian Revolution",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "God",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "God",
+          "count": 1
+        },
+        {
+          "form": "He",
+          "count": 1
+        },
+        {
+          "form": "His",
+          "count": 1
+        },
+        {
+          "form": "The hand of God",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice",
       "type": "concept",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "justice",
+          "count": 5
+        },
+        {
+          "form": "Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 20
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 18
+        }
+      ]
     },
     {
       "name": "The American People",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

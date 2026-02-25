@@ -76,332 +76,864 @@
     {
       "name": "George W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dick Cheney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Cheney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Condoleezza Rice",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of State Rice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safia Taleb al-Suhail",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Safia Taleb al-Suhail",
+          "count": 2
+        },
+        {
+          "form": "Safia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Byron Norwood",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Marine Corps Sergeant Byron Norwood",
+          "count": 1
+        },
+        {
+          "form": "Byron",
+          "count": 1
+        },
+        {
+          "form": "Sergeant Norwood",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Janet Norwood",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Janet",
+          "count": 2
+        },
+        {
+          "form": "Sergeant Norwood's mom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Norwood",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bill Norwood",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Laura Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Laura Bush",
+          "count": 1
+        },
+        {
+          "form": "our First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prime Minister Allawi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Allawi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prime Minister Sharon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Sharon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Abbas",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Abbas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abu Musab al-Zarqawi",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Zarqawi",
+          "count": 1
+        },
+        {
+          "form": "the terrorist Zarqawi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saddam Hussein",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Saddam Hussein",
+          "count": 1
+        },
+        {
+          "form": "Saddam's intelligence service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Clinton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Clinton",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tim Penny",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Former Congressman Tim Penny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Breaux",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Former Senator John Breaux",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Daniel Patrick Moynihan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The late Senator Daniel Patrick Moynihan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 22
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 14
+        },
+        {
+          "form": "a free and sovereign Iraq",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        },
+        {
+          "form": "the Iranian regime",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 1
+        },
+        {
+          "form": "the Syrian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saudi Arabia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Saudi Arabia",
+          "count": 1
+        },
+        {
+          "form": "The Government of Saudi Arabia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        },
+        {
+          "form": "the great and proud nation of Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jordan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jordan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bahrain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bahrain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestinian Territories",
       "type": "region",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Palestinian Territories",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "Members of Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "a new Congress",
+          "count": 1
+        },
+        {
+          "form": "the United States Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 22
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 15
+        },
+        {
+          "form": "the Social Security system",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the FBI",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FBI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Homeland Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new department of Government to defend our homeland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institutes of Health",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Institutes of Health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transitional National Assembly",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Transitional National Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Marine Corps",
+          "count": 1
+        },
+        {
+          "form": "a marine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thrift Savings Plan",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Thrift Savings Plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wall Street",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wall Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 2
+        },
+        {
+          "form": "The Al Qaida terror network",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Proliferation Security Initiative",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Proliferation Security Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "No Child Left Behind Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the No Child Left Behind Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ryan White Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ryan White Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Syrian Accountability Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Syrian Accountability Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clear Skies legislation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "My Clear Skies legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Personal Retirement Accounts",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "personal retirement accounts",
+          "count": 3
+        },
+        {
+          "form": "voluntary personal retirement accounts",
+          "count": 1
+        },
+        {
+          "form": "the personal accounts",
+          "count": 1
+        },
+        {
+          "form": "personal accounts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 38
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 22
+        },
+        {
+          "form": "liberty",
+          "count": 5
+        },
+        {
+          "form": "the guiding ideal of liberty for all",
+          "count": 1
+        },
+        {
+          "form": "freedom's power",
+          "count": 1
+        },
+        {
+          "form": "the force of human freedom",
+          "count": 1
+        },
+        {
+          "form": "the advance of freedom",
+          "count": 2
+        },
+        {
+          "form": "the promise of freedom",
+          "count": 1
+        },
+        {
+          "form": "freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 12
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 8
+        },
+        {
+          "form": "democratic",
+          "count": 7
+        },
+        {
+          "form": "the \"evil principle\" of democracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Terror",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the war on terror",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Culture of Life",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a culture of life",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Constitutional amendment defining marriage",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a constitutional amendment to protect the institution of marriage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tyranny",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "tyranny",
+          "count": 2
+        },
+        {
+          "form": "the rise of tyranny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "September 11th",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "September the 11th, 2001",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Bank",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the West Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baghdad",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Baghdad",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Fallujah",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fallujah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pflugerville, Texas",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pflugerville, Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Damascus",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Damascus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tehran",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tehran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 5
+        },
+        {
+          "form": "the broader Middle East",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

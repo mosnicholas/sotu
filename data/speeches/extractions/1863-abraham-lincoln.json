@@ -64,322 +64,850 @@
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ABRAHAM LINCOLN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 35
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 14
+        },
+        {
+          "form": "the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Her Britannic Majesty's Government",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Her Britannic Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of France",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Emperor of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "Chilean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        },
+        {
+          "form": "Lima",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Belgians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Belgians",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "His Majesty the King of the Belgians",
+          "count": 1
+        },
+        {
+          "form": "His Majesty's",
+          "count": 1
+        },
+        {
+          "form": "that justly respected magistrate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia (United States of Colombia)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United States of Colombia",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Tycoon (Tokugawa Shogunate)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Tycoon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Morocco",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Morocco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emancipation Proclamation",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the emancipation proclamation",
+          "count": 3
+        },
+        {
+          "form": "the preliminary emancipation proclamation",
+          "count": 1
+        },
+        {
+          "form": "the final proclamation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Proclamation of Amnesty and Reconstruction",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a proclamation",
+          "count": 1
+        },
+        {
+          "form": "the proclamation",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Homestead Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the homestead law",
+          "count": 1
+        },
+        {
+          "form": "the act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banking Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a national banking law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supplemental Treaty on African Slave Trade (United States-Great Britain, 1863)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The supplemental treaty between the United States and Great Britain for the suppression of the African slave trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1846 (United States-Great Britain, Oregon Territory)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of the 15th June, 1846, between the United States and Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 4
+        },
+        {
+          "form": "army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 15
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 6
+        },
+        {
+          "form": "naval service",
+          "count": 3
+        },
+        {
+          "form": "the naval branch of the service",
+          "count": 1
+        },
+        {
+          "form": "naval force",
+          "count": 2
+        },
+        {
+          "form": "naval power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "his Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Naval Academy",
+          "count": 1
+        },
+        {
+          "form": "the naval school",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Hitchcock",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Hitchcock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Provost-Marshal-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Provost-Marshal-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General in Chief",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General in Chief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary",
+          "count": 1
+        },
+        {
+          "form": "the Navy Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Rebellion (Confederate insurrection)",
       "type": "concept",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the rebellion",
+          "count": 7
+        },
+        {
+          "form": "the insurrection",
+          "count": 1
+        },
+        {
+          "form": "an inexcusable insurrection",
+          "count": 1
+        },
+        {
+          "form": "insurgent",
+          "count": 3
+        },
+        {
+          "form": "the insurgents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Emancipation",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "emancipation",
+          "count": 7
+        },
+        {
+          "form": "the policy of emancipation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "reconstruction",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Slavery",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 4
+        },
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "that inhuman and odious traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Blockade",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the blockade",
+          "count": 3
+        },
+        {
+          "form": "blockade",
+          "count": 1
+        },
+        {
+          "form": "The extensive blockade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        },
+        {
+          "form": "the great road",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 1
+        },
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "God",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maryland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Maryland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arkansas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black soldiers (United States Colored Troops)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "colored persons",
+          "count": 1
+        },
+        {
+          "form": "colored men",
+          "count": 1
+        },
+        {
+          "form": "black soldiers",
+          "count": 1
+        },
+        {
+          "form": "the blacks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scheldt River dues",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Scheldt dues",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 5
+        },
+        {
+          "form": "Fellow-Citizens of the Senate",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

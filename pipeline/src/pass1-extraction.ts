@@ -88,10 +88,13 @@ Return your analysis as a single JSON object (no markdown fences, no text outsid
     {
       "name": "Entity name",
       "type": "person | nation | institution | legislation | concept | region",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": [
+        { "form": "exact text form used in speech", "count": 0 }
+      ]
     }
   ],
-  "// entities guidance": "Extract EVERY notable entity. Be thorough. Capture people (named individuals, referenced historical figures), nations (including historical names — 'the Ottoman Empire', 'Soviet Russia'), institutions (Congress, the Treasury, the Army), legislation and treaties (by name when given), abstract concepts treated as actors ('liberty', 'the Union', 'the American experiment'), and geographic regions ('the Western frontier', 'the Mississippi Valley'). Historical context matters: 'the enemy' means different things in 1862 vs 1942 vs 2003.",
+  "// entities guidance": "Extract EVERY notable entity. Be thorough. Capture people (named individuals, referenced historical figures), nations (including historical names — 'the Ottoman Empire', 'Soviet Russia'), institutions (Congress, the Treasury, the Army), legislation and treaties (by name when given), abstract concepts treated as actors ('liberty', 'the Union', 'the American experiment'), and geographic regions ('the Western frontier', 'the Mississippi Valley'). Historical context matters: 'the enemy' means different things in 1862 vs 1942 vs 2003. For referredAs: list every distinct textual form used to reference this entity in the speech — proper names, pronouns (e.g. 'I', 'he'), titles (e.g. 'the President'), abbreviations, etc. Each form should have an exact count of occurrences. The sum of all referredAs[].count must equal mentions.",
 
   "keyPassages": [
     {

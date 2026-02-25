@@ -52,152 +52,361 @@
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 15
+        },
+        {
+          "form": "the Congress",
+          "count": 8
+        },
+        {
+          "form": "SENATE AND HOUSE OF REPRESENTATIVES",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 8
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 16
+        },
+        {
+          "form": "The United States",
+          "count": 2
+        },
+        {
+          "form": "this country",
+          "count": 5
+        },
+        {
+          "form": "our country",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Secretary of the Interior",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Agriculture",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Internal Revenue",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Internal Revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Attorney General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the League of Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Food Control Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the present Food Control Act",
+          "count": 1
+        },
+        {
+          "form": "this Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Revenue Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Revenue Law",
+          "count": 1
+        },
+        {
+          "form": "the present law",
+          "count": 1
+        },
+        {
+          "form": "the law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "German",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Versailles",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Versailles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied Powers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of New Jersey",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of New Jersey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "capital",
       "type": "concept",
-      "mentions": 12
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "capital",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "labor",
       "type": "concept",
-      "mentions": 28
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "labor",
+          "count": 14
+        },
+        {
+          "form": "Labour",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "democracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 1
+        },
+        {
+          "form": "democratization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "radicalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "radicalism",
+          "count": 1
+        },
+        {
+          "form": "radical theories",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "revolution",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "revolution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the ballot",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the ballot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "eight-hour day",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the eight-hour day",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

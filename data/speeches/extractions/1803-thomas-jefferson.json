@@ -40,137 +40,359 @@
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "the Senate and House of Representatives of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 3
+        },
+        {
+          "form": "all Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "the enlightened Government of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 2
+        },
+        {
+          "form": "the port of New Orleans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 3
+        },
+        {
+          "form": "the Mississippi and its waters",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        },
+        {
+          "form": "the President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        },
+        {
+          "form": "our Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kaskaskia Indians",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kaskaskia Indians",
+          "count": 1
+        },
+        {
+          "form": "The friendly tribe of Kaskaskia Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "British territories",
+          "count": 1
+        },
+        {
+          "form": "the two nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tripoline",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Paris",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Convention of 1802",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British convention of 1802",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "instruments bearing date the 30th of April last",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that kind Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western country",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Western country",
+          "count": 1
+        },
+        {
+          "form": "the Western States",
+          "count": 1
+        },
+        {
+          "form": "the lower country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom and Equal Laws",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the blessings of freedom and equal laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutral Conduct",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "neutral conduct",
+          "count": 1
+        },
+        {
+          "form": "neutral dispositions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "continent",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        },
+        {
+          "form": "the nations of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Illinois",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "that sea",
+          "count": 1
+        },
+        {
+          "form": "the Mediterranean service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "foreign power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Flag",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our flag",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -76,242 +76,685 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "me",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Tip O'Neill",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mikhail Gorbachev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Gorbachev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jim Baker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury Secretary Jim Baker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Otis Bowen",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dr. Otis Bowen",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of Health and Human Services",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scoop Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Scoop Jackson",
+          "count": 1
+        },
+        {
+          "form": "former Senator Henry M.] Scoop Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Teddy Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Cavoli",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Richard Cavoli",
+          "count": 1
+        },
+        {
+          "form": "Richard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tyrone Ford",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Tyrone Ford",
+          "count": 1
+        },
+        {
+          "form": "Tyrone",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shelby Butler",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Shelby Butler",
+          "count": 1
+        },
+        {
+          "form": "Shelby",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trevor Ferrell",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Trevor Ferrell",
+          "count": 1
+        },
+        {
+          "form": "Trevor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Soviet",
+          "count": 3
+        },
+        {
+          "form": "the Soviet Government",
+          "count": 1
+        },
+        {
+          "form": "Soviet forces",
+          "count": 1
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Angola",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Angola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cambodia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cambodia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 25
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "America",
+          "count": 22
+        },
+        {
+          "form": "the United States",
+          "count": 2
+        },
+        {
+          "form": "this nation",
+          "count": 3
+        },
+        {
+          "form": "our nation",
+          "count": 2
+        },
+        {
+          "form": "this land",
+          "count": 1
+        },
+        {
+          "form": "this great American comeback",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "distinguished Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "government",
+          "count": 5
+        },
+        {
+          "form": "Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Domestic Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the White House Domestic Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Health and Human Services",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Health and Human Services",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grace Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Grace commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Commission on Central America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Bipartisan Commission on Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kennedy Center",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Kennedy Center",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gramm-Rudman-Hollings Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Gramm-Rudman-Hollings",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a balanced budget amendment to the Constitution",
+          "count": 1
+        },
+        {
+          "form": "a balanced budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Line-Item Veto",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a line-item veto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tax Reform",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "tax reform",
+          "count": 3
+        },
+        {
+          "form": "an historic tax reform",
+          "count": 1
+        },
+        {
+          "form": "True reform",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Strategic Defense Initiative",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "A security shield",
+          "count": 1
+        },
+        {
+          "form": "our strategic defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        },
+        {
+          "form": "a land of broken dreams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 14
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 10
+        },
+        {
+          "form": "the free",
+          "count": 1
+        },
+        {
+          "form": "free nations",
+          "count": 2
+        },
+        {
+          "form": "the family of free nations",
+          "count": 2
+        },
+        {
+          "form": "the family of freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reagan Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Supply-Side Economics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "tax rate cuts for the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Summit",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our fireside summit in Geneva",
+          "count": 1
+        },
+        {
+          "form": "Geneva",
+          "count": 1
+        },
+        {
+          "form": "Our negotiators in Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Shuttle Challenger",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Challenger",
+          "count": 1
+        },
+        {
+          "form": "our seven Challenger heroes",
+          "count": 1
+        },
+        {
+          "form": "those brave seven",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Space Program",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "America's space program",
+          "count": 1
+        },
+        {
+          "form": "our shuttle flights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Station",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our space station",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orient Express Hypersonic Aircraft",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Orient Express",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Back to the Future",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Back to the Future",
+          "count": 1
+        },
+        {
+          "form": "the film \"Back to the Future\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mount Everest",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Everest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Welfare State",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the welfare culture",
+          "count": 1
+        },
+        {
+          "form": "welfare",
+          "count": 3
+        },
+        {
+          "form": "poverty programs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Nuclear Weapons",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "nuclear arms",
+          "count": 1
+        },
+        {
+          "form": "nuclear terror",
+          "count": 1
+        },
+        {
+          "form": "offensive forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Market",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "freer markets",
+          "count": 1
+        },
+        {
+          "form": "freer and fairer trade",
+          "count": 1
+        },
+        {
+          "form": "lower tax rates",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

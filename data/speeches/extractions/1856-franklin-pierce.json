@@ -68,242 +68,838 @@
     {
       "name": "Franklin Pierce",
       "type": "person",
-      "mentions": 1
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "FRANKLIN PIERCE",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 5
+        },
+        {
+          "form": "President",
+          "count": 3
+        },
+        {
+          "form": "my Administration",
+          "count": 2
+        },
+        {
+          "form": "Chief Magistrate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        },
+        {
+          "form": "the Senate",
+          "count": 1
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 60
+      "mentions": 72,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 43
+        },
+        {
+          "form": "United States",
+          "count": 7
+        },
+        {
+          "form": "these United States",
+          "count": 3
+        },
+        {
+          "form": "the Republic",
+          "count": 4
+        },
+        {
+          "form": "the country",
+          "count": 14
+        },
+        {
+          "form": "ours",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kansas Territory",
       "type": "region",
-      "mentions": 28
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "Kansas",
+          "count": 19
+        },
+        {
+          "form": "the Territory of Kansas",
+          "count": 3
+        },
+        {
+          "form": "that Territory",
+          "count": 6
+        },
+        {
+          "form": "the Territory",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Kansas-Nebraska Act",
       "type": "legislation",
-      "mentions": 10
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the act organizing the Territories of Kansas and Nebraska",
+          "count": 2
+        },
+        {
+          "form": "the organic law of the Territory",
+          "count": 1
+        },
+        {
+          "form": "their organic law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri Compromise",
       "type": "legislation",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "a geographical line of limitation",
+          "count": 1
+        },
+        {
+          "form": "the statute line",
+          "count": 3
+        },
+        {
+          "form": "the enactment",
+          "count": 2
+        },
+        {
+          "form": "the restrictive geographical line",
+          "count": 1
+        },
+        {
+          "form": "the statute restriction",
+          "count": 1
+        },
+        {
+          "form": "the nominal restriction",
+          "count": 1
+        },
+        {
+          "form": "the enactment in question",
+          "count": 1
+        },
+        {
+          "form": "the statute line of assumed restriction",
+          "count": 1
+        },
+        {
+          "form": "a statute, which was already obsolete and also null for unconstitutionality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "concept",
-      "mentions": 30
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 22
+        },
+        {
+          "form": "the constitutional",
+          "count": 1
+        },
+        {
+          "form": "the fundamental compact of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 25
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 31
+        },
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        },
+        {
+          "form": "British",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 14
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 5
+        },
+        {
+          "form": "the Republic of New Granada",
+          "count": 4
+        },
+        {
+          "form": "that Republic",
+          "count": 3
+        },
+        {
+          "form": "the Government of New Granada",
+          "count": 1
+        },
+        {
+          "form": "the Government of that Republic",
+          "count": 2
+        },
+        {
+          "form": "the State of Panama",
+          "count": 1
+        },
+        {
+          "form": "the General Government of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Republican Party (implied — geographical party)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "geographical parties",
+          "count": 1
+        },
+        {
+          "form": "a sectional organization and movement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 4
+        },
+        {
+          "form": "the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "that State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sardinia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sardinia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Declaration of Paris (1856)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the declaration of the conference of Paris",
+          "count": 2
+        },
+        {
+          "form": "the declaration",
+          "count": 3
+        },
+        {
+          "form": "a declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Railroad Company",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Panama Railroad Company",
+          "count": 5
+        },
+        {
+          "form": "the railroad company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nebraska Territory",
       "type": "region",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Nebraska",
+          "count": 4
+        },
+        {
+          "form": "the Territories of Kansas and Nebraska",
+          "count": 2
+        },
+        {
+          "form": "the Territories of Nebraska and Kansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Army",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 2
+        },
+        {
+          "form": "the military force of the United States",
+          "count": 1
+        },
+        {
+          "form": "the forces of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Navy",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 4
+        },
+        {
+          "form": "our naval force",
+          "count": 2
+        },
+        {
+          "form": "naval force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 2
+        },
+        {
+          "form": "the State of Texas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 6
+        },
+        {
+          "form": "civil liberty",
+          "count": 1
+        },
+        {
+          "form": "Perfect liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "popular sovereignty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "popular sovereignty",
+          "count": 1
+        },
+        {
+          "form": "self-government",
+          "count": 2
+        },
+        {
+          "form": "the right of self-constitution",
+          "count": 1
+        },
+        {
+          "form": "freedom of self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "slavery (institution of)",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 1
+        },
+        {
+          "form": "slave labor",
+          "count": 3
+        },
+        {
+          "form": "the institution of slavery",
+          "count": 1
+        },
+        {
+          "form": "the domestic institutions of the Southern States",
+          "count": 2
+        },
+        {
+          "form": "the domestic institutions of existing States",
+          "count": 1
+        },
+        {
+          "form": "servitude",
+          "count": 1
+        },
+        {
+          "form": "the peculiar domestic institutions of the Southern States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "civil war (as threat)",
       "type": "concept",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "civil war",
+          "count": 5
+        },
+        {
+          "form": "a civil and servile war",
+          "count": 2
+        },
+        {
+          "form": "fratricidal carnage",
+          "count": 1
+        },
+        {
+          "form": "disunion",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Anglo-American Treaty of April 19, 1850 (Clayton-Bulwer Treaty)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the convention between the United States and Great Britain of the 19th of April, 1850",
+          "count": 1
+        },
+        {
+          "form": "the original convention",
+          "count": 1
+        },
+        {
+          "form": "the treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity Treaty of June 5, 1854",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty between the United States and Great Britain of the 5th of June, 1854",
+          "count": 1
+        },
+        {
+          "form": "this treaty",
+          "count": 1
+        },
+        {
+          "form": "that treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the Territories of Washington and Oregon",
+          "count": 1
+        },
+        {
+          "form": "those Territories",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 1
+        },
+        {
+          "form": "the Territories of Washington and Oregon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 1
+        },
+        {
+          "form": "the State of California",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia (Alexander II)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of the French (Napoleon III)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Founding Fathers (forefathers)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our fathers",
+          "count": 1
+        },
+        {
+          "form": "Our forefathers",
+          "count": 1
+        },
+        {
+          "form": "the next generation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "that Department of the Government",
+          "count": 1
+        },
+        {
+          "form": "the income of the Post-Office Department",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

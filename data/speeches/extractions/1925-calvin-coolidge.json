@@ -96,407 +96,1024 @@
     {
       "name": "Calvin Coolidge",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 42
+      "mentions": 50,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 27
+        },
+        {
+          "form": "the Congress",
+          "count": 22
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ways and Means Committee",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ways and Means Committee",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bureau of the Budget",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bureau of the Budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comptroller General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Comptroller General",
+          "count": 1
+        },
+        {
+          "form": "Budget Director",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Permanent Court of International Justice",
       "type": "institution",
-      "mentions": 12
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Permanent Court of International Justice",
+          "count": 1
+        },
+        {
+          "form": "the court",
+          "count": 11
+        },
+        {
+          "form": "a court",
+          "count": 2
+        },
+        {
+          "form": "such a tribunal",
+          "count": 1
+        },
+        {
+          "form": "an international court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the league",
+          "count": 5
+        },
+        {
+          "form": "the League of Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Court of Arbitration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Hague Court of Arbitration",
+          "count": 1
+        },
+        {
+          "form": "the Court of Arbitration",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Veterans' Bureau",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Veterans' Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Veterans' Bureau",
+          "count": 1
+        },
+        {
+          "form": "the bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pension Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pension Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Commerce",
+          "count": 1
+        },
+        {
+          "form": "the Department of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The War and Navy Departments",
+          "count": 1
+        },
+        {
+          "form": "The Departments of War, Navy, and Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The War and Navy Departments",
+          "count": 1
+        },
+        {
+          "form": "The Departments of War, Navy, and Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Trade Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Federal Trade Commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farm Loan Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Farm Loan Board",
+          "count": 1
+        },
+        {
+          "form": "Farm Loan Boards",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Shipping Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coast Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Tax Appeals",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Board of Tax Appeals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Board of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Board of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Air Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Air Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado River Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Colorado River Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alien Property Custodian",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alien Property Custodian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Chamber of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Chamber of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Air Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Army Air Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military and Naval Academies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military and Naval Academies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Act of 1924",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the revenue act of 1924",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Act of 1883",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the civil service act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Classification Act of 1923",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The classification act of 1923",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Budget Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the budget law",
+          "count": 1
+        },
+        {
+          "form": "the Budget system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a sound selective service act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Locarno Agreements",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Locarno agreements",
+          "count": 2
+        },
+        {
+          "form": "the agreements which were drawn up at the Locarno Conference",
+          "count": 1
+        },
+        {
+          "form": "These recent Locarno agreements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conference Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Washington Conference",
+          "count": 3
+        },
+        {
+          "form": "Article 5 of the treaty relating thereto signed at the Washington Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Compact on Colorado River",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an interstate compact to settle these rights",
+          "count": 1
+        },
+        {
+          "form": "the compact",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Prohibition",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "national prohibition",
+          "count": 1
+        },
+        {
+          "form": "PROHIBITION",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "limited government",
       "type": "concept",
-      "mentions": 8
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Government of limited powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "local self-government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Local self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "private property",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "private wealth",
+          "count": 1
+        },
+        {
+          "form": "private Property",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national prosperity",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "progress and prosperity",
+          "count": 1
+        },
+        {
+          "form": "an era of great general prosperity",
+          "count": 1
+        },
+        {
+          "form": "our prosperity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "disarmament",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "disarmament",
+          "count": 1
+        },
+        {
+          "form": "the limitation of armaments",
+          "count": 1
+        },
+        {
+          "form": "limitation of naval armaments",
+          "count": 1
+        },
+        {
+          "form": "further reduction and limitation of naval armaments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "cooperative marketing",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "cooperative marketing",
+          "count": 1
+        },
+        {
+          "form": "orderly marketing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        },
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "bigotry",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bigotry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Finland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Finland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lithuania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lithuania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czechoslovakia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Czechoslovakia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latvia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latvia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Estonia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Estonia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rumania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yugoslavia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yugoslavia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the German Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "Chinese Customs Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry G. Dalton",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Henry G. Dalton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        },
+        {
+          "form": "the Philippine people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arizona",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Arizona",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Negro race",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Negro race",
+          "count": 1
+        },
+        {
+          "form": "THE NEGRO",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

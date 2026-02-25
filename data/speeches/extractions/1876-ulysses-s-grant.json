@@ -84,337 +84,903 @@
     {
       "name": "Ulysses S. Grant",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "U. S. GRANT",
+          "count": 1
+        },
+        {
+          "form": "Chief Executive",
+          "count": 1
+        },
+        {
+          "form": "the Executive",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 20
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the legislative branch of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the then noble President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James B. Eads",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "James B. Eads",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sir Edward Thornton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sir Edward Thornton",
+          "count": 1
+        },
+        {
+          "form": "the accomplished representative of Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 45
+      "mentions": 53,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 34
+        },
+        {
+          "form": "United States",
+          "count": 10
+        },
+        {
+          "form": "the country",
+          "count": 7
+        },
+        {
+          "form": "the Republic",
+          "count": 1
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "British possessions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        },
+        {
+          "form": "Cuban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santo Domingo",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Santo Domingo",
+          "count": 4
+        },
+        {
+          "form": "the island",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia (United States of Colombia)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        },
+        {
+          "form": "the Government of the United States of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Ottoman Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hawaiian Islands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hawaiian Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux Nation",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux Indian Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War (Secretary of War)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        },
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy (Secretary of the Navy)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        },
+        {
+          "form": "our Navy",
+          "count": 3
+        },
+        {
+          "form": "the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department (Postmaster-General)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        },
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "this Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture (Commissioner of Agriculture)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Agriculture",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Commissioners of Alabama Claims",
       "type": "institution",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Court of Commissioners of Alabama Claims",
+          "count": 1
+        },
+        {
+          "form": "the court",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Southern Claims Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Southern Claims Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Signal Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Signal Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordnance Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Ordnance Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Quartermaster and Commissary Generals",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Quartermaster and Commissary Generals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifteenth Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the fifteenth amendment to the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1842 (extradition, US-Britain)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1842",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Commerce and Navigation Treaty of 1862",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1862, concerning commerce and navigation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaiian Reciprocity Convention of 1875",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the convention respecting commercial reciprocity concluded with the Hawaiian Islands in 1875",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention for Claims with Mexico of 1868",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1868",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado Statehood Act (March 3, 1875)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "an act approved the 3d day of March, 1875",
+          "count": 1
+        },
+        {
+          "form": "said act",
+          "count": 2
+        },
+        {
+          "form": "the said act of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of June 22, 1860 (consular jurisdiction)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of June 22, 1860",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of March 23, 1874 (Ottoman/Egyptian tribunals)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of Congress of March 23, 1874",
+          "count": 1
+        },
+        {
+          "form": "the act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "reconstruction",
+          "count": 1
+        },
+        {
+          "form": "Reconstruction",
+          "count": 1
+        },
+        {
+          "form": "the work of reconstruction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Resumption (1879 pledge)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the pledge of Congress to resume specie payments in 1879",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "The Rebellion (Civil War)",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the rebellion",
+          "count": 1
+        },
+        {
+          "form": "rebellion",
+          "count": 1
+        },
+        {
+          "form": "a conflict",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Expatriation and Naturalization",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "expatriation",
+          "count": 2
+        },
+        {
+          "form": "naturalization",
+          "count": 3
+        },
+        {
+          "form": "naturalization and expatriation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Hills",
       "type": "region",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Black Hills",
+          "count": 2
+        },
+        {
+          "form": "the Black Hills region",
+          "count": 3
+        },
+        {
+          "form": "that region",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steamer Montijo",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the steamer Montijo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Centennial Exhibition (Philadelphia, 1876)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Centennial Exhibition",
+          "count": 2
+        },
+        {
+          "form": "the International Exhibition of 1876",
+          "count": 1
+        },
+        {
+          "form": "the international exhibition held in Philadelphia this year",
+          "count": 1
+        },
+        {
+          "form": "the exhibition",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi River",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rio Grande River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake of the Woods",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Lake of the Woods",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Pass of the Mississippi",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the South Pass of the Mississippi River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railway Mail Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Railway Mail Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington (George Washington)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Germany",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Cuba",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free Cuba",
+          "count": 1
+        },
+        {
+          "form": "the Cuban question",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedpeople (emancipated race)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the late slave",
+          "count": 1
+        },
+        {
+          "form": "the emancipated race of the South",
+          "count": 1
+        },
+        {
+          "form": "the negro",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

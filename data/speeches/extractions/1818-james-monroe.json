@@ -52,297 +52,767 @@
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MONROE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Major-General Jackson",
+          "count": 2
+        },
+        {
+          "form": "the commanding general",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 18
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 3
+        },
+        {
+          "form": "her Government",
+          "count": 2
+        },
+        {
+          "form": "Spanish authority",
+          "count": 2
+        },
+        {
+          "form": "her",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        },
+        {
+          "form": "the Government at Buenos Ayres",
+          "count": 1
+        },
+        {
+          "form": "the present Government of Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chili",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        },
+        {
+          "form": "her treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Commissioners",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Board of Commissioners",
+          "count": 1
+        },
+        {
+          "form": "the Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Seminoles",
+          "count": 1
+        },
+        {
+          "form": "the Seminole war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quapaw tribe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Quapaw tribe of Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Osages",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great and Little Osages",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Little Osages",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great and Little Osages",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chickasaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Choctaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arbuthnot",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arbuthnot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ambristie",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ambristie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied Powers",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the allied powers",
+          "count": 2
+        },
+        {
+          "form": "the allies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary Powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amelia Island",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Amelia Island",
+          "count": 2
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "region",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 4
+        },
+        {
+          "form": "the Floridas",
+          "count": 2
+        },
+        {
+          "form": "those Provinces",
+          "count": 1
+        },
+        {
+          "form": "the whole of those Provinces",
+          "count": 1
+        },
+        {
+          "form": "this territory",
+          "count": 1
+        },
+        {
+          "form": "the territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pensacola",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Pensacola",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "St. Augustine",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Augustine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Marks",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "St. Marks",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Illinois",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Illinois",
+          "count": 1
+        },
+        {
+          "form": "the Illinois Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana debt",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Louisiana debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1795",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of 1795",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commercial convention with Great Britain",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the commercial convention with Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the existing convention",
+          "count": 1
+        },
+        {
+          "form": "that convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1802",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The convention of 1802",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of April 20 (collection laws amendment)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of the 20th of April last amending the several collection laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revolutionary pensions act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of the last session of Congress providing for Revolutionary pensions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Right of Self-Defense",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The right of self defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civilization vs. Savagery",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a civilized population",
+          "count": 1
+        },
+        {
+          "form": "independent savage communities",
+          "count": 1
+        },
+        {
+          "form": "the hunter state",
+          "count": 1
+        },
+        {
+          "form": "their civilization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the principles of our Constitution",
+          "count": 1
+        },
+        {
+          "form": "the General Government",
+          "count": 2
+        },
+        {
+          "form": "the State governments",
+          "count": 1
+        },
+        {
+          "form": "one consolidated Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Banda Oriental",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Banda Oriental",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Entre Rios",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Entre Rios",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santa Fee",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the city of Santa Fee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monte Video",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Monte Video",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aix-la-Chapelle",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Aix-la-Chapelle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Missouri River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Missouri",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Yellow Stone River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yellow Stone River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mandan village",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mandan village",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this District",
+          "count": 1
+        },
+        {
+          "form": "the District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that Providence which watches over the destiny of nations",
+          "count": 1
+        },
+        {
+          "form": "the Divine Author of All Good",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

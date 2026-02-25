@@ -56,182 +56,413 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Parliament",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British Parliamant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Barbary Powers",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Province of Louisiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spanish Province of Louisiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Georgia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State of Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaw Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Choctaw Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indiana Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indiana Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1794",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treaty of 1794",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Jay",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Bashaw of Tripoli",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bashaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the federal union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "public debt",
+          "count": 3
+        },
+        {
+          "form": "domestic debt",
+          "count": 2
+        },
+        {
+          "form": "foreign debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "constitutional powers",
+          "count": 1
+        },
+        {
+          "form": "Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mediterranean",
+          "count": 1
+        },
+        {
+          "form": "that sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wabash River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wabash",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oconee River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oconee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oakmulgee River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oakmulgee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vincennes",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vincennes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Talasscee country",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Talasscee country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Yard",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "navy-yard",
+          "count": 2
+        },
+        {
+          "form": "navy-yards",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank Stock",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "bank stock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Consuls",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our consuls",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

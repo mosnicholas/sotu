@@ -72,192 +72,449 @@
     {
       "name": "John Fitzgerald Kennedy",
       "type": "person",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "John Fitzgerald Kennedy",
+          "count": 1
+        },
+        {
+          "form": "John Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Lady Bird Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mrs. Johnson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "this session of Congress",
+          "count": 1
+        },
+        {
+          "form": "the Congress",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the House",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 1
+        },
+        {
+          "form": "social security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization of American States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the OAS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a stronger Alliance for Progress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Poverty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "unconditional war on poverty",
+          "count": 1
+        },
+        {
+          "form": "the war against poverty",
+          "count": 1
+        },
+        {
+          "form": "all-out war on human poverty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bill now pending in the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tax bill of 1964",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the pending tax bill",
+          "count": 1
+        },
+        {
+          "form": "That tax bill",
+          "count": 1
+        },
+        {
+          "form": "this bill",
+          "count": 1
+        },
+        {
+          "form": "the bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hill-Burton Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hill-Burton Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Expansion Act of 1962",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Act of 1962",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interest Equalization Tax",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the interest equalization tax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Service Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Service Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Appalachia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Appalachia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Viet Nam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Hanoi",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hanoi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Havana",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Havana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 1
+        },
+        {
+          "form": "a greater sense of union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free enterprise system",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our free enterprise system",
+          "count": 1
+        },
+        {
+          "form": "our free enterprise economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food Stamp Program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a broader food stamp program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Reservations",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indian Reservations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democrats",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Democrats",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republicans",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Republicans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Test Ban Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the test ban treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuban Missile Crisis",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cuban crisis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gross National Product",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our gross national product",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

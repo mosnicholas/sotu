@@ -88,352 +88,888 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 3
+        },
+        {
+          "form": "Commander in Chief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michelle Obama",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Michelle",
+          "count": 3
+        },
+        {
+          "form": "First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Biden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Boehner",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 1
+        },
+        {
+          "form": "Speaker of the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cory Remsburg",
       "type": "person",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Cory Remsburg",
+          "count": 1
+        },
+        {
+          "form": "Cory",
+          "count": 4
+        },
+        {
+          "form": "Sergeant First Class Cory Remsburg",
+          "count": 1
+        },
+        {
+          "form": "a proud Army Ranger",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Misty DeMars",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Misty DeMars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amanda Shelley",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Amanda Shelley",
+          "count": 1
+        },
+        {
+          "form": "Amanda",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Andra Rush",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Andra Rush",
+          "count": 1
+        },
+        {
+          "form": "Andra",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Estiven Rodriguez",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Estiven Rodriguez",
+          "count": 1
+        },
+        {
+          "form": "this son of a factory worker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nick Chute",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nick Chute",
+          "count": 1
+        },
+        {
+          "form": "Nick",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Soranno",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "John Soranno",
+          "count": 1
+        },
+        {
+          "form": "John",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Steve Beshear",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Governor Steve Beshear",
+          "count": 1
+        },
+        {
+          "form": "Steve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Harkin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tom Harkin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Miller",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Miller",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marco Rubio",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Rubio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ronald Reagan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mitt Romney",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Romney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jill Biden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 16
+        },
+        {
+          "form": "this Congress",
+          "count": 5
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Armed Forces",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "United States Armed Forces",
+          "count": 1
+        },
+        {
+          "form": "our troops",
+          "count": 4
+        },
+        {
+          "form": "our military",
+          "count": 1
+        },
+        {
+          "form": "our outstanding military",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FCC (Federal Communications Commission)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FCC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the White House",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 2
+        },
+        {
+          "form": "health insurance reform",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Race to the Top",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Race to the Top",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "MyRA (My Retirement Account)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "MyRA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Let's Move!",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "\"Let's Move!\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joining Forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Joining Forces alliance",
+          "count": 1
+        },
+        {
+          "form": "join forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Detroit Manufacturing Systems",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Detroit Manufacturing Systems",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Punch Pizza",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Punch Pizza",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costco",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Costco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apple",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Apple",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Microsoft",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Microsoft",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sprint",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sprint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Verizon",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Verizon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Google",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Google",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ford",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ford",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Job Center",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an American Job Center",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Hizballah",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hizballah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 9
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 8
+        },
+        {
+          "form": "Iran's",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Syria",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Syria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yemen",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yemen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Somalia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Somalia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mali",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mali",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Burma",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burma",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunisia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunisia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Palestinians",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Palestinians",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Opportunity for All",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "opportunity for all",
+          "count": 2
+        },
+        {
+          "form": "our opportunity agenda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Dream",
+          "count": 1
+        },
+        {
+          "form": "the dream of homeownership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American exceptionalism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "no other country in the world does what we do",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Citizenship",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "citizenship",
+          "count": 1
+        },
+        {
+          "form": "the spirit of citizenship",
+          "count": 1
+        },
+        {
+          "form": "Citizenship",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Climate change",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "climate change",
+          "count": 2
+        },
+        {
+          "form": "a changing climate",
+          "count": 1
+        },
+        {
+          "form": "carbon pollution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Energy independence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "energy independence",
+          "count": 1
+        },
+        {
+          "form": "the all-of-the-above energy strategy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle class",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "middle class",
+          "count": 6
+        },
+        {
+          "form": "the middle class",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sandy Hook",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sandy Hook",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guantanamo Bay",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guantanamo Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Omaha Beach",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Omaha Beach",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

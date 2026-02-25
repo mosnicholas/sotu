@@ -96,502 +96,1212 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 3
+        },
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 45
+      "mentions": 50,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 46
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the House and the Senate",
+          "count": 1
+        },
+        {
+          "form": "the 92nd Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 18
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 8
+        },
+        {
+          "form": "the Vietnam war",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "South Vietnam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "People's Republic of China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peking",
       "type": "city",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Moscow",
       "type": "city",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Moscow",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Defense",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Health, Education, and Welfare",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Health, Education, and Welfare",
+          "count": 2
+        },
+        {
+          "form": "HEW",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Natural Resources",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Natural Resources",
+          "count": 1
+        },
+        {
+          "form": "a new Department of Natural Resources",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Human Resources",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Department of Human Resources",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Community Development",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a Department of Community Development",
+          "count": 1
+        },
+        {
+          "form": "a new Department of Community Development",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Economic Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Department of Economic Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Environmental Protection Agency",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Environmental Protection Agency",
+          "count": 1
+        },
+        {
+          "form": "a new Environmental Protection Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council on Environmental Quality",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Council on Environmental Quality",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Oceanic and Atmospheric Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new National Oceanic and Atmospheric Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Indian Affairs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bureau of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Employment Opportunity Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Equal Employment Opportunity Commission",
+          "count": 1
+        },
+        {
+          "form": "the EEOC",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Civil Rights Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission on Civil Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law Enforcement Assistance Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Law Enforcement Assistance Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of Management and Budget",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Office of Management and Budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Domestic Council",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new Domestic Council",
+          "count": 1
+        },
+        {
+          "form": "the Domestic Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council on International Economic Policy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cabinet-level Council on International Economic Policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Alliance of Businessmen",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Alliance of Businessmen",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Science Foundation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Science Foundation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Aeronautics and Space Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Aeronautics and Space Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atomic Energy Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ACTION",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "ACTION",
+          "count": 2
+        },
+        {
+          "form": "Our new ACTION volunteer agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "VISTA",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vista",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farmers Home Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Farmers Home Administration",
+          "count": 1
+        },
+        {
+          "form": "the FHA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Housing and Urban Development",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Housing and Urban Development",
+          "count": 1
+        },
+        {
+          "form": "HUD",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Transportation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Transportation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Postal Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new United States Postal Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Act of 1971",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Revenue Act of 1971",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Economic Stabilization Act Amendments of 1971",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Economic Stabilization Act Amendments of 1971",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Agricultural Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organized Crime Control Act of 1970",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Organized Grime Control Act of 1970",
+          "count": 1
+        },
+        {
+          "form": "the Organized Crime Control Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia Court Reform Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia Court Reform Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Omnibus Crime Control Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Omnibus Crime Control Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban Mass Transportation Assistance Act of 1970",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Urban Mass Transportation Assistance Act of 1970",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency Employment Act of 1971",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emergency Employment Act of 1971",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Cancer Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The National Cancer Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comprehensive Health Manpower Training Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Comprehensive Health Manpower Training Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nurse Training Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Nurse Training Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Refuse Act of 1899",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Refuse Act of 1899",
+          "count": 1
+        },
+        {
+          "form": "the Refuse Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "H.R. 1",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "H.R. 1",
+          "count": 2
+        },
+        {
+          "form": "H.R.i",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied Services Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Allied Services Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency Public Interest Protection Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my Emergency Public Interest Protection Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Consolidation and Simplification Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the administration's Housing Consolidation and Simplification Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civil Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Law 480",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Public Law 480",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nixon Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Vietnamization",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vietnamization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Sharing",
       "type": "concept",
-      "mentions": 10
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 7
+        },
+        {
+          "form": "Revenue Sharing",
+          "count": 1
+        },
+        {
+          "form": "Special Revenue Sharing",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "New American Revolution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a New American Revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Workfare",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "workfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Career Education",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Career Education",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Health Maintenance Organizations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Health Maintenance Organizations",
+          "count": 2
+        },
+        {
+          "form": "The Health Maintenance Organization Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Health Insurance Partnership",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our National Health Insurance Partnership legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Détente",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Strategic Arms Limitation",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "limiting strategic armaments",
+          "count": 1
+        },
+        {
+          "form": "stable controls on armaments",
+          "count": 1
+        },
+        {
+          "form": "an arms control agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polaris Submarines",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Polaris submarines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poseidon Missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Poseidon missile system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Minuteman III",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Minuteman III",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SAFEGUARD Antiballistic Missile System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the SAFEGUARD Antiballistic Missile System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Shuttle",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the space shuttle",
+          "count": 2
+        },
+        {
+          "form": "a new earth orbital vehicle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philadelphia Plan",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Philadelphia Plan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Taos Pueblo Indians",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Taos Pueblo Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navajo Community College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navajo Community College",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Blue Lake",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Blue Lake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "South Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southeast Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Southeast Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin Franklin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Benjamin Franklin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet Committee on International Narcotics Control",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Cabinet Committee on International Narcotics Control",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Special Action Office for Drug Abuse Prevention",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Special Action Office for Drug Abuse Prevention",
+          "count": 1
+        },
+        {
+          "form": "this Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Heart and Lung Institute",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Heart and Lung Institute",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Advisory Commission on Intergovernmental Relations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Advisory Commission on Intergovernmental Relations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President's Commission on School Finance",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the President's Commission on School Finance",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House Ways and Means Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House Ways and Means Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate Finance Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate Finance Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Conference on Aging",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the White House Conference on Aging",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Administration on Aging",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Administration on Aging",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Retired Senior Volunteers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Retired Senior Volunteers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foster Grandparents",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Foster Grandparents",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "the Nation's capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 4
+        },
+        {
+          "form": "State of the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Free Enterprise System",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the competitive nature of our free enterprise system",
+          "count": 1
+        },
+        {
+          "form": "free market forces",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

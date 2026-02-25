@@ -88,377 +88,1011 @@
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 50,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 46
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "the last Congress",
+          "count": 2
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 3
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 3
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 9
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 7
+        },
+        {
+          "form": "that island",
+          "count": 1
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginius",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Virginius",
+          "count": 1
+        },
+        {
+          "form": "The steamer Virginius",
+          "count": 1
+        },
+        {
+          "form": "the Virginius",
+          "count": 1
+        },
+        {
+          "form": "a vessel bearing our flag",
+          "count": 1
+        },
+        {
+          "form": "a vessel sailing under the United States flag",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "TREASURY DEPARTMENT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alabama (Confederate commerce raider)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Alabama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Tribunal of Arbitration",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the tribunal of arbitration at Geneva",
+          "count": 2
+        },
+        {
+          "form": "the tribunal at Geneva",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 3
+        },
+        {
+          "form": "Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NAVY DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "WAR DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "POST-OFFICE DEPARTMENT",
+          "count": 1
+        },
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "his Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "DEPARTMENT OF JUSTICE",
+          "count": 1
+        },
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "DEPARTMENT OF THE INTERIOR",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        },
+        {
+          "form": "the postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banks",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "national banks",
+          "count": 4
+        },
+        {
+          "form": "the national banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern Claims Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Southern Claims Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil-Service Board",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Civil-Service Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        },
+        {
+          "form": "the Government of the King of Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Venezuelan Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dutch Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orange Free State",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Orange Free State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Ottoman Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "that of Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santo Domingo",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Santo Domingo",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Santo Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of China",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Count Corti",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Count Corti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Germany",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sultan of Acheen",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sultan of Acheen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Netherlands",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Queen Victoria (Her Majesty's Government)",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Florida (Confederate commerce raider)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shenandoah (Confederate commerce raider)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Shenandoah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Expatriation Act of 1868",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act approved February 10, 1855",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bankruptcy Act of 1867",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act approved March 2, 1867",
+          "count": 1
+        },
+        {
+          "form": "said act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Homestead Laws",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the homestead laws",
+          "count": 1
+        },
+        {
+          "form": "Homestead",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panic of 1873",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a financial crisis",
+          "count": 1
+        },
+        {
+          "form": "the general panic now prevailing",
+          "count": 1
+        },
+        {
+          "form": "the recent panic",
+          "count": 1
+        },
+        {
+          "form": "this disaster",
+          "count": 1
+        },
+        {
+          "form": "the present panic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Resumption",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 4
+        },
+        {
+          "form": "resumption of specie payments",
+          "count": 2
+        },
+        {
+          "form": "resumption",
+          "count": 2
+        },
+        {
+          "form": "a specie basis",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedom of the Seas",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "American vessels on the high seas in time of peace, bearing the American flag, remain under the jurisdiction of the country to which they belong",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Perpetual Allegiance",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the doctrine of perpetual allegiance",
+          "count": 1
+        },
+        {
+          "form": "perpetual allegiance",
+          "count": 1
+        },
+        {
+          "form": "the right of expatriation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "civil-service reform",
+          "count": 1
+        },
+        {
+          "form": "CIVIL-SERVICE REFORM",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Indian Territory",
+          "count": 2
+        },
+        {
+          "form": "Indian Territory south of Kansas and west of Arkansas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the late rebellion",
+          "count": 3
+        },
+        {
+          "form": "the rebellion",
+          "count": 1
+        },
+        {
+          "form": "the insurrection",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuban Insurrection (Ten Years War)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the insurrection at Yara",
+          "count": 1
+        },
+        {
+          "form": "the struggle for political supremacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese Coolie Trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the infamous Chinese cooly trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia Board of Public Works",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the board of public works",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vienna International Exhibition",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the exposition at Vienna",
+          "count": 1
+        },
+        {
+          "form": "the International Exhibition of the Products of Agriculture, Manufactures, and the Fine Arts to be held at Vienna",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colorado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York State Canal (Erie Canal)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The State of New York has a canal connecting Lake Erie with tide water on the Hudson River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Illinois Canal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The State of Illinois has a similar work connecting Lake Michigan with navigable water on the Illinois River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amazon River",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Amazon River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake of the Woods",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Lake of the Woods",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Missouri River",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Missouri River",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

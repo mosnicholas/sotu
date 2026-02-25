@@ -80,307 +80,769 @@
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 4
+        },
+        {
+          "form": "I took office",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Vice President Biden",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madam Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michelle Obama",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Michelle Obama",
+          "count": 1
+        },
+        {
+          "form": "Michelle",
+          "count": 1
+        },
+        {
+          "form": "First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jill Biden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judd Gregg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Judd Gregg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kent Conrad",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kent Conrad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ronald Reagan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 9
+        },
+        {
+          "form": "Members of Congress",
+          "count": 2
+        },
+        {
+          "form": "this Chamber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wall Street",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Wall Street",
+          "count": 4
+        },
+        {
+          "form": "banks on Wall Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Main Street",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Main Street",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Recovery Act (American Recovery and Reinvestment Act)",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Recovery Act",
+          "count": 5
+        },
+        {
+          "form": "the stimulus bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congressional Budget Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Congressional Budget Office",
+          "count": 1
+        },
+        {
+          "form": "the independent organization that both parties have cited as the official scorekeeper for Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Citizens United decision",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "last week, the Supreme Court reversed a century of law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Troubled Asset Relief Program (TARP / bank bailout)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the bank bailout",
+          "count": 1
+        },
+        {
+          "form": "the financial rescue program",
+          "count": 1
+        },
+        {
+          "form": "that program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Elementary and Secondary Education Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Elementary and Secondary Education Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pell Grants",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pell grants",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "COBRA",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "COBRA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Don't Ask Don't Tell",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law that denies gay Americans the right to serve the country they love because of who they are",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pay-As-You-Go Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the pay-as-you-go law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Export Initiative",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Export Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Security Summit",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "April's Nuclear Security Summit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "G-20",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the G-20",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Qaida",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Al Qaida",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Taliban / Afghan insurgency",
       "type": "institution",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghan security forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Veterans Affairs (VA)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "VA",
+          "count": 1
+        },
+        {
+          "form": "a 21st-century VA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 4
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the dream of this Nation",
+          "count": 1
+        },
+        {
+          "form": "carry the dream forward",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Middle Class",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "middle class families",
+          "count": 3
+        },
+        {
+          "form": "the middle class",
+          "count": 2
+        },
+        {
+          "form": "middle class tax cuts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "bipartisanship",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "bipartisan",
+          "count": 3
+        },
+        {
+          "form": "Democrats and Republicans",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "the deficit of trust",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a deficit of trust",
+          "count": 1
+        },
+        {
+          "form": "that credibility gap",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 2
+        },
+        {
+          "form": "the Islamic Republic of Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guinea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guinea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Party",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Democrats",
+          "count": 5
+        },
+        {
+          "form": "my own party",
+          "count": 1
+        },
+        {
+          "form": "Democratic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republican Party",
       "type": "institution",
-      "mentions": 7
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Republicans",
+          "count": 4
+        },
+        {
+          "form": "Republican",
+          "count": 5
+        },
+        {
+          "form": "the right",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Doha Development Round",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Doha trade agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Black Tuesday",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Black Tuesday",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bloody Sunday",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bloody Sunday",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bull Run",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bull Run",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Omaha Beach",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Omaha Beach",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "community colleges",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "community colleges",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "bipartisan fiscal commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a bipartisan fiscal commission",
+          "count": 1
+        },
+        {
+          "form": "The commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Constitution",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Our Constitution",
+          "count": 1
+        },
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "race to the top / national education competition",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a national competition to improve our schools",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

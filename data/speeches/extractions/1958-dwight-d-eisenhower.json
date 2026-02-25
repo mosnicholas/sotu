@@ -68,157 +68,407 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "85th Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "85th Congress",
+          "count": 2
+        },
+        {
+          "form": "the Congress",
+          "count": 6
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 18
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Soviets",
+          "count": 7
+        },
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        },
+        {
+          "form": "Soviet government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Strategic Air Command",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Strategic Air Command",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist imperialism",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "communist imperialism",
+          "count": 2
+        },
+        {
+          "form": "communist imperialists",
+          "count": 2
+        },
+        {
+          "form": "communist imperialist regimes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thor missile",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Thor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jupiter missile",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jupiter",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Polaris missile system",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Polaris missile system",
+          "count": 1
+        },
+        {
+          "form": "Polaris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlas ICBM",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Arias",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Titan missile",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Titan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Agreements Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Trade Agreements Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Development Loan Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Development Loan Fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Export-Import Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Export-Import Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Science Foundation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "National Science Foundation",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Health, Education and Welfare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Health, Education and Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United Nations General Assembly",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "United Nations General Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Atomic Energy Agency",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "International Atomic Energy Agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atoms-for-Peace",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Atoms-for-Peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William McKinley",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President McKinley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free World",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Free World",
+          "count": 1
+        },
+        {
+          "form": "free world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "deterrence",
       "type": "concept",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "deterrent power",
+          "count": 3
+        },
+        {
+          "form": "deterrent retaliatory power",
+          "count": 1
+        },
+        {
+          "form": "deter attack",
+          "count": 1
+        },
+        {
+          "form": "deter a potential danger",
+          "count": 1
+        },
+        {
+          "form": "great deterrent power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "disarmament",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "disarmament",
+          "count": 5
+        },
+        {
+          "form": "disarmament plan",
+          "count": 1
+        },
+        {
+          "form": "disarmament agreement",
+          "count": 1
+        },
+        {
+          "form": "disarmament proposal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungarian uprising",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hungarian uprising",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korean Armistice",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Korean Armistice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Science for Peace",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Science for Peace",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "earth satellite",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "earth satellite",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "malaria eradication campaign",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "malaria",
+          "count": 1
+        },
+        {
+          "form": "all-out five-year campaign to blot out this curse forever",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

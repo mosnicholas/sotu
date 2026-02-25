@@ -52,257 +52,671 @@
     {
       "name": "Saddam Hussein",
       "type": "person",
-      "mentions": 7
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Saddam Hussein",
+          "count": 3
+        },
+        {
+          "form": "Saddam",
+          "count": 4
+        },
+        {
+          "form": "the dictator of Iraq",
+          "count": 1
+        },
+        {
+          "form": "this brutal dictator",
+          "count": 1
+        },
+        {
+          "form": "a tyrant",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 3
+        },
+        {
+          "form": "U.N.",
+          "count": 1
+        },
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iraq",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Iraq",
+          "count": 5
+        },
+        {
+          "form": "Iraq's",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Kuwait",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Kuwait",
+          "count": 2
+        },
+        {
+          "form": "Kuwait's",
+          "count": 1
+        },
+        {
+          "form": "a small, defenseless neighbor",
+          "count": 1
+        },
+        {
+          "form": "a peaceful neighbor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        },
+        {
+          "form": "the Soviet leadership",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the United States Congress",
+          "count": 1
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "this House",
+          "count": 2
+        },
+        {
+          "form": "this House of the people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Operation Desert Storm",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Desert Storm",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Operation Desert Shield",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Desert Shield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New World Order",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new world order",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mikhail Gorbachev",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gorbachev",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "François Mitterrand",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mitterrand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turgut Ozal",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ozal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hosni Mubarak",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mubarak",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Javier Perez de Cuellar",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Perez de Cuellar",
+          "count": 1
+        },
+        {
+          "form": "U.N. Secretary-General Perez de Cuellar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King Fahd",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fahd",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King Hassan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hassan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Major",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Giulio Andreotti",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andreotti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chadli Bendjedid",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bendjedid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norman Schwarzkopf",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mrs. Norman Schwarzkopf",
+          "count": 1
+        },
+        {
+          "form": "General Schwarzkopf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colin Powell",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Alma Powell",
+          "count": 1
+        },
+        {
+          "form": "the distinguished Chairman of the Joint Chiefs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alan Greenspan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chairman Alan Greenspan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patriot Missile",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patriot missile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Defense Initiative (SDI)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the SDI program",
+          "count": 2
+        },
+        {
+          "form": "SDI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab League",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arab League",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Community",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baltic States",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Baltics",
+          "count": 1
+        },
+        {
+          "form": "the Baltic peoples",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eastern Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persian Gulf",
       "type": "region",
-      "mentions": 7
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Persian Gulf",
+          "count": 3
+        },
+        {
+          "form": "the Gulf",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saudi Arabia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Saudi Arabia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexican",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enterprise for the Americas Initiative",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Enterprise for the Americas Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Uruguay Round",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Uruguay round",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thousand Points of Light",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Thousand Points of Light",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 15
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 12
+        },
+        {
+          "form": "Freedom",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 2
+        },
+        {
+          "form": "this Union",
+          "count": 1
+        },
+        {
+          "form": "the union of each of us",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "democratic ideas",
+          "count": 1
+        },
+        {
+          "form": "democratization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rule of Law",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the rule of law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "IRA (Individual Retirement Account)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "IRA's",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capital Gains Tax",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a reduced tax for long-term capital gains",
+          "count": 1
+        },
+        {
+          "form": "a capital gains incentive",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Royal Air Force (RAF)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the RAF pilots",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Chiefs of Staff",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Joint Chiefs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Canadians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Italians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Qatar",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Qatar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bahrain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bahrain",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

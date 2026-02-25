@@ -76,347 +76,928 @@
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 18
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 4
+        },
+        {
+          "form": "Bank of the United States",
+          "count": 2
+        },
+        {
+          "form": "the bank",
+          "count": 8
+        },
+        {
+          "form": "that great corporation",
+          "count": 1
+        },
+        {
+          "form": "this great and powerful institution",
+          "count": 1
+        },
+        {
+          "form": "that institution",
+          "count": 1
+        },
+        {
+          "form": "this institution",
+          "count": 1
+        },
+        {
+          "form": "a permanent electioneering engine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the Government of France",
+          "count": 1
+        },
+        {
+          "form": "the French Government",
+          "count": 4
+        },
+        {
+          "form": "that Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 5
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        },
+        {
+          "form": "the Danish Government",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        },
+        {
+          "form": "the Portuguese Government",
+          "count": 2
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Two Sicilies",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "the Government of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 2
+        },
+        {
+          "form": "the Chilian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Republic",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Grenada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Equator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        },
+        {
+          "form": "the Colombian Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        },
+        {
+          "form": "the present Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Post Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the General Post Office Department",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Committee of Ways and Means",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Committee of Ways and Means",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund Commissioners",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the commissioners of the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Government Directors",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Government directors",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "State banks",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "State banks",
+          "count": 2
+        },
+        {
+          "form": "certain State banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sac and Fox Indians",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sac and Fox Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southern tribes",
       "type": "entity",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "two of the Southern tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sublime Porte",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Chambers",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the French Chambers",
+          "count": 1
+        },
+        {
+          "form": "the Chambers",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "French minister of finance",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the French minister of finance",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "King of Spain",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late King of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of Portugal",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roger Taney",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Convention of July 4, 1831",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the convention concluded on 1831-07-04",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 5
+        },
+        {
+          "form": "the treaty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Act of Congress of July 13, 1832",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1832-07-13",
+          "count": 1
+        },
+        {
+          "form": "the same act of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1783",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1783",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with Denmark of March 28, 1830",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1830-03-28",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of navigation and commerce with Russia",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of navigation and commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of limits with Mexico",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of limits with the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Chile",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The treaty concluded with Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 4
+        },
+        {
+          "form": "the public debt",
+          "count": 4
+        },
+        {
+          "form": "the whole debt of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular sovereignty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the will of their constituents",
+          "count": 1
+        },
+        {
+          "form": "the people of the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Indian removal",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "removal",
+          "count": 2
+        },
+        {
+          "form": "emigration",
+          "count": 2
+        },
+        {
+          "form": "a general removal",
+          "count": 1
+        },
+        {
+          "form": "migration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the tariff",
+          "count": 3
+        },
+        {
+          "form": "the present tariff of duties",
+          "count": 1
+        },
+        {
+          "form": "the reduced tariff of duties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Electioneering",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "electioneering purposes",
+          "count": 2
+        },
+        {
+          "form": "a permanent electioneering engine",
+          "count": 1
+        },
+        {
+          "form": "attempting to influence the elections",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West of the Mississippi",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "West of the Mississippi",
+          "count": 1
+        },
+        {
+          "form": "the region assigned for their residence West of the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Falkland Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Falkland Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bahamas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bahamas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Puerto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balearic Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Balearic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canary Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canary islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Terceira",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Terceira",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Croix",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Croix",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida archives",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Florida archives",
+          "count": 1
+        },
+        {
+          "form": "those important records",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        },
+        {
+          "form": "the head of the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "scire facias",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a scire facias",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -72,272 +72,740 @@
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 42
+      "mentions": 36,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 20
+        },
+        {
+          "form": "United States",
+          "count": 5
+        },
+        {
+          "form": "our Union",
+          "count": 5
+        },
+        {
+          "form": "this Government",
+          "count": 3
+        },
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "the French Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 7
+        },
+        {
+          "form": "the Government of Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Russian Imperial Government",
+          "count": 1
+        },
+        {
+          "form": "his Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 13
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "a new Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our policy in regard to Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Holy Alliance",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the allied powers",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Colombia (Republic of)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 2
+        },
+        {
+          "form": "the Republics of Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Greeks",
+          "count": 1
+        },
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "their cause",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the island of Cuba",
+          "count": 2
+        },
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 2
+        },
+        {
+          "form": "the neighboring island of Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia (Alexander I)",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "His Imperial Majesty",
+          "count": 2
+        },
+        {
+          "form": "the Emperor",
+          "count": 2
+        },
+        {
+          "form": "His Imperial Majesty the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Porter",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commodore Porter",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commodore Rodgers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Rodgers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Leavenworth",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Leavenworth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Ashley",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Ashley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel McRee",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel McRee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colonel Lee",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Lee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Talcott",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Talcott",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Bainbridge",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Bainbridge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PostMaster-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Board of Engineers",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Board of Engineers",
+          "count": 3
+        },
+        {
+          "form": "the Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Topographical Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Topographical Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corps of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corps of Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ordnance Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ordnance Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act reorganizing the staff of the Army (1818)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act reorganizing the staff of the Army, passed on [1818-04-14]",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty with Spain (Adams-Onis Treaty, 1819)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of [1819-02-22], between the United States and Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of St. Petersburg (1822)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention concluded at St. Petersburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act authorizing additional naval force for suppression of piracy",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act authorizing an additional naval force for the suppression of piracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cumberland Road",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cumberland road",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chesapeake and Ohio Canal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Chesapeake and Ohio",
+          "count": 1
+        },
+        {
+          "form": "one continued canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 5
+        },
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "our system",
+          "count": 2
+        },
+        {
+          "form": "the bond of union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        },
+        {
+          "form": "the liberty and happiness",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Revolution",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our Revolution",
+          "count": 2
+        },
+        {
+          "form": "the close of our Revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "that traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ricarees (Arikara Nation)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Ricarees",
+          "count": 2
+        },
+        {
+          "form": "the Ricaree village",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allied Powers (Holy Alliance)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the allied powers",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Fort Washington",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Delaware",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Delaware",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Atkinson",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fort Atkinson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thompsons Island (Key West)",
       "type": "region",
-      "mentions": 1
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Thompsons Island",
+          "count": 1
+        },
+        {
+          "form": "the island",
+          "count": 2
+        },
+        {
+          "form": "that island",
+          "count": 1
+        },
+        {
+          "form": "that post",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

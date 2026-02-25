@@ -72,197 +72,507 @@
     {
       "name": "Jimmy Carter",
       "type": "person",
-      "mentions": 12
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 2
+        },
+        {
+          "form": "Carters Warehouse",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "Members of the 95th Congress",
+          "count": 1
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harry Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hubert Humphrey",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senator Hubert Humphrey",
+          "count": 1
+        },
+        {
+          "form": "Senator Humphrey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lee Metcalf",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lee Metcalf of Montana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Panamanians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warsaw",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Warsaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Montana",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Montana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Energy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Department of Energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a separate Department of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 1
+        },
+        {
+          "form": "the canal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Panama Canal Treaties",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Panama Canal treaties",
+          "count": 1
+        },
+        {
+          "form": "The treaties now before the Senate",
+          "count": 1
+        },
+        {
+          "form": "the treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Arms Limitation Talks (SALT)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The strategic arms limitation talks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Humphrey-Hawkins Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Humphrey-Hawkins bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Act of 1977",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new agricultural act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Dollar",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the dollar overseas",
+          "count": 1
+        },
+        {
+          "form": "the integrity of the dollar overseas",
+          "count": 1
+        },
+        {
+          "form": "the integrity of the American dollar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Rights",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "human rights",
+          "count": 4
+        },
+        {
+          "form": "fundamental human rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Common Good",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the common good",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Nuclear Weapons",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "nuclear weapons",
+          "count": 2
+        },
+        {
+          "form": "nuclear arsenals",
+          "count": 1
+        },
+        {
+          "form": "atomic explosives",
+          "count": 1
+        },
+        {
+          "form": "nuclear explosions",
+          "count": 1
+        },
+        {
+          "form": "strategic arms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "free trade",
+          "count": 1
+        },
+        {
+          "form": "fair trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 1
+        },
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "civil service reform",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inflation",
       "type": "concept",
-      "mentions": 9
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 8
+        },
+        {
+          "form": "the rate of inflation",
+          "count": 3
+        },
+        {
+          "form": "high inflation",
+          "count": 1
+        },
+        {
+          "form": "a level of high inflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iowa",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iowa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the White House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Carter's Warehouse",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carters Warehouse",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Bible",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bible",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

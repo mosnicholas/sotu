@@ -80,257 +80,690 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eighty-third Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eighty-third Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 7
+        },
+        {
+          "form": "America",
+          "count": 4
+        },
+        {
+          "form": "our Nation",
+          "count": 4
+        },
+        {
+          "form": "the Nation",
+          "count": 3
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "this Nation",
+          "count": 2
+        },
+        {
+          "form": "this country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Communist China",
+          "count": 2
+        },
+        {
+          "form": "Chinese Communists",
+          "count": 2
+        },
+        {
+          "form": "the Chinese Communists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Soviet Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republic of Korea",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Republic of Korea",
+          "count": 2
+        },
+        {
+          "form": "Korea",
+          "count": 3
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 3
+        },
+        {
+          "form": "the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Seventh Fleet",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "United States Seventh Fleet",
+          "count": 1
+        },
+        {
+          "form": "the Seventh Fleet",
+          "count": 1
+        },
+        {
+          "form": "the United States Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Security Council",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "National Security Council",
+          "count": 2
+        },
+        {
+          "form": "the National Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Department of the Treasury",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Reserve Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Department of Labor",
+          "count": 2
+        },
+        {
+          "form": "the Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Bureau of Investigation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Bureau of Investigation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Attorney General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Post Office",
+          "count": 1
+        },
+        {
+          "form": "the postal service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster General",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Defense",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of Defense",
+          "count": 2
+        },
+        {
+          "form": "the new Secretary of Defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Agriculture",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Theodore Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schuman Plan",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Schuman plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strasbourg Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Strasbourg Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocal Trade Agreements Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Reciprocal Trade Agreements Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor Management Act of 1947 (Taft-Hartley Act)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Labor Management Act of 1947",
+          "count": 1
+        },
+        {
+          "form": "the Taft-Hartley Act",
+          "count": 1
+        },
+        {
+          "form": "that act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Government Reorganization Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the present Government Reorganization Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hoover Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hoover Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food and Drug Administration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Food and Drug Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Committee on Government Organization",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Committee on Government Organization",
+          "count": 1
+        },
+        {
+          "form": "The Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Special Agricultural Advisory Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Special Agricultural Advisory Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese Nationalist forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chinese Nationalist forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Formosa",
       "type": "region",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Formosa",
+          "count": 3
+        },
+        {
+          "form": "the island of Formosa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Communist aggression",
+          "count": 2
+        },
+        {
+          "form": "aggressive communism",
+          "count": 1
+        },
+        {
+          "form": "communism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the free world",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 3
+        },
+        {
+          "form": "free nations",
+          "count": 1
+        },
+        {
+          "form": "every free nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "collective security",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "collective security",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 16
+        },
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "the liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the cold war",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "atomic weapons",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "atomic weapons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "mutual security",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mutual security",
+          "count": 1
+        },
+        {
+          "form": "mutual defense",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "bipartisanship",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "bipartisanship",
+          "count": 1
+        },
+        {
+          "form": "true bipartisanship",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "old-age and survivors insurance",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the old-age and survivors insurance law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "this Capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Government of India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 3
+        },
+        {
+          "form": "Europe",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eastern Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eastern Europe",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

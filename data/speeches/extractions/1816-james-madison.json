@@ -72,147 +72,417 @@
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MADISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "the Legislature",
+          "count": 2
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 8
+        },
+        {
+          "form": "United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Dey of Algiers",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Dey",
+          "count": 1
+        },
+        {
+          "form": "him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Convention of London",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The convention of London",
+          "count": 1
+        },
+        {
+          "form": "the late convention at London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1794 (Jay Treaty)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1794",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 5
+        },
+        {
+          "form": "their present Constitution",
+          "count": 1
+        },
+        {
+          "form": "this Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Barbary States",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the other Barbary States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "tribes",
+          "count": 3
+        },
+        {
+          "form": "one tribe",
+          "count": 1
+        },
+        {
+          "form": "another",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Courts",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Federal courts",
+          "count": 1
+        },
+        {
+          "form": "the subordinate tribunals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Catholic Majesty (King of Spain)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Catholic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the representative of His Catholic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Cabinet",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British cabinet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "individual liberty",
+          "count": 1
+        },
+        {
+          "form": "true liberty",
+          "count": 1
+        },
+        {
+          "form": "public liberty",
+          "count": 1
+        },
+        {
+          "form": "the blessing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American People",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American people",
+          "count": 2
+        },
+        {
+          "form": "my fellow citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "the transportation of the natives of Africa into slavery",
+          "count": 1
+        },
+        {
+          "form": "the traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a recent war",
+          "count": 1
+        },
+        {
+          "form": "1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mediterranean",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 1
+        },
+        {
+          "form": "that Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Late Secretary of Treasury",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the late Secretary",
+          "count": 1
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

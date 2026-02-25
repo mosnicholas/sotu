@@ -68,182 +68,534 @@
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES MADISON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 15
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "the British Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the French Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Berlin Decree",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Berlin and Milan decrees",
+          "count": 2
+        },
+        {
+          "form": "Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Milan Decree",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Berlin and Milan decrees",
+          "count": 2
+        },
+        {
+          "form": "Milan decrees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Orders in Council",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "orders in council",
+          "count": 2
+        },
+        {
+          "form": "the orders in council",
+          "count": 1
+        },
+        {
+          "form": "the orders of 1807 November",
+          "count": 1
+        },
+        {
+          "form": "the orders of 1809 April",
+          "count": 1
+        },
+        {
+          "form": "the British system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Macon's Bill No. 2",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The act of the last session of Congress concerning the commercial intercourse between the United States and Great Britain and France and their dependencies",
+          "count": 1
+        },
+        {
+          "form": "the act",
+          "count": 4
+        },
+        {
+          "form": "the act above cited",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Florida",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "West Florida",
+          "count": 1
+        },
+        {
+          "form": "that portion of West Florida",
+          "count": 1
+        },
+        {
+          "form": "the territory west of the river Perdido",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "the possession of Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish authority",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish Monarchy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Spanish Monarchy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Orleans",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Territory of Orleans",
+          "count": 1
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "River Perdido",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the river Perdido",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Danish flag",
+          "count": 1
+        },
+        {
+          "form": "the Danish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Danish Majesty",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Danish Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the powers of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American minister at Paris",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our minister at Paris",
+          "count": 1
+        },
+        {
+          "form": "our ministers at London and Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American minister at London",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our minister at London",
+          "count": 2
+        },
+        {
+          "form": "our ministers at London and Paris",
+          "count": 1
+        },
+        {
+          "form": "our minister near it",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Corps of Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Corps of Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 1
+        },
+        {
+          "form": "the present Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York City",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the city of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian tribes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American neutrality",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "neutral commerce",
+          "count": 3
+        },
+        {
+          "form": "neutral nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "neutral commerce",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "neutral commerce",
+          "count": 3
+        },
+        {
+          "form": "the commerce of neutral nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "law of nations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "law of nations",
+          "count": 1
+        },
+        {
+          "form": "the established law of nations",
+          "count": 1
+        },
+        {
+          "form": "the laws of humanity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "militia",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 3
+        },
+        {
+          "form": "arming the militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American flag",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American flag",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a traffic in enslaved Africans",
+          "count": 1
+        },
+        {
+          "form": "this criminal conduct",
+          "count": 1
+        },
+        {
+          "form": "the evil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North of Europe",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the north of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national university (proposed)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a seminary of learning instituted by the National Legislature within the limits of their exclusive jurisdiction",
+          "count": 1
+        },
+        {
+          "form": "Such an institution",
+          "count": 1
+        },
+        {
+          "form": "a well-constituted seminary in the center of the nation",
+          "count": 1
+        },
+        {
+          "form": "this temple of science",
+          "count": 1
+        },
+        {
+          "form": "an additional academy at the seat of Government or elsewhere",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

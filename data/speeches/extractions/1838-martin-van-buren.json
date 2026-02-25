@@ -80,317 +80,835 @@
     {
       "name": "Martin Van Buren",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "M. VAN BUREN",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 25
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 17
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Bank of the United States",
+          "count": 2
+        },
+        {
+          "form": "national bank",
+          "count": 3
+        },
+        {
+          "form": "late Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "that Republic",
+          "count": 2
+        },
+        {
+          "form": "sister Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 3
+        },
+        {
+          "form": "the colonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cherokee Nation",
+          "count": 2
+        },
+        {
+          "form": "Cherokees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminoles",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Seminoles",
+          "count": 3
+        },
+        {
+          "form": "this tribe",
+          "count": 1
+        },
+        {
+          "form": "these people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Creek Nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chickasaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaws",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Choctaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pottawatamies",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pottawatamies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottawas",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ottawas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chippewas",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chippewas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Miamies",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Miamies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sioux",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sacs and Foxes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sacs and Foxes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winnebagoes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Winnebagoes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        },
+        {
+          "form": "Russian",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "French",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 3
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru-Bolivian Confederation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru-Bolivian Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Two Sicilies",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden and Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Confederation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Argentine Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Supreme Court of the United States",
+          "count": 2
+        },
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "concept",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Independent Treasury",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "safe-keeping and disbursement of the public moneys",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "sovereignty of the people",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "sovereignty of the people",
+          "count": 1
+        },
+        {
+          "form": "popular will",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "neutrality laws",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "neutrality",
+          "count": 1
+        },
+        {
+          "form": "laws of the United States",
+          "count": 1
+        },
+        {
+          "form": "neutralist",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "convention of April 1824 with Russia",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "convention of April, 1824",
+          "count": 1
+        },
+        {
+          "form": "convention of 1824",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "convention with Texas",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "convention with Texas",
+          "count": 1
+        },
+        {
+          "form": "convention above mentioned",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of 1836 (deposit banks)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act of 1836",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "preemption rights act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act, passed at the last session, to grant preemption rights to settlers on the public lands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "writ of mandamus",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "writ of mandamus",
+          "count": 4
+        },
+        {
+          "form": "mandamus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "circuit court of the District of Columbia",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "circuit court of this District",
+          "count": 6
+        },
+        {
+          "form": "circuit court of the District",
+          "count": 1
+        },
+        {
+          "form": "the circuit court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stockton and Stokes",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Stockton & Stokes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Solicitor of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Solicitor of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "specie payments",
       "type": "concept",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "specie payments",
+          "count": 3
+        },
+        {
+          "form": "resumption of specie payments",
+          "count": 2
+        },
+        {
+          "form": "suspension of specie payments",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury notes",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Treasury notes",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "exploring expedition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "exploring expedition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Union",
+          "count": 3
+        },
+        {
+          "form": "American Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Removal",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "removal of the Indians",
+          "count": 1
+        },
+        {
+          "form": "removal of Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "Indian affairs",
+          "count": 1
+        },
+        {
+          "form": "removal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Her Majesty's Government",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Her Majesty's Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "His Imperial Majesty (Tsar of Russia)",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "His Imperial Majesty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "King of Greece",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King of Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of 13th February 1801 (Judiciary Act)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "act \"to provide for the more convenient organization of the courts of the United States,\" passed 13th February, 1801",
+          "count": 1
+        },
+        {
+          "form": "act of 13th February, 1801",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of 27th February 1801 (DC Circuit Court)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "act establishing the circuit court of this District, passed the 27th day of February, 1801",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panic of 1837",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "suspension of 1837",
+          "count": 1
+        },
+        {
+          "form": "suspension of 1814",
+          "count": 0
+        },
+        {
+          "form": "excessive issues of bank paper",
+          "count": 1
+        },
+        {
+          "form": "recent and extreme embarrassments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "national honor",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "national honor",
+          "count": 2
+        },
+        {
+          "form": "honor of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "international law",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "international law",
+          "count": 1
+        },
+        {
+          "form": "principles of international law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "popular will",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "popular will",
+          "count": 2
+        },
+        {
+          "form": "popular sentiment",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

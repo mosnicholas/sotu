@@ -64,212 +64,548 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        },
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winston Churchill",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Winston Churchill",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Franklin Delano Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Delano Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Douglas MacArthur",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Douglas MacArthur",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dwight Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln",
+          "count": 1
+        },
+        {
+          "form": "the greatest of all our Presidents",
+          "count": 1
+        },
+        {
+          "form": "that President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jeremiah Denton",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jeremiah Denton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lenny Skutnik",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lenny Skutnik",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "this Congress",
+          "count": 5
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Energy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Departments of Energy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Institute of Health",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Institute of Health",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 3
+        },
+        {
+          "form": "Medicare and Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 2
+        },
+        {
+          "form": "Medicare and Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food Stamp Program",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the food stamp program",
+          "count": 1
+        },
+        {
+          "form": "food stamps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aid to Families with Dependent Children",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Aid to Families with Dependent Children",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voting Rights Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Voting Rights Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foreign Assistance Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Foreign Assistance Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clean Air Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a responsible clean air act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 0
+        },
+        {
+          "form": "the Soviet regime",
+          "count": 1
+        },
+        {
+          "form": "the Soviet empire",
+          "count": 1
+        },
+        {
+          "form": "the Soviets",
+          "count": 3
+        },
+        {
+          "form": "Soviet power",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Libya",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Libya",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new and creative partnership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stagflation",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "stagflation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supply-Side Economics",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our economic program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban Enterprise Zones",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "urban enterprise zones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        },
+        {
+          "form": "the state of the Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "individual liberty",
+          "count": 2
+        },
+        {
+          "form": "the sacred fire of liberty",
+          "count": 1
+        },
+        {
+          "form": "the sacred flame of liberty",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Federal Register",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Register",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Parliament",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Parliament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Task Force on Legal Equity for Women",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Task Force on Legal Equity for Women",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Private Sector Initiatives Task Force",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our private sector initiatives task force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Founding Fathers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Founding Fathers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva arms negotiations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "negotiations with them in Geneva on intermediate-range nuclear forces",
+          "count": 1
+        },
+        {
+          "form": "these talks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caribbean Basin Initiative",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Caribbean Basin",
+          "count": 1
+        },
+        {
+          "form": "a program of aid, trade, and investment incentives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grass Roots Trust Fund",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a grass roots trust fund",
+          "count": 1
+        },
+        {
+          "form": "the trust fund",
+          "count": 2
+        },
+        {
+          "form": "this fund",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

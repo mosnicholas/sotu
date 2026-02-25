@@ -80,227 +80,581 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Abraham Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry Truman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harry Truman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tip O'Neill",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Speaker",
+          "count": 2
+        },
+        {
+          "form": "Tip",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Baker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury Secretary James Baker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Donald Regan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Treasury Secretary-then-Regan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Mattingly",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Mattingly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jean Nguyen",
       "type": "person",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Jean Nguyen",
+          "count": 1
+        },
+        {
+          "form": "Jean",
+          "count": 1
+        },
+        {
+          "form": "a young girl",
+          "count": 1
+        },
+        {
+          "form": "the young girl",
+          "count": 1
+        },
+        {
+          "form": "an American hero named Jean Nguyen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mother Hale",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mother Hale of Harlem",
+          "count": 1
+        },
+        {
+          "form": "Mother Hale",
+          "count": 1
+        },
+        {
+          "form": "someone else here tonight",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 4
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        },
+        {
+          "form": "distinguished Members of the Congress",
+          "count": 1
+        },
+        {
+          "form": "this Chamber",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        },
+        {
+          "form": "the Soviets",
+          "count": 1
+        },
+        {
+          "form": "Soviet-supported aggression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AT&T",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "AT&T",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Amtrak",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Amtrak",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Conrail",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Conrail",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peace Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Military Academy at West Point",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Military Academy at West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Organization of American States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "OAS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Defense Initiative",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Strategic Defense Initiative",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peacekeeper missile",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Peacekeeper missile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Job Training Partnership Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Job Training Partnership Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grace Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Grace commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Superfund",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Superfund program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enterprise Zones",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "enterprise zones",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 28
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 18
+        },
+        {
+          "form": "Freedom",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the dreams their vision foresaw",
+          "count": 1
+        },
+        {
+          "form": "the engine of our dreams",
+          "count": 1
+        },
+        {
+          "form": "the oldest American saying",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 2
+        },
+        {
+          "form": "the state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Free World",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 1
+        },
+        {
+          "form": "a leader of the free world",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Second American Revolution",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a second American Revolution",
+          "count": 1
+        },
+        {
+          "form": "the second American revolution",
+          "count": 1
+        },
+        {
+          "form": "our second American revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sandinistas",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Sandinista dictatorship of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 2
+        },
+        {
+          "form": "the fall of Saigon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Line-Item Veto",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the line-item veto",
+          "count": 1
+        },
+        {
+          "form": "the authority, used responsibly by 43 Governors, to veto individual items in appropriation bills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an amendment mandating the Federal Government spend no more than it takes in",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Asia and the Pacific",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "east Asia and the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Third World",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Third World",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

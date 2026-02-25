@@ -64,202 +64,531 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "your President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventy-seventh Congress",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Seventy-seventh Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of the Seventy-seventh Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 4
+        },
+        {
+          "form": "United States",
+          "count": 1
+        },
+        {
+          "form": "America",
+          "count": 2
+        },
+        {
+          "form": "our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the British Navy",
+          "count": 2
+        },
+        {
+          "form": "the British fleet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Napoleon Bonaparte",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Napoleonic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maximilian (Emperor of Mexico)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Maximilian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 14
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 4
+        },
+        {
+          "form": "democratic",
+          "count": 6
+        },
+        {
+          "form": "the democratic way of life",
+          "count": 1
+        },
+        {
+          "form": "the democratic cause",
+          "count": 1
+        },
+        {
+          "form": "democratic life",
+          "count": 2
+        },
+        {
+          "form": "democratic nations",
+          "count": 1
+        },
+        {
+          "form": "the democracies",
+          "count": 3
+        },
+        {
+          "form": "democratic existence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tyranny",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "tyranny",
+          "count": 2
+        },
+        {
+          "form": "that tyranny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Four Freedoms",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "four essential human freedoms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Speech",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "freedom of speech and expression",
+          "count": 1
+        },
+        {
+          "form": "freedom of expression",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom of Worship",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "freedom of every person to worship God in his own way",
+          "count": 1
+        },
+        {
+          "form": "freedom of religion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Want",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from want",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom from Fear",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "freedom from fear",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lend-Lease",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Appeasement",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "appeasement",
+          "count": 1
+        },
+        {
+          "form": "appeasers",
+          "count": 1
+        },
+        {
+          "form": "the \"ism\" of appeasement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isolationism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "enforced isolation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dictators",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "dictators",
+          "count": 3
+        },
+        {
+          "form": "a dictator",
+          "count": 2
+        },
+        {
+          "form": "the dictators",
+          "count": 2
+        },
+        {
+          "form": "dictator nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Eagle",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American eagle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace of Versailles",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Peace of Versailles",
+          "count": 1
+        },
+        {
+          "form": "the Peace of 1919",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Munich Agreement",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Munich",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Between the States",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Between the States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War of 1812",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Order of Tyranny",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the new order of tyranny",
+          "count": 1
+        },
+        {
+          "form": "the so-called new order of tyranny",
+          "count": 1
+        },
+        {
+          "form": "that new order",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arsenal of Democracy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an arsenal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Branch",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive Branch of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin Franklin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "American Republics",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aggressor Nations",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "aggressor nations",
+          "count": 2
+        },
+        {
+          "form": "aggressors",
+          "count": 1
+        },
+        {
+          "form": "aggression",
+          "count": 2
+        },
+        {
+          "form": "the assailants",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Moral Order",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the moral order",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -68,207 +68,525 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 35
+      "mentions": 41,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 22
+        },
+        {
+          "form": "the Union",
+          "count": 12
+        },
+        {
+          "form": "this Union",
+          "count": 2
+        },
+        {
+          "form": "the nation",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "all the Russias",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 20
+        },
+        {
+          "form": "the Legislature",
+          "count": 2
+        },
+        {
+          "form": "the two Houses",
+          "count": 1
+        },
+        {
+          "form": "the new Congress",
+          "count": 1
+        },
+        {
+          "form": "the Federal Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "treaty of Ghent",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Emperor Alexander",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Emperor Alexander",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor Nicholas",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Emperor Nicholas",
+          "count": 1
+        },
+        {
+          "form": "this Sovereign",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Atkinson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Atkinson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Cass",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Cass",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PostMaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point Military Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy at West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanseatic Republics",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hanseatic Republics of Hamburg, Lubeck, and Bremen",
+          "count": 1
+        },
+        {
+          "form": "that ancient and renowned league",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Winnebago tribe",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Winnebago tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the suffering Greeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the congress at Tacubaya",
+          "count": 1
+        },
+        {
+          "form": "this congress",
+          "count": 1
+        },
+        {
+          "form": "the congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1815",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "conventions of 1815-07-03",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1818",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "1818-10-20",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of 1824 (Internal Improvements Survey Act)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 1824-04-30",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chesapeake and Ohio Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake and Ohio Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cumberland Road",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cumberland road",
+          "count": 1
+        },
+        {
+          "form": "the national road from Cumberland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "the common Treasury",
+          "count": 2
+        },
+        {
+          "form": "the public coffers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a wise and beneficent Providence",
+          "count": 1
+        },
+        {
+          "form": "Heaven",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "reciprocity",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Freedom and Independence",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "freedom and independence",
+          "count": 2
+        },
+        {
+          "form": "freedom and humanity",
+          "count": 1
+        },
+        {
+          "form": "liberty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamburg, Lubeck, and Bremen",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hamburg, Lubeck, and Bremen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JOHN QUINCY ADAMS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Maine",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Illinois",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Illinois",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Michigan",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Territory of Michigan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "State of Alabama",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Alabama",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

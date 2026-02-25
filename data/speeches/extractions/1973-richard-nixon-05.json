@@ -72,142 +72,390 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "Their President",
+          "count": 1
+        },
+        {
+          "form": "my",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93rd Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "93rd Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 22
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Phase III",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Phase III",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Phase II",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Economic Stabilization Program",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Economic Stabilization Program",
+          "count": 1
+        },
+        {
+          "form": "economic stabilization program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equal Rights Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Equal Rights Amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Advisory Committee on the Economic Role of Women",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Advisory Committee on the Economic Role of Women",
+          "count": 1
+        },
+        {
+          "form": "This Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the dollar",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the dollar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol Hill",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Capitol Hill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The White House",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The White House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "House",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vietnam War veterans",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "veterans of the Vietnam War",
+          "count": 1
+        },
+        {
+          "form": "veterans",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Korean War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korean War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bretton Woods system",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Smithsonian Agreement",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "American workers",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the average worker",
+          "count": 2
+        },
+        {
+          "form": "Workers",
+          "count": 1
+        },
+        {
+          "form": "average worker's takehome pay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American family",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the family budget",
+          "count": 1
+        },
+        {
+          "form": "each of America's 75 million taxpayers",
+          "count": 1
+        },
+        {
+          "form": "every family in the land",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "foreign trading partners",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "foreign trading competition",
+          "count": 1
+        },
+        {
+          "form": "our trading partners",
+          "count": 1
+        },
+        {
+          "form": "other nations",
+          "count": 1
+        },
+        {
+          "form": "other countries",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "inflation",
       "type": "concept",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 5
+        },
+        {
+          "form": "runaway inflation",
+          "count": 2
+        },
+        {
+          "form": "inflationary spiral",
+          "count": 1
+        },
+        {
+          "form": "inflationary pressures",
+          "count": 1
+        },
+        {
+          "form": "inflationary rules",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "prosperity",
       "type": "concept",
-      "mentions": 9
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "prosperity",
+          "count": 6
+        },
+        {
+          "form": "new era of prosperity",
+          "count": 2
+        },
+        {
+          "form": "this new prosperity",
+          "count": 2
+        },
+        {
+          "form": "genuine prosperity",
+          "count": 1
+        },
+        {
+          "form": "responsible prosperity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "special interest groups",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "special interest group",
+          "count": 1
+        },
+        {
+          "form": "the special interest",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 10
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 5
+        },
+        {
+          "form": "America",
+          "count": 4
+        },
+        {
+          "form": "United States",
+          "count": 1
+        },
+        {
+          "form": "this Nation",
+          "count": 1
+        },
+        {
+          "form": "our Nation",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

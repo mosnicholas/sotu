@@ -88,252 +88,688 @@
     {
       "name": "Calvin Coolidge",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 22
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 22
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Shipping Board",
+          "count": 2
+        },
+        {
+          "form": "Shipping Board",
+          "count": 1
+        },
+        {
+          "form": "the board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emergency Fleet Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Emergency Fleet",
+          "count": 1
+        },
+        {
+          "form": "Emergency Fleet, Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Legion",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American Legion",
+          "count": 1
+        },
+        {
+          "form": "the Legion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foreign Debt Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the special Foreign Debt Commission",
+          "count": 1
+        },
+        {
+          "form": "this commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Agricultural Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "an Agricultural Conference",
+          "count": 1
+        },
+        {
+          "form": "the conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Police Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Police Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Judiciary Committee of the Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Judiciary Committee of the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Plan",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dawes plan",
+          "count": 1
+        },
+        {
+          "form": "the present reparation plan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conference on Limitation of Armaments",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Washington Conference on Limitation of Armaments",
+          "count": 1
+        },
+        {
+          "form": "the limitation of armaments treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Merchant Marine Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "section 28 of the merchant marine act",
+          "count": 1
+        },
+        {
+          "form": "this section",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Permanent Court of International Justice",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a Permanent Court of International Justice",
+          "count": 1
+        },
+        {
+          "form": "that court",
+          "count": 1
+        },
+        {
+          "form": "This court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the League of Nations",
+          "count": 1
+        },
+        {
+          "form": "e ague Tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transportation Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the transportation act",
+          "count": 1
+        },
+        {
+          "form": "the transportation acts",
+          "count": 1
+        },
+        {
+          "form": "the present law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the present tax law",
+          "count": 1
+        },
+        {
+          "form": "the last revenue bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Restrictive Immigration Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the restrictive immigration law",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Budget Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Budget law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Independence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Finland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Finland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lithuania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lithuania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 4
+        },
+        {
+          "form": "European",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        },
+        {
+          "form": "this hemisphere",
+          "count": 1
+        },
+        {
+          "form": "our sister republics of Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Negro",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the negro race",
+          "count": 1
+        },
+        {
+          "form": "the colored people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscle Shoals",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Muscle Shoals",
+          "count": 1
+        },
+        {
+          "form": "this property",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 2
+        },
+        {
+          "form": "the Mississippi Basin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Colorado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great Lakes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence Waterway",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence waterway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cape Cod Canal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cape Cod Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prosperity",
       "type": "concept",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "prosperity",
+          "count": 4
+        },
+        {
+          "form": "an era of prosperity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Economy",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "economy",
+          "count": 5
+        },
+        {
+          "form": "a system of rigid economy in public expenditure",
+          "count": 1
+        },
+        {
+          "form": "a policy of economy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 10
+        },
+        {
+          "form": "permanent peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Merchant Marine",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American merchant marine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 3
+        },
+        {
+          "form": "Army",
+          "count": 1
+        },
+        {
+          "form": "Regulars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Spoliation Claims",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the French spoliation claims",
+          "count": 1
+        },
+        {
+          "form": "these remaining claims",
+          "count": 1
+        },
+        {
+          "form": "These claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fact Finding Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Fact Finding Commission",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

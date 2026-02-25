@@ -88,382 +88,1161 @@
     {
       "name": "William Howard Taft",
       "type": "person",
-      "mentions": 45
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commander in Chief",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 18
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 7
+        },
+        {
+          "form": "Supreme Court",
+          "count": 3
+        },
+        {
+          "form": "the court",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Sherman Antitrust Act",
       "type": "legislation",
-      "mentions": 22
+      "mentions": 36,
+      "referredAs": [
+        {
+          "form": "the anti-trust act",
+          "count": 4
+        },
+        {
+          "form": "the anti-trust law",
+          "count": 4
+        },
+        {
+          "form": "the statute",
+          "count": 16
+        },
+        {
+          "form": "the anti-trust act of 1890",
+          "count": 1
+        },
+        {
+          "form": "this statute",
+          "count": 5
+        },
+        {
+          "form": "the act",
+          "count": 3
+        },
+        {
+          "form": "this important statute",
+          "count": 1
+        },
+        {
+          "form": "the anti-trust statute",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Standard Oil Trust",
       "type": "institution",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Standard Oil Trust",
+          "count": 2
+        },
+        {
+          "form": "the Standard Oil case",
+          "count": 1
+        },
+        {
+          "form": "the Standard Oil decree",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Tobacco Company",
       "type": "institution",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the American Tobacco Company",
+          "count": 4
+        },
+        {
+          "form": "the American Tobacco Trust",
+          "count": 1
+        },
+        {
+          "form": "the Tobacco Trust",
+          "count": 2
+        },
+        {
+          "form": "the Tobacco case",
+          "count": 2
+        },
+        {
+          "form": "the tobacco suit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 60
+      "mentions": 59,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 38
+        },
+        {
+          "form": "the Congress",
+          "count": 10
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "the Senate",
+          "count": 9
+        },
+        {
+          "form": "the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Department of justice",
+          "count": 1
+        },
+        {
+          "form": "the Attorney General",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Corporations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Incorporation Commission (proposed)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a bureau or commission",
+          "count": 1
+        },
+        {
+          "form": "Such a bureau or commission",
+          "count": 1
+        },
+        {
+          "form": "an executive bureau or commission in the Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        },
+        {
+          "form": "an interstate commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 28
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 12
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        },
+        {
+          "form": "Mexican",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Porfirio Diaz",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President Diaz",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Francisco I. Madero",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Senor Francisco 1. Madero",
+          "count": 1
+        },
+        {
+          "form": "President Madero",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Henry Lane Wilson (Ambassador to Mexico)",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mr. Wilson, the ambassador of the United States to Mexico",
+          "count": 1
+        },
+        {
+          "form": "Ambassador Wilson",
+          "count": 2
+        },
+        {
+          "form": "the ambassador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        },
+        {
+          "form": "British",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "French",
+          "count": 5
+        },
+        {
+          "form": "the President of France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 5
+        },
+        {
+          "form": "Japanese",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 14
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 10
+        },
+        {
+          "form": "Chinese",
+          "count": 6
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 3
+        },
+        {
+          "form": "Russian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "German",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "the Republic of Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "the Government of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 4
+        },
+        {
+          "form": "the Republic of Panama",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 2
+        },
+        {
+          "form": "Italian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 3
+        },
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portuguese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 1
+        },
+        {
+          "form": "that republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liggett and Myers Tobacco Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Liggett & Meyers Tobacco Company",
+          "count": 1
+        },
+        {
+          "form": "the Liggett & Meyers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "P. Lorillard Company",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the P. Lorillard Company",
+          "count": 1
+        },
+        {
+          "form": "the Lorillard Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "R.J. Reynolds Tobacco Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the R. J. Reynolds Tobacco Company",
+          "count": 1
+        },
+        {
+          "form": "the Reynolds Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British-American Tobacco Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British-American Tobacco Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Securities Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Northern Securities decree",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Powder Trust",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Powder Trust",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Board",
       "type": "institution",
-      "mentions": 14
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Tariff Board",
+          "count": 8
+        },
+        {
+          "form": "a Tariff Board",
+          "count": 1
+        },
+        {
+          "form": "a permanent Tariff Board",
+          "count": 2
+        },
+        {
+          "form": "the board",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Schedule K (wool tariff)",
       "type": "legislation",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Schedule K",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1909 (Payne-Aldrich)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the tariff act of August 5, 1909",
+          "count": 1
+        },
+        {
+          "form": "the tariff law of 1909",
+          "count": 2
+        },
+        {
+          "form": "the new tariff law",
+          "count": 1
+        },
+        {
+          "form": "section 2 of the act of August 5, 1909",
+          "count": 1
+        },
+        {
+          "form": "section 2 Of the tariff law of August 5, 1909",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monetary Commission (Aldrich Commission)",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Monetary Commission",
+          "count": 3
+        },
+        {
+          "form": "its Monetary Commission",
+          "count": 1
+        },
+        {
+          "form": "this commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Reserve Association (proposed)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the proposed National Reserve Association",
+          "count": 1
+        },
+        {
+          "form": "that association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "institution",
-      "mentions": 14
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 9
+        },
+        {
+          "form": "the canal",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Pan American Union",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Pan American Union",
+          "count": 1
+        },
+        {
+          "form": "the Bureau of American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Hague",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Hague",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "International Opium Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the International Opium Commission",
+          "count": 1
+        },
+        {
+          "form": "an international opium conference",
+          "count": 1
+        },
+        {
+          "form": "the above-mentioned commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Pacific Sealing Convention",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the north Pacific sealing convention",
+          "count": 2
+        },
+        {
+          "form": "this convention",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hukuang Railway Loan",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hukuang railways",
+          "count": 1
+        },
+        {
+          "form": "the Hukuang loan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King George V",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "His Britannic Majesty King George V",
+          "count": 1
+        },
+        {
+          "form": "His Majesty",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Admiral Count Togo",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral Count Togo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Bernardo Reyes",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gen. Bernardo Reyes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Friedrich von Steuben",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Gen. von Steuben",
+          "count": 1
+        },
+        {
+          "form": "the statue of Gen. von Steuben",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Comptroller of the Currency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Comptroller of the Currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 10
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 2
+        },
+        {
+          "form": "the department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Postal Savings System",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "postal-savings depositories",
+          "count": 1
+        },
+        {
+          "form": "the system",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        },
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Philippine Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 8
+        },
+        {
+          "form": "the State Department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 4
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Commission on Economy and Efficiency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commission on Economy and Efficiency",
+          "count": 1
+        },
+        {
+          "form": "the work of that commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Bar Association",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The American Bar Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "equality of opportunity",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "equality of opportunity",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "State socialism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "State socialism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "dollar diplomacy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "protective tariff principle",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the protective principle",
+          "count": 2
+        },
+        {
+          "form": "a fair and reasonable protective policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spooner Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Spooner Act",
+          "count": 1
+        },
+        {
+          "form": "the original Spooner Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alsop and Co. claim",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American claim of Alsop & Co.",
+          "count": 1
+        },
+        {
+          "form": "this controversy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chamizal boundary dispute",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chamizal boundary question",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employers Liability and Workmen's Compensation Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a commission to investigate the subject of employers' liability and workmen's compensation",
+          "count": 1
+        },
+        {
+          "form": "This commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Council of National Defense (proposed)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the council of national defense",
+          "count": 1
+        },
+        {
+          "form": "this council",
+          "count": 1
+        },
+        {
+          "form": "The bill to establish this council",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

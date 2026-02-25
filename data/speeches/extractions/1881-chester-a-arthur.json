@@ -88,412 +88,1074 @@
     {
       "name": "Chester A. Arthur",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CHESTER A. ARTHUR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James A. Garfield",
       "type": "person",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "President Garfield",
+          "count": 1
+        },
+        {
+          "form": "my lamented predecessor",
+          "count": 1
+        },
+        {
+          "form": "My predecessor",
+          "count": 1
+        },
+        {
+          "form": "the late President",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sitting Bull",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sitting Bull",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Baron von Steuben",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Baron von Steuben",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lafayette",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lafayette",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justin W. Parsons",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. Justin W. Parsons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Ross",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "John Ross",
+          "count": 1
+        },
+        {
+          "form": "Ross",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Czar Alexander II",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Czar Alexander II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "the French Republic",
+          "count": 1
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "the Chinese Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "the Russian Government",
+          "count": 1
+        },
+        {
+          "form": "the Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 3
+        },
+        {
+          "form": "the Colombian Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 4
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "the King of Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        },
+        {
+          "form": "the Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        },
+        {
+          "form": "the Government of Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        },
+        {
+          "form": "the Argentine Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        },
+        {
+          "form": "The Swiss Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        },
+        {
+          "form": "that Kingdom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        },
+        {
+          "form": "the King of the Belgians",
+          "count": 2
+        },
+        {
+          "form": "Belgian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Servia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria-Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria-Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        },
+        {
+          "form": "The Costa Rican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 38
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 5
+        },
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        },
+        {
+          "form": "the Navy Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the State Department",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 3
+        },
+        {
+          "form": "the Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Board of Health",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the National Board of Health",
+          "count": 3
+        },
+        {
+          "form": "the board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Pension Office",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner of Pensions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Signal Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Signal Corps",
+          "count": 1
+        },
+        {
+          "form": "the Signal Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Indian Bureau",
+          "count": 2
+        },
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormon Church",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mormon Church",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Five Civilized Tribes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Five Civilized Tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty of 1850",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Clayton-Bulwer treaty of 1850",
+          "count": 1
+        },
+        {
+          "form": "that instrument",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compact of 1846 with Colombia",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "its compact of 1846 with Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geneva convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Allotment Policy (proposed)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Act of February 28, 1878 (silver coinage mandate)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of February 28, 1878",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revised Statutes Section 1753",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "section 1753 of the Revised Statutes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arrears of Pensions Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the arrears act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Posse Comitatus Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Army has ceased to be a part of the posse comitatus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 14
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "civil-service reform",
+          "count": 1
+        },
+        {
+          "form": "the present civil-service system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the prior guaranty of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bimetallism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Presidential Disability",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": []
     },
     {
       "name": "Spoils System",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 3
+        },
+        {
+          "form": "bigamy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Competitive Examination",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "competitive examination",
+          "count": 4
+        },
+        {
+          "form": "competitive examinations",
+          "count": 2
+        },
+        {
+          "form": "the competitive plan",
+          "count": 2
+        },
+        {
+          "form": "the competitive test",
+          "count": 1
+        },
+        {
+          "form": "competitive tests",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tribal Sovereignty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": []
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Star Routes",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "star routes",
+          "count": 1
+        },
+        {
+          "form": "the star-route service",
+          "count": 2
+        },
+        {
+          "form": "the star service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the proposed canal across the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "the proposed interoceanic waterway across the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "the proposed Panama canal",
+          "count": 1
+        },
+        {
+          "form": "the canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apache Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Apaches",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Ute Nation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Utes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hampton Institute",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hampton",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carlisle Indian School",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carlisle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Library of Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Library of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bimetallic Conference (Paris 1881)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bimetallic Conference",
+          "count": 1
+        },
+        {
+          "form": "the conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Sanitary Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The International Sanitary Conference",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "bark Masonic",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The bark Masonic",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

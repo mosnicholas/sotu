@@ -80,292 +80,808 @@
     {
       "name": "Andrew Johnson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ANDREW JOHNSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the late President",
+          "count": 2
+        },
+        {
+          "form": "late Chief Magistrate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 4
+        },
+        {
+          "form": "the Father of his Country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 2
+        },
+        {
+          "form": "President Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Madison",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the United States Congress",
       "type": "institution",
-      "mentions": 12
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 2
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 2
+        },
+        {
+          "form": "fellow-citizens of the Senate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the House of Representatives",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 3
+        },
+        {
+          "form": "fellow-citizens of the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 28
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 17
+        },
+        {
+          "form": "Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Constitution of the United States",
       "type": "legislation",
-      "mentions": 35
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 19
+        },
+        {
+          "form": "the Constitution of the United States",
+          "count": 6
+        },
+        {
+          "form": "the free Constitution",
+          "count": 2
+        },
+        {
+          "form": "our free Constitution",
+          "count": 1
+        },
+        {
+          "form": "free Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Declaration of Independence",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Articles of Confederation",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Articles of Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Thirteenth Amendment",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the proposed amendment to the Constitution",
+          "count": 1
+        },
+        {
+          "form": "the amendment to the Constitution",
+          "count": 1
+        },
+        {
+          "form": "this amendment",
+          "count": 1
+        },
+        {
+          "form": "the adoption of this amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Homestead Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the homestead act",
+          "count": 1
+        },
+        {
+          "form": "the homestead policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the rising Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tunis",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bey of Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carthage",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carthage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Confederate States",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the insurgent States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the insurgent States",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the insurgent States",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the Southern States",
       "type": "region",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Southern States",
+          "count": 1
+        },
+        {
+          "form": "Southern States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Treasury Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Navy Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Post-Office Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Patent Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Pension Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Naval Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Naval Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Pacific Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the freedmen",
       "type": "concept",
-      "mentions": 14
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the freedmen",
+          "count": 5
+        },
+        {
+          "form": "freedmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "slavery",
       "type": "concept",
-      "mentions": 10
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 5
+        },
+        {
+          "form": "the abolition of slavery",
+          "count": 1
+        },
+        {
+          "form": "slave labor",
+          "count": 1
+        },
+        {
+          "form": "the status of slavery",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "republican government",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "republican governments",
+          "count": 1
+        },
+        {
+          "form": "republican form of government",
+          "count": 2
+        },
+        {
+          "form": "the republican model of government",
+          "count": 1
+        },
+        {
+          "form": "republicanism",
+          "count": 2
+        },
+        {
+          "form": "a republican form of government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "the Invisible Hand",
+          "count": 2
+        },
+        {
+          "form": "providential agency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Monroe Doctrine",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the system of noninterference",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Alabama Claims",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the depredations before mentioned",
+          "count": 1
+        },
+        {
+          "form": "these questions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the elective franchise",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the elective franchise",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Mediterranean Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "South America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        },
+        {
+          "form": "European powers",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        },
+        {
+          "form": "the district of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "continent",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the continent of Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Emperor of Russia",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Emperor of China",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Bey of Tunis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bey of Tunis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Emperor of Brazil",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the national debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 2
+        },
+        {
+          "form": "the national debt",
+          "count": 1
+        },
+        {
+          "form": "the debt",
+          "count": 3
+        },
+        {
+          "form": "our debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "free labor",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "free labor",
+          "count": 2
+        },
+        {
+          "form": "free industry",
+          "count": 3
+        },
+        {
+          "form": "the great land of free labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "monopoly",
       "type": "concept",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "monopoly",
+          "count": 4
+        },
+        {
+          "form": "Monopolies",
+          "count": 1
+        },
+        {
+          "form": "monopolies",
+          "count": 3
+        },
+        {
+          "form": "a monopoly of labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "treason",
       "type": "concept",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "treason",
+          "count": 5
+        },
+        {
+          "form": "parricidal treason",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "state sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The sovereignty of the States",
+          "count": 1
+        },
+        {
+          "form": "State governments in all their rights",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

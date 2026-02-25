@@ -68,287 +68,785 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "General Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Eisenhower",
+          "count": 1
+        },
+        {
+          "form": "one supreme commander in complete control of all the Allied armies in France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Douglas MacArthur",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General MacArthur",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Admiral William Halsey",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Admiral Halsey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Admiral Chester Nimitz",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral Nimitz",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Claire Chennault",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Chennault",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General George Marshall",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Marshall",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Ernest King",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral King",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prime Minister Winston Churchill",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Churchill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 5
+        },
+        {
+          "form": "the Germans",
+          "count": 7
+        },
+        {
+          "form": "German",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 12
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 4
+        },
+        {
+          "form": "Japanese",
+          "count": 14
+        },
+        {
+          "form": "imperialistic Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "Britain",
+          "count": 4
+        },
+        {
+          "form": "British",
+          "count": 3
+        },
+        {
+          "form": "England",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        },
+        {
+          "form": "Russia",
+          "count": 3
+        },
+        {
+          "form": "the Russians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 12
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 8
+        },
+        {
+          "form": "French",
+          "count": 7
+        },
+        {
+          "form": "the French Nation",
+          "count": 2
+        },
+        {
+          "form": "the French people",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        },
+        {
+          "form": "Chinese",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazilian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canadian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "Greek",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        },
+        {
+          "form": "Polish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Luxembourg",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Luxembourg",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yugoslavia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yugoslavia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czechoslovakia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Czechoslovakia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "United Nations",
+          "count": 6
+        },
+        {
+          "form": "the other United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 10
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 13
+        },
+        {
+          "form": "Members of the Senate and of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventy-ninth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this Seventy-ninth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Chiefs of Staff",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joint Chiefs of Staff",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        },
+        {
+          "form": "War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 2
+        },
+        {
+          "form": "Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Service Forces",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Army Service Forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Air Transport Command",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Air Transport Command",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteenth Air Force",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Fourteenth Air Force",
+          "count": 1
+        },
+        {
+          "form": "the Fourteenth Air Force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifth Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Fifth Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Eighth Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the British Eighth Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Manpower Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War Manpower Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee Valley Authority",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Tennessee Valley Authority",
+          "count": 1
+        },
+        {
+          "form": "the Tennessee Valley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Selective Service Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Service Act",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "a national service act",
+          "count": 1
+        },
+        {
+          "form": "national service law",
+          "count": 2
+        },
+        {
+          "form": "national service legislation",
+          "count": 1
+        },
+        {
+          "form": "a national war service law",
+          "count": 1
+        },
+        {
+          "form": "National war service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Charter",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Atlantic Charter",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Declaration by United Nations",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Declaration by United Nations of January 1, 1942",
+          "count": 1
+        },
+        {
+          "form": "the declaration by United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Economic Bill of Rights",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an American economic bill of rights",
+          "count": 1
+        },
+        {
+          "form": "these economic truths",
+          "count": 1
+        },
+        {
+          "form": "a second bill of rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nazism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Nazism",
+          "count": 2
+        },
+        {
+          "form": "Nazi",
+          "count": 6
+        },
+        {
+          "form": "the Nazis",
+          "count": 2
+        },
+        {
+          "form": "Nazi-Fascist",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fascism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Fascism",
+          "count": 1
+        },
+        {
+          "form": "Fascist",
+          "count": 3
+        },
+        {
+          "form": "Nazi-Fascist",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isolationism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "isolationism",
+          "count": 2
+        },
+        {
+          "form": "isolationists",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Power Politics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "power politics",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Dumbarton Oaks Conference",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Dumbarton Oaks",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Security Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the proposed Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of the Bulge",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a ferocious counter-attack into Luxembourg and Belgium",
+          "count": 1
+        },
+        {
+          "form": "this savage attack",
+          "count": 1
+        },
+        {
+          "form": "this German effort",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "D-Day",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "D-Day",
+          "count": 1
+        },
+        {
+          "form": "the successful breach on June 6, 1944",
+          "count": 1
+        },
+        {
+          "form": "the cross-channel invasion of the Allied armies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of the Atlantic",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Battle of the Atlantic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Louisiana Purchase",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bastogne",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bastogne",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

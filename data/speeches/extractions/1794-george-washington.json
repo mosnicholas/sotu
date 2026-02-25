@@ -56,162 +56,442 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 12
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "commander in chief of the militia when called into the actual service of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 11
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Senate and of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "United States",
+          "count": 10
+        },
+        {
+          "form": "these United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Constitution of the United States",
+          "count": 3
+        },
+        {
+          "form": "our Constitution",
+          "count": 1
+        },
+        {
+          "form": "the Constitution",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Pennsylvania",
       "type": "region",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Pennsylvania",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "General Anthony Wayne",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Wayne",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic-Republican Societies",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "certain self-created societies",
+          "count": 1
+        },
+        {
+          "form": "associations of men",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "militia",
       "type": "institution",
-      "mentions": 10
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 7
+        },
+        {
+          "form": "the army",
+          "count": 1
+        },
+        {
+          "form": "army of the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Whiskey Rebellion",
       "type": "concept",
-      "mentions": 0
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "insurrection",
+          "count": 5
+        },
+        {
+          "form": "the insurrection",
+          "count": 1
+        },
+        {
+          "form": "the tumults",
+          "count": 1
+        },
+        {
+          "form": "the crisis",
+          "count": 1
+        },
+        {
+          "form": "commotion",
+          "count": 1
+        },
+        {
+          "form": "a civil convulsion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "excise tax",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "excises",
+          "count": 1
+        },
+        {
+          "form": "excise",
+          "count": 2
+        },
+        {
+          "form": "the laws of excise",
+          "count": 1
+        },
+        {
+          "form": "acts of excise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Jersey",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Jersey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maryland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Maryland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor of Virginia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the governor of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Creeks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Six Nations",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Six nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Georgia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwest Indian Confederation",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the hostile Indians north of the Ohio",
+          "count": 1
+        },
+        {
+          "form": "the savages",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Mint",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Mint of the United States",
+          "count": 1
+        },
+        {
+          "form": "the institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Director",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 1
+        },
+        {
+          "form": "public credit",
+          "count": 1
+        },
+        {
+          "form": "debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "republican government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "republican government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington County (Pennsylvania)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allegheny County (Pennsylvania)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Allegheny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Allegheny Mountain",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Allegheny Mountain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Presque Isle",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Presque Isle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Heaven / Supreme Ruler of Nations",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Heaven",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Ruler of Nations",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

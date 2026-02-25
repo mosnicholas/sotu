@@ -76,292 +76,756 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Mikhail Gorbachev",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Gorbachev",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lao-tzu",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lao-tzu",
+          "count": 1
+        },
+        {
+          "form": "an ancient Chinese philosopher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nancy Reagan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nancy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jacob Shallus",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jacob Shallus",
+          "count": 1
+        },
+        {
+          "form": "a trustworthy and dependable clerk of the Pennsylvania General Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roger Miranda",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Roger Miranda",
+          "count": 1
+        },
+        {
+          "form": "a former high-level Sandinista major",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lafayette",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lafayette",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pulaski",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pulaski",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Von Steuben",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Von Steuben",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anthony Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Judge Anthony Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dan Daniel",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Congressman Dan Daniel of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tom Kean",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Jersey's Tom Kean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Bennett",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary Bennett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Office of Management and Budget",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my Office of Management and Budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pennsylvania General Assembly",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pennsylvania General Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 6
+        },
+        {
+          "form": "Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "INF Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "INF treaty",
+          "count": 2
+        },
+        {
+          "form": "this landmark agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Strategic Defense Initiative (SDI)",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "SDI",
+          "count": 3
+        },
+        {
+          "form": "our Strategic Defense Initiative",
+          "count": 1
+        },
+        {
+          "form": "Strategic Defense Initiative",
+          "count": 1
+        },
+        {
+          "form": "Strategic defenses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "START Agreement",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "START agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gramm-Rudman-Hollings Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gramm-Rudman-Hollings",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "balanced budget amendment",
+          "count": 1
+        },
+        {
+          "form": "a constitutional amendment that mandates a balanced budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Line-Item Veto",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the line-item veto",
+          "count": 1
+        },
+        {
+          "form": "line-item veto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Human Life Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a human life amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "School Prayer Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our school prayer amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US-Canada Free Trade Agreement",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the historic free trade agreement negotiated between our country and Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 5
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        },
+        {
+          "form": "the Canadian Parliament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cambodia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cambodia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Angola",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Angola",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sandinistas",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Sandinistas",
+          "count": 3
+        },
+        {
+          "form": "the Communist Sandinista government of Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "Sandinista",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mujahidin",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mujahidin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaraguan Freedom Fighters (Contras)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the freedom fighters",
+          "count": 2
+        },
+        {
+          "form": "freedom fighters",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "We the People",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "We the People",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the state of our Union",
+          "count": 2
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shining City on a Hill",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this shining city on a hill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Totalitarianism",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "totalitarianism",
+          "count": 2
+        },
+        {
+          "form": "Totalitarianism",
+          "count": 1
+        },
+        {
+          "form": "totalitarian rule",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nuclear Terror",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "nuclear terror",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Global Democratic Revolution",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the global democratic revolution",
+          "count": 2
+        },
+        {
+          "form": "global democratic revolution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Market",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the free market",
+          "count": 1
+        },
+        {
+          "form": "free markets",
+          "count": 1
+        },
+        {
+          "form": "economic freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Family",
       "type": "concept",
-      "mentions": 14
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the family",
+          "count": 5
+        },
+        {
+          "form": "family",
+          "count": 3
+        },
+        {
+          "form": "the basic unit of American society, the family",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Founding Fathers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Founding Fathers",
+          "count": 1
+        },
+        {
+          "form": "those who created this Republic",
+          "count": 1
+        },
+        {
+          "form": "our forefathers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        },
+        {
+          "form": "the preamble of our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chernobyl",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chernobyl",
+          "count": 1
+        },
+        {
+          "form": "a Chernobyl of the sky",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judeo-Christian Tradition",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our Judeo-Christian tradition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin Americans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 2
+        },
+        {
+          "form": "all of Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "East Asia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Western Hemisphere",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

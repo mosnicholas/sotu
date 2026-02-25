@@ -84,317 +84,771 @@
     {
       "name": "William J. Clinton",
       "type": "person",
-      "mentions": 12
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "104th Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "104th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Al Gore",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Gore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hillary Clinton",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hillary",
+          "count": 1
+        },
+        {
+          "form": "a wonderful wife, a magnificent mother, and a great First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bob Dole",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Bob Dole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Barry McCaffrey",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Barry McCaffrey",
+          "count": 1
+        },
+        {
+          "form": "General McCaffrey",
+          "count": 1
+        },
+        {
+          "form": "a hero of the Persian Gulf war and the commander in chief of the United States Military Southern Command",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Dean",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Richard Dean",
+          "count": 3
+        },
+        {
+          "form": "Richard",
+          "count": 1
+        },
+        {
+          "form": "His name is Richard Dean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lucius Wright",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lucius Wright",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jennifer Rodgers",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jennifer Rodgers",
+          "count": 2
+        },
+        {
+          "form": "Sergeant Jennifer Rodgers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senator Kassebaum",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senator Kassebaum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Richard Nixon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 28
+        },
+        {
+          "form": "this Congress",
+          "count": 4
+        },
+        {
+          "form": "the Congress",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Social Security Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Social Security Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "FBI",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the FBI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "AmeriCorps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "AmeriCorps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Goals 2000",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Goals 2000",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Family and Medical Leave Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Family and Medical Leave Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brady Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Brady bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Crime Bill of 1994",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The crime bill of 1994",
+          "count": 1
+        },
+        {
+          "form": "the crime bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "START II Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The START II treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chemical Weapons Convention",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chemical Weapons Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kennedy-Kassebaum Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan bill sponsored by Senator Kennedy and Senator Kassebaum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Earned Income Tax Credit",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "earned-income tax credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pell Grants",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pell grant scholarships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Telecommunications Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the important telecommunications bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "D.A.R.E.",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "D.A.R.E.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Military Southern Command",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Military Southern Command",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congressional Budget Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "your Congressional Budget Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "White House Conference on Small Business",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the White House Conference on Small Business",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Russian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "North Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bosnia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bosnia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Ireland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Northern Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American dream of opportunity for all",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Era of Big Government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The era of big Government",
+          "count": 1
+        },
+        {
+          "form": "the era of big Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Community Policing",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "community policing",
+          "count": 2
+        },
+        {
+          "form": "Community policing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "One America",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "one America",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Cold War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the cold war",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Nuclear Age",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the nuclear age",
+          "count": 2
+        },
+        {
+          "form": "the dawn of the nuclear age",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "GI Bill for Workers",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "\"GI bill\" for America's workers",
+          "count": 1
+        },
+        {
+          "form": "The \"GI bill\" for workers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isolationism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "voices of isolation",
+          "count": 1
+        },
+        {
+          "form": "isolationist",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Welfare System",
       "type": "institution",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our welfare system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Assault Weapons Ban",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The assault weapons ban",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oklahoma City Federal Building",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Building in Oklahoma City",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Olympic Games",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Olympic torch",
+          "count": 1
+        },
+        {
+          "form": "the centennial of the modern Olympics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "V-chip",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "V-chip",
+          "count": 1
+        },
+        {
+          "form": "The Vchip requirement",
+          "count": 1
+        },
+        {
+          "form": "a V-chip in TV sets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Persian Gulf War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Persian Gulf war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Line Item Veto",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the line item veto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East Peace Process",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "in the Middle East, where Arabs and Jews who once seemed destined to fight forever now share knowledge and resources and even dreams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Empowerment Zones",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "empowerment zones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Community Development Banks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "community development banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Vietnam veteran",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tokyo Subway Attack",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "what happened in the Japanese subway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oklahoma City Bombing",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Oklahoma City bombing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare Trust Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Medicare Trust Fund",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -76,232 +76,592 @@
     {
       "name": "Harry S Truman",
       "type": "person",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 5
+        },
+        {
+          "form": "President",
+          "count": 2
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 28
+        },
+        {
+          "form": "Congress",
+          "count": 5
+        },
+        {
+          "form": "Members of the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the House and the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Woodrow Wilson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Wilson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Herbert Hoover",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hoover",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of National Defense",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a single Department of National Defense",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Welfare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Labor Relations Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Labor Relations Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Atomic Energy Act of 1946",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atomic Energy Act of 1946",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Case Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Case Bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atomic Energy Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "President's Committee on Civil Rights",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President's Committee on Civil Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Order 9808",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Executive Order 9808",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Advisory Commission on Universal Training",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an Advisory Commission on Universal Training",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Temporary Joint Commission on Labor-Management Relations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Temporary Joint Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Temporary National Economic Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Temporary National Economic Committee",
+          "count": 1
+        },
+        {
+          "form": "The Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Monetary Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Monetary fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Export-Import Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Export-Import Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The War Department",
+          "count": 1
+        },
+        {
+          "form": "the War Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 7
+        },
+        {
+          "form": "an Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 3
+        },
+        {
+          "form": "a Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marine Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the German",
+          "count": 1
+        },
+        {
+          "form": "the Germans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        },
+        {
+          "form": "Austrian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Japanese",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Selective Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Service Life Insurance",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Service Life Insurance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "collective security",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "collective security",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "free enterprise",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "free enterprise",
+          "count": 1
+        },
+        {
+          "form": "the free competitive system of private enterprise",
+          "count": 1
+        },
+        {
+          "form": "free competitive private enterprise",
+          "count": 1
+        },
+        {
+          "form": "our free enterprise system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "collective bargaining",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "collective bargaining",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "isolationism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "isolationism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "atomic energy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "atomic energy",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "civil liberties",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "civil liberties",
+          "count": 1
+        },
+        {
+          "form": "civil rights",
+          "count": 2
+        },
+        {
+          "form": "the civil rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "universal training",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "universal training",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Charter of the United Nations",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Charter of the United Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the first World War",
+          "count": 1
+        },
+        {
+          "form": "after World War I",
+          "count": 1
+        },
+        {
+          "form": "the first peace settlements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War II",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "World War II",
+          "count": 1
+        },
+        {
+          "form": "the war",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

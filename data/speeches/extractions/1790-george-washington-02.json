@@ -52,137 +52,359 @@
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "Gentlemen of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Gentlemen of the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 2
+        },
+        {
+          "form": "the district of Kentucky",
+          "count": 1
+        },
+        {
+          "form": "the district",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Holland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Holland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        },
+        {
+          "form": "the Government of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the United States",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Ohio River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Wabash",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wabash",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwestern Indian Tribes / Banditti of Indians",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "certain banditti of Indians from the northwest side of the Ohio",
+          "count": 1
+        },
+        {
+          "form": "the tribes dwelling on and near the Wabash",
+          "count": 1
+        },
+        {
+          "form": "the aggressors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the militia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the militia",
+          "count": 2
+        },
+        {
+          "form": "drafts of militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Mediterranean",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 1
+        },
+        {
+          "form": "the disturbed situation of Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "His Most Christian Majesty (France / French King)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Most Christian Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Federal courts",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal courts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the public debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 1
+        },
+        {
+          "form": "the debt funded",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American stock (government securities)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "American stock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the post office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the post office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the mint",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western lands",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Western lands",
+          "count": 1
+        },
+        {
+          "form": "that valuable fund",
+          "count": 1
+        },
+        {
+          "form": "the Western settlements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "consular convention with France",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The consular convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "public credit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "public credit",
+          "count": 1
+        },
+        {
+          "form": "the national respectability and credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "republican government / the established Government",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the established Government",
+          "count": 2
+        },
+        {
+          "form": "its present Government",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

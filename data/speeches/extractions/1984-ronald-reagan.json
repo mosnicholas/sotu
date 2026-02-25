@@ -80,277 +80,703 @@
     {
       "name": "Ronald Reagan",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        },
+        {
+          "form": "distinguished Members of the Congress",
+          "count": 1
+        },
+        {
+          "form": "congressional leadership",
+          "count": 1
+        },
+        {
+          "form": "congressional representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 2
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        },
+        {
+          "form": "People of the Soviet Union",
+          "count": 1
+        },
+        {
+          "form": "People of the Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NASA",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NASA",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Franklin Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Franklin Roosevelt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Dwight Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kennedy",
+          "count": 2
+        },
+        {
+          "form": "President Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vice President Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vice President Bush",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Speaker O'Neill",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Speaker of the House O'Neill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate Majority Leader Baker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate Majority Leader Baker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate Minority Leader Byrd",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate Minority Leader Byrd",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House Minority Leader Michel",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House Minority Leader Michel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary Don Regan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Secretary Don Regan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bill Ruckelshaus",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bill Ruckelshaus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbara Proctor",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Barbara Proctor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carlos Perez",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carlos Perez",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sergeant Stephen Trujillo",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sergeant Stephen Trujillo",
+          "count": 1
+        },
+        {
+          "form": "Sergeant Trujillo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Father Ritter",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Father Ritter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dr. Charles Carson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dr. Charles Carson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carl Sandburg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Carl Sandburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Henry Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grace Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Grace commission",
+          "count": 1
+        },
+        {
+          "form": "the Grace commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scowcroft Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Scowcroft commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Commission on Central America",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bipartisan Commission on Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Commission on Excellence in Education",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "bipartisan National Commission on Excellence in Education",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Environmental Protection Agency",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "EPA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Transportation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Transportation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Superfund",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Superfund law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Covenant House",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Covenant House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        },
+        {
+          "form": "Our NATO alliance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lebanon",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Lebanon",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Grenada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Grenada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kuwait",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kuwait",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rangoon",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rangoon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Southern Africa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "southern Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chesapeake Bay",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake Bay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Station",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a permanently manned space station",
+          "count": 1
+        },
+        {
+          "form": "A space station",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 22
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 16
+        },
+        {
+          "form": "freedom's next step",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "democratic",
+          "count": 2
+        },
+        {
+          "form": "democracies",
+          "count": 1
+        },
+        {
+          "form": "democratic institutions",
+          "count": 1
+        },
+        {
+          "form": "democratic rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Dream",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the American dream",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nuclear War",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "A nuclear war",
+          "count": 1
+        },
+        {
+          "form": "nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "nuclear arms",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enterprise Zones",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "enterprise zones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Line-Item Veto",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "line-item veto",
+          "count": 1
+        },
+        {
+          "form": "veto individual items in appropriation bills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balanced Budget Amendment",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "an amendment mandating a balanced Federal budget",
+          "count": 1
+        },
+        {
+          "form": "balanced Federal budget",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "2d Ranger Battalion, 75th Infantry",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "2d Ranger Battalion, 75th Infantry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Beirut",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Beirut",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scholastic Aptitude Test",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Scholastic Aptitude Test scores",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuban refugee",
+          "count": 1
+        },
+        {
+          "form": "Cuban forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Western Hemisphere",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Far East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Far East",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

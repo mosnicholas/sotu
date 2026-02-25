@@ -88,437 +88,1155 @@
     {
       "name": "Chester A. Arthur",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "CHESTER A. ARTHUR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        },
+        {
+          "form": "Copenhagen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santo Domingo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Santo Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Servia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Roumania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Madagascar",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Madagascar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 5
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "The French cabinet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 1
+        },
+        {
+          "form": "the British Islands",
+          "count": 1
+        },
+        {
+          "form": "British North America",
+          "count": 1
+        },
+        {
+          "form": "British authorities",
+          "count": 1
+        },
+        {
+          "form": "London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 1
+        },
+        {
+          "form": "the Helvetian Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 2
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Ottoman Empire",
+          "count": 1
+        },
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 3
+        },
+        {
+          "form": "Chilean",
+          "count": 2
+        },
+        {
+          "form": "the Chilean commander",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        },
+        {
+          "form": "Lima",
+          "count": 2
+        },
+        {
+          "form": "Peruvian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        },
+        {
+          "form": "the Venezuelan capital",
+          "count": 1
+        },
+        {
+          "form": "Venezuelan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Siam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Siam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 2
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Russian Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Berlin",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Clayton-Bulwer treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Washington (fisheries articles)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        },
+        {
+          "form": "the fisheries articles of the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Act of 1883",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of January 16, 1883",
+          "count": 1
+        },
+        {
+          "form": "the statute",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of March 3, 1883",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 3, 1883",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edmunds Act (anti-polygamy, March 22, 1882)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 22, 1882",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "14th Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The fourteenth amendment of the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Civil Service Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 2
+        },
+        {
+          "form": "the commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Secretary",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Utah Commission",
+          "count": 1
+        },
+        {
+          "form": "the commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Advisory Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Naval Advisory Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "National Banks",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "national banks",
+          "count": 1
+        },
+        {
+          "form": "national-bank circulation",
+          "count": 2
+        },
+        {
+          "form": "national-bank notes",
+          "count": 1
+        },
+        {
+          "form": "the banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Iglesias",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Iglesias",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "General Crook",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Crook",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King Kalakaua",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Majesty King Kalakaua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Belgians (Leopold II)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the Belgians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Simón Bolívar",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the illustrious Bolivar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czar of Russia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Czar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International African Association",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the International African Association",
+          "count": 1
+        },
+        {
+          "form": "the association",
+          "count": 2
+        },
+        {
+          "form": "the society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mormons",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mormons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Polygamy",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "polygamy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civil Rights Cases (1883)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Certain statutory provisions intended to secure the enforcement of those rights have been recently declared unconstitutional by the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 62,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 28
+        },
+        {
+          "form": "this Government",
+          "count": 21
+        },
+        {
+          "form": "this Republic",
+          "count": 2
+        },
+        {
+          "form": "the National Government",
+          "count": 2
+        },
+        {
+          "form": "the Government",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "National Debt",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 2
+        },
+        {
+          "form": "the national indebtedness",
+          "count": 1
+        },
+        {
+          "form": "the public debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Delivery Postal System",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "free delivery",
+          "count": 2
+        },
+        {
+          "form": "the system of free delivery",
+          "count": 1
+        },
+        {
+          "form": "carrier service",
+          "count": 1
+        },
+        {
+          "form": "the carrier system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Chicago",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Chicago",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "USS Boston",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Boston",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "USS Atlanta",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlanta",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Dolphin",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dolphin",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "USS Puritan",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Puritan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Amphitrite",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Amphitrite",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Terror",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Terror",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Monadnock",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Monadnock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trade Dollar",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The trade dollar",
+          "count": 1
+        },
+        {
+          "form": "these coins",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Blackfeet Indian Reservation",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Blackfeet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Flathead Indian Reservation",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Flathead Indian reservations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin Weil",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Benjamin Well",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abra Silver Mining Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Abra Silver Mining Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SS Masonic (vessel)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Masonic",
+          "count": 2
+        },
+        {
+          "form": "this vessel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Centennial Exposition at New Orleans",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Centennial Exposition to be held next year at New Orleans",
+          "count": 1
+        },
+        {
+          "form": "that exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 3
+        }
+      ]
     }
   ],
   "keyPassages": [

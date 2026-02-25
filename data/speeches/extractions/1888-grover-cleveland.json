@@ -84,337 +84,983 @@
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 23
+        },
+        {
+          "form": "Congress",
+          "count": 8
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GROVER CLEVELAND",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 3
+        },
+        {
+          "form": "Her Majesty's legation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 7
+        },
+        {
+          "form": "constitutional",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The seventh President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "tariff laws",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "tariff laws",
+          "count": 3
+        },
+        {
+          "form": "tariff rates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 3
+        },
+        {
+          "form": "the Dominion",
+          "count": 2
+        },
+        {
+          "form": "Dominion of Canada",
+          "count": 1
+        },
+        {
+          "form": "British Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Newfoundland",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Newfoundland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "the Chinese Government",
+          "count": 1
+        },
+        {
+          "form": "Chinese subjects",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 2
+        },
+        {
+          "form": "the Japanese minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        },
+        {
+          "form": "Honolulu",
+          "count": 1
+        },
+        {
+          "form": "Hawaiian group",
+          "count": 1
+        },
+        {
+          "form": "those islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "Mexican",
+          "count": 2
+        },
+        {
+          "form": "that close neighbor and sister Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 1
+        },
+        {
+          "form": "those islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        },
+        {
+          "form": "German steamship lines",
+          "count": 1
+        },
+        {
+          "form": "the imperial household of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor William I",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late aged Emperor William",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor Frederick III",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Emperor Frederick",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 2
+        },
+        {
+          "form": "the State Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        },
+        {
+          "form": "the Secretary's report",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department",
+          "count": 3
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 7
+        },
+        {
+          "form": "A Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        },
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 3
+        },
+        {
+          "form": "this Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Philip Sheridan",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Sheridan",
+          "count": 1
+        },
+        {
+          "form": "the grandest of its chiefs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Apache Indians",
       "type": "concept",
-      "mentions": 4
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "The Apache Indians",
+          "count": 1
+        },
+        {
+          "form": "these Indians",
+          "count": 3
+        },
+        {
+          "form": "these savages",
+          "count": 1
+        },
+        {
+          "form": "these prisoners",
+          "count": 3
+        },
+        {
+          "form": "them",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux tribes",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Sioux tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Act (allotment in severalty)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Allotments in severalty",
+          "count": 1
+        },
+        {
+          "form": "the law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "sinking-fund act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the sinking-fund act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "compulsory silver-coinage act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the compulsory silver-coinage act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese exclusion act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a bill for the exclusion of Chinese laborers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 2
+        },
+        {
+          "form": "A diplomatic mission from Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Persia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Persia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 5
+        },
+        {
+          "form": "Haytian",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "President Saloman",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "president Saloman",
+          "count": 1
+        },
+        {
+          "form": "President Saloman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        },
+        {
+          "form": "Chilean Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "Caracas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ecuador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 2
+        },
+        {
+          "form": "our Alaskan possessions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bering Sea",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bering Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the United States",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "monopolies",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "monopolies",
+          "count": 4
+        },
+        {
+          "form": "monopoly",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "trusts",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "trusts",
+          "count": 1
+        },
+        {
+          "form": "combinations",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "American citizenship",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "American citizenship",
+          "count": 4
+        },
+        {
+          "form": "citizenship",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "free government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "free government",
+          "count": 2
+        },
+        {
+          "form": "free institutions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Church of Jesus Christ of Latter-day Saints",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Church of Jesus Christ of Latter-day Saints",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Perpetual Emigrating Fund Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Perpetual Emigrating Fund Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Ordnance and Fortifications",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "The Board of Ordnance and Fortifications",
+          "count": 1
+        },
+        {
+          "form": "the Board of Ordnance and Fortifications",
+          "count": 2
+        },
+        {
+          "form": "the board",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Watervliet Arsenal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Watervliet Arsenal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mount Vernon Barracks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mount Vernon Barracks",
+          "count": 2
+        },
+        {
+          "form": "the barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great Lakes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the District",
+          "count": 4
+        },
+        {
+          "form": "the national capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Vesuvius",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vesuvius",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1875 with Hawaii",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of June 3, 1875, with Hawaii",
+          "count": 1
+        },
+        {
+          "form": "our present treaties",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1882 with Korea",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of 1882",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "pleuro-pneumonia (cattle lung plague)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "pleuro-pneumonia",
+          "count": 1
+        },
+        {
+          "form": "the European lung plague of pleuro-pneumonia",
+          "count": 1
+        },
+        {
+          "form": "this dreaded disease",
+          "count": 1
+        },
+        {
+          "form": "the malady",
+          "count": 1
+        },
+        {
+          "form": "the contagion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "oleomargarine tax",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The tax collected on oleomargarine",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

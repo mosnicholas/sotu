@@ -56,192 +56,488 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        },
+        {
+          "form": "British",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the National Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Andrew Jackson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major-General Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Jacob Brown",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major-General Brown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brigadier Winfield Scott",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Scott",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brigadier Edmund Gaines",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gaines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Thomas Macdonough",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain Macdonough",
+          "count": 1
+        },
+        {
+          "form": "This officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain David Porter",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Porter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Lewis Warrington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Warrington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Johnston Blakely",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Blakely",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Emperor of Russia",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Regular Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American militia",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 4
+        },
+        {
+          "form": "great bodies of militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tennessee",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tennessee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Ontario",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Ontario",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Erie",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Erie",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Huron",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Huron",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lake Champlain",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lake Champlain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Niagara",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Plattsburg",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Plattsburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Baltimore",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Baltimore",
+          "count": 1
+        },
+        {
+          "form": "the city of Baltimore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alexandria",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alexandria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mackinaw",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mackinaw",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington (metropolis)",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this metropolis",
+          "count": 1
+        },
+        {
+          "form": "the seat of Government",
+          "count": 1
+        },
+        {
+          "form": "its infant metropolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada (Canadian frontier)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Canadian side of the Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "our country",
+          "count": 5
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        },
+        {
+          "form": "the United States",
+          "count": 1
+        },
+        {
+          "form": "our beloved country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "its independence",
+          "count": 1
+        },
+        {
+          "form": "their revolutionary struggle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "civilized warfare (laws of)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the laws of civilized warfare",
+          "count": 1
+        },
+        {
+          "form": "the usages of civilized warfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "impressment",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "impressments",
+          "count": 1
+        },
+        {
+          "form": "the impressment of thousands of American sea faring citizens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orders in Council (British)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the orders in council",
+          "count": 1
+        },
+        {
+          "form": "her hostile orders against our commerce",
+          "count": 1
+        },
+        {
+          "form": "these orders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an omnipotent and kind Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "hostile Indian tribes",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the principal tribes of hostile savages",
+          "count": 1
+        },
+        {
+          "form": "Important tribes of Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American privateers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our private cruisers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "neutral powers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "neutral powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Revolution",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "their revolutionary struggle",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

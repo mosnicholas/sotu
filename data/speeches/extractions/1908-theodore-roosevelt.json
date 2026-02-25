@@ -88,262 +88,710 @@
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 35,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "the Congress",
+          "count": 16
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 2
+        },
+        {
+          "form": "the Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 2
+        },
+        {
+          "form": "the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Anti-Trust Law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Sherman anti-trust law",
+          "count": 1
+        },
+        {
+          "form": "the anti-trust law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Labor",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Labor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "institution",
-      "mentions": 18
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the National Government",
+          "count": 10
+        },
+        {
+          "form": "the Central Government",
+          "count": 4
+        },
+        {
+          "form": "the Federal Government",
+          "count": 2
+        },
+        {
+          "form": "the Nation",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Panama Canal",
+          "count": 4
+        },
+        {
+          "form": "the Panama Canal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Panama Canal bonds",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Panama Canal bonds",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Currency Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Currency Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National forests",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "National Forests",
+          "count": 1
+        },
+        {
+          "form": "National forests",
+          "count": 1
+        },
+        {
+          "form": "forests",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Frank N. Meyer",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Frank N. Meyer",
+          "count": 1
+        },
+        {
+          "form": "Mr. Meyer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Plant Industry",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Plant Industry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marco Polo",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Marco Polo",
+          "count": 1
+        },
+        {
+          "form": "Polo",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colonel Goethals",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colonel Goethals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Board",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the National Guard",
+          "count": 5
+        },
+        {
+          "form": "the organized militia, the National Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Regular Army",
+          "count": 1
+        },
+        {
+          "form": "the Army",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Bureau of Fisheries",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Fisheries",
+          "count": 1
+        },
+        {
+          "form": "the United States Bureau of Fisheries",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Bureau of Education",
+          "count": 1
+        },
+        {
+          "form": "The National Bureau of Education",
+          "count": 1
+        },
+        {
+          "form": "the bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secret Service",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secret Service",
+          "count": 4
+        },
+        {
+          "form": "the Secret Service force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Bureau of the American Republics",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The International Bureau of the American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edmund Burke",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burke",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Philippines",
       "type": "nation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 2
+        },
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        },
+        {
+          "form": "the great Empire of Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 15
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "northern China",
+          "count": 7
+        },
+        {
+          "form": "North China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin-American Republics",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the twenty Latin-American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the reclamation service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Agricultural Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Agricultural Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interior Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Engineer Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Engineer Corps",
+          "count": 1
+        },
+        {
+          "form": "the corps of engineers",
+          "count": 2
+        },
+        {
+          "form": "the military engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Congress on Tuberculosis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the recent International Congress on Tuberculosis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 8
+        },
+        {
+          "form": "Liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Class consciousness",
       "type": "concept",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "class consciousness",
+          "count": 1
+        },
+        {
+          "form": "class hatred",
+          "count": 3
+        },
+        {
+          "form": "\"class consciousness\"",
+          "count": 2
+        },
+        {
+          "form": "class selfishness",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Plutocracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "plutocracy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of June 13, 1898",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of June 13, 1898",
+          "count": 1
+        },
+        {
+          "form": "the act of June 13, 1998",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employers' liability law of 1906",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the employers' liability law of 1906",
+          "count": 1
+        },
+        {
+          "form": "the employers' liability act recently declared unconstitutional",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of March 14, 1900",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of March 14, 1900",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ocean mail act of 1891",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the ocean mail act of 1891",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellowstone Park",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Yellowstone Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yosemite",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Yosemite",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Annapolis Naval Academy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Annapolis",
+          "count": 2
+        },
+        {
+          "form": "our excellent naval school at Annapolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Taft (president-elect)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the president-elect",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mongol Desert",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Mongol Desert",
+          "count": 1
+        },
+        {
+          "form": "the Mongolian Desert",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River salmon fisheries",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The salmon fisheries of the Columbia River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American democracy",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "American democracy",
+          "count": 1
+        },
+        {
+          "form": "Democracy",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

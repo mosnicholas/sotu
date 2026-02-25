@@ -88,422 +88,1258 @@
     {
       "name": "William McKinley",
       "type": "person",
-      "mentions": 14
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "President McKinley",
+          "count": 9
+        },
+        {
+          "form": "the President",
+          "count": 9
+        },
+        {
+          "form": "President McKinley's",
+          "count": 1
+        },
+        {
+          "form": "him",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President Lincoln",
+          "count": 2
+        },
+        {
+          "form": "Lincoln himself",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Garfield",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Garfield",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Leon Czolgosz",
       "type": "person",
-      "mentions": 0
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the assassin",
+          "count": 1
+        },
+        {
+          "form": "this criminal",
+          "count": 1
+        },
+        {
+          "form": "his murderer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Howard Taft",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Taft",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Woodville Rockhill",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. William Woodville Rockhill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Queen Victoria",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Queen Victoria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Empress Dowager Frederick of Germany",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empress Dowager Frederick of Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King Humbert of Italy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "King Humbert of Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alcibiades",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alcibiades",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamilcar",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hamilcar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tromp",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tromp",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Blake",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Blake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 32
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 16
+        },
+        {
+          "form": "The Congress",
+          "count": 2
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 22
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 10
+        },
+        {
+          "form": "our Navy",
+          "count": 5
+        },
+        {
+          "form": "the Spanish Navy",
+          "count": 1
+        },
+        {
+          "form": "a navy",
+          "count": 2
+        },
+        {
+          "form": "an adequate navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 14
+        },
+        {
+          "form": "our Army",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "The Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department of Agriculture",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Forestry",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Forestry",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Geological Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Geological Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Navy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        },
+        {
+          "form": "the Institution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Library of Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Library of Congress",
+          "count": 1
+        },
+        {
+          "form": "the Federal library",
+          "count": 1
+        },
+        {
+          "form": "this library",
+          "count": 1
+        },
+        {
+          "form": "the one national library of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Zoological Park",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Zoological Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy (Annapolis)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Annapolis",
+          "count": 2
+        },
+        {
+          "form": "the Naval Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Museum",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Museum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Census Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Census Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the National Guard",
+          "count": 2
+        },
+        {
+          "form": "national guardsmen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Board (Navy)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 0
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Civil Service Law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "A commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of Commerce and Industries",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of Commerce and Industries",
+          "count": 1
+        },
+        {
+          "form": "a Cabinet officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 18
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 13
+        },
+        {
+          "form": "the islands",
+          "count": 8
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 4
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 10
+        },
+        {
+          "form": "the Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "the British Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Mexican capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        },
+        {
+          "form": "the Territory",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Puerto Rico",
+          "count": 4
+        },
+        {
+          "form": "The island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the old Clayton-Bulwer treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Act",
+          "count": 2
+        },
+        {
+          "form": "the Interstate Commerce Law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Allotment Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The General Allotment Act",
+          "count": 1
+        },
+        {
+          "form": "allotment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gold Standard Act of 1900",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Act of March 14, 1900",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese Exclusion Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law excluding Chinese laborers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banking Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Banking Law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army Reorganization Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act reorganizing the Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Monroe Doctrine",
+          "count": 5
+        },
+        {
+          "form": "This doctrine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anarchism",
       "type": "concept",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "anarchy",
+          "count": 5
+        },
+        {
+          "form": "Anarchy",
+          "count": 2
+        },
+        {
+          "form": "anarchistic doctrines",
+          "count": 1
+        },
+        {
+          "form": "anarchistic principles",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Open Door Policy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"open door\"",
+          "count": 1
+        },
+        {
+          "form": "our present policy of river control",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Merit System / Civil Service Reform",
       "type": "concept",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the merit system",
+          "count": 2
+        },
+        {
+          "form": "The merit system",
+          "count": 1
+        },
+        {
+          "form": "the classified service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protective Tariff",
       "type": "concept",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the tariff",
+          "count": 6
+        },
+        {
+          "form": "our present tariff system",
+          "count": 1
+        },
+        {
+          "form": "our economic policy",
+          "count": 1
+        },
+        {
+          "form": "our present economic policy",
+          "count": 1
+        },
+        {
+          "form": "the protection granted by the tariff",
+          "count": 1
+        },
+        {
+          "form": "protection",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Trusts (Corporate Combinations)",
       "type": "concept",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "trusts",
+          "count": 3
+        },
+        {
+          "form": "the trusts",
+          "count": 2
+        },
+        {
+          "form": "the great industrial combinations",
+          "count": 2
+        },
+        {
+          "form": "the large corporations, commonly called trusts",
+          "count": 1
+        },
+        {
+          "form": "great corporations known as trusts",
+          "count": 1
+        },
+        {
+          "form": "great corporate fortunes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Conservation",
       "type": "concept",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Forest conservation",
+          "count": 1
+        },
+        {
+          "form": "water conservation",
+          "count": 1
+        },
+        {
+          "form": "forest protection",
+          "count": 2
+        },
+        {
+          "form": "Forest protection",
+          "count": 1
+        },
+        {
+          "form": "Wise forest protection",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reciprocity (Trade)",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "reciprocity",
+          "count": 4
+        },
+        {
+          "form": "Reciprocity",
+          "count": 2
+        },
+        {
+          "form": "reciprocal benefit and obligation",
+          "count": 1
+        },
+        {
+          "form": "the principle of reciprocity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rule of Brotherhood",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the rule of brotherhood",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Self-Government",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 5
+        },
+        {
+          "form": "local self-government",
+          "count": 1
+        },
+        {
+          "form": "free government",
+          "count": 1
+        },
+        {
+          "form": "popular freedom and self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Pan-American Exposition at Buffalo",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pan-American Exposition at Buffalo",
+          "count": 2
+        },
+        {
+          "form": "this Exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pan-American Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pan-American Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Louis Exposition (Louisiana Purchase Centennial)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the St. Louis Exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charleston Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an Exposition",
+          "count": 1
+        },
+        {
+          "form": "this Exposition",
+          "count": 1
+        },
+        {
+          "form": "the Charleston Exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Peace Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The peace conference at The Hague",
+          "count": 1
+        },
+        {
+          "form": "This same peace conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Macabebes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Macabebes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Louisiana Purchase",
+          "count": 1
+        },
+        {
+          "form": "This purchase",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmian Canal",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Isthmian Canal",
+          "count": 3
+        },
+        {
+          "form": "a canal across the Isthmus",
+          "count": 1
+        },
+        {
+          "form": "an Isthmian canal",
+          "count": 1
+        },
+        {
+          "form": "the canal",
+          "count": 2
+        },
+        {
+          "form": "a Government cable",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Yellowstone Park",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Yellowstone Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Merchant Marine",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the American merchant marine",
+          "count": 1
+        },
+        {
+          "form": "American shipping",
+          "count": 1
+        },
+        {
+          "form": "our merchant marine",
+          "count": 1
+        },
+        {
+          "form": "The American merchant marine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Manila",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Manila",
+          "count": 2
+        },
+        {
+          "form": "the glory of Manila",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Santiago",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Santiago",
+          "count": 2
+        },
+        {
+          "form": "the glory of Manila and Santiago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boxer Uprising",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the antiforeign uprisings in China of 1900",
+          "count": 1
+        },
+        {
+          "form": "the outbreak",
+          "count": 1
+        },
+        {
+          "form": "the uprising",
+          "count": 1
+        },
+        {
+          "form": "revolt and massacre",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Tribes",
       "type": "institution",
-      "mentions": 7
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Indian",
+          "count": 5
+        },
+        {
+          "form": "the Indians",
+          "count": 3
+        },
+        {
+          "form": "our own Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Massachusetts",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Massachusetts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Militia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Naval Militia forces",
+          "count": 1
+        },
+        {
+          "form": "the Naval Militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Naval Reserve",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a National Naval Reserve",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

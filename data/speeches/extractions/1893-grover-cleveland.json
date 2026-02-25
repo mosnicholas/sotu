@@ -88,397 +88,1043 @@
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "GROVER CLEVELAND",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "My predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 9
+        },
+        {
+          "form": "Congress",
+          "count": 4
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        },
+        {
+          "form": "Argentina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 2
+        },
+        {
+          "form": "the Republic of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "Chilean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Chinese",
+          "count": 4
+        },
+        {
+          "form": "China",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Geary Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Geary law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "that tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "the French Republic",
+          "count": 1
+        },
+        {
+          "form": "French",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 3
+        },
+        {
+          "form": "German",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        },
+        {
+          "form": "British",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bering Sea Tribunal of Arbitration",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bering Sea Tribunal of Arbitration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Welland Canal",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Welland Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hayti",
+          "count": 2
+        },
+        {
+          "form": "Haytian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Liberia",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Liberia",
+          "count": 3
+        },
+        {
+          "form": "Liberian",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Nicaragua Canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Norway",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Norway",
+          "count": 1
+        },
+        {
+          "form": "Sweden and Norway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "region",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Berlin (Samoa)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Malietoa Laupepa",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Malietoa Laupepa",
+          "count": 2
+        },
+        {
+          "form": "King Malietoa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mataafa",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mataafa",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "Spanish",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Caroline Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Caroline Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Santa Maria (caravel)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the reproduced caravel Santa Maria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Ottoman Porte",
+          "count": 1
+        },
+        {
+          "form": "Turkish",
+          "count": 3
+        },
+        {
+          "form": "Turkey",
+          "count": 1
+        },
+        {
+          "form": "the Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anatolia College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Anatolia College",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "region",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Armenian",
+          "count": 3
+        },
+        {
+          "form": "Armenians",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "British Guiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British Guiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 2
+        },
+        {
+          "form": "Honolulu",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "James H. Blount",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hon. James H. Blount",
+          "count": 1
+        },
+        {
+          "form": "Mr. Blount",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Silver Purchase Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the law of July 14, 1890",
+          "count": 1
+        },
+        {
+          "form": "the act of July 14, 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 4
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "the War Department",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 2
+        },
+        {
+          "form": "the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Agricultural Department",
+          "count": 1
+        },
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Commission",
+          "count": 4
+        },
+        {
+          "form": "the United States Civil Service Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Army Gun Factory at Watervliet",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Army Gun Factory, now completed at Watervliet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point Military Academy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy at West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickamauga and Chattanooga National Military Park",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Chickamauga and Chattanooga National Military Park",
+          "count": 1
+        },
+        {
+          "form": "the Chickamauga battlefield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gettysburg Battlefield",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Gettysburg battlefield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Animal Industry",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Bureau of Animal Industry",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the National Guard",
+          "count": 1
+        },
+        {
+          "form": "the National Guard organizations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Springfield Armory",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the national armory at Springfield",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International American Conference",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International American Conference of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brussels Act of 1890 (Slave Trade Suppression)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the general act of Brussels, signed July 2, 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Independent State of the Congo",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Independent State of the Kongo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Act / Land Allotment in Severalty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "allotments of land in severalty",
+          "count": 1
+        },
+        {
+          "form": "Lands in severalty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Outlet",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cherokee Outlet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio Grande River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rio Grande River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marshall Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marshall group",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Swiss Republic",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Swiss Republic",
+          "count": 1
+        },
+        {
+          "form": "Swiss",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Philadelphia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The war ship Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Hospital Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marine-Hospital Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railway Mail Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Railway Mail Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Military Information",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Military Information",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Adjutant-General Robert Williams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Adjutant-General Robert Williams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbian Exposition",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Columbian Exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tariff Reform",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "tariff reform",
+          "count": 4
+        },
+        {
+          "form": "this reform",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civil Service Reform",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "civil-service reform",
+          "count": 3
+        },
+        {
+          "form": "this reform",
+          "count": 3
+        },
+        {
+          "form": "the civil-service law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gold Standard",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a permanently sound currency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Entangling Alliances",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "entangling alliances with foreign powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Reservations",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "reservations",
+          "count": 2
+        },
+        {
+          "form": "161 reservations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela Transportation Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Venezuelan Transportation Company",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

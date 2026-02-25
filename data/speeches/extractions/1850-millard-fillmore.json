@@ -80,272 +80,847 @@
     {
       "name": "Millard Fillmore",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "MILLARD FILLMORE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Zachary Taylor",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 1
+        },
+        {
+          "form": "venerable Chief Magistrate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "Legislature",
+          "count": 2
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 22
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 19
+        },
+        {
+          "form": "United States",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "the Government of Mexico",
+          "count": 1
+        },
+        {
+          "form": "Mexican Government",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 3
+        },
+        {
+          "form": "the State of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 4
+        },
+        {
+          "form": "that State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "New Mexico Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Territory of New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Utah Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 1
+        },
+        {
+          "form": "Territories of Utah",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise of 1850",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the series of measures passed at your last session",
+          "count": 1
+        },
+        {
+          "form": "those measures",
+          "count": 3
+        },
+        {
+          "form": "the adjustment established by those measures",
+          "count": 1
+        },
+        {
+          "form": "that adjustment",
+          "count": 1
+        },
+        {
+          "form": "these enactments",
+          "count": 1
+        },
+        {
+          "form": "a system of compromise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fugitive Slave Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Clayton-Bulwer Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty between the United States and Great Britain of the 19th of April last",
+          "count": 1
+        },
+        {
+          "form": "A convention was negotiated between the United States and Great Britain in April last",
+          "count": 1
+        },
+        {
+          "form": "this convention",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "institution",
-      "mentions": 18
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 13
+        },
+        {
+          "form": "that sacred instrument",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        },
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        },
+        {
+          "form": "the united Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        },
+        {
+          "form": "the Government of Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peruvian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaiian Islands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hawaiian Islands",
+          "count": 1
+        },
+        {
+          "form": "His Majesty the King of the Hawaiian Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Domingo (Hispaniola)",
       "type": "region",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "St. Domingo",
+          "count": 1
+        },
+        {
+          "form": "that island",
+          "count": 2
+        },
+        {
+          "form": "the island of St. Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sir John Franklin",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sir John Franklin",
+          "count": 1
+        },
+        {
+          "form": "the British commander Sir John Franklin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Clay (diplomat to Portugal)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Clay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 2
+        },
+        {
+          "form": "the magnificent Mississippi",
+          "count": 1
+        },
+        {
+          "form": "the Valley of the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Presidency / Executive Power",
       "type": "concept",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Executive",
+          "count": 2
+        },
+        {
+          "form": "the appointing power",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slavery",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 1
+        },
+        {
+          "form": "the slavery and territorial questions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Divine Providence",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Divine Providence",
+          "count": 1
+        },
+        {
+          "form": "the Great Ruler of Nations",
+          "count": 1
+        },
+        {
+          "form": "His all-wise providence",
+          "count": 1
+        },
+        {
+          "form": "His hand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "Our liberties",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Tehuantepec Railroad",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Tehuantepec",
+          "count": 1
+        },
+        {
+          "form": "a railroad across the Isthmus of Tehuantepec",
+          "count": 1
+        },
+        {
+          "form": "the project of the railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The company of citizens of the United States who have acquired from the State of Nicaragua the privilege of constructing a ship canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 3
+        },
+        {
+          "form": "the service",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Falls of St. Mary (Sault Ste. Marie)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Falls of St. Mary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delaware Bay",
       "type": "region",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Delaware",
+          "count": 1
+        },
+        {
+          "form": "the bay and river of that name",
+          "count": 1
+        },
+        {
+          "form": "the breakwater at the mouth of the Delaware",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "region",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Great Lakes",
+          "count": 1
+        },
+        {
+          "form": "the vast lakes of the North and Northwest",
+          "count": 1
+        },
+        {
+          "form": "the Northern lakes",
+          "count": 1
+        },
+        {
+          "form": "lakes and rivers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 5
+        },
+        {
+          "form": "the Pacific oceans",
+          "count": 1
+        },
+        {
+          "form": "Pacific Coast",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Ocean",
       "type": "region",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Atlantic",
+          "count": 2
+        },
+        {
+          "form": "the Atlantic States",
+          "count": 1
+        },
+        {
+          "form": "the ocean",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Arctic Seas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arctic Seas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventh Census",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Seventh Census",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guano",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Peruvian guano",
+          "count": 1
+        },
+        {
+          "form": "that article",
+          "count": 2
+        },
+        {
+          "form": "this traffic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Industry and Manufactures",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the industry of our own citizens",
+          "count": 1
+        },
+        {
+          "form": "our manufactures",
+          "count": 2
+        },
+        {
+          "form": "home production",
+          "count": 1
+        },
+        {
+          "form": "the industrial pursuits of our own country",
+          "count": 1
+        },
+        {
+          "form": "this leading branch of American industry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the public lands",
+          "count": 1
+        },
+        {
+          "form": "those lands",
+          "count": 1
+        },
+        {
+          "form": "the mineral lands",
+          "count": 1
+        },
+        {
+          "form": "land titles in California",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -88,527 +88,1565 @@
     {
       "name": "Donald J. Trump",
       "type": "person",
-      "mentions": 45
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        },
+        {
+          "form": "President Donald J. Trump",
+          "count": 1
+        },
+        {
+          "form": "Donald Trump",
+          "count": 1
+        },
+        {
+          "form": "my administration",
+          "count": 3
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "JD Vance",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vice President Vance",
+          "count": 1
+        },
+        {
+          "form": "JD Vance",
+          "count": 1
+        },
+        {
+          "form": "our great Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mike Johnson",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Speaker Johnson",
+          "count": 1
+        },
+        {
+          "form": "John",
+          "count": 2
+        },
+        {
+          "form": "Mike",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marco Rubio",
       "type": "person",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Marco",
+          "count": 3
+        },
+        {
+          "form": "Secretary of State Marco Rubio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Steve Witkoff",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Steve Witkoff",
+          "count": 1
+        },
+        {
+          "form": "Steve",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Jared Kushner",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Jared Kushner",
+          "count": 1
+        },
+        {
+          "form": "Jared",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Melania Trump",
       "type": "person",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "First Lady of the United States",
+          "count": 2
+        },
+        {
+          "form": "the First Lady",
+          "count": 1
+        },
+        {
+          "form": "Melania",
+          "count": 1
+        },
+        {
+          "form": "our wonderful First Lady",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joe Biden",
       "type": "person",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Biden",
+          "count": 2
+        },
+        {
+          "form": "Joe Biden",
+          "count": 1
+        },
+        {
+          "form": "the last administration",
+          "count": 1
+        },
+        {
+          "form": "my predecessor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nancy Pelosi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Thomas Jefferson",
+          "count": 1
+        },
+        {
+          "form": "the author of the Declaration of Independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Douglas MacArthur",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Douglas MacArthur",
+          "count": 1
+        },
+        {
+          "form": "the great General Douglas MacArthur",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charlie Kirk",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Charlie Kirk",
+          "count": 1
+        },
+        {
+          "form": "Charlie",
+          "count": 2
+        },
+        {
+          "form": "my great friend Charlie Kirk",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Connor Hellebuyck",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Connor Hellebuyck",
+          "count": 1
+        },
+        {
+          "form": "Connor",
+          "count": 1
+        },
+        {
+          "form": "goalie, Connor Hellebuyck",
+          "count": 1
+        },
+        {
+          "form": "goaltender",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicolás Maduro",
       "type": "person",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Maduro",
+          "count": 4
+        },
+        {
+          "form": "Nicolas Maduro",
+          "count": 1
+        },
+        {
+          "form": "outlaw dictator Nicolas Maduro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eric Slover",
       "type": "person",
-      "mentions": 10
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Eric Slover",
+          "count": 1
+        },
+        {
+          "form": "Eric",
+          "count": 7
+        },
+        {
+          "form": "Chief Warrant Officer Five, Eric Slover",
+          "count": 1
+        },
+        {
+          "form": "Chief Warrant Officer Slover",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Royce Williams",
       "type": "person",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Royce Williams",
+          "count": 1
+        },
+        {
+          "form": "Royce",
+          "count": 2
+        },
+        {
+          "form": "navy fighter pilot Royce Williams",
+          "count": 1
+        },
+        {
+          "form": "Captain Royce Williams",
+          "count": 1
+        },
+        {
+          "form": "this brave Navy captain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sarah Beckstrom",
       "type": "person",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Sarah Beckstrom",
+          "count": 2
+        },
+        {
+          "form": "Sarah",
+          "count": 3
+        },
+        {
+          "form": "West Virginia Army National Guard Specialist, Sarah Beckstrom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Wolfe",
       "type": "person",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Andrew Wolfe",
+          "count": 1
+        },
+        {
+          "form": "Andrew",
+          "count": 5
+        },
+        {
+          "form": "Staff Sergeant Andrew Wolfe",
+          "count": 1
+        },
+        {
+          "form": "Staff Sergeant Andrew Wolf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Scott Ruskin",
       "type": "person",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Scott Ruskin",
+          "count": 1
+        },
+        {
+          "form": "Scott",
+          "count": 4
+        },
+        {
+          "form": "Coast Guard rescue swimmer Scott Ruskin",
+          "count": 1
+        },
+        {
+          "form": "Petty Officer Ruskin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Millie Kate McClelland",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Millie Kate McClelland",
+          "count": 1
+        },
+        {
+          "form": "Millie Kate",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Megan Hemhauser",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Megan Hemhauser",
+          "count": 1
+        },
+        {
+          "form": "Megan",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Catherine Rayner",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Catherine Rayner",
+          "count": 1
+        },
+        {
+          "form": "Catherine",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Rachel Wiggins",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Rachel Wiggins",
+          "count": 1
+        },
+        {
+          "form": "Rachel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delilah Coleman",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Delilah Coleman",
+          "count": 1
+        },
+        {
+          "form": "Delilah",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Anya Zarutska",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Anya Zarutska",
+          "count": 1
+        },
+        {
+          "form": "Mrs. Zarutska",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iryna Zarutska",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Iryna",
+          "count": 3
+        },
+        {
+          "form": "23-year-old Iryna",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lizbeth Medina",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Lizbeth Medina",
+          "count": 1
+        },
+        {
+          "form": "a 16-year-old high school cheerleader named Lizbeth Medina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sage Blair",
       "type": "person",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Sage Blair",
+          "count": 1
+        },
+        {
+          "form": "Sage",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Buddy Taggart",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Buddy Taggart",
+          "count": 1
+        },
+        {
+          "form": "Buddy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Michael Dell",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Michael Dell",
+          "count": 1
+        },
+        {
+          "form": "Michael and Susan Dell",
+          "count": 1
+        },
+        {
+          "form": "Michael Dell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brad Gerstner",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brad Gerstner",
+          "count": 2
+        },
+        {
+          "form": "Brad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alejandro Gonzalez",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Alejandro Gonzalez",
+          "count": 1
+        },
+        {
+          "form": "Alejandro",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Enrique Gonzalez",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Enrique",
+          "count": 4
+        },
+        {
+          "form": "her beloved uncle, Enrique",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delcy Rodriguez",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Delcy Rodriguez",
+          "count": 1
+        },
+        {
+          "form": "the new president of Venezuela, Delcy Rodriguez",
+          "count": 1
+        },
+        {
+          "form": "the new leadership",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Qasem Soleimani",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Soleimani",
+          "count": 1
+        },
+        {
+          "form": "the father of the roadside bomb",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "George Washington",
+          "count": 1
+        },
+        {
+          "form": "our late great president, George Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jonathan Braga",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Jonathan Braga",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Seward",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General James Seward",
+          "count": 1
+        },
+        {
+          "form": "a highly respected General James Seward",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 10
+        },
+        {
+          "form": "members of Congress",
+          "count": 2
+        },
+        {
+          "form": "Members of Congress",
+          "count": 1
+        },
+        {
+          "form": "this Congress",
+          "count": 1
+        },
+        {
+          "form": "this chamber",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "United States Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United States Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Homeland Security",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Homeland Security",
+          "count": 1
+        },
+        {
+          "form": "homeland security",
+          "count": 1
+        },
+        {
+          "form": "the agency responsible for protecting Americans from terrorists and murderers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Military",
       "type": "institution",
-      "mentions": 15
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "our military",
+          "count": 3
+        },
+        {
+          "form": "the United States military",
+          "count": 1
+        },
+        {
+          "form": "America's armed forces",
+          "count": 1
+        },
+        {
+          "form": "the United States armed forces",
+          "count": 1
+        },
+        {
+          "form": "our armed forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our National Guard",
+          "count": 1
+        },
+        {
+          "form": "National Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Coast Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Space Force",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Space Force",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Republican Party",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Republicans",
+          "count": 2
+        },
+        {
+          "form": "Republican",
+          "count": 2
+        },
+        {
+          "form": "our Republican majorities",
+          "count": 1
+        },
+        {
+          "form": "our great Republican patriots in Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democratic Party",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Democrats",
+          "count": 5
+        },
+        {
+          "form": "All Democrats",
+          "count": 1
+        },
+        {
+          "form": "the Democrats",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the US Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hamas",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hamas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 2
+        },
+        {
+          "form": "Iranian soil",
+          "count": 1
+        },
+        {
+          "form": "Iran's nuclear weapons program",
+          "count": 1
+        },
+        {
+          "form": "that proud nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 3
+        },
+        {
+          "form": "war torn Ukraine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Soviet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Canadian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Israel",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Israel",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chinese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cambodia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cambodia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Thailand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thailand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kosovo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kosovo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Serbia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Serbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Azerbaijan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Azerbaijan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Egypt",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Egypt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ethiopia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ethiopia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Congo",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Congo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rwanda",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rwanda",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Big Beautiful Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Great Big, Beautiful Bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 1
+        },
+        {
+          "form": "Obamacare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Save America Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Save America Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Stop Insider Trading Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Stop Insider Trading Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Delilah Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Delilah Law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Most Favored Nation drug pricing agreement",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Most Favored Nation agreements",
+          "count": 1
+        },
+        {
+          "form": "my Most Favored Nation program",
+          "count": 1
+        },
+        {
+          "form": "my just enacted Most Favored Nation agreements",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ratepayer Protection Pledge",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the new Ratepayer Protection Pledge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Operation Midnight Hammer",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Operation Midnight Hammer",
+          "count": 1
+        },
+        {
+          "form": "Midnight Hammer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Trump Accounts",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Trump Accounts",
+          "count": 2
+        },
+        {
+          "form": "TrumpAccounts.gov",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Golden Age of America",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the golden age of America",
+          "count": 1
+        },
+        {
+          "form": "the Golden Age of America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "America First",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "America first",
+          "count": 1
+        },
+        {
+          "form": "America First",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Drill Baby Drill",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "drill baby drill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Green New Scam",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Green New Scam",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "DEI",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DEI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace Through Strength",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "peace through strength",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Angel Moms and Families",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Angel Moms and Families",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sanctuary Cities",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "deadly sanctuary cities",
+          "count": 1
+        },
+        {
+          "form": "sanctuary cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Presidential Medal of Freedom",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Presidential Medal of Freedom",
+          "count": 1
+        },
+        {
+          "form": "our highest civilian honor",
+          "count": 1
+        },
+        {
+          "form": "the highest civilian honor in our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congressional Medal of Honor",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Congressional Medal of Honor",
+          "count": 4
+        },
+        {
+          "form": "our nation's highest military award, the Congressional Medal of Honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Purple Heart",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Purple Heart",
+          "count": 1
+        },
+        {
+          "form": "the Purple Heart",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Legion of Merit",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Legion of Merit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spirit of 1776",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the spirit of 1776",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Drug Cartels as Foreign Terrorist Organizations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "foreign terrorist organizations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fentanyl as Weapon of Mass Destruction",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a weapon of mass destruction",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Warrior Dividend",
       "type": "concept",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a warrior dividend",
+          "count": 1
+        },
+        {
+          "form": "$1,776",
+          "count": 1
+        },
+        {
+          "form": "$1,775",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "2028 Summer Olympics",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the 2028 Olympics",
+          "count": 1
+        },
+        {
+          "form": "the Olympics",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "2026 FIFA World Cup",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the 2026 FIFA World Cup",
+          "count": 1
+        },
+        {
+          "form": "the World Cup",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "250th Anniversary of American Independence",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the 250th anniversary of our glorious American independence",
+          "count": 1
+        },
+        {
+          "form": "250 years",
+          "count": 1
+        },
+        {
+          "form": "our 250th year",
+          "count": 1
+        },
+        {
+          "form": "these first 250 years",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War on Fraud",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the war on fraud",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Battle of Manila",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the famous Battle of Manila",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Bragg",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Fort Bragg",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Liberty University",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberty University",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dow Jones Industrial Average",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dow Jones",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "S&P 500",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the S&P",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

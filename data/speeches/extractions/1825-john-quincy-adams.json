@@ -84,342 +84,958 @@
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JOHN QUINCY ADAMS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 25
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        },
+        {
+          "form": "the Legislature of the Union",
+          "count": 1
+        },
+        {
+          "form": "Legislature",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        },
+        {
+          "form": "Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colombia (Republic of)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of Colombia",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Naples",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Naples",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 2
+        },
+        {
+          "form": "the Governments of Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "Spanish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sardinia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sardinia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Turks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Greeks",
+          "count": 1
+        },
+        {
+          "form": "the Greek",
+          "count": 1
+        },
+        {
+          "form": "Grecian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Barbary",
+          "count": 2
+        },
+        {
+          "form": "four Barbary States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Springs Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a treaty was signed at the Indian Springs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Creek Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Creek Nation of Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sioux",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sioux",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chippeways",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chippeways",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Menomenees",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Menomenees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sauks",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sauks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Foxes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Foxes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point Military Academy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Military Academy at West Point",
+          "count": 2
+        },
+        {
+          "form": "West Point",
+          "count": 2
+        },
+        {
+          "form": "the institution at West Point",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chesapeake and Delaware Canal Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake and Delaware Canal Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chesapeake and Ohio Canal Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chesapeake and Ohio Canal Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a Department of the Navy",
+          "count": 1
+        },
+        {
+          "form": "this Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office (PostMaster General's Department)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this establishment",
+          "count": 1
+        },
+        {
+          "form": "that Department",
+          "count": 1
+        },
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury (Department of)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 5
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "the common Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 1
+        },
+        {
+          "form": "that office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Board of Engineers for Internal Improvement",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The Board of Engineers for Internal Improvement",
+          "count": 1
+        },
+        {
+          "form": "the Board",
+          "count": 2
+        },
+        {
+          "form": "the board of engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fortress Monroe",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fortress Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Lafayette",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Lafayette",
+          "count": 1
+        },
+        {
+          "form": "the veteran hero",
+          "count": 1
+        },
+        {
+          "form": "the disinterested champion of the liberties of human-kind",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Washington",
+          "count": 1
+        },
+        {
+          "form": "the first of my predecessors in this office",
+          "count": 1
+        },
+        {
+          "form": "the first President of the United States",
+          "count": 1
+        },
+        {
+          "form": "him whose spirit hovers over you",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Warrington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Warrington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the citizen who, perhaps, of all others throughout the Union contributed most to the formation and establishment of our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "my predecessor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "James Cook (Captain Cook)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cook",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "La Prouse (La Pérouse)",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "La Prouse",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Duke of Oldenburg",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Duke of Oldenburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanseatic Cities",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hanseatic cities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 4
+        },
+        {
+          "form": "the national debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Improvement",
       "type": "concept",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "internal improvement",
+          "count": 3
+        },
+        {
+          "form": "internal improvements",
+          "count": 2
+        },
+        {
+          "form": "public improvements",
+          "count": 1
+        },
+        {
+          "form": "the improvement of our country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 3
+        },
+        {
+          "form": "the liberties of the country",
+          "count": 1
+        },
+        {
+          "form": "freedom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 8
+        },
+        {
+          "form": "this Union",
+          "count": 3
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "this Confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National University",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a national university",
+          "count": 1
+        },
+        {
+          "form": "an university",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Astronomical Observatory",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an astronomical observatory",
+          "count": 1
+        },
+        {
+          "form": "these light-houses of the skies",
+          "count": 1
+        },
+        {
+          "form": "observatory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cumberland Road",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Cumberland road",
+          "count": 2
+        },
+        {
+          "form": "The continuation of the Cumberland road",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of March 3, 1815",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1815-03-03",
+          "count": 1
+        },
+        {
+          "form": "the act of 1824-01-08",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of Congress of January 8, 1824",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1824-01-08",
+          "count": 1
+        },
+        {
+          "form": "the act of 1824-01-08",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of May 26, 1824",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 1824-05-26",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress of 1824-05-26",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of Congress of April 30, 1824",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of 1824-04-30",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revolutionary Pensioners Act of 1818",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The act of 1818-03-18",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revolutionary Pensioners Act of 1820",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of 1820-05-01",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Convention of Commerce with France (1822)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The convention of commerce and navigation between the United States and France",
+          "count": 1
+        },
+        {
+          "form": "our late commercial convention with France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of Panama",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a congress",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "those deliberations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 5
+        },
+        {
+          "form": "that venerable instrument",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence (Divine)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Omnipotent Disposer of All Good",
+          "count": 1
+        },
+        {
+          "form": "His providence",
+          "count": 1
+        },
+        {
+          "form": "Providence",
+          "count": 1
+        },
+        {
+          "form": "the Author of Our Existence",
+          "count": 1
+        },
+        {
+          "form": "He who searches the hearts of the children of men",
+          "count": 1
+        },
+        {
+          "form": "His Creator",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African Slave Trade",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "that abominable traffic",
+          "count": 1
+        },
+        {
+          "form": "the traffic of slaves",
+          "count": 1
+        },
+        {
+          "form": "the suppression of the African slave trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River (River of the West)",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The River of the West",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "University of Virginia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new university unfolding its portals to the sons of science",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Erie Canal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the waters of our Western lakes mingle with those of the ocean",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

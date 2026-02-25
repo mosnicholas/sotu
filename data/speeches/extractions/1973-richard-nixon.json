@@ -68,92 +68,247 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 9
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 8
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "93rd Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 93rd Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Taxpayer",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the American taxpayer",
+          "count": 2
+        },
+        {
+          "form": "the taxpayer's money",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Revenue Sharing",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "revenue sharing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the State of the Union",
+          "count": 3
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "State of the Union Messages",
+          "count": 1
+        },
+        {
+          "form": "State of the Union report",
+          "count": 1
+        },
+        {
+          "form": "State of the Union reports",
+          "count": 1
+        },
+        {
+          "form": "state of our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The New Deal",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "States and Localities",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "States and localities",
+          "count": 1
+        },
+        {
+          "form": "State and local level",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Moon",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the moon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armed Services",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Armed Services",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The White House",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The White House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Bicentennial",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Bicentennial",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace with Honor",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The peace with honor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty and Individual Freedom",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 1
+        },
+        {
+          "form": "greater freedom for the individual American",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inflation",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "inflation",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "World Order",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a structure of world order",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

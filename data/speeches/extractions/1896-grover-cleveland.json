@@ -80,302 +80,818 @@
     {
       "name": "Grover Cleveland",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "GROVER CLEVELAND",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 28
+      "mentions": 24,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 16
+        },
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "To the Congress of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 20
+        },
+        {
+          "form": "Spanish",
+          "count": 13
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 25
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 13
+        },
+        {
+          "form": "Cuban",
+          "count": 7
+        },
+        {
+          "form": "the island",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Ottoman Empire",
       "type": "nation",
-      "mentions": 10
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ottoman",
+          "count": 2
+        },
+        {
+          "form": "Ottoman territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 4
+        },
+        {
+          "form": "Turkish",
+          "count": 5
+        },
+        {
+          "form": "Asiatic Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 2
+        },
+        {
+          "form": "Venezuelan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenian refugees",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Armenian refugees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        },
+        {
+          "form": "Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 1
+        },
+        {
+          "form": "Attorney-General's report",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 1
+        },
+        {
+          "form": "the Department",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioners",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Navigation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Navigation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Life-Saving Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Life-Saving Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine-Hospital Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Marine-Hospital Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Academy of Sciences",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Academy of Sciences",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union Pacific Railway",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Union Pacific Railway",
+          "count": 1
+        },
+        {
+          "form": "Union Pacific lines",
+          "count": 1
+        },
+        {
+          "form": "the Union Pacific Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central Pacific Railroad",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central Pacific Railroad",
+          "count": 1
+        },
+        {
+          "form": "Central Pacific lines",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Pacific Railroad Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Western Pacific Railroad Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Universal Postal Union",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Universal Postal Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War College",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The War College",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commissioner of Indian Affairs",
+          "count": 1
+        },
+        {
+          "form": "Commissioner of Indian Affairs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Five Civilized Tribes",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Five Civilized Tribes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Uncompahgre Ute Indians",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Uncompahgre Ute Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Militia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Naval Militia",
+          "count": 1
+        },
+        {
+          "form": "Naval Militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gold reserve",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a gold reserve of one hundred millions",
+          "count": 1
+        },
+        {
+          "form": "gold reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "greenbacks",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "greenbacks",
+          "count": 1
+        },
+        {
+          "form": "United States notes known as greenbacks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Treasury notes",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Treasury notes issued in payment of silver purchases",
+          "count": 1
+        },
+        {
+          "form": "Treasury notes issued under the law of 1890",
+          "count": 1
+        },
+        {
+          "form": "Government currency obligations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of July 14, 1890",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of July 14, 1890",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of May 28, 1896",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of May 28, 1896",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "act of March 3, 1887",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the act of Congress passed March 3, 1887",
+          "count": 1
+        },
+        {
+          "form": "section 4 of the act of Congress passed March 3, 1887",
+          "count": 1
+        },
+        {
+          "form": "the act of 1887",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "tariff law of 1894",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "our present tariff law",
+          "count": 2
+        },
+        {
+          "form": "the present law",
+          "count": 2
+        },
+        {
+          "form": "this statute",
+          "count": 2
+        },
+        {
+          "form": "this law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fort Leavenworth penitentiary",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the abandoned military prison at Fort Leavenworth",
+          "count": 1
+        },
+        {
+          "form": "the Fort Leavenworth Military Prison",
+          "count": 1
+        },
+        {
+          "form": "the Leavenworth penitentiary",
+          "count": 1
+        },
+        {
+          "form": "this penitentiary",
+          "count": 1
+        },
+        {
+          "form": "this improvised prison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sultan of Ottoman Empire",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sultan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Queen Regent of Spain",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Queen Regent",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cortes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cortes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Weather Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Weather Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "popular sovereignty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "popular rule",
+          "count": 1
+        },
+        {
+          "form": "popular will",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "civil-service reform",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "civil-service reform",
+          "count": 2
+        },
+        {
+          "form": "civil-service methods",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "trusts and monopolies",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "trusts and monopolies",
+          "count": 3
+        },
+        {
+          "form": "trusts and other huge aggregations of capital",
+          "count": 1
+        },
+        {
+          "form": "these organizations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "pension system",
       "type": "institution",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "our pension system",
+          "count": 1
+        },
+        {
+          "form": "our pension roll",
+          "count": 1
+        },
+        {
+          "form": "pension roll",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Maine",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ireland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ireland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria-Hungary",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria-Hungary and provinces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "rising at Yara 1868",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the rising at Yara in 1868",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Christendom",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Christendom",
+          "count": 1
+        },
+        {
+          "form": "the Christian world",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -72,167 +72,484 @@
     {
       "name": "Warren G. Harding",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 22
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "MEMBERS OF THE CONGRESS",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 12
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 3
+        },
+        {
+          "form": "United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farm Loan Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Farm Loan Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Land Banks",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Federal land banks",
+          "count": 2
+        },
+        {
+          "form": "Federal Land Banks",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "War Finance Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "War Finance Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Federal reserve system",
+          "count": 1
+        },
+        {
+          "form": "Federal reserve",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Interstate Commerce Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Railroad Labor Board",
       "type": "institution",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Railroad Labor Board",
+          "count": 0
+        },
+        {
+          "form": "Labor Board",
+          "count": 1
+        },
+        {
+          "form": "the board",
+          "count": 2
+        },
+        {
+          "form": "the present board",
+          "count": 2
+        },
+        {
+          "form": "labor tribunal",
+          "count": 1
+        },
+        {
+          "form": "this tribunal",
+          "count": 2
+        },
+        {
+          "form": "the tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Commission of Agricultural Inquiry",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Joint Commission of Agricultural Inquiry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eighteenth Amendment",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "eighteenth amendment",
+          "count": 2
+        },
+        {
+          "form": "the eighteenth amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Prohibition",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Constitutional prohibition",
+          "count": 1
+        },
+        {
+          "form": "the prohibition law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conference on Limitation of Armament",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington Conference on Limitation of Armament",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Four-Power Pact",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "four-power pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War",
       "type": "concept",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the World War",
+          "count": 3
+        },
+        {
+          "form": "World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Civilization",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Our civilization",
+          "count": 1
+        },
+        {
+          "form": "our civilization",
+          "count": 1
+        },
+        {
+          "form": "The civilization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Republic",
       "type": "concept",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the Republic",
+          "count": 7
+        },
+        {
+          "form": "our Republic",
+          "count": 1
+        },
+        {
+          "form": "this great Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railway Strikes of 1922",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "railway strike",
+          "count": 1
+        },
+        {
+          "form": "the railway strike",
+          "count": 1
+        },
+        {
+          "form": "the strike",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Coal Strike",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "coal and railway strikes",
+          "count": 1
+        },
+        {
+          "form": "the coal problem",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South American Nations",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South American nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central American Nations",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Central American nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        },
+        {
+          "form": "here in Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hyphenated Americanism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "hyphenated Americanism",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "leagued powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Farmers",
       "type": "concept",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the American farmer",
+          "count": 1
+        },
+        {
+          "form": "the farmer",
+          "count": 5
+        },
+        {
+          "form": "American agriculture",
+          "count": 2
+        },
+        {
+          "form": "Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Railway Workers",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "railway workmen",
+          "count": 2
+        },
+        {
+          "form": "railway workmen or railway managers",
+          "count": 1
+        },
+        {
+          "form": "railroad worker",
+          "count": 1
+        },
+        {
+          "form": "employees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Immigration Quotas",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "immigration quotas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Child Labor",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "child labor",
+          "count": 1
+        },
+        {
+          "form": "child employment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Public Treasury",
+          "count": 1
+        },
+        {
+          "form": "the National Treasury",
+          "count": 1
+        },
+        {
+          "form": "Federal taxation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fuel Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a very capable fact-finding commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

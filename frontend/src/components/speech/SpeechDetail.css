@@ -506,7 +506,7 @@
 
 .speech-sidebar-entity-counts {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: var(--space-1);
   flex-shrink: 0;
 }
@@ -517,12 +517,61 @@
   color: var(--color-text-tertiary);
 }
 
-.speech-sidebar-entity-indirect {
+.speech-sidebar-entity-expand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-text-tertiary);
+  font-size: 8px;
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-default);
+}
+
+.speech-sidebar-entity-expand--open {
+  transform: rotate(180deg);
+}
+
+.speech-sidebar-entity-expand:hover {
+  color: var(--color-text-secondary);
+}
+
+/* ---- Entity Reference Breakdown ------------------------------------- */
+
+.speech-sidebar-entity-refs {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 0 0 var(--space-1) 20px;
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--color-border-subtle);
+}
+
+.speech-sidebar-entity-ref {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 1px var(--space-1);
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+}
+
+.speech-sidebar-entity-ref-form {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.speech-sidebar-entity-ref-count {
   font-family: var(--font-mono);
   font-size: 10px;
-  color: var(--color-text-tertiary);
-  opacity: 0.5;
-  cursor: help;
+  flex-shrink: 0;
 }
 
 /* ---- Lists (Commitments / Problems) -------------------------------- */

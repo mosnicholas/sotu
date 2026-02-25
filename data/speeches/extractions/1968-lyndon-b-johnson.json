@@ -68,332 +68,783 @@
     {
       "name": "Sam Rayburn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sam Rayburn",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South Vietnamese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanoi",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hanoi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the enemy",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The enemy",
+          "count": 1
+        },
+        {
+          "form": "the enemy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the San Antonio formula",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the San Antonio formula",
+          "count": 1
+        },
+        {
+          "form": "San Antonio foundations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Pope",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "His Holiness the Pope",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Kennedy Round",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Kennedy Round",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Punta del Este",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Punta del Este",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Latin America",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Latin America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indonesia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Indonesia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Singapore",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Singapore",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Africa",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Arab-Israeli War",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Arab-Israeli war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington-Moscow hotline",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the hot line between Washington and Moscow",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ambassador Jarring",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ambassador Jarring",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "U.N.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cyprus",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cyprus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cyrus Vance",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Cyrus Vance",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "the mainland of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 3
+        },
+        {
+          "form": "the Soviets",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Chairman Kosygin",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chairman Kosygin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Glassboro",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Glassboro",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ambassador Fisher",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ambassador Fisher",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nuclear Nonproliferation Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "an agreement that will halt the spread of nuclear weapons",
+          "count": 1
+        },
+        {
+          "form": "a draft treaty",
+          "count": 1
+        },
+        {
+          "form": "that treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US-Soviet consular treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a consular treaty with the Soviets",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Outer Space Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a treaty banning weapons in outer space",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin Wall",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Berlin Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuban missile crisis",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cuban missile crisis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vienna",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Vienna",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Development Association",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the International Development Association",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asian Development Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Asian Development Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Food for Freedom program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the food for freedom program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 40
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 23
+        },
+        {
+          "form": "Congress",
+          "count": 7
+        },
+        {
+          "form": "this Congress",
+          "count": 3
+        },
+        {
+          "form": "Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Model Cities program",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Model Cities program",
+          "count": 1
+        },
+        {
+          "form": "model cities funds",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Social Security Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Social Security Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wholesome Meat Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Wholesome Meat Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Flammable Fabrics Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Flammable Fabrics Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Product Safety Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Product Safety Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Truth-in-Lending Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the truth-in-lending bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safe Streets Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Safe Streets Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Trade Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Trade Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Bureau of Investigation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "FBI",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Justice Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Drug Control Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Drug Control Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Higher Education Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Higher Education Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Educational Opportunity Act",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an Educational Opportunity Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Highway Beautification Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Highway Beautification Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Juvenile Delinquency Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Juvenile Delinquency Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "LSD",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "LSD",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the American dollar",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American dollar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "gold reserves",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our gold reserves",
+          "count": 1
+        },
+        {
+          "form": "America's full gold stock",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Great Society",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the State of our Union",
+          "count": 1
+        },
+        {
+          "form": "State of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American prosperity",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Americans are prosperous",
+          "count": 1
+        },
+        {
+          "form": "our economic expansion",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "California redwoods",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the redwoods of California",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vice President",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the distinguished Vice President",
+          "count": 1
+        },
+        {
+          "form": "a Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asia",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Asia",
+          "count": 1
+        },
+        {
+          "form": "In Asia",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

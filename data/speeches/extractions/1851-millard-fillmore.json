@@ -88,387 +88,1145 @@
     {
       "name": "Millard Fillmore",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "MILLARD FILLMORE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "the last Congress",
+          "count": 2
+        },
+        {
+          "form": "the present Congress",
+          "count": 1
+        },
+        {
+          "form": "the last session of Congress",
+          "count": 1
+        },
+        {
+          "form": "both Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 18
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 9
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 2
+        },
+        {
+          "form": "the island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "Spanish",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Lopez",
       "type": "person",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lopez",
+          "count": 2
+        },
+        {
+          "form": "their leader",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pampero",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pampero",
+          "count": 1
+        },
+        {
+          "form": "a steamer called the Pampero",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Foxhall A. Parker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Foxhall A. Parker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Saranac",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the steam frigate Saranac",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 6
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 6
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 5
+        },
+        {
+          "form": "the Acting Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 5
+        },
+        {
+          "form": "England",
+          "count": 3
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "French",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 14
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 11
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 2
+        },
+        {
+          "form": "Mexican",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 2
+        },
+        {
+          "form": "the late treaty with Mexico",
+          "count": 1
+        },
+        {
+          "form": "the treaty with Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise of 1850",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the series of measures which had been adopted at the previous session",
+          "count": 1
+        },
+        {
+          "form": "these measures of peace",
+          "count": 1
+        },
+        {
+          "form": "these measures",
+          "count": 2
+        },
+        {
+          "form": "this compromise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fugitive Slave Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress for the return of fugitives from labor",
+          "count": 1
+        },
+        {
+          "form": "the act for the return of fugitives from labor",
+          "count": 1
+        },
+        {
+          "form": "the law for the return of fugitives from labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutrality Act of 1818",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of April, 1818",
+          "count": 1
+        },
+        {
+          "form": "the act of Congress of 1818",
+          "count": 1
+        },
+        {
+          "form": "the neutrality acts passed by Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 3
+        },
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Jefferson",
+          "count": 1
+        },
+        {
+          "form": "the secretaryship of Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louis Kossuth",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Louis Kossuth",
+          "count": 1
+        },
+        {
+          "form": "Governor Kossuth",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "USS Mississippi",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United States steam frigate Mississippi",
+          "count": 1
+        },
+        {
+          "form": "the Mississippi",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Turkish Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Sublime Porte",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Sublime Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 1
+        },
+        {
+          "form": "Hungarians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Isthmus of Tehuantepec",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Tehuantepec",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sandwich Islands (Hawaii)",
       "type": "region",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Sandwich Islands",
+          "count": 1
+        },
+        {
+          "form": "the Hawaiian Government",
+          "count": 1
+        },
+        {
+          "form": "those islands",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 12
+        }
+      ]
     },
     {
       "name": "Oregon",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Utah",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Utah",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 6
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 9
+        },
+        {
+          "form": "the State of Texas",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Navy Department",
+          "count": 2
+        },
+        {
+          "form": "the report of the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the report of the Navy Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        },
+        {
+          "form": "the report of the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy at Annapolis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Naval Academy at Annapolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant De Haven",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant De Haven",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sir John Franklin",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sir John Franklin",
+          "count": 1
+        },
+        {
+          "form": "the British commander Sir John Franklin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Maury",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Maury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Observatory",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Naval Observatory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Domingo (Haiti/Dominican Republic)",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "St. Domingo",
+          "count": 1
+        },
+        {
+          "form": "the island of St. Domingo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Amin Bey",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Amin Bey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Marsh",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Marsh",
+          "count": 1
+        },
+        {
+          "form": "the American minister at Constantinople",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 2
+        },
+        {
+          "form": "the minister of the French Republic",
+          "count": 1
+        },
+        {
+          "form": "the President of the French Republic",
+          "count": 1
+        },
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Armstrong",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General Armstrong",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this Union",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "institution",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Neutrality and Non-Intervention",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "neutrality and nonintervention",
+          "count": 1
+        },
+        {
+          "form": "this neutral policy",
+          "count": 1
+        },
+        {
+          "form": "a system of neutrality",
+          "count": 1
+        },
+        {
+          "form": "the doctrine of neutrality and nonintervention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "free institutions",
+          "count": 3
+        },
+        {
+          "form": "free governments",
+          "count": 1
+        },
+        {
+          "form": "liberal principles",
+          "count": 1
+        },
+        {
+          "form": "the spirit of freedom",
+          "count": 1
+        },
+        {
+          "form": "self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manifest Destiny / American Mission",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our true mission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 5
+        },
+        {
+          "form": "the outstanding debt of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rio Grande (Rio Bravo)",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 1
+        },
+        {
+          "form": "the Rio Bravo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        },
+        {
+          "form": "the Delta of the Mississippi",
+          "count": 1
+        },
+        {
+          "form": "the great rivers which empty into and form a part of the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Havana",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Havana",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Key West",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Key West",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C. (District of Columbia)",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this city",
+          "count": 2
+        },
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Francisco",
       "type": "city",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "San Francisco",
+          "count": 2
+        },
+        {
+          "form": "the Bay of San Francisco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Texas Act of September 9 1850",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of Congress approved 9th September, 1850",
+          "count": 1
+        },
+        {
+          "form": "the act of 9th September, 1850",
+          "count": 1
+        },
+        {
+          "form": "act of 9th September, 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bounty Land Act of September 28 1850",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress approved 28th September, 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capitol Extension",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Capitol",
+          "count": 1
+        },
+        {
+          "form": "the present Capitol",
+          "count": 1
+        },
+        {
+          "form": "the extension of the Capitol",
+          "count": 1
+        },
+        {
+          "form": "the present building",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventh Census",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Seventh Census",
+          "count": 1
+        },
+        {
+          "form": "the Superintendent of the Seventh Census",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Military Academy (West Point)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Military Academy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George II of England",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George II",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Stuart",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the house of Stuart",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tamaulipas",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Tamaulipas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gila River",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Gila",
+          "count": 1
+        },
+        {
+          "form": "the point of junction of the Gila with the Colorado River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colorado River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Colorado River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 6
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 9
+        },
+        {
+          "form": "the Pacific Coast",
+          "count": 2
+        },
+        {
+          "form": "that ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Ocean",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Atlantic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Arctic Seas",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Arctic Seas",
+          "count": 1
+        },
+        {
+          "form": "the polar regions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "region",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Great Lakes",
+          "count": 1
+        },
+        {
+          "form": "the Lakes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 1
+        },
+        {
+          "form": "a beneficent Providence",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

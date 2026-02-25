@@ -128,387 +128,1093 @@
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 52
+      "mentions": 48,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 38
+        },
+        {
+          "form": "Congress",
+          "count": 10
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 4
+        },
+        {
+          "form": "Interstate Commerce Commission",
+          "count": 1
+        },
+        {
+          "form": "National Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 5
+        },
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 3
+        },
+        {
+          "form": "Department of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of the Interior",
+          "count": 3
+        },
+        {
+          "form": "Interior Department",
+          "count": 2
+        },
+        {
+          "form": "the Interior Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 2
+        },
+        {
+          "form": "Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Corporations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Service",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Reclamation Service",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "National Government",
       "type": "concept",
-      "mentions": 38
+      "mentions": 27,
+      "referredAs": [
+        {
+          "form": "the National Government",
+          "count": 20
+        },
+        {
+          "form": "National Government",
+          "count": 3
+        },
+        {
+          "form": "the General Government",
+          "count": 2
+        },
+        {
+          "form": "the Central Government",
+          "count": 1
+        },
+        {
+          "form": "the Federal Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "institution",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 3
+        },
+        {
+          "form": "the Canal",
+          "count": 3
+        },
+        {
+          "form": "canal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Hague Conference",
       "type": "institution",
-      "mentions": 14
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "The Hague",
+          "count": 3
+        },
+        {
+          "form": "the Conference",
+          "count": 7
+        },
+        {
+          "form": "the Second International Peace Conference",
+          "count": 1
+        },
+        {
+          "form": "The Second International Peace Conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        },
+        {
+          "form": "the island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 11
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 6
+        },
+        {
+          "form": "the German Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 9
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "the French Exposition of 1900",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrew Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George W. Goethals",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieut. Col. George W. Goethals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Stevens",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Stevens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rear-Admiral Evans",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rear-Admiral Evans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Governor Magoon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Governor Magoon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pure Food Law",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the pure-food law",
+          "count": 3
+        },
+        {
+          "form": "the pure food law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Meat Inspection Law",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the meat inspection law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Antitrust Law",
       "type": "legislation",
-      "mentions": 9
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the antitrust law",
+          "count": 3
+        },
+        {
+          "form": "the antitrust act",
+          "count": 1
+        },
+        {
+          "form": "the antitrust laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Antitrust Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the antitrust act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Banking Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the national-bank act",
+          "count": 1
+        },
+        {
+          "form": "the national banking act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employers Liability Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the employers' liability act",
+          "count": 2
+        },
+        {
+          "form": "a model employers' liability act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ocean Mail Act of 1891",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the ocean mail act of 1891",
+          "count": 2
+        },
+        {
+          "form": "the ocean mail act of March 3, 1891",
+          "count": 1
+        },
+        {
+          "form": "the act of 1891",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Personnel Act of 1899",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The navy personnel act of 1899",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Convention of 1899",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of 1899",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boxer Indemnity",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the indemnity of 1900",
+          "count": 1
+        },
+        {
+          "form": "the stipulated indemnity",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the whole Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Corporations",
       "type": "concept",
-      "mentions": 32
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "corporations",
+          "count": 13
+        },
+        {
+          "form": "corporation",
+          "count": 8
+        },
+        {
+          "form": "big corporations",
+          "count": 1
+        },
+        {
+          "form": "great corporations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor Unions",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "labor union",
+          "count": 2
+        },
+        {
+          "form": "trade union",
+          "count": 1
+        },
+        {
+          "form": "unions",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The American Farmer",
       "type": "concept",
-      "mentions": 12
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the farmer",
+          "count": 7
+        },
+        {
+          "form": "farmers",
+          "count": 5
+        },
+        {
+          "form": "the farming population",
+          "count": 2
+        },
+        {
+          "form": "the tiller of the soil",
+          "count": 1
+        },
+        {
+          "form": "the average American worker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wage-Worker",
       "type": "concept",
-      "mentions": 10
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "wage-worker",
+          "count": 3
+        },
+        {
+          "form": "wage-workers",
+          "count": 2
+        },
+        {
+          "form": "wageworker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inland Waterways Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an Inland Waterways Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a public lands commission",
+          "count": 1
+        },
+        {
+          "form": "the Public Lands Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Biological Survey",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "The Biological Survey",
+          "count": 2
+        },
+        {
+          "form": "the Biological Survey",
+          "count": 2
+        },
+        {
+          "form": "the Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naval Academy at Annapolis",
       "type": "institution",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Naval Academy at Annapolis",
+          "count": 1
+        },
+        {
+          "form": "the Naval Academy",
+          "count": 2
+        },
+        {
+          "form": "the Academy",
+          "count": 3
+        },
+        {
+          "form": "Annapolis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 9
+      "mentions": 21,
+      "referredAs": [
+        {
+          "form": "the Regular Army",
+          "count": 4
+        },
+        {
+          "form": "Regular Army",
+          "count": 1
+        },
+        {
+          "form": "the Army",
+          "count": 16
+        }
+      ]
     },
     {
       "name": "Medical Corps",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Medical Corps",
+          "count": 4
+        },
+        {
+          "form": "the Medical Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "International Bureau of American Republics",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the International Bureau of American Republics",
+          "count": 1
+        },
+        {
+          "form": "the Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 2
+        },
+        {
+          "form": "Central American",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Philippines",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 6
+        },
+        {
+          "form": "Alaskan",
+          "count": 2
+        },
+        {
+          "form": "the Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oklahoma",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oklahoma",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pan American Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Pan American Conference at Rio Janeiro",
+          "count": 1
+        },
+        {
+          "form": "the Third American Conference at Rio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Forests",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "National forests",
+          "count": 1
+        },
+        {
+          "form": "forest reserves",
+          "count": 2
+        },
+        {
+          "form": "the present forest reserves",
+          "count": 1
+        },
+        {
+          "form": "National forests",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panic of 1907",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the recent business crisis",
+          "count": 1
+        },
+        {
+          "form": "a panic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the civil-service law",
+          "count": 2
+        },
+        {
+          "form": "the classified service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Trans-Missouri case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Trans-Missouri case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Traffic Association case",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Joint Traffic Association case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Richard Wainwright",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Capt. Richard Wainwright",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alfred Noble",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Alfred Noble",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hermitage",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hermitage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vicksburg National Park",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Vicksburg National Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dogger Bank Incident",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Dogger Bank incident",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cotton Boll-Weevil",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The cotton boll-weevil",
+          "count": 1
+        },
+        {
+          "form": "this destructive insect",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaskan-Yukon-Pacific Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Alaskan-Yukon-Pacific Exposition",
+          "count": 1
+        },
+        {
+          "form": "this exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tokyo Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a great national exposition to be held at Tokyo",
+          "count": 1
+        },
+        {
+          "form": "the proposed exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Culebra Cut",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Culebra Cut",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pearl Harbor",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pearl Harbor",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

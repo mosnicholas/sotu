@@ -60,112 +60,310 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Federal Government",
       "type": "institution",
-      "mentions": 14
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Federal Government",
+          "count": 3
+        },
+        {
+          "form": "Federal Government",
+          "count": 2
+        },
+        {
+          "form": "Washington",
+          "count": 4
+        },
+        {
+          "form": "your Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 4
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "San Francisco Bay Area Rapid Transit (BART)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Nation's first new transit system in more than 20 years has just been opened in San Francisco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Metro",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Another is under construction in Washington, D.C.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue Sharing Act (General Revenue Sharing)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "general revenue sharing bill",
+          "count": 1
+        },
+        {
+          "form": "Revenue sharing",
+          "count": 1
+        },
+        {
+          "form": "General revenue sharing money",
+          "count": 1
+        },
+        {
+          "form": "revenue sharing money",
+          "count": 1
+        },
+        {
+          "form": "general revenue sharing programs",
+          "count": 1
+        },
+        {
+          "form": "new special revenue sharing programs",
+          "count": 1
+        },
+        {
+          "form": "new revenue sharing bills",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Better Communities Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Better Communities Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Highway Trust Fund",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Highway Trust Fund",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Community Development",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a new Department of Community Development",
+          "count": 1
+        },
+        {
+          "form": "This department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Housing and Urban Development",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Housing and Urban Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Office of the President",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive Office of the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James T. Lynn",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "James T. Lynn",
+          "count": 1
+        },
+        {
+          "form": "a Counsellor to the President for Community Development",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Walt Whitman",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Walt Whitman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Federalism",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Independence Hall",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Independence Hall in Philadelphia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban Renewal",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "urban renewal project",
+          "count": 1
+        },
+        {
+          "form": "urban renewal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "State and local governments",
       "type": "institution",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "State and local governments",
+          "count": 3
+        },
+        {
+          "form": "grass roots governments",
+          "count": 2
+        },
+        {
+          "form": "your local leaders",
+          "count": 2
+        },
+        {
+          "form": "local communities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Urban America",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "urban America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spirit of Community",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the spirit of community",
+          "count": 1
+        },
+        {
+          "form": "spirit of community",
+          "count": 1
+        },
+        {
+          "form": "\"spirit of community\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American taxpayer",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "every American taxpayer",
+          "count": 1
+        },
+        {
+          "form": "the taxpayer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grass roots governments",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "grass roots governments",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

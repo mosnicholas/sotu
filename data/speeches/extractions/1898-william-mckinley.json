@@ -96,512 +96,1892 @@
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 47
+      "mentions": 80,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 29
+        },
+        {
+          "form": "Spanish",
+          "count": 26
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 4
+        },
+        {
+          "form": "Spanish Government",
+          "count": 2
+        },
+        {
+          "form": "Spanish minister of state",
+          "count": 1
+        },
+        {
+          "form": "Spanish minister at this capital",
+          "count": 1
+        },
+        {
+          "form": "Spanish sources",
+          "count": 1
+        },
+        {
+          "form": "Spanish admiral",
+          "count": 1
+        },
+        {
+          "form": "Spanish authorities",
+          "count": 1
+        },
+        {
+          "form": "Spanish envoy here",
+          "count": 1
+        },
+        {
+          "form": "Spanish Antilles",
+          "count": 1
+        },
+        {
+          "form": "Spanish rule",
+          "count": 1
+        },
+        {
+          "form": "Spanish capacity for resistance",
+          "count": 1
+        },
+        {
+          "form": "Spanish naval power",
+          "count": 1
+        },
+        {
+          "form": "Spanish islands in the West Indies",
+          "count": 1
+        },
+        {
+          "form": "Spanish colonies",
+          "count": 1
+        },
+        {
+          "form": "Spanish insurrection",
+          "count": 1
+        },
+        {
+          "form": "Spanish declaration of April 21",
+          "count": 1
+        },
+        {
+          "form": "Spanish sea power",
+          "count": 1
+        },
+        {
+          "form": "Spanish commissioner",
+          "count": 1
+        },
+        {
+          "form": "Spanish commissioners",
+          "count": 1
+        },
+        {
+          "form": "the navy of Spain",
+          "count": 1
+        },
+        {
+          "form": "sea power of Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 52
+      "mentions": 62,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 37
+        },
+        {
+          "form": "Cuban",
+          "count": 13
+        },
+        {
+          "form": "the island",
+          "count": 5
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 4
+        },
+        {
+          "form": "Cuban waters",
+          "count": 2
+        },
+        {
+          "form": "the island of Cuba and withdraw its forces therefrom",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 18
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Philippine Islands",
+          "count": 2
+        },
+        {
+          "form": "the Philippines",
+          "count": 2
+        },
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Puerto Rico",
       "type": "region",
-      "mentions": 22
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Puerto Rico",
+          "count": 16
+        },
+        {
+          "form": "Puerto Rican",
+          "count": 2
+        },
+        {
+          "form": "the island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii / Hawaiian Islands",
       "type": "region",
-      "mentions": 15
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 5
+        },
+        {
+          "form": "Hawaiian Islands",
+          "count": 4
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        },
+        {
+          "form": "the Hawaiian Islands",
+          "count": 2
+        },
+        {
+          "form": "Honolulu",
+          "count": 2
+        },
+        {
+          "form": "mid-Pacific lands",
+          "count": 1
+        },
+        {
+          "form": "the annexed territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Congress",
       "type": "institution",
-      "mentions": 35
+      "mentions": 65,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 35
+        },
+        {
+          "form": "the Congress",
+          "count": 20
+        },
+        {
+          "form": "both Houses",
+          "count": 1
+        },
+        {
+          "form": "your body",
+          "count": 1
+        },
+        {
+          "form": "the Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the Senate",
+          "count": 5
+        },
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "USS Maine",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the battle ship Maine",
+          "count": 1
+        },
+        {
+          "form": "the Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore George Dewey",
       "type": "person",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Commodore George Dewey",
+          "count": 1
+        },
+        {
+          "form": "Admiral Dewey",
+          "count": 2
+        },
+        {
+          "form": "the commander of our fleet",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Cervera",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Admiral Cervera",
+          "count": 3
+        },
+        {
+          "form": "Admiral Cervera's fleet",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Major-General Shafter",
       "type": "person",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Major-General Shafter",
+          "count": 3
+        },
+        {
+          "form": "General Shafter",
+          "count": 2
+        },
+        {
+          "form": "General Shafter's army",
+          "count": 2
+        },
+        {
+          "form": "General Shafter's corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Miles",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Miles",
+          "count": 2
+        },
+        {
+          "form": "the Major-General Commanding",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Merritt",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Major-General Merritt",
+          "count": 1
+        },
+        {
+          "form": "General Merrill",
+          "count": 1
+        },
+        {
+          "form": "General Merrill",
+          "count": 1
+        },
+        {
+          "form": "General Merritt",
+          "count": 1
+        },
+        {
+          "form": "General Merril",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Hobson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Hobson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Sampson / Commodore Sampson",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Admiral Sampson",
+          "count": 2
+        },
+        {
+          "form": "Commodore Sampson",
+          "count": 1
+        },
+        {
+          "form": "Rear-Admiral William T. Sampson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Schley",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commodore Schley",
+          "count": 1
+        },
+        {
+          "form": "Rear-Admiral Winfield S. Schley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Woodford",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Woodford",
+          "count": 3
+        },
+        {
+          "form": "the American minister at Madrid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Clara Barton",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Miss Clara Barton",
+          "count": 1
+        },
+        {
+          "form": "the president of the society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "M. Cambon (French Ambassador)",
       "type": "person",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "M. Cambon",
+          "count": 5
+        },
+        {
+          "form": "the French ambassador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "William R. Day",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "William R. Day",
+          "count": 1
+        },
+        {
+          "form": "lately Secretary of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Whitelaw Reid",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Whitelaw Reid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral Camara",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral Camara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Weyler",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Weyler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rear-Admiral John G. Walker",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rear-Admiral John G. Walker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Dole",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "President Dole",
+          "count": 1
+        },
+        {
+          "form": "President of the Republic of Hawaii",
+          "count": 1
+        },
+        {
+          "form": "Sanford B. Dole",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Czar Nicholas II",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Czar",
+          "count": 2
+        },
+        {
+          "form": "His Majesty the Czar",
+          "count": 1
+        },
+        {
+          "form": "His Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Malietoa Laupepa",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Malietoa Laupepa",
+          "count": 2
+        },
+        {
+          "form": "Malietoa",
+          "count": 1
+        },
+        {
+          "form": "King of Samoa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mataafa",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mataafa",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Chief Justice Fuller",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Chief Justice Fuller",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Brewer",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Justice Brewer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Red Cross",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the American Red Cross",
+          "count": 1
+        },
+        {
+          "form": "the Red Cross",
+          "count": 2
+        },
+        {
+          "form": "the American National Red Cross",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Navy",
       "type": "institution",
-      "mentions": 20
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "the Navy",
+          "count": 12
+        },
+        {
+          "form": "our Navy",
+          "count": 3
+        },
+        {
+          "form": "our fleet",
+          "count": 2
+        },
+        {
+          "form": "the Navy Department",
+          "count": 2
+        },
+        {
+          "form": "our fleets",
+          "count": 2
+        },
+        {
+          "form": "the American squadron",
+          "count": 1
+        },
+        {
+          "form": "our ships",
+          "count": 2
+        },
+        {
+          "form": "the Pacific fleet",
+          "count": 1
+        },
+        {
+          "form": "the North Atlantic Squadron",
+          "count": 1
+        },
+        {
+          "form": "auxiliary Navy",
+          "count": 2
+        },
+        {
+          "form": "the Auxiliary Navy",
+          "count": 1
+        },
+        {
+          "form": "the American force",
+          "count": 1
+        },
+        {
+          "form": "the squadron",
+          "count": 2
+        },
+        {
+          "form": "our naval forces",
+          "count": 1
+        },
+        {
+          "form": "our naval operations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "U.S. Army",
       "type": "institution",
-      "mentions": 18
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 10
+        },
+        {
+          "form": "our Army",
+          "count": 3
+        },
+        {
+          "form": "the Regular Army",
+          "count": 4
+        },
+        {
+          "form": "the Volunteer Army",
+          "count": 1
+        },
+        {
+          "form": "our forces",
+          "count": 3
+        },
+        {
+          "form": "the invading army",
+          "count": 1
+        },
+        {
+          "form": "our land forces",
+          "count": 2
+        },
+        {
+          "form": "our troops",
+          "count": 2
+        },
+        {
+          "form": "the military and naval forces of the United States",
+          "count": 2
+        },
+        {
+          "form": "our armed forces",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of War / Secretary of War",
       "type": "institution",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        },
+        {
+          "form": "the report of the Secretary of War",
+          "count": 2
+        },
+        {
+          "form": "the Secretaries of War and of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury / Secretary of the Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        },
+        {
+          "form": "the Treasury",
+          "count": 10
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "Treasury Departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State / Secretary of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        },
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 2
+        },
+        {
+          "form": "the postmaster-General",
+          "count": 1
+        },
+        {
+          "form": "the postal service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Department of Agriculture",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of the Interior",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        },
+        {
+          "form": "the Department of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 3
+        },
+        {
+          "form": "the Attorney-General",
+          "count": 2
+        },
+        {
+          "form": "a representative of the Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "our highest court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of Claims",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Court of Claims",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Signal Corps",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Signal Corps",
+          "count": 2
+        },
+        {
+          "form": "one company of the Signal Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua Canal Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Nicaragua Canal Commission",
+          "count": 1
+        },
+        {
+          "form": "the Canal Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Bureau of the American Republics",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of the American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dawes Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dawes Commission",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maritime Canal Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Maritime Canal Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Joint Resolution of April 20, 1898",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the joint resolution",
+          "count": 5
+        },
+        {
+          "form": "the resolution of April 20",
+          "count": 1
+        },
+        {
+          "form": "the memorable joint resolution",
+          "count": 1
+        },
+        {
+          "form": "joint resolution",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "War Revenue Act of June 13, 1898",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the war-revenue act of June 13",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protocol of August 12, 1898",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the protocol",
+          "count": 5
+        },
+        {
+          "form": "a protocol",
+          "count": 1
+        },
+        {
+          "form": "a formal protocol",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Paris (pending)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "a treaty of peace",
+          "count": 3
+        },
+        {
+          "form": "a definitive treaty of peace",
+          "count": 1
+        },
+        {
+          "form": "the treaty of peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of April 26, 1898",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act of April 26, 1898",
+          "count": 1
+        },
+        {
+          "form": "the act approved April 25, 1898",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Resolution for Hawaiian Annexation (July 7, 1898)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a joint resolution to accomplish the same purpose",
+          "count": 1
+        },
+        {
+          "form": "this important legislative act",
+          "count": 1
+        },
+        {
+          "form": "the joint resolution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1897 (Dingley Tariff)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the tariff act of 1897",
+          "count": 2
+        },
+        {
+          "form": "section 3 of the tariff act of 1897",
+          "count": 1
+        },
+        {
+          "form": "section 4 of the same act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of June 28, 1898 (Indian Territory Protection)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of June 28, 1898",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Declaration of Paris",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Declaration of Paris",
+          "count": 1
+        },
+        {
+          "form": "that declaration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Act of Berlin (Samoa)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the general act of Berlin",
+          "count": 1
+        },
+        {
+          "form": "the general act",
+          "count": 1
+        },
+        {
+          "form": "the tripartite general act",
+          "count": 1
+        },
+        {
+          "form": "the international engagement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reconcentrados",
       "type": "concept",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "reconcentrados",
+          "count": 2
+        },
+        {
+          "form": "the order of reconcentration",
+          "count": 1
+        },
+        {
+          "form": "the order of reconcentration",
+          "count": 1
+        },
+        {
+          "form": "General Weyler's decree of reconcentration",
+          "count": 1
+        },
+        {
+          "form": "the vast numbers of unhappy reconcentrados",
+          "count": 1
+        },
+        {
+          "form": "these distressed people",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Empire / Expansionism",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": []
     },
     {
       "name": "Manifest Destiny / National Mission",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "Gold Standard / Currency Stability",
       "type": "concept",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the world's highest standard",
+          "count": 1
+        },
+        {
+          "form": "the present standard",
+          "count": 2
+        },
+        {
+          "form": "the gold holdings",
+          "count": 1
+        },
+        {
+          "form": "gold standard",
+          "count": 1
+        },
+        {
+          "form": "our money standard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Defense",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": []
     },
     {
       "name": "Humanity / Civilization (as justification for war)",
       "type": "concept",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": []
     },
     {
       "name": "International Arbitration",
       "type": "concept",
-      "mentions": 6
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "arbitration",
+          "count": 8
+        },
+        {
+          "form": "the resort to arbitration",
+          "count": 1
+        },
+        {
+          "form": "friendly resort of arbitration",
+          "count": 1
+        },
+        {
+          "form": "an international agreement",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "French",
+          "count": 4
+        },
+        {
+          "form": "the French ambassador",
+          "count": 2
+        },
+        {
+          "form": "the great French nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "British",
+          "count": 5
+        },
+        {
+          "form": "Her Majesty's Government",
+          "count": 2
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the British ambassador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 7
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 5
+        },
+        {
+          "form": "German",
+          "count": 5
+        },
+        {
+          "form": "the Imperial Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China / Chinese Empire",
       "type": "nation",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        },
+        {
+          "form": "Chinese",
+          "count": 4
+        },
+        {
+          "form": "the Chinese Empire",
+          "count": 2
+        },
+        {
+          "form": "the Chinese capital",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia / Imperial Russia",
       "type": "nation",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        },
+        {
+          "form": "Russian",
+          "count": 4
+        },
+        {
+          "form": "the Government of Russia",
+          "count": 1
+        },
+        {
+          "form": "St. Petersburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "Japanese",
+          "count": 1
+        },
+        {
+          "form": "the Government of Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "Mexican",
+          "count": 7
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 5
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 6
+        },
+        {
+          "form": "Nicaraguan",
+          "count": 1
+        },
+        {
+          "form": "the Government of Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        },
+        {
+          "form": "Venezuelan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Argentina",
+          "count": 2
+        },
+        {
+          "form": "Argentine",
+          "count": 1
+        },
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        },
+        {
+          "form": "the Argentine Government",
+          "count": 1
+        },
+        {
+          "form": "the Congress of Argentina",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        },
+        {
+          "form": "Chilean",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 4
+        },
+        {
+          "form": "Colombian",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Austria-Hungary",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Austria-Hungary",
+          "count": 2
+        },
+        {
+          "form": "Austrian and Hungarian",
+          "count": 1
+        },
+        {
+          "form": "the Austro-Hungarian Government",
+          "count": 2
+        },
+        {
+          "form": "Austro-Hungarian minister",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire / Turkey",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 2
+        },
+        {
+          "form": "the Ottoman Porte",
+          "count": 1
+        },
+        {
+          "form": "Ottoman-born",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoa",
       "type": "region",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Samoa",
+          "count": 3
+        },
+        {
+          "form": "Samoan",
+          "count": 2
+        },
+        {
+          "form": "Apia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Switzerland",
       "type": "nation",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Switzerland",
+          "count": 2
+        },
+        {
+          "form": "Swiss",
+          "count": 3
+        },
+        {
+          "form": "the Swiss Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        },
+        {
+          "form": "Belgian",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "Greek",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Netherlands / Queen of the Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the young Queen of the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Dominican Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dominican Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Siam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Siam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 2
+        },
+        {
+          "form": "Guatemalan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Salvador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Salvador",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Greater Republic of Central America / United States of Central America",
       "type": "institution",
-      "mentions": 3
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Greater Republic of Central America",
+          "count": 2
+        },
+        {
+          "form": "the United States of Central America",
+          "count": 2
+        },
+        {
+          "form": "the Diet thereof",
+          "count": 1
+        },
+        {
+          "form": "the Diet",
+          "count": 1
+        },
+        {
+          "form": "the federation",
+          "count": 1
+        },
+        {
+          "form": "the new union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Five Civilized Tribes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Five Civilized Tribes",
+          "count": 1
+        },
+        {
+          "form": "the five tribes",
+          "count": 1
+        },
+        {
+          "form": "the nations composing the five tribes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chippewa Indians of Minnesota",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chippewa Indians of Minnesota",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Union Pacific Railway",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union Pacific Railway",
+          "count": 1
+        },
+        {
+          "form": "the Union Pacific system",
+          "count": 1
+        },
+        {
+          "form": "the Union Pacific",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Kansas Pacific Railroad",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Kansas Pacific",
+          "count": 2
+        },
+        {
+          "form": "the Kansas Pacific case",
+          "count": 1
+        },
+        {
+          "form": "the Kansas Pacific Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central Pacific Railroad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Central Pacific Railroad Company",
+          "count": 1
+        },
+        {
+          "form": "the Central Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Weather Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Weather Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paris Universal Exposition of 1900",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Universal Exposition to be held in Paris in 1900",
+          "count": 1
+        },
+        {
+          "form": "the Paris Exposition",
+          "count": 1
+        },
+        {
+          "form": "the exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Guiana",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "British Guiana",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santiago de Cuba",
       "type": "region",
-      "mentions": 12
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "Santiago",
+          "count": 13
+        },
+        {
+          "form": "Santiago de Cuba",
+          "count": 2
+        },
+        {
+          "form": "the harbor of Santiago",
+          "count": 1
+        },
+        {
+          "form": "Santiago Harbor",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Manila Bay",
       "type": "region",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Manila Bay",
+          "count": 2
+        },
+        {
+          "form": "the bay of Manila",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Manila",
       "type": "region",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Manila",
+          "count": 11
+        },
+        {
+          "form": "the capital",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

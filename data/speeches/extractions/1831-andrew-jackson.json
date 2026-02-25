@@ -76,227 +76,645 @@
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "ANDREW JACKSON",
+          "count": 1
+        },
+        {
+          "form": "Chief Magistrates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 12
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        },
+        {
+          "form": "Fellow Citizens of the Senate and of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "both houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        },
+        {
+          "form": "England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 3
+        },
+        {
+          "form": "French Government",
+          "count": 1
+        },
+        {
+          "form": "French negotiators",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 3
+        },
+        {
+          "form": "His Catholic Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the Netherlands",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "King of the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "His Majesty the King of the Netherlands",
+          "count": 1
+        },
+        {
+          "form": "the sovereign arbiter",
+          "count": 1
+        },
+        {
+          "form": "such friendly sovereign",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naples / Two Sicilies",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Naples",
+          "count": 2
+        },
+        {
+          "form": "the two Sicilies",
+          "count": 1
+        },
+        {
+          "form": "His Sicilian Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 1
+        },
+        {
+          "form": "Portuguese fleet",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia / Empire of the Russias",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Empire of the Russias",
+          "count": 1
+        },
+        {
+          "form": "His Imperial Majesty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ottoman Empire / the Porte",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Porte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico / United Republics of Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "the United Republics of Mexico",
+          "count": 1
+        },
+        {
+          "form": "the Mexican territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        },
+        {
+          "form": "this Republic",
+          "count": 1
+        },
+        {
+          "form": "that State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil / Empire of Brazil",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buenos Ayres",
       "type": "nation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Buenos Ayres",
+          "count": 2
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chili",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chickasaws",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chickasaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Choctaws",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Choctaws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cherokee Indians",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cherokee Indians",
+          "count": 1
+        },
+        {
+          "form": "that tribe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bank of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the proper Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy Department",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Navy Departments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post Office / PostMaster General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PostMaster General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Washington (1819)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Federal Union",
+          "count": 2
+        },
+        {
+          "form": "the Union",
+          "count": 4
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Rights",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "State rights",
+          "count": 1
+        },
+        {
+          "form": "State Rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Providence / Heaven / Beneficent Being",
       "type": "concept",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Providence",
+          "count": 3
+        },
+        {
+          "form": "Heaven",
+          "count": 1
+        },
+        {
+          "form": "the beneficent Being",
+          "count": 1
+        },
+        {
+          "form": "a beneficent Providence",
+          "count": 1
+        },
+        {
+          "form": "that Power which superintends all governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 3
+        },
+        {
+          "form": "our fundamental law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanseatic Towns",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Hanseatic towns",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Georgia",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Georgia",
+          "count": 2
+        },
+        {
+          "form": "the authorities of Georgia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Maine",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Mississippi",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State of Ohio",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ohio",
+          "count": 2
+        },
+        {
+          "form": "the powerful and growing State of Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "this District",
+          "count": 3
+        },
+        {
+          "form": "the 10 miles square",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Removal Act appropriation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an appropriation of $500K",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

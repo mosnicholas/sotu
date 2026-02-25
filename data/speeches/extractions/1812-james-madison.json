@@ -56,217 +56,675 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 4
+        },
+        {
+          "form": "British",
+          "count": 8
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "British regulars",
+          "count": 1
+        },
+        {
+          "form": "British commanders",
+          "count": 1
+        },
+        {
+          "form": "British ships",
+          "count": 1
+        },
+        {
+          "form": "British frigate",
+          "count": 1
+        },
+        {
+          "form": "British licenses",
+          "count": 1
+        },
+        {
+          "form": "British manufactures",
+          "count": 2
+        },
+        {
+          "form": "British envoy",
+          "count": 1
+        },
+        {
+          "form": "British scepter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 14
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 6
+        },
+        {
+          "form": "United States",
+          "count": 1
+        },
+        {
+          "form": "American",
+          "count": 5
+        },
+        {
+          "form": "our country",
+          "count": 3
+        },
+        {
+          "form": "the nation",
+          "count": 4
+        },
+        {
+          "form": "the American people",
+          "count": 1
+        },
+        {
+          "form": "American citizens",
+          "count": 1
+        },
+        {
+          "form": "American flag",
+          "count": 1
+        },
+        {
+          "form": "American ships",
+          "count": 1
+        },
+        {
+          "form": "American vessels",
+          "count": 1
+        },
+        {
+          "form": "American sea men",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brigadier-General William Hull",
       "type": "person",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brigadier-General Hull",
+          "count": 1
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brigadier-General William Henry Harrison",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brigadier-General Harrison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major-General Stephen Van Rensselaer",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major-General Van Rensselaer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore John Rodgers",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Rodgers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Isaac Hull",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Captain Hull",
+          "count": 1
+        },
+        {
+          "form": "that officer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Admiral John Borlase Warren",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Admiral Warren",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Constitution",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The frigate Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Legislature",
+          "count": 1
+        },
+        {
+          "form": "Fellow-Citizens of the Senate and House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        },
+        {
+          "form": "French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denmark",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Denmark",
+          "count": 1
+        },
+        {
+          "form": "the Danish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sweden",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Sweden",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Algiers",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Algiers",
+          "count": 1
+        },
+        {
+          "form": "that Regency",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary Powers",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Barbary Powers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Michigan Territory",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Michigan Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Detroit",
       "type": "city",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Detroit",
+          "count": 2
+        },
+        {
+          "form": "the town and fort of Detroit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 3
+        },
+        {
+          "form": "the neighboring territory of the enemy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Niagara",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Halifax",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Halifax",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ohio",
       "type": "state",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Ohio",
+          "count": 2
+        },
+        {
+          "form": "the State of Ohio",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kentucky",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Kentucky",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pennsylvania",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pennsylvania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Virginia",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New York",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the State of New York",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maine",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Maine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Connecticut",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Connecticut",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Berlin Decree",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Berlin and Milan decrees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Milan Decree",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Berlin and Milan decrees",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Orders in Council",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the orders in council",
+          "count": 2
+        },
+        {
+          "form": "the British orders in council",
+          "count": 1
+        },
+        {
+          "form": "the orders",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Non-Importation Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the non-importation act",
+          "count": 1
+        },
+        {
+          "form": "the act prohibiting the acceptance of British licenses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Impressment",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "impressment",
+          "count": 1
+        },
+        {
+          "form": "impressments",
+          "count": 1
+        },
+        {
+          "form": "the practice of impressments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Militia",
       "type": "institution",
-      "mentions": 8
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 5
+        },
+        {
+          "form": "the militia",
+          "count": 3
+        },
+        {
+          "form": "militia laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution (U.S.)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Spirit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the national spirit",
+          "count": 1
+        },
+        {
+          "form": "the spirit and strength of the nation",
+          "count": 1
+        },
+        {
+          "form": "patriotic zeal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maritime Rights",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our commercial rights and our maritime independence",
+          "count": 1
+        },
+        {
+          "form": "maritime frontier",
+          "count": 1
+        },
+        {
+          "form": "maritime rights",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Native American Tribes",
       "type": "institution",
-      "mentions": 9
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "savages",
+          "count": 6
+        },
+        {
+          "form": "the savages",
+          "count": 2
+        },
+        {
+          "form": "hostile tribes of savages",
+          "count": 1
+        },
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "that wretched portion of the human race",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Great Lakes",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Lakes",
+          "count": 1
+        },
+        {
+          "form": "the lake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Independence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "our maritime independence",
+          "count": 1
+        },
+        {
+          "form": "an independent people",
+          "count": 1
+        },
+        {
+          "form": "independent nations",
+          "count": 1
+        },
+        {
+          "form": "the virtuous struggles of our fathers",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -72,217 +72,587 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 18
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 6
+        },
+        {
+          "form": "England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 45
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 22
+        },
+        {
+          "form": "United States",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Webster-Ashburton Treaty",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the treaty",
+          "count": 8
+        },
+        {
+          "form": "the eighth article of the treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Ghent",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Ghent",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 18
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 7
+        },
+        {
+          "form": "Treasury",
+          "count": 3
+        },
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lord Aberdeen",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lord Aberdeen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guizot",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Guizot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "King of the French",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the King of the French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 4
+        },
+        {
+          "form": "the Mexican Republic",
+          "count": 1
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 2
+        },
+        {
+          "form": "that Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Thompson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Thompson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 3
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ecuador",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Republic of Ecuador",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Empire of Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 2
+        },
+        {
+          "form": "the peninsula of Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Oregon Territory",
+          "count": 1
+        },
+        {
+          "form": "The Territory of the United States commonly called the Oregon Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seminole Indians",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Indian tribes inhabiting the peninsula of Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Andrew Jackson",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "General Jackson",
+          "count": 2
+        },
+        {
+          "form": "the war-worn veteran",
+          "count": 1
+        },
+        {
+          "form": "the eminent man who incurred and paid it",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the War Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Bank of Pennsylvania",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States Bank of Pennsylvania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Exchequer",
       "type": "concept",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the exchequer",
+          "count": 10
+        },
+        {
+          "form": "exchequer",
+          "count": 2
+        },
+        {
+          "form": "the exchequer plan",
+          "count": 1
+        },
+        {
+          "form": "exchequer bills",
+          "count": 2
+        },
+        {
+          "form": "the plan of an exchequer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Subtreasury System",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The subtreasury system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African slave trade",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the African slave trade",
+          "count": 1
+        },
+        {
+          "form": "the slave trade",
+          "count": 1
+        },
+        {
+          "form": "the traffic in slaves",
+          "count": 1
+        },
+        {
+          "form": "a trade reprobated by our laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Quintuple Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the \"quintuple treaty\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brig Warrior",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the brig Warrior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 2
+        },
+        {
+          "form": "the Pacific",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "union",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the personal liberty of the citizen",
+          "count": 1
+        },
+        {
+          "form": "free",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Providence",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an overruling Providence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with Mexican Republic of 1839",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the convention with the Mexican Republic of the 11th of April, 1839",
+          "count": 1
+        },
+        {
+          "form": "the convention",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of Congress of June 12, 1840",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of Congress of the 12th of June, 1840",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Santa Fe Texan Expedition",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the late Texan expedition to Santa Fe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Lakes",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Tyler",
       "type": "person",
-      "mentions": 1
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "JOHN TYLER",
+          "count": 1
+        },
+        {
+          "form": "the Executive",
+          "count": 8
+        }
+      ]
     }
   ],
   "keyPassages": [

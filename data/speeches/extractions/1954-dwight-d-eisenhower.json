@@ -80,262 +80,606 @@
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "DWIGHT D. EISENHOWER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress (83rd)",
       "type": "institution",
-      "mentions": 25
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 15
+        },
+        {
+          "form": "the Eighty-third Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist Party",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Communist Party",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "region",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Republic of Korea",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Korea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indochina",
       "type": "region",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Indo-china",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "West Germany",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "West Germany",
+          "count": 1
+        },
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North Atlantic Treaty Organization (NATO)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the North Atlantic Treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Defense Community",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the European Defense Community",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        },
+        {
+          "form": "United Nations General Assembly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iron Curtain",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the iron curtain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Communist China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nationalist Government of China",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Nationalist Government of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Chiefs of Staff",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Joint Chiefs of Staff",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Security Council",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Security Council",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodity Credit Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Commodity Credit Corporation",
+          "count": 1
+        },
+        {
+          "form": "the Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Health, Education, and Welfare",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cabinet Department of Health, Education, and Welfare",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Defense",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of Defense",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Veterans Administration",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Veterans Administration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Attorney General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Committee on Ways and Means",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Committee on Ways and Means of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Security Training Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Security Training Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Office of Defense Mobilization",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Office of Defense Mobilization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Commission on Foreign Economic Policy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Joint Commission on Foreign Economic Policy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on Intergovernmental Relations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commission on Intergovernmental Relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Old-Age and Survivors Insurance",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Old-Age and Survivors Insurance system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Labor Management Relations Act of 1947",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Labor Management Relations Act of 3947",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Renegotiation Act of 1951",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Renegotiation Act of 1951",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Housing Act of 1949",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Housing Act of 1949",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hospital Survey and Construction Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the present Hospital Survey and Construction Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mutual Security Pact with Republic of Korea",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a mutual security pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence Seaway",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the St. Lawrence Seaway",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Okinawa",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Okinawa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Canada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Canada",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Western Europe",
       "type": "region",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Western Europe",
+          "count": 2
+        },
+        {
+          "form": "Western Europe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Middle East",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Middle East",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South Asia",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "South Asia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Air Force",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Air Force",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World Communist conspiracy",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the world Communist conspiracy",
+          "count": 1
+        },
+        {
+          "form": "the Communist conspiracy",
+          "count": 1
+        },
+        {
+          "form": "the Communist threat",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the free world",
       "type": "concept",
-      "mentions": 7
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the free world",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Associated States",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Associated States",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Highway System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interstate Highway System",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

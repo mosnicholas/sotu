@@ -48,127 +48,361 @@
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "British",
+          "count": 4
+        },
+        {
+          "form": "that nation",
+          "count": 1
+        },
+        {
+          "form": "the two nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Chesapeake",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Chesapeake",
+          "count": 2
+        },
+        {
+          "form": "the frigate Chesapeake",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Aaron Burr",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Aaron Burr",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "her",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the Legislature",
+          "count": 3
+        },
+        {
+          "form": "the supreme council of the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "British Admiral",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a British admiral",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 1
+        },
+        {
+          "form": "a regular army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Militia",
       "type": "institution",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "militia",
+          "count": 4
+        },
+        {
+          "form": "the militia",
+          "count": 1
+        },
+        {
+          "form": "the ordinary militia",
+          "count": 1
+        },
+        {
+          "form": "quotas of militia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Circuit Court of Virginia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the circuit court of Virginia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the several states on the coast of Barbary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "London",
       "type": "city",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "London",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Constitution of the United States",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Funded Debt",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "funded debt",
+          "count": 2
+        },
+        {
+          "form": "the funded debt",
+          "count": 1
+        },
+        {
+          "form": "debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutral Rights",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "neutral and national rights",
+          "count": 1
+        },
+        {
+          "form": "maritime rights",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law of Nations",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "principles of public law",
+          "count": 1
+        },
+        {
+          "form": "this new law of the ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republican Principles",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our principles",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "French Decree of November 21, 1806",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the decree of the French Government of 1806 November 21",
+          "count": 1
+        },
+        {
+          "form": "this decree",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gun Boats",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "gun boats",
+          "count": 1
+        },
+        {
+          "form": "The gun boats",
+          "count": 1
+        },
+        {
+          "form": "our gun boats",
+          "count": 1
+        },
+        {
+          "form": "these vessels",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northwestern Indian Tribes",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "our Indian neighbors in the northwestern quarter",
+          "count": 1
+        },
+        {
+          "form": "the tribes",
+          "count": 2
+        },
+        {
+          "form": "the tribes in our vicinity",
+          "count": 1
+        },
+        {
+          "form": "those more remote",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Southwestern Indian Tribes",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The great tribes on our southwestern quarter",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treason",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "treason",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

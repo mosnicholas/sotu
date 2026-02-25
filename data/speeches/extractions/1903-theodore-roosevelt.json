@@ -80,372 +80,971 @@
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "Department of Commerce and Labor",
+          "count": 7
+        },
+        {
+          "form": "the Department",
+          "count": 5
+        },
+        {
+          "form": "new Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Bureau of Corporations",
+          "count": 3
+        },
+        {
+          "form": "this Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 38
+      "mentions": 55,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 28
+        },
+        {
+          "form": "the Congress",
+          "count": 27
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Republic of Colombia",
       "type": "nation",
-      "mentions": 22
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 13
+        },
+        {
+          "form": "Republic of Colombia",
+          "count": 3
+        },
+        {
+          "form": "Colombia's",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Republic of Panama",
       "type": "nation",
-      "mentions": 18
+      "mentions": 33,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 28
+        },
+        {
+          "form": "Republic of Panama",
+          "count": 3
+        },
+        {
+          "form": "new Republic",
+          "count": 1
+        },
+        {
+          "form": "New Republic of Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 12
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 7
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "Imperial Government of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "Germans",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 3
+        },
+        {
+          "form": "Republic of Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey (Ottoman Empire)",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkish Government",
+          "count": 1
+        },
+        {
+          "form": "the Sultan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Costa Rica",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Costa Rica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Permanent Court of Arbitration at The Hague",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Permanent Court of Arbitration at The Hague",
+          "count": 1
+        },
+        {
+          "form": "Hague Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Tribunal",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hague Tribunal",
+          "count": 2
+        },
+        {
+          "form": "that high court of international justice and international peace",
+          "count": 1
+        },
+        {
+          "form": "that august tribunal of peace",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interparliamentary Union for International Arbitration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Interparliamentary Union for International Arbitration",
+          "count": 1
+        },
+        {
+          "form": "this Interparliamentary Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "General Land Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Forestry",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bureau of Forestry",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Reclamation Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Reclamation Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Civil Service Commission",
+          "count": 1
+        },
+        {
+          "form": "United States Civil Service Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Pension Bureau",
+          "count": 1
+        },
+        {
+          "form": "the Bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Supreme Court of the United States",
+          "count": 1
+        },
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Elihu Root",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Elihu Root",
+          "count": 1
+        },
+        {
+          "form": "Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Cabot Lodge",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Henry Cabot Lodge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Turner",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "George Turner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lord Alverstone",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Lord Alverstone",
+          "count": 2
+        },
+        {
+          "form": "Right Honourable Lord Alverstone",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gifford Pinchot",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gifford Pinchot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Pershing",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Captain Pershing",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President McKinley",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President McKinley",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "President Monroe",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary Cass",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary Cuss",
+          "count": 1
+        },
+        {
+          "form": "Secretaries Cass and Seward",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary Seward",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Seward",
+          "count": 1
+        },
+        {
+          "form": "Secretaries Cass and Seward",
+          "count": 1
+        },
+        {
+          "form": "Secretary Seward",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney-General Speed",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Attorney-General Speed",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Fish",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Fish",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Bayard",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Bayard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Everett",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Everett",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "W. A. Richards",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "W. A. Richards",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "F. H. Newell",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "F. H. Newell",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Monroe Doctrine",
+          "count": 1
+        },
+        {
+          "form": "that famous principle of American foreign policy now known as the \"Monroe Doctrine\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1846 with New Granada",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "treaty of 1846",
+          "count": 2
+        },
+        {
+          "form": "treaty with New Granada",
+          "count": 1
+        },
+        {
+          "form": "this treaty of 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hay-Herran Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hay-Herran treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal Treaty (1903 with Panama)",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty providing for the building of the canal across the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "This treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Anti-trust law",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Federal anti-trust law",
+          "count": 1
+        },
+        {
+          "form": "antitrust law",
+          "count": 1
+        },
+        {
+          "form": "anti-trust law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska Boundary Convention (1903)",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "convention between the United States and Great Britain was signed, January 24, 1903",
+          "count": 1
+        },
+        {
+          "form": "the Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "reclamation law",
+          "count": 1
+        },
+        {
+          "form": "national irrigation law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ocean Mail Act of 1891",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ocean mail act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safety Appliance Law",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "safety-appliance law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of 1825 between Great Britain and Russia",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "treaty of 1825 between Great Britain and Russia",
+          "count": 1
+        },
+        {
+          "form": "treaty of 1867",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "The Square Deal (implied)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "deal squarely",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Obedience to Law",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Obedience to the law",
+          "count": 1
+        },
+        {
+          "form": "obedience to law",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "International Arbitration",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "international arbitration",
+          "count": 2
+        },
+        {
+          "form": "principle of international arbitration",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Isthmus of Panama",
       "type": "region",
-      "mentions": 20
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "Isthmus of Panama",
+          "count": 9
+        },
+        {
+          "form": "the Isthmus",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "Philippines",
       "type": "region",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Philippines",
+          "count": 2
+        },
+        {
+          "form": "the islands",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "National Guard",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "New Panama Canal Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "New Panama Canal Company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Railway",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Panama Railway",
+          "count": 1
+        },
+        {
+          "form": "Panama Railroad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Louisiana Purchase Exposition",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana Purchase Exposition",
+          "count": 1
+        },
+        {
+          "form": "This Exposition",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

@@ -104,327 +104,821 @@
     {
       "name": "Herbert Hoover",
       "type": "person",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "HERBERT HOOVER",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 2
+        },
+        {
+          "form": "President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 42
+      "mentions": 43,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 23
+        },
+        {
+          "form": "the Congress",
+          "count": 15
+        },
+        {
+          "form": "Senate and House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Kellogg-Briand Pact",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Kellogg-Briand pact",
+          "count": 1
+        },
+        {
+          "form": "Kellogg pact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Court of International Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Court of International Justice",
+          "count": 1
+        },
+        {
+          "form": "the court",
+          "count": 3
+        },
+        {
+          "form": "International Court",
+          "count": 1
+        },
+        {
+          "form": "the International Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "League of Nations",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "League of Nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "Mexican Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chile",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Guatemala",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Guatemala",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Honduras",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Honduras",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "the German Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        },
+        {
+          "form": "Government of Austria",
+          "count": 2
+        },
+        {
+          "form": "that government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Greece",
       "type": "nation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Greece",
+          "count": 1
+        },
+        {
+          "form": "Government of Greece",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Armenia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Armenia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Federal reserve system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Farm Board",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Federal Farm Board",
+          "count": 3
+        },
+        {
+          "form": "the board",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tariff Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tariff Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "State Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "State Department",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Department of Justice",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Interior",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Shipping Board",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Federal Power Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Federal Power Commission",
+          "count": 3
+        },
+        {
+          "form": "the commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Radio Commission",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Radio Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prohibition Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prohibition Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Commission on Law Observance and Enforcement",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "National Commission on Law Observance and Enforcement",
+          "count": 1
+        },
+        {
+          "form": "Law Enforcement Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Public Health Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "United States Public Health Service",
+          "count": 2
+        },
+        {
+          "form": "public health service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Children's Bureau",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Children's Bureau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Veterans' Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Veterans' Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pension Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Home for Volunteer Soldiers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Home for Volunteer Soldiers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Guard",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "National Guard",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Coast Guard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Coast Guard",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Reclamation Service",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Fine Arts Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Fine Arts Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mixed Claims Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mixed Claims Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farm Marketing Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "farm marketing act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sheppard-Towner Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Sheppard-Towner Act",
+          "count": 1
+        },
+        {
+          "form": "Sheppard Towner Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Merchant Marine Act of 1928",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "merchant marine act of 1928",
+          "count": 1
+        },
+        {
+          "form": "act of 1928",
+          "count": 1
+        },
+        {
+          "form": "the act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Arms Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Washington arms treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Transportation Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "transportation act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eighteenth Amendment",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "eighteenth amendment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tacna-Arica Dispute",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tacna-Arica",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Voluntary Cooperation",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "voluntary measures of cooperation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Local and Individual Responsibility",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "local and individual responsibility",
+          "count": 2
+        },
+        {
+          "form": "local responsibility",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "American Prosperity",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "prosperity",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Stock Market Crash of 1929",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "stock crash",
+          "count": 1
+        },
+        {
+          "form": "the inevitable crash",
+          "count": 1
+        },
+        {
+          "form": "wave of uncontrolled speculation in securities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rule of Law",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "rule of law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Flexible Tariff",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "flexible tariff",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscle Shoals",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Muscle Shoals",
+          "count": 1
+        },
+        {
+          "form": "these plants",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Boulder Dam",
       "type": "region",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Boulder Dam",
+          "count": 1
+        },
+        {
+          "form": "this project",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commission on Conservation of the Public Domain",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commission on Conservation of the Public Domain",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

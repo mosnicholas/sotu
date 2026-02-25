@@ -76,312 +76,1052 @@
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 47
+      "mentions": 51,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 44
+        },
+        {
+          "form": "the State of Texas",
+          "count": 3
+        },
+        {
+          "form": "Texan territory",
+          "count": 2
+        },
+        {
+          "form": "Texan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 52
+      "mentions": 66,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 38
+        },
+        {
+          "form": "Mexican",
+          "count": 17
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 10
+        },
+        {
+          "form": "Mexican authorities",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 22
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 10
+        },
+        {
+          "form": "British",
+          "count": 14
+        },
+        {
+          "form": "the British Government",
+          "count": 2
+        },
+        {
+          "form": "the British plenipotentiary",
+          "count": 4
+        },
+        {
+          "form": "British Parliament",
+          "count": 1
+        },
+        {
+          "form": "British Crown",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 28
+      "mentions": 23,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 17
+        },
+        {
+          "form": "the Oregon Territory",
+          "count": 5
+        },
+        {
+          "form": "Oregon Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States",
       "type": "nation",
-      "mentions": 85
+      "mentions": 115,
+      "referredAs": [
+        {
+          "form": "the United States",
+          "count": 68
+        },
+        {
+          "form": "United States",
+          "count": 10
+        },
+        {
+          "form": "American",
+          "count": 14
+        },
+        {
+          "form": "our country",
+          "count": 7
+        },
+        {
+          "form": "our Government",
+          "count": 4
+        },
+        {
+          "form": "this Government",
+          "count": 6
+        },
+        {
+          "form": "the Government of the United States",
+          "count": 3
+        },
+        {
+          "form": "the Government",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 55
+      "mentions": 56,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 54
+        },
+        {
+          "form": "the Congress",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "James K. Polk",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES K. POLK",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Andrew Jackson",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Andrew Jackson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Monroe",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Monroe",
+          "count": 2
+        },
+        {
+          "form": "Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Quincy Adams",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Adams",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Madison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Story",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Justice Story",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Captain Fremont",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brevet Captain Fremont",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Biddle",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Biddle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 2
+        },
+        {
+          "form": "French",
+          "count": 2
+        },
+        {
+          "form": "the country which had been our ancient ally",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        },
+        {
+          "form": "Prussian",
+          "count": 2
+        },
+        {
+          "form": "the Prussian Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 5
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "Spanish",
+          "count": 7
+        },
+        {
+          "form": "the Spanish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 3
+        },
+        {
+          "form": "Dutch",
+          "count": 1
+        },
+        {
+          "form": "the King of the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Portugal",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Portugal",
+          "count": 2
+        },
+        {
+          "form": "Portuguese",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "the Emperor of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "South America",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "South America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the principle avowed by Mr. Monroe",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Joint Resolution for Annexing Texas",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the joint resolution of Congress \"for annexing Texas to the United States\"",
+          "count": 1
+        },
+        {
+          "form": "the joint resolution passed by Congress \"for the annexation of Texas to the United States\"",
+          "count": 1
+        },
+        {
+          "form": "the joint resolution",
+          "count": 3
+        },
+        {
+          "form": "terms of annexation",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1842",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the tariff act of the 30th of August, 1842",
+          "count": 2
+        },
+        {
+          "form": "the tariff act of 1842",
+          "count": 1
+        },
+        {
+          "form": "the act of 1842",
+          "count": 2
+        },
+        {
+          "form": "the act of the 13th of July, 1832",
+          "count": 2
+        },
+        {
+          "form": "the act of the 14th of July, 1832",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1818",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the convention of the 20th of October of that year",
+          "count": 1
+        },
+        {
+          "form": "the convention of 1818",
+          "count": 2
+        },
+        {
+          "form": "the convention of the 20th of October, 1818",
+          "count": 2
+        },
+        {
+          "form": "conventions of 1818 and 1827",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1827",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the convention of August 6, 1827",
+          "count": 1
+        },
+        {
+          "form": "the convention of 1827",
+          "count": 2
+        },
+        {
+          "form": "the convention of the 6th of August, 1827",
+          "count": 2
+        },
+        {
+          "form": "conventions of 1818 and 1827",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Indemnity with Mexico (1839)",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a treaty of indemnity",
+          "count": 1
+        },
+        {
+          "form": "the convention of the 11th of April, 1839",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty with Mexico (1843)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a new treaty",
+          "count": 1
+        },
+        {
+          "form": "a treaty providing for their examination and settlement by a joint commission",
+          "count": 1
+        },
+        {
+          "form": "concluded and signed at Mexico on the 20th day of November, 1843",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Treasury",
       "type": "concept",
-      "mentions": 8
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "a constitutional treasury",
+          "count": 3
+        },
+        {
+          "form": "the constitutional treasury",
+          "count": 1
+        },
+        {
+          "form": "the Treasury of the Constitution",
+          "count": 1
+        },
+        {
+          "form": "a public treasury",
+          "count": 2
+        },
+        {
+          "form": "the public Treasury",
+          "count": 3
+        },
+        {
+          "form": "the Treasury",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Bank of the United States",
       "type": "institution",
-      "mentions": 2
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the late Bank of the United States",
+          "count": 1
+        },
+        {
+          "form": "banks",
+          "count": 6
+        },
+        {
+          "form": "State banks",
+          "count": 3
+        },
+        {
+          "form": "banking corporations",
+          "count": 2
+        },
+        {
+          "form": "banking institutions",
+          "count": 1
+        },
+        {
+          "form": "deposit banks",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "State Department",
       "type": "institution",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the State Department",
+          "count": 3
+        },
+        {
+          "form": "the Secretary of State",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "War Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the War Department",
+          "count": 2
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Patent Office",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Patent Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Attorney General",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Attorney-General",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Post Office Department",
       "type": "institution",
-      "mentions": 4
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        },
+        {
+          "form": "this Department",
+          "count": 3
+        },
+        {
+          "form": "the Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hudson's Bay Company",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Hudsons Bay Company",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Corps of Topographical Engineers",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Corps of Topographical Engineers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "First Regiment of Dragoons",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the First Regiment of Dragoons",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Self-Government",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 3
+        },
+        {
+          "form": "the American principle of self-government",
+          "count": 1
+        },
+        {
+          "form": "that system of self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Popular Sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "popular liberty",
+          "count": 1
+        },
+        {
+          "form": "the people of this continent alone have the right to decide their own destiny",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Balance of Power",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "balance of power",
+          "count": 2
+        },
+        {
+          "form": "\"balance of power\"",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 5
+        },
+        {
+          "form": "our Union",
+          "count": 3
+        },
+        {
+          "form": "our Confederacy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Free Institutions",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "our free institutions",
+          "count": 3
+        },
+        {
+          "form": "free institutions",
+          "count": 1
+        },
+        {
+          "form": "republican institutions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Debt",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the public debt",
+          "count": 4
+        },
+        {
+          "form": "our whole national debt",
+          "count": 1
+        },
+        {
+          "form": "the existing debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ad Valorem Duties",
       "type": "concept",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "ad valorem duties",
+          "count": 2
+        },
+        {
+          "form": "ad valorem",
+          "count": 2
+        },
+        {
+          "form": "the ad valorem principle",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Preemption Rights",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "preemptions",
+          "count": 1
+        },
+        {
+          "form": "preemption",
+          "count": 2
+        },
+        {
+          "form": "the preemption principle",
+          "count": 1
+        },
+        {
+          "form": "the existing preemption laws",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "North American Continent",
       "type": "region",
-      "mentions": 7
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the North American continent",
+          "count": 3
+        },
+        {
+          "form": "this continent",
+          "count": 5
+        },
+        {
+          "form": "North America",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Cherokee Nation",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Cherokees",
+          "count": 1
+        },
+        {
+          "form": "the nation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 9
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 6
+        },
+        {
+          "form": "the Stony Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Columbia River",
       "type": "body-of-water",
-      "mentions": 7
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Columbia River",
+          "count": 4
+        },
+        {
+          "form": "the Columbia",
+          "count": 4
+        },
+        {
+          "form": "that river",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 5
+        },
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Gulf of Mexico",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Gulf of Mexico",
+          "count": 3
+        },
+        {
+          "form": "the Gulf",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Vancouver Island (Quadra and Vancouvers Island)",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Quadra and Vancouvers Island",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Republic of Texas",
       "type": "nation",
-      "mentions": 10
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Republic of Texas",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Louisiana",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Louisiana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Province of Upper Canada",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Province of Upper Canada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussian Ship Borussia",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Prussian ship Borussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Forty-Ninth Parallel",
       "type": "concept",
-      "mentions": 7
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the parallel of the forty-ninth degree of north latitude",
+          "count": 1
+        },
+        {
+          "form": "the forty-ninth parallel of north latitude",
+          "count": 1
+        },
+        {
+          "form": "the parallel of 49°",
+          "count": 3
+        },
+        {
+          "form": "latitude 49°",
+          "count": 1
+        },
+        {
+          "form": "49°",
+          "count": 1
+        },
+        {
+          "form": "the forty-ninth degree",
+          "count": 1
+        },
+        {
+          "form": "the parallel of the forty-ninth degree",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

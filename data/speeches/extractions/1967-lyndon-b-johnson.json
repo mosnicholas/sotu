@@ -76,292 +76,736 @@
     {
       "name": "Lyndon B. Johnson",
       "type": "person",
-      "mentions": 0
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "President",
+          "count": 4
+        },
+        {
+          "form": "a President's power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John Fogarty",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Fogarty",
+          "count": 1
+        },
+        {
+          "form": "the distinguished Representative from Rhode Island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Abraham Lincoln",
       "type": "person",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Abraham Lincoln",
+          "count": 1
+        },
+        {
+          "form": "Abraham Lincoln",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Harry S. Truman",
       "type": "person",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Harry S. Truman",
+          "count": 1
+        },
+        {
+          "form": "President Truman",
+          "count": 1
+        },
+        {
+          "form": "a great American President",
+          "count": 1
+        },
+        {
+          "form": "that great President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the great Thomas Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Henry Cabot Lodge",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Henry Cabot Lodge",
+          "count": 1
+        },
+        {
+          "form": "the very distinguished and able Ambassador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Westmoreland",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "General Westmoreland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Justice Brandeis",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Justice Brandeis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Kennedy",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Kennedy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Eugene Black",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Eugene Black",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 22
+      "mentions": 26,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 17
+        },
+        {
+          "form": "Congress",
+          "count": 5
+        },
+        {
+          "form": "this Congress",
+          "count": 3
+        },
+        {
+          "form": "distinguished Members of the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "88th Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The 88th",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "89th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the 89th Congresses",
+          "count": 1
+        },
+        {
+          "form": "The 89th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "90th Congress",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the 90th Congress",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Vietnam War",
       "type": "concept",
-      "mentions": 18
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the war in Vietnam",
+          "count": 2
+        },
+        {
+          "form": "a very costly war",
+          "count": 1
+        },
+        {
+          "form": "a limited war in Vietnam",
+          "count": 1
+        },
+        {
+          "form": "the conflict",
+          "count": 2
+        },
+        {
+          "form": "the war",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Vietnam",
       "type": "nation",
-      "mentions": 16
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "Vietnam",
+          "count": 11
+        }
+      ]
     },
     {
       "name": "South Vietnam",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "South Vietnam",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "North Vietnam",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "North Vietnam",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Soviet Union",
       "type": "nation",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Soviet Union",
+          "count": 6
+        },
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China (Mainland China)",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mainland China",
+          "count": 1
+        },
+        {
+          "form": "China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Korea",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Korea",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "War on Poverty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a declaration of war on poverty",
+          "count": 1
+        },
+        {
+          "form": "that war",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Society",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "this Great Society",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "SEATO Treaty",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the SEATO Treaty",
+          "count": 1
+        },
+        {
+          "form": "this treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Head Start",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Head Start",
+          "count": 3
+        },
+        {
+          "form": "the Head Start program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neighborhood Youth Corps",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Neighborhood Youth Corps",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Model Cities program",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the landmark Model Cities program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safe Streets and Crime Control Act of 1967",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Safe Streets and Crime Control Act of 1967",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Law Enforcement Assistance Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Law Enforcement Assistance Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Crime Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the National Crime Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Commission on Selective Service",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The National Commission on Selective Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Federal Reserve System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Home Loan Bank Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Federal Home Loan Bank Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Export-Import Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Export-Import Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Asian Development Bank",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the billion dollar Asian Development Bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United Nations",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the United Nations",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alliance for Progress",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Alliance for Progress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Department of Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Business and Labor",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a Department of Business and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Selective Service System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Selective Service System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Communist forces",
       "type": "concept",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Communists",
+          "count": 2
+        },
+        {
+          "form": "the Communist enemy",
+          "count": 1
+        },
+        {
+          "form": "the Communist army of North Korea",
+          "count": 1
+        },
+        {
+          "form": "our adversary",
+          "count": 1
+        },
+        {
+          "form": "the enemy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Freedom",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "freedom",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "American Indians",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the American Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Migratory farm workers",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the migratory farm workers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Poland",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Poland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hungary",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Hungary",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bulgaria",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Bulgaria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Czechoslovakia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Czechoslovakia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Romania",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Romania",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yugoslavia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Yugoslavia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "India",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "India",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pakistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Pakistan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East-West Trade Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "an East-West trade bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Consular Convention with the Soviet Union",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our consular convention with the Soviet Union",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

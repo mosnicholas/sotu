@@ -96,377 +96,1011 @@
     {
       "name": "Kevin McCarthy",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Kevin McCarthy",
+          "count": 1
+        },
+        {
+          "form": "the new Speaker of the House",
+          "count": 1
+        },
+        {
+          "form": "Speaker",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hakeem Jeffries",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Hakeem Jeffries",
+          "count": 1
+        },
+        {
+          "form": "the new leader of the House Democrats",
+          "count": 1
+        },
+        {
+          "form": "the first African American minority leader in history",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mitch McConnell",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mitch McConnell",
+          "count": 1
+        },
+        {
+          "form": "the longest serving leader in the history of the United States Senate",
+          "count": 1
+        },
+        {
+          "form": "Mitch",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chuck Schumer",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Chuck Schumer",
+          "count": 1
+        },
+        {
+          "form": "Mr. Leader",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nancy Pelosi",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Nancy Pelosi",
+          "count": 1
+        },
+        {
+          "form": "the greatest Speaker in the history of the House of Representatives",
+          "count": 1
+        },
+        {
+          "form": "the then-Speaker of the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Kamala Harris",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Madam Vice President",
+          "count": 2
+        },
+        {
+          "form": "The Vice President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jill Biden",
       "type": "person",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Jill",
+          "count": 2
+        },
+        {
+          "form": "our First Lady",
+          "count": 1
+        },
+        {
+          "form": "my wife",
+          "count": 2
+        },
+        {
+          "form": "Jilly",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vladimir Putin",
       "type": "person",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Putin",
+          "count": 3
+        },
+        {
+          "form": "Vladimir Putin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Xi Jinping",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Xi",
+          "count": 1
+        },
+        {
+          "form": "Xi Jinping",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paul Pelosi",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Paul Pelosi",
+          "count": 1
+        },
+        {
+          "form": "Paul",
+          "count": 1
+        },
+        {
+          "form": "my friend",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tyre Nichols",
       "type": "person",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Tyre Nichols",
+          "count": 1
+        },
+        {
+          "form": "Tyre",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Brandon Tsay",
       "type": "person",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Brandon Tsay",
+          "count": 1
+        },
+        {
+          "form": "Brandon",
+          "count": 2
+        },
+        {
+          "form": "a 26-year-old hero",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Saria",
       "type": "person",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Saria",
+          "count": 4
+        },
+        {
+          "form": "a young woman named Saria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Courtney",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Courtney",
+          "count": 1
+        },
+        {
+          "form": "his courageous daughter Courtney",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Doug (from Newton, NH)",
       "type": "person",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Doug",
+          "count": 2
+        },
+        {
+          "form": "a father named Doug from Newton, New Hampshire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maurice and Kandice",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Maurice and Kandice",
+          "count": 1
+        },
+        {
+          "form": "an Irishman and a daughter of immigrants from Panama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ava",
       "type": "person",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Ava",
+          "count": 2
+        },
+        {
+          "form": "his little daughter Ava",
+          "count": 1
+        },
+        {
+          "form": "little Ava",
+          "count": 1
+        },
+        {
+          "form": "their baby girl",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Beau Biden",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Beau",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "George W. Bush",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Bush",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barack Obama",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Obama",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Denis McDonough",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Denis McDonough",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marjorie Taylor Greene",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Representative Marjorie Taylor Greene",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dwight D. Eisenhower",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Eisenhower",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oksana Markarova (Ukrainian Ambassador)",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ukrainians' Ambassador to the United States",
+          "count": 1
+        },
+        {
+          "form": "Ambassador",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "118th Congress",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the 118th Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Senate",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the history of the United States Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 2
+        },
+        {
+          "form": "the House",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Veterans Affairs (VA)",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "VA",
+          "count": 2
+        },
+        {
+          "form": "the VA",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicare",
       "type": "institution",
-      "mentions": 18
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "Medicare",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "Social Security",
       "type": "institution",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Social Security",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "NATO",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "NATO",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Big Pharma",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Big Pharma",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Big Tech",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Big Tech",
+          "count": 1
+        },
+        {
+          "form": "big online platforms",
+          "count": 1
+        },
+        {
+          "form": "social media companies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Big Oil",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Big Oil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FedEx",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "FedEx",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Intel",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Intel",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "IBEW (International Brotherhood of Electrical Workers)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "IBEW",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ironworkers Local 44",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Ironworkers Local 44",
+          "count": 1
+        },
+        {
+          "form": "the \"Cowboys in the Sky\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inflation Reduction Act",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Inflation Reduction Act",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "CHIPS and Science Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan CHIPS and Science Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bipartisan Infrastructure Law",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the bipartisan infrastructure law",
+          "count": 2
+        },
+        {
+          "form": "once-in-a-generation infrastructure law",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Affordable Care Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Affordable Care Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Violence Against Women Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Violence Against Women Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Electoral Count Reform Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Electoral Count Reform Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Respect for Marriage Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Respect for Marriage Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Heath Robinson PACT Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Heath Robinson PACT Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "PRO Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the PRO Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Equality Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the bipartisan Equality Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Junk Fee Prevention Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Junk Fee Prevention Act",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "George Floyd Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the George Floyd Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Buy American Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Buy American",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "PEPFAR",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "PEPFAR",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "ARPA-H",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "ARPA-H",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cancer Moonshot",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Cancer Moonshot",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roe v. Wade",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Roe v. Wade",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "January 6th",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "January 6th",
+          "count": 1
+        },
+        {
+          "form": "January the 6th",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Big Lie",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "big lie",
+          "count": 1
+        },
+        {
+          "form": "\"big lie\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 14
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 7
+        },
+        {
+          "form": "our democracy",
+          "count": 3
+        },
+        {
+          "form": "democracies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the state of the Union",
+          "count": 1
+        },
+        {
+          "form": "the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Middle Class",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the middle class",
+          "count": 3
+        },
+        {
+          "form": "America's middle class",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ukraine",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Ukraine",
+          "count": 4
+        },
+        {
+          "form": "your country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China (People's Republic of China)",
       "type": "nation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 4
+        },
+        {
+          "form": "the People's Republic of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Haiti",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Haiti",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Medicaid",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Medicaid",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dreamers (DACA recipients)",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Dreamers",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brent Spence Bridge",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brent Spence Bridge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Highway System",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Eisenhower's Interstate Highway System",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fentanyl",
       "type": "concept",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "fentanyl",
+          "count": 4
+        },
+        {
+          "form": "fentanyl overdose",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "COVID-19",
       "type": "concept",
-      "mentions": 8
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "COVID",
+          "count": 5
+        },
+        {
+          "form": "the pandemic",
+          "count": 4
+        },
+        {
+          "form": "the virus",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Insulin",
       "type": "concept",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "insulin",
+          "count": 5
+        }
+      ]
     }
   ],
   "keyPassages": [

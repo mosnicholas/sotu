@@ -80,312 +80,850 @@
     {
       "name": "James K. Polk",
       "type": "person",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JAMES K. POLK",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 34,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 34
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 28
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 20
+        },
+        {
+          "form": "Mexican Republic",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "California",
       "type": "region",
-      "mentions": 42
+      "mentions": 31,
+      "referredAs": [
+        {
+          "form": "California",
+          "count": 27
+        },
+        {
+          "form": "Upper California",
+          "count": 3
+        },
+        {
+          "form": "the Californias",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Mexico",
       "type": "region",
-      "mentions": 22
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "New Mexico",
+          "count": 13
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 18
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "Oregon",
+          "count": 13
+        },
+        {
+          "form": "Oregon Territory",
+          "count": 1
+        },
+        {
+          "form": "the Oregon Territory",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 16
+      "mentions": 19,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 19
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 14
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "the Constitution",
       "type": "legislation",
-      "mentions": 62
+      "mentions": 41,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 37
+        },
+        {
+          "form": "Constitution",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Missouri Compromise",
       "type": "legislation",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Missouri compromise",
+          "count": 3
+        },
+        {
+          "form": "Missouri compromise line",
+          "count": 2
+        },
+        {
+          "form": "the Missouri compromise line",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Peace with Mexico",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the treaty of peace with Mexico",
+          "count": 2
+        },
+        {
+          "form": "treaty of peace",
+          "count": 1
+        },
+        {
+          "form": "the treaty of peace, friendship, limits, and settlement with the Republic of Mexico",
+          "count": 1
+        },
+        {
+          "form": "the exchange of ratifications of the treaty of peace",
+          "count": 1
+        },
+        {
+          "form": "the ratified treaty of peace with Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tariff Act of 1846",
       "type": "legislation",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the tariff act of 1846",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "American System",
       "type": "concept",
-      "mentions": 12
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "American system",
+          "count": 4
+        },
+        {
+          "form": "the \"American system\"",
+          "count": 2
+        },
+        {
+          "form": "the new system",
+          "count": 3
+        },
+        {
+          "form": "this combined system of measures",
+          "count": 2
+        },
+        {
+          "form": "the system",
+          "count": 9
+        }
+      ]
     },
     {
       "name": "National Bank",
       "type": "institution",
-      "mentions": 18
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "a national bank",
+          "count": 5
+        },
+        {
+          "form": "the bank",
+          "count": 8
+        },
+        {
+          "form": "the national bank",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Manifest Destiny",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "President Washington",
+          "count": 3
+        },
+        {
+          "form": "Washington",
+          "count": 1
+        },
+        {
+          "form": "the first and most illustrious of my predecessors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "James Madison",
       "type": "person",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Mr. Madison",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Alexander Hamilton",
       "type": "person",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "General Hamilton",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Jackson",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Jackson",
+          "count": 1
+        },
+        {
+          "form": "a fearless and patriotic President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Tyler",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "President Tyler",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edmund Randolph",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Randolph",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Supreme Court of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 18
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 19
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 14
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 14
+        },
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bay of San Francisco",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bay of San Francisco",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Orleans",
       "type": "city",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "New Orleans",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the Union",
       "type": "concept",
-      "mentions": 28
+      "mentions": 18,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 15
+        },
+        {
+          "form": "our Union",
+          "count": 1
+        },
+        {
+          "form": "this Union",
+          "count": 1
+        },
+        {
+          "form": "the Federal Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Republic",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the French Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 2
+        },
+        {
+          "form": "the great and enlightened German States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "the Mint of the United States",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "a branch of the Mint of the United States",
+          "count": 2
+        },
+        {
+          "form": "a branch mint of the United States",
+          "count": 1
+        },
+        {
+          "form": "a branch mint",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of the General Land Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Commissioner of the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Constitutional Treasury",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the constitutional treasury",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Menomonies",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Menomonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War of 1812",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the War of 1812",
+          "count": 1
+        },
+        {
+          "form": "the war with Great Britain in 1812",
+          "count": 1
+        },
+        {
+          "form": "the close of the war with Great Britain in 1815",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "New Granada",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Two Sicilies",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Two Sicilies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hanover",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hanover",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oldenburg",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Oldenburg",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mecklenburg-Schwerin",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mecklenburg-Schwerin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Wilmot Proviso",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "slavery",
       "type": "concept",
-      "mentions": 14
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "slavery",
+          "count": 7
+        },
+        {
+          "form": "the subject of slavery",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "liberty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "constitutional liberty",
+          "count": 1
+        },
+        {
+          "form": "free institutions",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "the Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 12
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "the Pacific",
+          "count": 10
+        },
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Rio Grande",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Rio Grande",
+          "count": 2
+        },
+        {
+          "form": "the Rio Bravo del Norte",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Marine Corps",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Marine Corps",
+          "count": 1
+        },
+        {
+          "form": "the Corps",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Act of August 14, 1848 (Oregon Territorial Government)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the act of the 14th of August last",
+          "count": 2
+        },
+        {
+          "form": "the bill to establish \"the Territorial government of Oregon\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vice President",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Vice-President",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Bank of the United States (Second)",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the second bank",
+          "count": 1
+        },
+        {
+          "form": "the bank of 1816",
+          "count": 1
+        },
+        {
+          "form": "the Bank of the United States",
+          "count": 2
+        },
+        {
+          "form": "a similar institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bank of 1791 (First Bank of the United States)",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the bank of 1791",
+          "count": 2
+        },
+        {
+          "form": "a bank had been chartered in 1791",
+          "count": 1
+        },
+        {
+          "form": "the first bank",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Survey",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Superintendent of the Coast Survey",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "popular sovereignty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the principle of noninterference",
+          "count": 2
+        },
+        {
+          "form": "noninterference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Vera Cruz",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Vera Cruz",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Isthmus of Panama",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus",
+          "count": 2
+        }
+      ]
     }
   ],
   "keyPassages": [

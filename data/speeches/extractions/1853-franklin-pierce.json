@@ -84,327 +84,897 @@
     {
       "name": "Franklin Pierce",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "FRANKLIN PIERCE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 11
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 2
+        },
+        {
+          "form": "the last Congress",
+          "count": 2
+        },
+        {
+          "form": "the two Houses",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 8
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 7
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 4
+        },
+        {
+          "form": "Her Catholic Majesty's Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 6
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "region",
-      "mentions": 6
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 3
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 2
+        },
+        {
+          "form": "those colonies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 1
+        },
+        {
+          "form": "that Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 1
+        },
+        {
+          "form": "the Empire of China",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        },
+        {
+          "form": "the Turkish Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Martin Koszta",
       "type": "person",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Koszta",
+          "count": 5
+        },
+        {
+          "form": "Martin Koszta",
+          "count": 1
+        },
+        {
+          "form": "the prisoner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commodore Perry",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commodore Perry",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commander Ingraham",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commander Ingraham",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "William Rufus DeVane King",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Vice-President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Jackson",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President Jackson",
+          "count": 1
+        },
+        {
+          "form": "the President",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Mr. Jefferson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 4
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 3
+        },
+        {
+          "form": "the Secretaries of War",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        },
+        {
+          "form": "the Secretaries of War and Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Interior",
+          "count": 2
+        },
+        {
+          "form": "the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Post-Office Department",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Post-Office Department",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Smithsonian Institution",
+          "count": 1
+        },
+        {
+          "form": "the Institution",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "US Navy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Navy of the United States",
+          "count": 1
+        },
+        {
+          "form": "a navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "US Army",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Army",
+          "count": 2
+        },
+        {
+          "form": "armies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "concept",
-      "mentions": 22
+      "mentions": 15,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 13
+        },
+        {
+          "form": "the compact",
+          "count": 1
+        },
+        {
+          "form": "the great compact",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 14
+      "mentions": 14,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 10
+        },
+        {
+          "form": "the American Union",
+          "count": 2
+        },
+        {
+          "form": "the Confederacy",
+          "count": 1
+        },
+        {
+          "form": "the confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise of 1850",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the year 1850",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1818",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the convention of the 20th of April, 1818",
+          "count": 1
+        },
+        {
+          "form": "the convention of 1818",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention of 1846",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention of the 15th of June, 1846",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treaty of Guadalupe Hidalgo",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the treaty of Guadalupe Hidalgo",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "States' Rights",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the rights of the States",
+          "count": 1
+        },
+        {
+          "form": "the constitutional rights of the States",
+          "count": 1
+        },
+        {
+          "form": "the reserved powers",
+          "count": 1
+        },
+        {
+          "form": "the sovereign rights and dignity of every State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Federal Revenue",
       "type": "concept",
-      "mentions": 6
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Federal revenue",
+          "count": 1
+        },
+        {
+          "form": "the public revenue",
+          "count": 1
+        },
+        {
+          "form": "surplus revenue",
+          "count": 2
+        },
+        {
+          "form": "the revenue",
+          "count": 2
+        },
+        {
+          "form": "the public funds",
+          "count": 1
+        },
+        {
+          "form": "the public treasure",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS St. Louis",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the United States ship of war St. Louis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Nicaragua",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Nicaragua",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Central America",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Central America",
+          "count": 1
+        },
+        {
+          "form": "the States of Central America",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Republic of Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Confederation",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Confederation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Coast Survey",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Coast Survey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Light House Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Light House Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chincha Islands",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chincha Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smyrna",
       "type": "city",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Smyrna",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Constantinople",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Constantinople",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Havana",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Havana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "The Amazon River",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the river Amazon",
+          "count": 1
+        },
+        {
+          "form": "the Amazon",
+          "count": 1
+        },
+        {
+          "form": "this great natural highway for international trade",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Washington",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Territory of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of New Mexico",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Territory of New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Territory of Utah",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Territories of Utah and New Mexico",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rocky Mountains",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Rocky Mountains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the river Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pacific Ocean",
       "type": "body-of-water",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pacific Ocean",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Founders",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the founders",
+          "count": 1
+        },
+        {
+          "form": "our fathers",
+          "count": 2
+        },
+        {
+          "form": "men who knew what independence cost",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Schooner Amistad",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the schooner Amistad",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Emperor of Austria",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Emperor of Austria",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Emperor of Japan",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Emperor of Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Free Navigation",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the free navigation of the river Amazon",
+          "count": 1
+        },
+        {
+          "form": "free navigation of the Amazon",
+          "count": 1
+        },
+        {
+          "form": "the free use of those means which nature has provided for international communication",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Frontier",
       "type": "region",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "frontier relations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Improvements",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "internal improvements",
+          "count": 2
+        },
+        {
+          "form": "the system of internal improvements",
+          "count": 1
+        },
+        {
+          "form": "works of a local character",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Public Domain",
       "type": "concept",
-      "mentions": 5
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the public domain",
+          "count": 3
+        },
+        {
+          "form": "the public lands",
+          "count": 2
+        },
+        {
+          "form": "the territorial domain",
+          "count": 1
+        },
+        {
+          "form": "territory belonging to the United States",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

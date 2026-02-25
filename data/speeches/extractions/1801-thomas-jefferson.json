@@ -72,187 +72,485 @@
     {
       "name": "Thomas Jefferson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "TH. JEFFERSON",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 3
+        },
+        {
+          "form": "the great council of our nation",
+          "count": 1
+        },
+        {
+          "form": "the Legislature",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Tripoli",
       "type": "nation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Tripoli",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Barbary States",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Barbary States",
+          "count": 1
+        },
+        {
+          "form": "the other Barbary States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Lieutenant Sterret",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Sterret",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "USS Enterprise (schooner)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the small schooner Enterprise",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Bey of Tripoli",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Bey",
+          "count": 1
+        },
+        {
+          "form": "that power",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Mediterranean Sea",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Mediterranean",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Gibraltar",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Gibraltar",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Militia",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "a militia",
+          "count": 1
+        },
+        {
+          "form": "the militia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "United States Navy",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 1
+        },
+        {
+          "form": "our squadron",
+          "count": 1
+        },
+        {
+          "form": "a small squadron of frigates",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "United States Army",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 1
+        },
+        {
+          "form": "a standing army",
+          "count": 1
+        },
+        {
+          "form": "regulars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "National Debt",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the national debt",
+          "count": 1
+        },
+        {
+          "form": "the public debts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Neighbors",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Indian neighbors",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Judiciary",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The judiciary system of the United States",
+          "count": 1
+        },
+        {
+          "form": "that portion of it recently erected",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Administration",
       "type": "institution",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Executive Administration",
+          "count": 1
+        },
+        {
+          "form": "Executive discretion",
+          "count": 1
+        },
+        {
+          "form": "Executive authorities",
+          "count": 1
+        },
+        {
+          "form": "Executive will",
+          "count": 1
+        },
+        {
+          "form": "Executive information",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Atlantic Ocean",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Atlantic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General and State Governments",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the General and State Governments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the public lands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Naturalization Laws",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the laws on the subject of naturalization",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Judiciary Act (recently erected portion)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "that portion of it recently erected",
+          "count": 1
+        },
+        {
+          "form": "additional courts and judges",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "74-gun ships",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "74-gun ships",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Revenue (import duties)",
       "type": "concept",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "revenue",
+          "count": 3
+        },
+        {
+          "form": "imposts",
+          "count": 1
+        },
+        {
+          "form": "the remaining sources of revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Taxes (excise, stamps, auctions, licenses, carriages, refined sugars)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "all the internal taxes, comprehending excise, stamps, auctions, licenses, carriages, and refined sugars",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inspectors of Internal Revenue",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The inspectors of internal revenue",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C. (Navy Yard)",
       "type": "city",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this place",
+          "count": 1
+        },
+        {
+          "form": "here",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Self-Government",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "self-government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Neutral Nations",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "neutral nations",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carrying Trade",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our carrying trade",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

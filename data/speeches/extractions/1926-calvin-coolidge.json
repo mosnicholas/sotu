@@ -96,292 +96,694 @@
     {
       "name": "Calvin Coolidge",
       "type": "person",
-      "mentions": 0
+      "mentions": 0,
+      "referredAs": []
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 32,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 18
+        },
+        {
+          "form": "the Congress",
+          "count": 14
+        }
+      ]
     },
     {
       "name": "Department of Commerce",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Department of Commerce",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Department of Agriculture",
       "type": "institution",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Department of Agriculture",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury Department",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Treasury Department",
+          "count": 1
+        },
+        {
+          "form": "the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Federal Reserve System",
       "type": "institution",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Federal reserve system",
+          "count": 3
+        },
+        {
+          "form": "the Federal reserve system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Veterans' Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Veterans' Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "interstate Commerce Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Inland Waterways Corporation",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Inland Waterways Corporation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Farm Loan Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Farm Loan Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Shipping Board",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Shipping Board",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Preparatory Commission for the Disarmament Conference",
       "type": "institution",
-      "mentions": 2
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Preparatory Commission for the Disarmament Conference",
+          "count": 1
+        },
+        {
+          "form": "the commission",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "House Ways and Means Committee",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "House Ways and Means Committee",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Leonard Wood",
       "type": "person",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Maj. Gen. Leonard Wood",
+          "count": 1
+        },
+        {
+          "form": "Governor General",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Silas H. Strawn",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Silas H. Strawn, Esq.",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Carmi A. Thompson",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Col. Carmi A Thompson",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Packers and Stockyards Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "packers and stockyards act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Purnell Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Purnell Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Capper-Volstead Cooperative Marketing Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Capper-Volstead Cooperative Marketing Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cooperative Marketing Act of 1926",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "cooperative marketing act of 1926",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Radio Act of 1912",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the law of 1912",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Maternity and Infancy Legislation",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "maternity and infancy legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington Conference Treaty",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Washington Conference",
+          "count": 2
+        },
+        {
+          "form": "Washington Conference in 1921",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese Customs Tariff Treaty",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the treaty between the nine powers relating to the Chinese customs tariff",
+          "count": 1
+        },
+        {
+          "form": "the Washington treaty",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Liberty Bonds",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Liberty bonds",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prohibition Amendment",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "prohibition amendment",
+          "count": 1
+        },
+        {
+          "form": "prohibition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Protective Tariff",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "protective tariff",
+          "count": 2
+        },
+        {
+          "form": "tariff",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the Philippine Islands",
+          "count": 1
+        },
+        {
+          "form": "the islands",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 3
+        },
+        {
+          "form": "Chinese",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Geneva",
       "type": "city",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Geneva",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Peking",
       "type": "city",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Peking",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "body-of-water",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mississippi River",
+          "count": 1
+        },
+        {
+          "form": "Mississippi system",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Lakes",
       "type": "body-of-water",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Great Lakes",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Colorado River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "lower Colorado River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "St. Lawrence River",
       "type": "body-of-water",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "St. Lawrence River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Muscle Shoals",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Muscle Shoals",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Florida",
       "type": "state",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Florida",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "city",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 3
+        },
+        {
+          "form": "the city of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grand Army of the Republic",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Grand Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Regular Army",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Regular Army",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prosperity",
       "type": "concept",
-      "mentions": 12
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "prosperity",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Economy and Retrenchment",
       "type": "concept",
-      "mentions": 15
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "economy",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "state of the Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "institution",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Individual Liberty",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "liberty",
+          "count": 2
+        },
+        {
+          "form": "independence of the individual",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "War Debt",
       "type": "concept",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "war debt",
+          "count": 3
+        },
+        {
+          "form": "our still stupendous war debt",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "European Corn Borer",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "European corn borer",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "McNary-Haugen type proposals",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "Memorial Bridge",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Memorial Bridge",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Forests",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "national forests",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "West Indies",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "West Indies",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "East Indies",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "East Indies",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

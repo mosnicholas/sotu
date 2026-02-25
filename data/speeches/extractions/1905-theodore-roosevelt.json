@@ -100,397 +100,1026 @@
     {
       "name": "Theodore Roosevelt",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "THEODORE ROOSEVELT",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interstate Commerce Commission",
       "type": "institution",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Interstate Commerce Commission",
+          "count": 7
+        },
+        {
+          "form": "the commission",
+          "count": 6
+        },
+        {
+          "form": "the Interstate Commerce Commission",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 45
+      "mentions": 44,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 22
+        },
+        {
+          "form": "the Congress",
+          "count": 22
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 8
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 5
+        },
+        {
+          "form": "Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Commerce and Labor",
       "type": "institution",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Department of Commerce and Labor",
+          "count": 3
+        },
+        {
+          "form": "Department of Commerce and Labor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of State",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the State Department",
+          "count": 2
+        },
+        {
+          "form": "the Department of State",
+          "count": 2
+        },
+        {
+          "form": "Department of State",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Corporations",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bureau of Corporations",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Civil Service Commission",
       "type": "institution",
-      "mentions": 5
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Civil Service Commission",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Forest Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the National Forest Service",
+          "count": 2
+        },
+        {
+          "form": "the Forest Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Lands Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Public Lands Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Merchant Marine Commission",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Merchant Marine Commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court of the United States",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court of the United States",
+          "count": 1
+        },
+        {
+          "form": "the United States Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "West Point",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "West Point",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Monroe Doctrine",
       "type": "concept",
-      "mentions": 12
+      "mentions": 10,
+      "referredAs": [
+        {
+          "form": "the Monroe Doctrine",
+          "count": 9
+        },
+        {
+          "form": "Monroe Doctrine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Convention",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The Hague Convention",
+          "count": 1
+        },
+        {
+          "form": "the present Hague treaty",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Conference",
       "type": "institution",
-      "mentions": 8
+      "mentions": 11,
+      "referredAs": [
+        {
+          "form": "The Hague conference",
+          "count": 2
+        },
+        {
+          "form": "the conference",
+          "count": 5
+        },
+        {
+          "form": "another Hague conference",
+          "count": 1
+        },
+        {
+          "form": "the second Hague conference",
+          "count": 1
+        },
+        {
+          "form": "a second conference of nations",
+          "count": 1
+        },
+        {
+          "form": "another conference",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hague Tribunal",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Hague tribunal",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Interparliamentary Union",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Interparliamentary Union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Reclamation Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Reclamation act",
+          "count": 2
+        },
+        {
+          "form": "the act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spooner Act",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Spooner act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dingley Bill",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Dingley bill",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Gallinger Bill",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Gallinger bill",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Civil Service Law",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "The civil service law",
+          "count": 2
+        },
+        {
+          "form": "the civil service law",
+          "count": 1
+        },
+        {
+          "form": "this law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sherman Antitrust Act",
       "type": "legislation",
-      "mentions": 0
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the anti-trust legislation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Safety Appliance Law",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the safety appliance law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Panama Canal",
       "type": "concept",
-      "mentions": 9
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Panama Canal",
+          "count": 5
+        },
+        {
+          "form": "the canal",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Santo Domingo",
       "type": "nation",
-      "mentions": 20
+      "mentions": 17,
+      "referredAs": [
+        {
+          "form": "Santo Domingo",
+          "count": 17
+        }
+      ]
     },
     {
       "name": "Philippine Islands",
       "type": "region",
-      "mentions": 18
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "the Philippine Islands",
+          "count": 7
+        },
+        {
+          "form": "the Philippines",
+          "count": 3
+        },
+        {
+          "form": "the islands",
+          "count": 5
+        },
+        {
+          "form": "the Archipelago",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 2
+        },
+        {
+          "form": "the island of Cuba",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Porto Rico",
       "type": "region",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Porto Rico",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Hawaii",
       "type": "region",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Hawaii",
+          "count": 5
+        },
+        {
+          "form": "the Hawaiian Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Alaska",
       "type": "region",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Alaska",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 9
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "China",
+          "count": 6
+        }
+      ]
     },
     {
       "name": "Panama",
       "type": "nation",
-      "mentions": 3
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Panama",
+          "count": 1
+        },
+        {
+          "form": "the Republic of Panama",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus of Panama",
+          "count": 1
+        },
+        {
+          "form": "the Isthmus",
+          "count": 3
+        },
+        {
+          "form": "the Canal Zone",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Frenchman",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germany",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Germany",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "England",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "England",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Edmund Burke",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burke",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President McKinley",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "President McKinley",
+          "count": 1
+        },
+        {
+          "form": "McKinley",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Cleveland",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Cleveland",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "President Harrison",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Harrison",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Ambassador Rosen",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Ambassador Rosen",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Theodore P. Shonts",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Theodore P. Shonts",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Charles E. Magoon",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Charles E. Magoon",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "John F. Stevens",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "John F. Stevens",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Rear Admiral Mordecai T. Endicott",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Rear Admiral Mordecai T. Endicott",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brig. Gen. Peter C. Hains",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brig. Gen. Peter C. Hains",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Col. Oswald H. Ernst",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Col. Oswald H. Ernst",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Benjamin M. Harrod",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Benjamin M. Harrod",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "French Canal Company",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the French Canal Company",
+          "count": 1
+        },
+        {
+          "form": "that company",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Roman Catholic Church",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Roman Catholic Church",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Yosemite Valley",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Yosemite Valley",
+          "count": 1
+        },
+        {
+          "form": "the Yosemite National Park",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Yellowstone National Park",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Yellowstone National Park",
+          "count": 2
+        },
+        {
+          "form": "the Yellowstone Park",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Grand Canyon",
       "type": "region",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Grand Canyon of the Colorado",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Niagara Falls",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Niagara Falls",
+          "count": 2
+        },
+        {
+          "form": "Niagara",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": []
     },
     {
       "name": "American citizenship",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": []
     },
     {
       "name": "free government",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": []
     },
     {
       "name": "self-government",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "National sovereignty",
       "type": "concept",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": []
     },
     {
       "name": "trade unions",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the trade union",
+          "count": 1
+        },
+        {
+          "form": "union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Employers Liability Act",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "an employers' liability law",
+          "count": 1
+        },
+        {
+          "form": "Employers' Liability act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Metlakahtla Indians",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Metlakahtlas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Moros",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Moros",
+          "count": 1
+        },
+        {
+          "form": "the Moro Province",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mississippi River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Mississippi",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Caribbean Sea",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Caribbean Sea",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Life Saving Service",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Life Saving Service",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Pension Bureau",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Pension Bureau",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Copyright Office",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Copyright Office",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "General Land Office",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the General Land Office",
+          "count": 1
+        },
+        {
+          "form": "the Commissioner of the General Land Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 2
+        },
+        {
+          "form": "the City of Washington",
+          "count": 1
+        },
+        {
+          "form": "the city of Washington",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Jamestown Tercentennial Celebration",
       "type": "concept",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the tercentennial celebration at Jamestown",
+          "count": 1
+        },
+        {
+          "form": "this celebration",
+          "count": 2
+        },
+        {
+          "form": "the exposition",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Russo-Japanese War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Russo-Japanese wars",
+          "count": 1
+        },
+        {
+          "form": "the war then waging between Russia and Japan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spanish-American War",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Spanish-American",
+          "count": 1
+        },
+        {
+          "form": "the Spanish war",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

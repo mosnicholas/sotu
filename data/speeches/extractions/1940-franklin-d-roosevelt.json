@@ -60,137 +60,391 @@
     {
       "name": "Franklin D. Roosevelt",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the present President of the United States",
+          "count": 1
+        },
+        {
+          "form": "I",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "United States of America",
       "type": "nation",
-      "mentions": 14
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "the United States of America",
+          "count": 3
+        },
+        {
+          "form": "the United States",
+          "count": 6
+        },
+        {
+          "form": "this nation",
+          "count": 3
+        },
+        {
+          "form": "our nation",
+          "count": 2
+        },
+        {
+          "form": "the nation",
+          "count": 4
+        },
+        {
+          "form": "America",
+          "count": 3
+        },
+        {
+          "form": "our own nation",
+          "count": 2
+        },
+        {
+          "form": "this Government",
+          "count": 1
+        },
+        {
+          "form": "our Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 8
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 6
+        },
+        {
+          "form": "Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Seventy-sixth Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Seventy-sixth Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "House of Representatives",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the House of Representatives",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Europe",
       "type": "region",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Europe",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Trade Agreements Act",
       "type": "legislation",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Trade Agreements Act",
+          "count": 2
+        },
+        {
+          "form": "the Trade Agreements Act",
+          "count": 1
+        },
+        {
+          "form": "our Trade Agreements Act",
+          "count": 1
+        },
+        {
+          "form": "our present trade agreement method",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the first President of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Constitution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Good Neighbor Policy",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the policy of the Good Neighbor",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Twenty-one American Republics",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Twenty-one American Republics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Army",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Army",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "our Treasury",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Democracy",
       "type": "concept",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "democracy",
+          "count": 3
+        },
+        {
+          "form": "democratic Government",
+          "count": 1
+        },
+        {
+          "form": "democratic action",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Dictatorship",
       "type": "concept",
-      "mentions": 6
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "dictatorships",
+          "count": 3
+        },
+        {
+          "form": "dictatorship",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Isolationism",
       "type": "concept",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "isolation",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Unity",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "national unity",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the state of the union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Liberty",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "human liberty",
+          "count": 1
+        },
+        {
+          "form": "independence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peace",
       "type": "concept",
-      "mentions": 12
+      "mentions": 13,
+      "referredAs": [
+        {
+          "form": "peace",
+          "count": 11
+        },
+        {
+          "form": "world peace",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "New Deal",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "our program of social improvement",
+          "count": 1
+        },
+        {
+          "form": "our program of domestic betterment",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Western Hemisphere",
       "type": "region",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "this Hemisphere",
+          "count": 1
+        },
+        {
+          "form": "all the Americas",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Executive Branch",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Executive Branch of the Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "World War I",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the World War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Americanism",
       "type": "concept",
-      "mentions": 1
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Americanism",
+          "count": 1
+        },
+        {
+          "form": "American integrity",
+          "count": 1
+        },
+        {
+          "form": "American citizenship",
+          "count": 1
+        },
+        {
+          "form": "an American way",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

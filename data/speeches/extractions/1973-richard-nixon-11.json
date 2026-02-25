@@ -60,192 +60,500 @@
     {
       "name": "Richard Nixon",
       "type": "person",
-      "mentions": 2
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "RICHARD NIXON",
+          "count": 1
+        },
+        {
+          "form": "This Administration",
+          "count": 2
+        },
+        {
+          "form": "my Administration",
+          "count": 2
+        },
+        {
+          "form": "I",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 12
+      "mentions": 12,
+      "referredAs": [
+        {
+          "form": "the Congress",
+          "count": 10
+        },
+        {
+          "form": "Congress of the United States",
+          "count": 1
+        },
+        {
+          "form": "Congressional",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 5
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Department of Justice",
+          "count": 4
+        },
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "FBI Uniform Crime Index",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the FBI's Uniform Crime Index",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Law Enforcement Assistance Administration (LEAA)",
       "type": "institution",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Law Enforcement Assistance Administration (LEAA)",
+          "count": 1
+        },
+        {
+          "form": "the LEAA",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Special Revenue Sharing",
       "type": "concept",
-      "mentions": 5
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "Special Revenue Sharing",
+          "count": 4
+        },
+        {
+          "form": "revenue sharing",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Criminal Code Reform Act",
       "type": "legislation",
-      "mentions": 4
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Criminal Code Reform Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Commission on Reform of the Federal Criminal Laws",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the National Commission on Reform of the Federal Criminal Laws",
+          "count": 1
+        },
+        {
+          "form": "the Commission",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Furman v. Georgia",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Furman v. Georgia",
+          "count": 1
+        },
+        {
+          "form": "the Furman case",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Supreme Court",
+          "count": 1
+        },
+        {
+          "form": "the Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Heroin Trafficking Act",
       "type": "legislation",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "a new Heroin Trafficking Act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bail Reform Act of 1966",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bail Reform Act of 1966",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Narcotics and Dangerous Drugs",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bureau of Narcotics and Dangerous Drugs",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "Office of Drug Abuse Law Enforcement (DALE)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Office of Drug Abuse Law Enforcement (DALE)",
+          "count": 1
+        },
+        {
+          "form": "DALE",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Special Action Office for Drug Abuse Prevention",
       "type": "institution",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Special Action Office for Drug Abuse Prevention",
+          "count": 3
+        },
+        {
+          "form": "the Special Action Office",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cabinet Committee on International Narcotics Control",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "my Cabinet Committee on International Narcotics Control",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Customs",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Bureau of Customs",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Internal Revenue Service (IRS)",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Internal Revenue Service (IRS)",
+          "count": 1
+        },
+        {
+          "form": "IRS",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treatment Alternatives to Street Crime (TASC)",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Treatment Alternatives to Street Crime (TASC)",
+          "count": 1
+        },
+        {
+          "form": "the TASC program",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Turkey",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Turkey",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the French",
+          "count": 2
+        },
+        {
+          "form": "French",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thailand",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Thailand",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Iran",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Iran",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentina",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Argentine",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazilian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuelan",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prime Minister Erim",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prime Minister Erim",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Washington D.C.",
       "type": "region",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Washington, D.C.",
+          "count": 1
+        },
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "the capital of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "heroin",
       "type": "concept",
-      "mentions": 22
+      "mentions": 22,
+      "referredAs": [
+        {
+          "form": "heroin",
+          "count": 22
+        }
+      ]
     },
     {
       "name": "organized crime",
       "type": "concept",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "organized crime",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "the death penalty",
       "type": "concept",
-      "mentions": 12
+      "mentions": 9,
+      "referredAs": [
+        {
+          "form": "the death penalty",
+          "count": 8
+        },
+        {
+          "form": "a death sentence",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "marijuana",
       "type": "concept",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "marijuana",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "domestic tranquility",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "domestic tranquility",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Saturday night specials",
       "type": "concept",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Saturday night specials",
+          "count": 1
+        },
+        {
+          "form": "cheap handguns commonly known as \"Saturday night specials\"",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "opium",
       "type": "concept",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "opium",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Burma",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Burmese",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Afghanistan",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Afghanistan",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

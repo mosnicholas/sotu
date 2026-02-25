@@ -72,272 +72,668 @@
     {
       "name": "John Tyler",
       "type": "person",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "JOHN TYLER",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress of the United States",
       "type": "institution",
-      "mentions": 25
+      "mentions": 16,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 14
+        },
+        {
+          "form": "the two Houses of Congress",
+          "count": 1
+        },
+        {
+          "form": "the Senate and House of Representatives of the United States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Senate",
       "type": "institution",
-      "mentions": 8
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Senate",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Texas",
       "type": "region",
-      "mentions": 38
+      "mentions": 29,
+      "referredAs": [
+        {
+          "form": "Texas",
+          "count": 27
+        },
+        {
+          "form": "that young Republic",
+          "count": 1
+        },
+        {
+          "form": "that Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 28
+      "mentions": 20,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 20
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 10
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Great Britain",
+          "count": 2
+        },
+        {
+          "form": "Her Britannic Majesty",
+          "count": 1
+        },
+        {
+          "form": "the British Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Oregon Territory",
       "type": "region",
-      "mentions": 4
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Oregon Territory",
+          "count": 2
+        },
+        {
+          "form": "that Territory",
+          "count": 1
+        },
+        {
+          "form": "that country",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of State",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of State",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Treaty of Washington",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the treaty of Washington",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Zollverein",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Zollverein",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Mr. Wheaton",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Wheaton",
+          "count": 1
+        },
+        {
+          "form": "our minister at Berlin",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Belgium",
       "type": "nation",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Belgium",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        },
+        {
+          "form": "that growing Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "New Granada",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The Republic of New Granada",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Venezuela",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Venezuela",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chile",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Peru",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Russia",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Russia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Austria",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Austria",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Netherlands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Netherlands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Prussia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Prussia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Chinese Empire",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chinese Empire",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Germanic States",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Germanic States",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "The Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Secretary of the Navy",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Treasury",
       "type": "institution",
-      "mentions": 12
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the Treasury",
+          "count": 8
+        }
+      ]
     },
     {
       "name": "Battle of San Jacinto",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the battle of San Jacinto",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Major Snively",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Major Snively",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Blackford",
       "type": "person",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Mr. Blackford",
+          "count": 1
+        },
+        {
+          "form": "our charge d'affaires",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mr. Pendleton",
       "type": "person",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mr. Pendleton",
+          "count": 2
+        },
+        {
+          "form": "our late minister to Chili",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Macedonian (ship claim)",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Macedonian",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "District of Columbia",
       "type": "region",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "this District",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 10
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 7
+        }
+      ]
     },
     {
       "name": "The Constitution",
       "type": "legislation",
-      "mentions": 8
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "the Constitution",
+          "count": 5
+        }
+      ]
     },
     {
       "name": "Independent Treasury",
       "type": "institution",
-      "mentions": 2
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "the Independent Treasury",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Sinking Fund",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the sinking fund",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Compromise Tariff (Compromise Law)",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the compromise law",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Act of 1789",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of 1789",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Resolution of 1816",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the resolution of 1816",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Convention with Mexico of November 20, 1843",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention concluded between the United States and Mexico on the 20th of November, 1843",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Peru Convention of March 17, 1841",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the convention with the Republic of Peru of the 17th March, 1841",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "African Squadron",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the squadron on the coast of Africa",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Slave Trade",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the slave trade",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Manifest Destiny",
       "type": "concept",
-      "mentions": 1
+      "mentions": 0,
+      "referredAs": [
+        {
+          "form": "Manifest Destiny",
+          "count": 0
+        }
+      ]
     },
     {
       "name": "Federalism and State Sovereignty",
       "type": "concept",
-      "mentions": 6
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "a political confederation",
+          "count": 1
+        },
+        {
+          "form": "a Confederacy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Right of Suffrage",
       "type": "concept",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "The great and inestimable right of suffrage",
+          "count": 1
+        },
+        {
+          "form": "The right of suffrage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian Tribes",
       "type": "concept",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Indian tribes",
+          "count": 1
+        },
+        {
+          "form": "the tribes",
+          "count": 1
+        },
+        {
+          "form": "Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Boston Navy Yard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Boston",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Memphis Navy Yard",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the navy-yard at Memphis",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red River",
       "type": "region",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Red River",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Presidential Veto",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the qualified veto",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [

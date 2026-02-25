@@ -68,302 +68,838 @@
     {
       "name": "Rutherford B. Hayes",
       "type": "person",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "R. B. HAYES",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Congress",
       "type": "institution",
-      "mentions": 28
+      "mentions": 25,
+      "referredAs": [
+        {
+          "form": "Congress",
+          "count": 24
+        },
+        {
+          "form": "the Congress",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Department of Justice",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Department of Justice",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Attorney-General",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Attorney-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Treasury",
       "type": "institution",
-      "mentions": 4
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Treasury",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Secretary of War",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of War",
+          "count": 1
+        },
+        {
+          "form": "the Secretary of War",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Navy",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Secretary of the Navy",
+          "count": 1
+        },
+        {
+          "form": "the Secretary",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Secretary of the Interior",
       "type": "institution",
-      "mentions": 7
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "Secretary of the Interior",
+          "count": 6
+        },
+        {
+          "form": "the Secretary of the Interior",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postmaster-General",
       "type": "institution",
-      "mentions": 3
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Postmaster-General",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioner of Indian Affairs",
       "type": "institution",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Commissioner of Indian Affairs",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Commissioner of Agriculture",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commissioner of Agriculture",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bureau of Education",
       "type": "institution",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Commissioner of the Bureau of Education",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Supreme Court",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Supreme Court",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Smithsonian Institution",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Smithsonian Institution",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Museum",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "National Museum",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Library of Congress",
       "type": "institution",
-      "mentions": 1
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "this library",
+          "count": 1
+        },
+        {
+          "form": "this invaluable collection of books, manuscripts, and illustrative art",
+          "count": 1
+        },
+        {
+          "form": "the great library",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hampton Normal Agricultural Institute",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Hampton Normal Agricultural Institute",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Hot Springs Commission",
       "type": "institution",
-      "mentions": 3
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Hot Springs Commission",
+          "count": 1
+        },
+        {
+          "form": "the late commissioners",
+          "count": 2
+        },
+        {
+          "form": "the commission",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Thirteenth Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "thirteenth",
+          "count": 1
+        },
+        {
+          "form": "The three constitutional amendments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fourteenth Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "fourteenth",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Fifteenth Amendment",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "fifteenth amendments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "National Quarantine Act of April 29, 1878",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The national quarantine act approved April 29, 1878",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bland-Allison Act (silver coinage act, February 28, 1878)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act passed February 28, 1878",
+          "count": 1
+        },
+        {
+          "form": "the act of February 28, 1878",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Enforcement Act of May 31, 1870",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "An act to enforce the rights of citizens of the United States to vote in the several States of this Union, and for other purposes",
+          "count": 1
+        },
+        {
+          "form": "An act to amend an act approved May 31, 1870",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Posse Comitatus Act of June 18, 1878",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the act of June 18, 1878",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Sinking Fund Act of February 25, 1862",
       "type": "legislation",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the act approved February 25, 1862",
+          "count": 1
+        },
+        {
+          "form": "the sinking fund act",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Universal Postal Convention (Berne/Paris)",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Universal Postal Convention",
+          "count": 1
+        },
+        {
+          "form": "a new convention",
+          "count": 1
+        },
+        {
+          "form": "the Postal Convention",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Halifax Commission Award",
       "type": "legislation",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the award of the joint commission at Halifax",
+          "count": 1
+        },
+        {
+          "form": "the award",
+          "count": 3
+        }
+      ]
     },
     {
       "name": "George Washington",
       "type": "person",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Washington",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Lieutenant Henry H. Benner",
       "type": "person",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Lieutenant Henry H. Benner",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Yellow Fever",
       "type": "concept",
-      "mentions": 6
+      "mentions": 7,
+      "referredAs": [
+        {
+          "form": "yellow fever",
+          "count": 3
+        },
+        {
+          "form": "a fatal pestilence (the yellow fever)",
+          "count": 1
+        },
+        {
+          "form": "this pestilence",
+          "count": 1
+        },
+        {
+          "form": "this and other epidemics",
+          "count": 1
+        },
+        {
+          "form": "The disease",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Specie Resumption",
       "type": "concept",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the resumption of specie payments",
+          "count": 1
+        },
+        {
+          "form": "specie payments",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bimetallism",
       "type": "concept",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "bimetallic money",
+          "count": 1
+        },
+        {
+          "form": "a common ratio between gold and silver",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Reconstruction",
       "type": "concept",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "The permanent pacification of the country by the complete protection of all citizens in every civil and political right",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "The Union",
       "type": "concept",
-      "mentions": 5
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Union",
+          "count": 4
+        }
+      ]
     },
     {
       "name": "Suffrage",
       "type": "concept",
-      "mentions": 7
+      "mentions": 6,
+      "referredAs": [
+        {
+          "form": "suffrage",
+          "count": 2
+        },
+        {
+          "form": "the right of suffrage",
+          "count": 2
+        },
+        {
+          "form": "freedom of suffrage",
+          "count": 1
+        },
+        {
+          "form": "free suffrage",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colored people / liberated race",
       "type": "concept",
-      "mentions": 8
+      "mentions": 8,
+      "referredAs": [
+        {
+          "form": "the colored people",
+          "count": 4
+        },
+        {
+          "form": "the liberated race",
+          "count": 1
+        },
+        {
+          "form": "the colored voters",
+          "count": 1
+        },
+        {
+          "form": "the enfranchised race",
+          "count": 1
+        },
+        {
+          "form": "the colored people of the South",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Indian civilization / assimilation",
       "type": "concept",
-      "mentions": 6
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "the Indian problem",
+          "count": 1
+        },
+        {
+          "form": "civilizing influences",
+          "count": 1
+        },
+        {
+          "form": "humane and civilizing agencies",
+          "count": 1
+        },
+        {
+          "form": "civilization among the Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Public Credit",
       "type": "concept",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Our public credit",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "France",
       "type": "nation",
-      "mentions": 3
+      "mentions": 5,
+      "referredAs": [
+        {
+          "form": "Paris",
+          "count": 4
+        },
+        {
+          "form": "France",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Great Britain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the British Government",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Italy",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Italy",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Japan",
       "type": "nation",
-      "mentions": 4
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Japan",
+          "count": 2
+        },
+        {
+          "form": "the Japanese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "China",
       "type": "nation",
-      "mentions": 2
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Chinese Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Mexico",
       "type": "nation",
-      "mentions": 5
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Mexico",
+          "count": 2
+        },
+        {
+          "form": "the Mexican Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Spain",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Spain",
+          "count": 1
+        },
+        {
+          "form": "The Spanish Government",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Cuba",
       "type": "nation",
-      "mentions": 2
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "Cuba",
+          "count": 1
+        },
+        {
+          "form": "that island",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Brazil",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Brazil",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Colombia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Colombia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bolivia",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bolivia",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Samoan Islands",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Samoan Islands",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Argentine Republic",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "the Argentine Republic",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paraguay",
       "type": "nation",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paraguay",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Bannock tribe",
       "type": "institution",
-      "mentions": 2
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "the Bannocks",
+          "count": 1
+        },
+        {
+          "form": "the tribe",
+          "count": 1
+        },
+        {
+          "form": "the hostile Indians",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Northern Cheyennes",
       "type": "institution",
-      "mentions": 2
+      "mentions": 4,
+      "referredAs": [
+        {
+          "form": "Northern Cheyennes",
+          "count": 1
+        },
+        {
+          "form": "a band of Northern Cheyennes",
+          "count": 1
+        },
+        {
+          "form": "this disorderly band",
+          "count": 1
+        },
+        {
+          "form": "this band",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Red Cloud Sioux",
       "type": "institution",
-      "mentions": 1
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Red Cloud Sioux",
+          "count": 1
+        },
+        {
+          "form": "the Sioux",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Postal Union",
       "type": "institution",
-      "mentions": 3
+      "mentions": 2,
+      "referredAs": [
+        {
+          "form": "the Postal Union",
+          "count": 1
+        },
+        {
+          "form": "a universal union",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Commissioners of the District of Columbia",
       "type": "institution",
-      "mentions": 3
+      "mentions": 3,
+      "referredAs": [
+        {
+          "form": "Commissioners of the District of Columbia",
+          "count": 1
+        },
+        {
+          "form": "The Commissioners",
+          "count": 2
+        }
+      ]
     },
     {
       "name": "Bureau of Statistics",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Bureau of Statistics",
+          "count": 1
+        }
+      ]
     },
     {
       "name": "Paymaster-General",
       "type": "institution",
-      "mentions": 1
+      "mentions": 1,
+      "referredAs": [
+        {
+          "form": "Paymaster-General",
+          "count": 1
+        }
+      ]
     }
   ],
   "keyPassages": [
