@@ -242,7 +242,7 @@ function OverlayRadarChart({ themes, seriesData, width, height }: OverlayRadarPr
     const allScores = seriesData.flatMap((s) =>
       themes.map((t) => s.scores[t.id] ?? 0),
     );
-    const globalMax = Math.max(...allScores, 1);
+    const globalMax = Math.max(...allScores) || 1;
 
     function normalizedRadius(score: number, axisIndex: number): [number, number] {
       const angle = angleSlice * axisIndex - Math.PI / 2;
