@@ -238,36 +238,42 @@ function OverlayRadarChart({ themes, seriesData, width, height }: OverlayRadarPr
         .text(shortLabel(themes[i].name));
     }
 
+    // Normalize scores so the highest value across all series reaches the outer ring
+    const allScores = seriesData.flatMap((s) =>
+      themes.map((t) => s.scores[t.id] ?? 0),
+    );
+    const globalMax = Math.max(...allScores, 1);
+
+    function normalizedRadius(score: number, axisIndex: number): [number, number] {
+      const angle = angleSlice * axisIndex - Math.PI / 2;
+      const r = rScale(Math.min(1, score / globalMax));
+      return [r * Math.cos(angle), r * Math.sin(angle)];
+    }
+
     // Data polygons for each series
     for (const series of seriesData) {
-      const points = themes.map((theme, i) => {
-        const angle = angleSlice * i - Math.PI / 2;
-        const val = Math.min(1, Math.max(0, series.scores[theme.id] ?? 0));
-        const r = rScale(val);
-        return `${r * Math.cos(angle)},${r * Math.sin(angle)}`;
-      });
+      const vertices = themes.map((theme, i) =>
+        normalizedRadius(series.scores[theme.id] ?? 0, i),
+      );
 
       // Filled shape
       g.append('polygon')
-        .attr('points', points.join(' '))
+        .attr('points', vertices.map((p) => p.join(',')).join(' '))
         .attr('fill', series.fill)
         .attr('stroke', series.color)
         .attr('stroke-width', 2)
         .attr('stroke-linejoin', 'round');
 
       // Vertex dots
-      themes.forEach((theme, i) => {
-        const angle = angleSlice * i - Math.PI / 2;
-        const val = Math.min(1, Math.max(0, series.scores[theme.id] ?? 0));
-        const r = rScale(val);
+      for (const [x, y] of vertices) {
         g.append('circle')
-          .attr('cx', r * Math.cos(angle))
-          .attr('cy', r * Math.sin(angle))
+          .attr('cx', x)
+          .attr('cy', y)
           .attr('r', 3)
           .attr('fill', series.color)
           .attr('stroke', 'var(--color-bg-primary)')
           .attr('stroke-width', 1);
-      });
+      }
     }
   }, [themes, seriesData, width, height]);
 

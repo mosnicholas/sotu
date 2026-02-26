@@ -56,6 +56,7 @@
   gap: var(--space-4);
   align-items: flex-start;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .compare-selector-slot {
@@ -253,7 +254,6 @@
 
 .compare-radar-chart {
   width: 100%;
-  max-width: 600px;
   aspect-ratio: 1;
 }
 
