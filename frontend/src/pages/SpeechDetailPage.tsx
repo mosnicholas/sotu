@@ -118,6 +118,22 @@ function SpeechDetailPage() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [id]);
 
+  // Keyboard shortcuts: Shift+Left / Shift+Right to navigate speeches
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      if (!e.shiftKey) return;
+      if (e.key === 'ArrowLeft' && prevId) {
+        e.preventDefault();
+        navigate(`/speech/${prevId}`);
+      } else if (e.key === 'ArrowRight' && nextId) {
+        e.preventDefault();
+        navigate(`/speech/${nextId}`);
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [prevId, nextId, navigate]);
+
   // Clear selection when switching speeches, then apply URL entity param
   useEffect(() => {
     const entityParam = searchParams.get('entity');

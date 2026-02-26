@@ -234,23 +234,19 @@ export function SpeechSidebar({
   onThemeClick: _onThemeClick,
 }: SpeechSidebarProps) {
   // _onThemeClick reserved for future theme label click
-  // Build spider graph data from theme matrix or extraction topics
+  // Build spider graph data from theme matrix or extraction topics.
+  // Always use ALL taxonomy themes in their fixed order so axes stay
+  // consistent across speeches.
   const spiderData = useMemo((): SpiderDataPoint[] => {
     let raw: SpiderDataPoint[] = [];
 
-    // Try theme matrix first
     if (themeMatrix && themeMatrix[speechId] && taxonomy) {
       const scores = themeMatrix[speechId];
-      raw = taxonomy.themes
-        .map((theme) => ({
-          label: theme.name.split(' ')[0],
-          value: scores[theme.id] ?? 0,
-        }))
-        .filter((d) => d.value > 0.05)
-        .sort((a, b) => b.value - a.value)
-        .slice(0, 8);
+      raw = taxonomy.themes.map((theme) => ({
+        label: theme.name.split(' ')[0],
+        value: scores[theme.id] ?? 0,
+      }));
     } else if (extraction?.topics.length) {
-      // Fall back to extraction topics
       raw = extraction.topics.slice(0, 8).map((topic) => ({
         label: topic.name.split(' ').slice(0, 2).join(' '),
         value: topic.relevance,
