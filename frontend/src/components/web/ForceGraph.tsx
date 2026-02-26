@@ -22,8 +22,9 @@ import {
   useState,
   type CSSProperties,
 } from 'react';
+import { useNavigate } from 'react-router';
 import * as d3 from 'd3';
-import type { EntityGraphNode, EntityGraphEdge, EntityType } from '@/types/data';
+import type { EntityAppearance, EntityGraphNode, EntityGraphEdge, EntityType } from '@/types/data';
 import './ForceGraph.css';
 
 // ---- Color mapping by entity type ------------------------------------------
@@ -84,6 +85,12 @@ interface ForceGraphProps {
   highlightedNodeId: string | null;
   /** Callback when a node is selected */
   onNodeSelect: (nodeId: string | null) => void;
+  /** Entity types hidden by legend toggle */
+  hiddenTypes: Set<EntityType>;
+  /** Toggle an entity type's visibility */
+  onToggleType: (type: EntityType) => void;
+  /** Per-entity speech appearances for the detail panel */
+  appearances: Map<string, EntityAppearance[]>;
 }
 
 // ---- Helpers ---------------------------------------------------------------
@@ -104,6 +111,9 @@ export function ForceGraph({
   activeSpeechIds,
   highlightedNodeId,
   onNodeSelect,
+  hiddenTypes,
+  onToggleType,
+  appearances,
 }: ForceGraphProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -119,6 +129,8 @@ export function ForceGraph({
   const zoomBehaviorRef = useRef<d3.ZoomBehavior<HTMLCanvasElement, unknown> | null>(null);
   const connectedToSelectedRef = useRef<Set<string>>(new Set());
   const connectedToHoveredRef = useRef<Set<string>>(new Set());
+  const hiddenTypesRef = useRef<Set<EntityType>>(hiddenTypes);
+  const highlightedNodeIdRef = useRef<string | null>(highlightedNodeId);
 
   const [tooltip, setTooltip] = useState<{
     x: number;
@@ -126,8 +138,21 @@ export function ForceGraph({
     node: SimNode;
   } | null>(null);
 
+  const navigate = useNavigate();
+
   const [selectedNode, setSelectedNode] = useState<SimNode | null>(null);
   const [connectedNodes, setConnectedNodes] = useState<SimNode[]>([]);
+
+  // Keep refs in sync with props for canvas draw access
+  useEffect(() => {
+    highlightedNodeIdRef.current = highlightedNodeId;
+    needsRedrawRef.current = true;
+  }, [highlightedNodeId]);
+
+  useEffect(() => {
+    hiddenTypesRef.current = hiddenTypes;
+    needsRedrawRef.current = true;
+  }, [hiddenTypes]);
 
   // Find node at canvas position
   const findNodeAt = useCallback(
@@ -137,9 +162,11 @@ export function ForceGraph({
       const y = (canvasY - t.y) / t.k;
 
       // Search in reverse order (top-most first)
+      const hidden = hiddenTypesRef.current;
       for (let i = nodesRef.current.length - 1; i >= 0; i--) {
         const node = nodesRef.current[i];
         if (node.x === undefined || node.y === undefined) continue;
+        if (hidden.has(node.type)) continue;
         const dx = x - node.x;
         const dy = y - node.y;
         const r = node.radius + 4; // small hit area padding
@@ -208,17 +235,17 @@ export function ForceGraph({
         d3
           .forceLink<SimNode, SimEdge>(simEdges)
           .id((d) => d.id)
-          .distance((d) => 120 / Math.sqrt(d.weight))
-          .strength((d) => Math.min(0.2, d.weight * 0.03)),
+          .distance((d) => 500 / Math.sqrt(d.weight))
+          .strength((d) => Math.min(0.1, d.weight * 0.015)),
       )
-      .force('charge', d3.forceManyBody().strength(-300).distanceMax(800))
-      .force('center', d3.forceCenter(0, 0).strength(0.02))
+      .force('charge', d3.forceManyBody().strength(-2000).distanceMax(5000))
+      .force('center', d3.forceCenter(0, 0).strength(0.01))
       .force(
         'collision',
-        d3.forceCollide<SimNode>().radius((d) => d.radius + 6),
+        d3.forceCollide<SimNode>().radius((d) => d.radius + 30),
       )
-      .alphaDecay(0.015)
-      .velocityDecay(0.35);
+      .alphaDecay(0.006)
+      .velocityDecay(0.25);
 
     simRef.current = sim;
 
@@ -324,6 +351,7 @@ export function ForceGraph({
       const simEdges = edgesRef.current;
       const selectedId = selectedRef.current;
       const hoveredId = hoveredRef.current;
+      const hidden = hiddenTypesRef.current;
 
       // Use precomputed adjacency sets
       const connectedToSelected = connectedToSelectedRef.current;
@@ -343,6 +371,9 @@ export function ForceGraph({
           tgt.y === undefined
         )
           continue;
+
+        // Skip edges where either endpoint is a hidden type
+        if (hidden.has(src.type) || hidden.has(tgt.type)) continue;
 
         const srcId = src.id;
         const tgtId = tgt.id;
@@ -386,13 +417,14 @@ export function ForceGraph({
       // --- Draw nodes ---
       for (const node of simNodes) {
         if (node.x === undefined || node.y === undefined) continue;
+        if (hidden.has(node.type)) continue;
 
         const isSelected = node.id === selectedId;
         const isHovered = node.id === hoveredId;
         const isConnected =
           connectedToSelected.has(node.id) ||
           connectedToHovered.has(node.id);
-        const isHighlighted = node.id === highlightedNodeId;
+        const isHighlighted = node.id === highlightedNodeIdRef.current;
 
         // Breathing: active nodes pulse radius slightly
         let r = node.radius;
@@ -525,7 +557,8 @@ export function ForceGraph({
       cancelAnimationFrame(animFrameRef.current);
       resizeObserver.disconnect();
     };
-  }, [highlightedNodeId]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // Zoom/pan and interaction handlers
   useEffect(() => {
@@ -740,6 +773,9 @@ export function ForceGraph({
     connected.sort((a, b) => b.size - a.size);
     setConnectedNodes(connected.slice(0, 12));
     needsRedrawRef.current = true;
+
+    // Reheat sim so the draw loop stays alive during the zoom transition
+    simRef.current?.alpha(0.1).restart();
   }, [highlightedNodeId]);
 
   // Close info panel
@@ -750,6 +786,55 @@ export function ForceGraph({
     setSelectedNode(null);
     setConnectedNodes([]);
     onNodeSelect(null);
+  }, [onNodeSelect]);
+
+  // Select a node by ID (for clicking connection tags in the panel)
+  const selectNodeById = useCallback((nodeId: string) => {
+    const node = nodesRef.current.find((n) => n.id === nodeId);
+    if (!node) return;
+
+    selectedRef.current = nodeId;
+
+    // Recompute adjacency
+    const adj = new Set<string>([nodeId]);
+    for (const e of edgesRef.current) {
+      const src = (e.source as SimNode).id;
+      const tgt = (e.target as SimNode).id;
+      if (src === nodeId) adj.add(tgt);
+      if (tgt === nodeId) adj.add(src);
+    }
+    connectedToSelectedRef.current = adj;
+
+    setSelectedNode(node);
+    const connected: SimNode[] = [];
+    for (const e of edgesRef.current) {
+      const src = e.source as SimNode;
+      const tgt = e.target as SimNode;
+      if (src.id === nodeId) connected.push(tgt);
+      if (tgt.id === nodeId) connected.push(src);
+    }
+    connected.sort((a, b) => b.size - a.size);
+    setConnectedNodes(connected.slice(0, 12));
+
+    onNodeSelect(nodeId);
+    needsRedrawRef.current = true;
+
+    // Zoom to the node
+    if (node.x !== undefined && node.y !== undefined && canvasRef.current && zoomBehaviorRef.current) {
+      const canvas = canvasRef.current;
+      const width = canvas.clientWidth;
+      const height = canvas.clientHeight;
+      const targetK = 1.5;
+      const targetX = width / 2 - node.x * targetK;
+      const targetY = height / 2 - node.y * targetK;
+      d3.select(canvas)
+        .transition()
+        .duration(600)
+        .call(
+          zoomBehaviorRef.current.transform,
+          d3.zoomIdentity.translate(targetX, targetY).scale(targetK),
+        );
+    }
   }, [onNodeSelect]);
 
   if (nodes.length === 0) {
@@ -764,17 +849,27 @@ export function ForceGraph({
     <div className="force-graph" ref={containerRef}>
       <canvas ref={canvasRef} className="force-graph-canvas" />
 
-      {/* Legend */}
+      {/* Legend — clickable type filters */}
       <div className="force-graph-legend">
-        {ENTITY_TYPES.map((type) => (
-          <div key={type} className="force-graph-legend-item">
-            <div
-              className="force-graph-legend-dot"
-              style={{ backgroundColor: TYPE_COLORS[type] }}
-            />
-            <span className="force-graph-legend-label">{type}</span>
-          </div>
-        ))}
+        {ENTITY_TYPES.map((type) => {
+          const isHidden = hiddenTypes.has(type);
+          return (
+            <button
+              key={type}
+              className={`force-graph-legend-item ${isHidden ? 'force-graph-legend-item--hidden' : ''}`}
+              onClick={() => onToggleType(type)}
+            >
+              <div
+                className="force-graph-legend-dot"
+                style={{
+                  backgroundColor: isHidden ? 'transparent' : TYPE_COLORS[type],
+                  borderColor: TYPE_COLORS[type],
+                }}
+              />
+              <span className="force-graph-legend-label">{type}</span>
+            </button>
+          );
+        })}
       </div>
 
       {/* Hover Tooltip */}
@@ -802,66 +897,125 @@ export function ForceGraph({
       )}
 
       {/* Selected Node Info Panel */}
-      {selectedNode && (
-        <div className="force-graph-info-panel">
-          <div className="force-graph-info-panel-header">
-            <div className="force-graph-info-panel-name">
-              {selectedNode.label}
+      {selectedNode && (() => {
+        const nodeAppearances = appearances.get(selectedNode.id) ?? [];
+        const totalMentions = nodeAppearances.reduce((sum, a) => sum + a.mentions, 0);
+        const years = nodeAppearances.map((a) => a.year);
+        const yearRange = years.length > 0
+          ? years[0] === years[years.length - 1]
+            ? String(years[0])
+            : `${years[0]}–${years[years.length - 1]}`
+          : '—';
+
+        return (
+          <div className="force-graph-info-panel">
+            <div className="force-graph-info-panel-header">
+              <div className="force-graph-info-panel-name">
+                {selectedNode.label}
+              </div>
+              <button
+                className="force-graph-info-panel-close"
+                onClick={handleClosePanel}
+                aria-label="Close panel"
+              >
+                x
+              </button>
             </div>
-            <button
-              className="force-graph-info-panel-close"
-              onClick={handleClosePanel}
-              aria-label="Close panel"
+            <div
+              className="force-graph-info-panel-type"
+              style={{
+                color: TYPE_COLORS[selectedNode.type],
+                backgroundColor: TYPE_COLORS_DIM[selectedNode.type],
+              }}
             >
-              x
-            </button>
-          </div>
-          <div
-            className="force-graph-info-panel-type"
-            style={{
-              color: TYPE_COLORS[selectedNode.type],
-              backgroundColor: TYPE_COLORS_DIM[selectedNode.type],
-            }}
-          >
-            {selectedNode.type}
-          </div>
-          <div className="force-graph-info-panel-stats">
-            <div className="force-graph-info-panel-stat">
-              <span className="force-graph-info-panel-stat-label">
-                Total mentions
-              </span>
-              <span className="force-graph-info-panel-stat-value">
-                {selectedNode.size}
-              </span>
+              {selectedNode.type}
             </div>
-            <div className="force-graph-info-panel-stat">
-              <span className="force-graph-info-panel-stat-label">
-                Connections
-              </span>
-              <span className="force-graph-info-panel-stat-value">
-                {connectedNodes.length}
-              </span>
-            </div>
-          </div>
-          {connectedNodes.length > 0 && (
-            <div className="force-graph-info-panel-connections">
-              <div className="force-graph-info-panel-connections-title">
-                Top connections
+
+            <div className="force-graph-info-panel-stats">
+              <div className="force-graph-info-panel-stat">
+                <span className="force-graph-info-panel-stat-label">
+                  Total mentions
+                </span>
+                <span className="force-graph-info-panel-stat-value">
+                  {totalMentions}
+                </span>
               </div>
-              <div className="force-graph-info-panel-connections-list">
-                {connectedNodes.map((cn) => (
-                  <span
-                    key={cn.id}
-                    className="force-graph-info-panel-connection-tag"
-                  >
-                    {cn.label}
-                  </span>
-                ))}
+              <div className="force-graph-info-panel-stat">
+                <span className="force-graph-info-panel-stat-label">
+                  Speeches
+                </span>
+                <span className="force-graph-info-panel-stat-value">
+                  {nodeAppearances.length}
+                </span>
+              </div>
+              <div className="force-graph-info-panel-stat">
+                <span className="force-graph-info-panel-stat-label">
+                  Years
+                </span>
+                <span className="force-graph-info-panel-stat-value">
+                  {yearRange}
+                </span>
+              </div>
+              <div className="force-graph-info-panel-stat">
+                <span className="force-graph-info-panel-stat-label">
+                  Connections
+                </span>
+                <span className="force-graph-info-panel-stat-value">
+                  {connectedNodes.length}
+                </span>
               </div>
             </div>
-          )}
-        </div>
-      )}
+
+            {/* Per-speech breakdown */}
+            {nodeAppearances.length > 0 && (
+              <div className="force-graph-info-panel-section">
+                <div className="force-graph-info-panel-section-title">
+                  Mentioned by
+                </div>
+                <div className="force-graph-info-panel-appearances">
+                  {nodeAppearances.map((a) => (
+                    <button
+                      key={a.speechId}
+                      className="force-graph-info-panel-appearance"
+                      onClick={() => navigate(`/speech/${a.speechId}?entity=${encodeURIComponent(selectedNode.label)}`)}
+                    >
+                      <span className="force-graph-info-panel-appearance-year">
+                        {a.year}
+                      </span>
+                      <span className="force-graph-info-panel-appearance-president">
+                        {a.president}
+                      </span>
+                      <span className="force-graph-info-panel-appearance-count">
+                        {a.mentions}x
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Top connections */}
+            {connectedNodes.length > 0 && (
+              <div className="force-graph-info-panel-section">
+                <div className="force-graph-info-panel-section-title">
+                  Top connections
+                </div>
+                <div className="force-graph-info-panel-connections-list">
+                  {connectedNodes.map((cn) => (
+                    <button
+                      key={cn.id}
+                      className="force-graph-info-panel-connection-tag"
+                      onClick={() => selectNodeById(cn.id)}
+                    >
+                      {cn.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        );
+      })()}
     </div>
   );
 }

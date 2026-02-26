@@ -143,11 +143,24 @@
   font-weight: var(--font-weight-normal);
 }
 
+.speech-header-topics {
+  margin-top: var(--space-4);
+}
+
+.speech-header-topics-label {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-2);
+}
+
 .speech-header-tags {
   display: flex;
   gap: var(--space-2);
   flex-wrap: wrap;
-  margin-top: var(--space-4);
 }
 
 /* ---- Summary Section ------------------------------------------------ */
@@ -167,7 +180,7 @@
 }
 
 .speech-summary-text {
-  font-size: var(--text-md);
+  font-size: var(--text-lg);
   line-height: var(--leading-relaxed);
   color: var(--color-text-secondary);
   max-width: 70ch;
@@ -201,7 +214,7 @@
 }
 
 .speech-analysis-text p {
-  font-size: var(--text-base);
+  font-size: var(--text-md);
   line-height: var(--leading-relaxed);
   color: var(--color-text-secondary);
   margin-bottom: var(--space-4);
@@ -283,7 +296,7 @@
 }
 
 .speech-text-paragraph {
-  font-size: var(--text-base);
+  font-size: var(--text-md);
   line-height: var(--leading-relaxed);
   color: var(--color-text-secondary);
   margin-bottom: var(--space-4);
@@ -302,6 +315,22 @@
     var(--paragraph-theme-dim, transparent) 0%,
     transparent 30%
   );
+}
+
+/* ---- Rhetorical Arc Section Labels ---------------------------------- */
+
+.speech-section-label {
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-left: var(--space-4);
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-2);
+}
+
+.speech-section-label:first-child {
+  margin-top: 0;
 }
 
 /* ---- Key Passage Highlights ----------------------------------------- */
@@ -378,6 +407,127 @@
 
 .speech-entity--region:hover {
   color: var(--color-theme-4);
+}
+
+/* Active entity (all occurrences highlighted when one is selected) */
+
+.speech-entity--active {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+.speech-entity--active.speech-entity--person {
+  background: color-mix(in srgb, var(--color-theme-3) 15%, transparent);
+  color: var(--color-theme-3);
+}
+
+.speech-entity--active.speech-entity--nation {
+  background: color-mix(in srgb, var(--color-theme-1) 15%, transparent);
+  color: var(--color-theme-1);
+}
+
+.speech-entity--active.speech-entity--institution {
+  background: color-mix(in srgb, var(--color-theme-6) 15%, transparent);
+  color: var(--color-theme-6);
+}
+
+.speech-entity--active.speech-entity--legislation {
+  background: color-mix(in srgb, var(--color-theme-5) 15%, transparent);
+  color: var(--color-theme-5);
+}
+
+.speech-entity--active.speech-entity--concept {
+  background: color-mix(in srgb, var(--color-theme-8) 15%, transparent);
+  color: var(--color-theme-8);
+}
+
+.speech-entity--active.speech-entity--region {
+  background: color-mix(in srgb, var(--color-theme-4) 15%, transparent);
+  color: var(--color-theme-4);
+}
+
+/* ---- Entity Popover ------------------------------------------------- */
+
+.speech-entity-popover {
+  position: fixed;
+  z-index: var(--z-tooltip);
+  transform: translate(-50%, -100%);
+  padding-bottom: var(--space-2);
+  animation: tooltip-enter var(--duration-fast) var(--ease-out);
+}
+
+.speech-entity-popover-content {
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  min-width: 200px;
+  max-width: 320px;
+}
+
+.speech-entity-popover-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.speech-entity-popover-name {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+}
+
+.speech-entity-popover-type {
+  font-size: 10px;
+  padding: 1px var(--space-2);
+  border-radius: 100px;
+  font-weight: var(--font-weight-medium);
+  text-transform: capitalize;
+}
+
+.speech-entity-popover-stats {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-2);
+}
+
+.speech-entity-popover-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.speech-entity-popover-ref {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.speech-entity-popover-ref-count {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+}
+
+.speech-entity-popover-action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-accent);
+  background: none;
+  border: none;
+  padding: var(--space-1) 0;
+  cursor: pointer;
+  transition: opacity var(--duration-fast) var(--ease-default);
+}
+
+.speech-entity-popover-action:hover {
+  opacity: 0.8;
 }
 
 /* ---- Sidebar -------------------------------------------------------- */
@@ -482,6 +632,32 @@
 
 .speech-sidebar-entity--clickable:hover .speech-sidebar-entity-label {
   color: var(--color-accent);
+}
+
+.speech-sidebar-entity--active {
+  background: var(--color-accent-muted);
+}
+
+.speech-sidebar-entity--active .speech-sidebar-entity-label {
+  color: var(--color-accent);
+}
+
+.speech-sidebar-entity-web-link {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-accent);
+  background: none;
+  border: none;
+  padding: 0 var(--space-2) var(--space-1);
+  margin-left: 20px;
+  cursor: pointer;
+  text-align: left;
+  transition: opacity var(--duration-fast) var(--ease-default);
+}
+
+.speech-sidebar-entity-web-link:hover {
+  opacity: 0.8;
 }
 
 .speech-sidebar-entity-name {
@@ -611,11 +787,13 @@
 }
 
 .speech-arc-bar {
-  transition: opacity var(--duration-fast) var(--ease-default);
+  cursor: pointer;
+  transition: opacity var(--duration-fast) var(--ease-default),
+              filter var(--duration-fast) var(--ease-default);
 }
 
 .speech-arc-bar:hover {
-  opacity: 0.8;
+  filter: brightness(1.2);
 }
 
 .speech-arc-zero {
@@ -627,6 +805,24 @@
 .speech-arc-label {
   font-size: 8px;
   fill: var(--color-text-tertiary);
+}
+
+/* ---- Rhetorical Arc Tooltip ----------------------------------------- */
+
+.speech-arc-tooltip {
+  max-width: 240px;
+}
+
+.speech-arc-tooltip-section {
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: 2px;
+}
+
+.speech-arc-tooltip-details {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
 }
 
 /* ---- Tooltip for Key Passages --------------------------------------- */

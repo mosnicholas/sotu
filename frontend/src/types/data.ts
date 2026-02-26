@@ -157,6 +157,15 @@ export interface ThemeCorrelation {
 
 export type ThemeCorrelations = ThemeCorrelation[];
 
+// ---- Entity Appearances (per-speech detail for graph panel) ---------------
+
+export interface EntityAppearance {
+  speechId: string;
+  year: number;
+  president: string;
+  mentions: number;
+}
+
 // ---- Entity Graph ---------------------------------------------------------
 
 export interface EntityGraphNode {

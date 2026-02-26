@@ -1,4 +1,5 @@
-import { useState, useMemo } from 'react';
+import { useState, useCallback, useMemo } from 'react';
+import { Tooltip } from '@/components/ui/Tooltip';
 import type {
   SpeechExtraction,
   ThemeTaxonomy,
@@ -10,7 +11,12 @@ interface SpeechSidebarProps {
   taxonomy: ThemeTaxonomy | null;
   themeMatrix: SpeechThemeMatrix | null;
   speechId: string;
-  onEntityClick?: (entityName: string) => void;
+  /** Currently selected entity (shared with SpeechText) */
+  selectedEntity?: string | null;
+  /** Called when entity selection changes */
+  onEntitySelect?: (entityName: string | null) => void;
+  /** Called to navigate to an entity in The Web view */
+  onEntityNavigate?: (entityName: string) => void;
   onThemeClick?: (themeId: string) => void;
 }
 
@@ -125,6 +131,48 @@ function RhetoricalArc({
 }: {
   arc: SpeechExtraction['rhetoricalArc'];
 }) {
+  const [tooltip, setTooltip] = useState<{
+    visible: boolean;
+    x: number;
+    y: number;
+    content: React.ReactNode;
+  }>({ visible: false, x: 0, y: 0, content: null });
+
+  const handleBarHover = useCallback(
+    (e: React.MouseEvent, segment: SpeechExtraction['rhetoricalArc'][number]) => {
+      const rect = (e.currentTarget as SVGElement).getBoundingClientRect();
+      setTooltip({
+        visible: true,
+        x: rect.left + rect.width / 2,
+        y: rect.top - 4,
+        content: (
+          <div className="speech-arc-tooltip">
+            <div className="speech-arc-tooltip-section">{segment.section}</div>
+            <div className="speech-arc-tooltip-details">
+              Sentiment: {segment.sentiment >= 0 ? '+' : ''}
+              {segment.sentiment.toFixed(2)} &middot; Intensity:{' '}
+              {Math.round(segment.intensity * 100)}%
+            </div>
+          </div>
+        ),
+      });
+    },
+    [],
+  );
+
+  const handleBarLeave = useCallback(() => {
+    setTooltip((prev) => ({ ...prev, visible: false }));
+  }, []);
+
+  const handleBarClick = useCallback((_e: React.MouseEvent, sectionIndex: number) => {
+    const target = document.querySelector(
+      `[data-section-index="${sectionIndex}"]`,
+    );
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, []);
+
   if (!arc.length) return null;
 
   const width = 280;
@@ -133,19 +181,20 @@ function RhetoricalArc({
   const midY = height / 2;
 
   return (
-    <svg className="speech-arc" viewBox={`0 0 ${width} ${height}`}>
-      <line className="speech-arc-zero" x1={10} y1={midY} x2={width - 10} y2={midY} />
-      {arc.map((segment, i) => {
-        const x = 10 + i * ((width - 20) / arc.length) + 1;
-        const barHeight = Math.abs(segment.sentiment) * midY * 0.85;
-        const y = segment.sentiment >= 0 ? midY - barHeight : midY;
-        const color =
-          segment.sentiment >= 0 ? 'var(--color-theme-4)' : 'var(--color-theme-5)';
-        const opacity = 0.4 + segment.intensity * 0.6;
+    <>
+      <svg className="speech-arc" viewBox={`0 0 ${width} ${height}`}>
+        <line className="speech-arc-zero" x1={10} y1={midY} x2={width - 10} y2={midY} />
+        {arc.map((segment, i) => {
+          const x = 10 + i * ((width - 20) / arc.length) + 1;
+          const barHeight = Math.abs(segment.sentiment) * midY * 0.85;
+          const y = segment.sentiment >= 0 ? midY - barHeight : midY;
+          const color =
+            segment.sentiment >= 0 ? 'var(--color-theme-4)' : 'var(--color-theme-5)';
+          const opacity = 0.4 + segment.intensity * 0.6;
 
-        return (
-          <g key={i}>
+          return (
             <rect
+              key={i}
               className="speech-arc-bar"
               x={x}
               y={y}
@@ -154,16 +203,21 @@ function RhetoricalArc({
               rx={2}
               fill={color}
               opacity={opacity}
-            >
-              <title>
-                {segment.section}: sentiment {segment.sentiment.toFixed(2)}, intensity{' '}
-                {segment.intensity.toFixed(2)}
-              </title>
-            </rect>
-          </g>
-        );
-      })}
-    </svg>
+              style={{ cursor: 'pointer' }}
+              onMouseEnter={(e) => handleBarHover(e, segment)}
+              onMouseLeave={handleBarLeave}
+              onClick={(e) => handleBarClick(e, i)}
+            />
+          );
+        })}
+      </svg>
+      <Tooltip
+        content={tooltip.content}
+        x={tooltip.x}
+        y={tooltip.y}
+        visible={tooltip.visible}
+      />
+    </>
   );
 }
 
@@ -174,16 +228,20 @@ export function SpeechSidebar({
   taxonomy,
   themeMatrix,
   speechId,
-  onEntityClick,
+  selectedEntity = null,
+  onEntitySelect,
+  onEntityNavigate,
   onThemeClick: _onThemeClick,
 }: SpeechSidebarProps) {
   // _onThemeClick reserved for future theme label click
   // Build spider graph data from theme matrix or extraction topics
   const spiderData = useMemo((): SpiderDataPoint[] => {
+    let raw: SpiderDataPoint[] = [];
+
     // Try theme matrix first
     if (themeMatrix && themeMatrix[speechId] && taxonomy) {
       const scores = themeMatrix[speechId];
-      return taxonomy.themes
+      raw = taxonomy.themes
         .map((theme) => ({
           label: theme.name.split(' ')[0],
           value: scores[theme.id] ?? 0,
@@ -191,17 +249,22 @@ export function SpeechSidebar({
         .filter((d) => d.value > 0.05)
         .sort((a, b) => b.value - a.value)
         .slice(0, 8);
-    }
-
-    // Fall back to extraction topics
-    if (extraction?.topics.length) {
-      return extraction.topics.slice(0, 8).map((topic) => ({
+    } else if (extraction?.topics.length) {
+      // Fall back to extraction topics
+      raw = extraction.topics.slice(0, 8).map((topic) => ({
         label: topic.name.split(' ').slice(0, 2).join(' '),
-        value: Math.min(topic.relevance * 2, 1), // scale up for visibility
+        value: topic.relevance,
       }));
     }
 
-    return [];
+    if (raw.length === 0) return [];
+
+    // Normalize so the largest value fills ~85% of the chart
+    const maxVal = Math.max(...raw.map((d) => d.value));
+    if (maxVal > 0) {
+      return raw.map((d) => ({ ...d, value: (d.value / maxVal) * 0.85 }));
+    }
+    return raw;
   }, [themeMatrix, speechId, taxonomy, extraction]);
 
   // Sort entities by mention count, take top 15
@@ -275,20 +338,29 @@ export function SpeechSidebar({
             {topEntities.map((entity) => {
               const hasRefs = entity.referredAs && entity.referredAs.length > 0;
               const isExpanded = expandedEntity === entity.name;
+              const isActive =
+                selectedEntity?.toLowerCase() === entity.name.toLowerCase();
+
+              const handleClick = onEntitySelect
+                ? () => {
+                    onEntitySelect(isActive ? null : entity.name);
+                  }
+                : undefined;
+
               return (
                 <div key={entity.name} className="speech-sidebar-entity-group">
                   <div
-                    className={`speech-sidebar-entity ${onEntityClick ? 'speech-sidebar-entity--clickable' : ''}`}
-                    role={onEntityClick ? 'button' : undefined}
-                    tabIndex={onEntityClick ? 0 : undefined}
-                    onClick={onEntityClick ? () => onEntityClick(entity.name) : undefined}
-                    onKeyDown={onEntityClick ? (e) => {
+                    className={`speech-sidebar-entity ${onEntitySelect ? 'speech-sidebar-entity--clickable' : ''} ${isActive ? 'speech-sidebar-entity--active' : ''}`}
+                    role={onEntitySelect ? 'button' : undefined}
+                    tabIndex={onEntitySelect ? 0 : undefined}
+                    onClick={handleClick}
+                    onKeyDown={handleClick ? (e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        onEntityClick(entity.name);
+                        handleClick();
                       }
                     } : undefined}
-                    title={onEntityClick ? `View "${entity.name}" in The Web` : undefined}
+                    title="Click to highlight in speech"
                   >
                     <span className="speech-sidebar-entity-name">
                       <span
@@ -318,6 +390,15 @@ export function SpeechSidebar({
                       )}
                     </span>
                   </div>
+                  {/* "View in The Web" link, shown when this entity is selected */}
+                  {isActive && onEntityNavigate && (
+                    <button
+                      className="speech-sidebar-entity-web-link"
+                      onClick={() => onEntityNavigate(entity.name)}
+                    >
+                      View in The Web &rarr;
+                    </button>
+                  )}
                   {hasRefs && isExpanded && (
                     <div className="speech-sidebar-entity-refs">
                       {entity.referredAs!.map((ref) => (

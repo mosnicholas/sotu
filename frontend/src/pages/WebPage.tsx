@@ -13,6 +13,7 @@ import { useGraphData } from '@/components/web/useGraphData';
 import { ForceGraph } from '@/components/web/ForceGraph';
 import { WebControls } from '@/components/web/WebControls';
 import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
+import type { EntityType } from '@/types/data';
 import './WebPage.css';
 
 function WebPage() {
@@ -46,6 +47,9 @@ function WebPage() {
   const [highlightedNodeId, setHighlightedNodeId] = useState<string | null>(
     null,
   );
+
+  // Type filter state
+  const [hiddenTypes, setHiddenTypes] = useState<Set<EntityType>>(new Set());
 
   // Read highlight param from URL (e.g., /web?highlight=congress)
   useEffect(() => {
@@ -166,6 +170,19 @@ function WebPage() {
           activeSpeechIds={activeSpeechIds}
           highlightedNodeId={highlightedNodeId}
           onNodeSelect={handleNodeSelect}
+          hiddenTypes={hiddenTypes}
+          onToggleType={(type) => {
+            setHiddenTypes((prev) => {
+              const next = new Set(prev);
+              if (next.has(type)) {
+                next.delete(type);
+              } else {
+                next.add(type);
+              }
+              return next;
+            });
+          }}
+          appearances={data.appearances}
         />
       </div>
     </div>

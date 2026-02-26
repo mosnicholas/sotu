@@ -24,6 +24,14 @@ interface ShapeControlsProps {
   showGhost: boolean;
   /** Toggle ghost trail */
   onToggleGhost: () => void;
+  /** Size of the averaging window in years */
+  windowSize: number;
+  /** Change the averaging window size */
+  onWindowSizeChange: (size: number) => void;
+  /** Whether scale is fixed across all speeches */
+  fixedScale: boolean;
+  /** Toggle fixed/auto scale */
+  onToggleFixedScale: () => void;
 }
 
 // -- Speed presets ------------------------------------------------------------
@@ -34,6 +42,8 @@ const SPEED_PRESETS = [
   { label: '2x', ms: 500 },
   { label: '4x', ms: 250 },
 ] as const;
+
+const WINDOW_SIZES = [1, 5, 10, 20];
 
 // -- Icons --------------------------------------------------------------------
 
@@ -66,6 +76,10 @@ export function ShapeControls({
   onSpeedChange,
   showGhost,
   onToggleGhost,
+  windowSize,
+  onWindowSizeChange,
+  fixedScale,
+  onToggleFixedScale,
 }: ShapeControlsProps) {
   const current = speeches[currentIndex];
 
@@ -90,9 +104,15 @@ export function ShapeControls({
       {/* Speech info */}
       {current && (
         <div className="shape-info">
-          <span className="shape-info-year">{current.year}</span>
+          <span className="shape-info-year">
+            {windowSize === 1
+              ? current.year
+              : `${current.year}\u2009\u2013\u2009${current.year + windowSize - 1}`}
+          </span>
           <span className="shape-info-president">{current.president}</span>
-          <span className="shape-info-title">{current.title}</span>
+          <span className="shape-info-title">
+            {windowSize === 1 ? current.title : `Averaged over ${windowSize} years`}
+          </span>
         </div>
       )}
 
@@ -129,15 +149,43 @@ export function ShapeControls({
           ))}
         </div>
 
-        {/* Ghost toggle */}
-        <label className="shape-ghost-toggle">
+        {/* Window size selector */}
+        <div className="shape-window">
+          <span className="shape-window-label">Window</span>
+          <div className="shape-window-sizes">
+            {WINDOW_SIZES.map((w) => (
+              <button
+                key={w}
+                className={`shape-window-btn ${w === windowSize ? 'shape-window-btn--active' : ''}`}
+                onClick={() => onWindowSizeChange(w)}
+                title={w === 1 ? 'Single speech' : `Average over ${w} years`}
+              >
+                {w}y
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Scale toggle */}
+        <label className="shape-toggle">
           <input
             type="checkbox"
-            className="shape-ghost-checkbox"
+            className="shape-toggle-checkbox"
+            checked={fixedScale}
+            onChange={onToggleFixedScale}
+          />
+          <span className="shape-toggle-label">Fixed</span>
+        </label>
+
+        {/* Ghost toggle */}
+        <label className="shape-toggle" title="Show a faded overlay from ~15 years earlier to compare how priorities shifted">
+          <input
+            type="checkbox"
+            className="shape-toggle-checkbox"
             checked={showGhost}
             onChange={onToggleGhost}
           />
-          <span className="shape-ghost-label">Ghost</span>
+          <span className="shape-toggle-label">Ghost</span>
         </label>
       </div>
     </div>
