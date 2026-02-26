@@ -41,7 +41,6 @@ export function SpeechHeader({
   prevSpeechId,
   nextSpeechId,
 }: SpeechHeaderProps) {
-  const dominantTopic = extraction?.topics[0];
 
   return (
     <header className="speech-header">
@@ -101,7 +100,7 @@ export function SpeechHeader({
         <div className="speech-header-topics">
           <span className="speech-header-topics-label">Top Topics</span>
           <div className="speech-header-tags">
-            {extraction.topics.slice(0, 6).map((topic, i) => (
+            {extraction.topics.slice(0, 6).map((topic) => (
               <ThemeTag
                 key={topic.name}
                 name={topic.name}

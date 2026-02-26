@@ -1,5 +1,4 @@
 import { useState, useCallback, useMemo } from 'react';
-import { createPortal } from 'react-dom';
 import { Tooltip } from '@/components/ui/Tooltip';
 import type {
   SpeechExtraction,
