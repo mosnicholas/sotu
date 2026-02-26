@@ -54,10 +54,11 @@ export function SpeechHeader({
             <Link
               to={`/speech/${prevSpeechId}`}
               className="speech-header-arrow"
-              title="Previous speech"
+              title="Previous speech (Shift+←)"
               aria-label="Previous speech"
             >
               &larr;
+              <kbd className="speech-header-arrow-kbd">Shift ←</kbd>
             </Link>
           ) : (
             <button className="speech-header-arrow" disabled aria-label="No previous speech">
@@ -68,10 +69,11 @@ export function SpeechHeader({
             <Link
               to={`/speech/${nextSpeechId}`}
               className="speech-header-arrow"
-              title="Next speech"
+              title="Next speech (Shift+→)"
               aria-label="Next speech"
             >
               &rarr;
+              <kbd className="speech-header-arrow-kbd">Shift →</kbd>
             </Link>
           ) : (
             <button className="speech-header-arrow" disabled aria-label="No next speech">
