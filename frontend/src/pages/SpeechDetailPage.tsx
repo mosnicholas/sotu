@@ -1,4 +1,4 @@
-import { useParams, useNavigate } from 'react-router';
+import { useParams, useNavigate, useSearchParams } from 'react-router';
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { LoadingSpinner } from '@/components/ui/LoadingSpinner';
 import { SpeechHeader } from '@/components/speech/SpeechHeader';
@@ -31,6 +31,7 @@ interface SpeechData {
 function SpeechDetailPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const [data, setData] = useState<SpeechData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -109,10 +110,19 @@ function SpeechDetailPage() {
     };
   }, [data?.allMetadata, id]);
 
+  // Shared entity selection state (used by both SpeechText and SpeechSidebar)
+  const [selectedEntity, setSelectedEntity] = useState<string | null>(null);
+
   // Scroll to top when navigating between speeches
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [id]);
+
+  // Clear selection when switching speeches, then apply URL entity param
+  useEffect(() => {
+    const entityParam = searchParams.get('entity');
+    setSelectedEntity(entityParam ?? null);
+  }, [id, searchParams]);
 
   // Cross-view navigation handlers
   const handleEntityClick = useCallback(
@@ -167,47 +177,6 @@ function SpeechDetailPage() {
         <section className="speech-summary">
           <h2 className="speech-summary-label">AI Summary</h2>
           <p className="speech-summary-text">{extraction.summary}</p>
-          {extraction.topics.length > 0 && (
-            <div className="speech-summary-topics">
-              {extraction.topics.slice(0, 6).map((topic, i) => {
-                // Try to match to a taxonomy theme for navigation
-                const matchedTheme = taxonomy?.themes.find((t) =>
-                  topic.name.toLowerCase().includes(t.name.toLowerCase().split(' ')[0].toLowerCase()),
-                );
-                return (
-                  <span
-                    key={topic.name}
-                    className="theme-tag theme-tag--clickable"
-                    style={{
-                      backgroundColor: `var(--color-theme-${(i % 20) + 1}-dim)`,
-                      borderColor: `var(--color-theme-${(i % 20) + 1})`,
-                      cursor: matchedTheme ? 'pointer' : undefined,
-                    }}
-                    role={matchedTheme ? 'button' : undefined}
-                    tabIndex={matchedTheme ? 0 : undefined}
-                    onClick={matchedTheme ? () => handleThemeClick(matchedTheme.id) : undefined}
-                    onKeyDown={matchedTheme ? (e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        handleThemeClick(matchedTheme.id);
-                      }
-                    } : undefined}
-                    title={matchedTheme ? `View "${matchedTheme.name}" in The River` : undefined}
-                  >
-                    <span
-                      className="theme-tag-dot"
-                      style={{ backgroundColor: `var(--color-theme-${(i % 20) + 1})` }}
-                      aria-hidden="true"
-                    />
-                    <span className="theme-tag-name">{topic.name}</span>
-                    <span className="theme-tag-score">
-                      {Math.round(topic.relevance * 100)}%
-                    </span>
-                  </span>
-                );
-              })}
-            </div>
-          )}
         </section>
       )}
 
@@ -228,7 +197,9 @@ function SpeechDetailPage() {
         <SpeechText
           rawText={rawText}
           extraction={extraction}
-          onEntityClick={handleEntityClick}
+          selectedEntity={selectedEntity}
+          onEntitySelect={setSelectedEntity}
+          onEntityNavigate={handleEntityClick}
         />
       )}
 
@@ -238,7 +209,9 @@ function SpeechDetailPage() {
         taxonomy={taxonomy}
         themeMatrix={themeMatrix}
         speechId={id ?? ''}
-        onEntityClick={handleEntityClick}
+        selectedEntity={selectedEntity}
+        onEntitySelect={setSelectedEntity}
+        onEntityNavigate={handleEntityClick}
         onThemeClick={handleThemeClick}
       />
     </div>

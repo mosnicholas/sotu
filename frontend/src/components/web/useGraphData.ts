@@ -10,15 +10,18 @@
 
 import { useEffect, useState } from 'react';
 import type {
+  EntityAppearance,
   EntityGraph,
   EntityGraphNode,
   EntityGraphEdge,
+  EntityMentionsMap,
   EntityType,
   SpeechExtraction,
   SpeechMetadata,
 } from '@/types/data';
 import {
   loadEntityGraph,
+  loadEntityMentions,
   loadSpeechExtractions,
   loadSpeechMetadata,
 } from '@/lib/data-loader';
@@ -156,10 +159,56 @@ function buildGraphFromExtractions(
   return { nodes, edges };
 }
 
+/** Build a map of entityId -> per-speech appearances from entity_mentions.json (all 246 speeches) */
+function buildAppearancesFromMentions(
+  entityMentions: EntityMentionsMap,
+  metadata: SpeechMetadata[],
+): Map<string, EntityAppearance[]> {
+  const metaById = new Map(metadata.map((m) => [m.id, m]));
+  const map = new Map<string, EntityAppearance[]>();
+
+  for (const [speechId, mentions] of Object.entries(entityMentions)) {
+    const meta = metaById.get(speechId);
+    if (!meta) continue;
+
+    // Aggregate mention counts per entity within this speech
+    // (same entityId can appear multiple times with different context/aliases)
+    const entityCounts = new Map<string, number>();
+    for (const mention of mentions) {
+      const prev = entityCounts.get(mention.entityId) ?? 0;
+      entityCounts.set(mention.entityId, prev + mention.positions.length);
+    }
+
+    for (const [entityId, mentionCount] of entityCounts) {
+      const appearance: EntityAppearance = {
+        speechId,
+        year: meta.year,
+        president: meta.president,
+        mentions: mentionCount,
+      };
+      const list = map.get(entityId);
+      if (list) {
+        list.push(appearance);
+      } else {
+        map.set(entityId, [appearance]);
+      }
+    }
+  }
+
+  // Sort each entity's appearances by year
+  for (const list of map.values()) {
+    list.sort((a, b) => a.year - b.year);
+  }
+
+  return map;
+}
+
 export interface GraphData {
   graph: EntityGraph;
   metadata: SpeechMetadata[];
   extractions: Record<string, SpeechExtraction>;
+  /** entityId -> per-speech appearances (year, president, mentions) */
+  appearances: Map<string, EntityAppearance[]>;
 }
 
 export function useGraphData(): {
@@ -176,25 +225,29 @@ export function useGraphData(): {
 
     async function load() {
       try {
-        // Try loading the pre-built entity graph first
-        const [metadata, graph] = await Promise.all([
+        // Load metadata, entity graph, and entity mentions (all 246 speeches) in parallel
+        const [metadata, graph, entityMentions] = await Promise.all([
           loadSpeechMetadata(),
           loadEntityGraph().catch(() => null),
+          loadEntityMentions(),
         ]);
 
         if (cancelled) return;
 
+        // Build appearances from entity_mentions.json (covers all speeches)
+        const appearances = buildAppearancesFromMentions(entityMentions, metadata);
+
         if (graph && graph.nodes.length > 0) {
-          // Load extractions for speech-year mapping
+          // Load extractions for fallback data (e.g. entity types)
           const extractions = await loadSpeechExtractions(SPEECH_IDS);
           if (cancelled) return;
-          setData({ graph, metadata, extractions });
+          setData({ graph, metadata, extractions, appearances });
         } else {
           // Fall back: build graph from extractions
           const extractions = await loadSpeechExtractions(SPEECH_IDS);
           if (cancelled) return;
           const builtGraph = buildGraphFromExtractions(extractions);
-          setData({ graph: builtGraph, metadata, extractions });
+          setData({ graph: builtGraph, metadata, extractions, appearances });
         }
       } catch (err) {
         if (cancelled) return;

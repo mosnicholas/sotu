@@ -14,6 +14,7 @@ const THEME_COLORS = [
 ];
 
 const MORPH_DURATION = 400;
+const GRID_FRACTIONS = [0.2, 0.4, 0.6, 0.8, 1.0];
 
 // -- Types --------------------------------------------------------------------
 
@@ -24,6 +25,8 @@ interface SpiderChartProps {
   currentScores: Record<string, number>;
   /** Ghost (trailing) speech scores, or null */
   ghostScores: Record<string, number> | null;
+  /** If set, use this as the fixed scale max instead of auto-scaling per speech */
+  fixedMaxDomain?: number;
   /** Width in pixels */
   width: number;
   /** Height in pixels */
@@ -69,21 +72,33 @@ function toPointsString(
     .join(' ');
 }
 
+/** Build a ring polygon points string at a given radius */
+function ringPointsString(n: number, angleSlice: number, r: number): string {
+  const points: string[] = [];
+  for (let i = 0; i < n; i++) {
+    const angle = angleSlice * i - Math.PI / 2;
+    points.push(`${r * Math.cos(angle)},${r * Math.sin(angle)}`);
+  }
+  return points.join(' ');
+}
+
 // -- Component ----------------------------------------------------------------
 
 export function SpiderChart({
   themes,
   currentScores,
   ghostScores,
+  fixedMaxDomain,
   width,
   height,
 }: SpiderChartProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const initializedRef = useRef(false);
 
-  // Auto-scale: theme scores are proportional (sum to ~1 across 19 themes)
-  // so individual scores are typically 0.01–0.25. Scale to fit the data.
+  // When fixedMaxDomain is set, use it for a stable scale across all speeches.
+  // Otherwise auto-scale per speech so the chart fills the space.
   const maxDomain = useMemo(() => {
+    if (fixedMaxDomain !== undefined) return fixedMaxDomain;
     const vals = themes.map((t) => currentScores[t.id] ?? 0);
     const ghostVals = ghostScores
       ? themes.map((t) => ghostScores[t.id] ?? 0)
@@ -91,9 +106,10 @@ export function SpiderChart({
     const max = Math.max(...vals, ...ghostVals, 0.05);
     // Round up to nearest 0.05 for clean grid labels
     return Math.ceil(max * 20) / 20;
-  }, [themes, currentScores, ghostScores]);
+  }, [themes, currentScores, ghostScores, fixedMaxDomain]);
 
-  // Draw static elements when themes or scale change
+  // Draw structural elements (axes, labels, placeholders) — only when themes or
+  // dimensions change. Does NOT depend on maxDomain.
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg || themes.length === 0) return;
@@ -108,32 +124,26 @@ export function SpiderChart({
     const cy = height / 2;
     const radius = Math.min(width, height) / 2 - margin;
     const angleSlice = (2 * Math.PI) / n;
-    const rScale = d3.scaleLinear().domain([0, maxDomain]).range([0, radius]);
-    const gridLevels = [0.2, 0.4, 0.6, 0.8, 1.0].map((f) => maxDomain * f);
 
     const g = sel.append('g').attr('transform', `translate(${cx},${cy})`);
 
-    // --- Grid rings ---
-    for (const level of gridLevels) {
-      const r = rScale(level);
-      const points: [number, number][] = [];
-      for (let i = 0; i < n; i++) {
-        const angle = angleSlice * i - Math.PI / 2;
-        points.push([r * Math.cos(angle), r * Math.sin(angle)]);
-      }
+    // --- Grid rings (placeholders — positioned by animation effect) ---
+    for (let gi = 0; gi < GRID_FRACTIONS.length; gi++) {
       g.append('polygon')
         .attr('class', 'spider-grid-ring')
-        .attr('points', points.map(p => p.join(',')).join(' '));
+        .attr('data-role', 'grid-ring')
+        .attr('data-idx', gi)
+        .attr('points', ringPointsString(n, angleSlice, 0));
     }
 
-    // --- Grid labels on first axis ---
-    for (const level of gridLevels) {
-      const r = rScale(level);
+    // --- Grid labels on first axis (placeholders) ---
+    for (let gi = 0; gi < GRID_FRACTIONS.length; gi++) {
       g.append('text')
         .attr('class', 'spider-grid-label')
+        .attr('data-role', 'grid-label')
+        .attr('data-idx', gi)
         .attr('x', 4)
-        .attr('y', -r - 2)
-        .text(level < 0.1 ? level.toFixed(2) : level.toFixed(1));
+        .attr('y', 0);
     }
 
     // --- Axis lines ---
@@ -172,20 +182,20 @@ export function SpiderChart({
         .text(shortLabel(themes[i].name));
     }
 
-    // --- Placeholders for data-driven elements (will be updated in next effect) ---
+    // --- Data shape placeholders ---
 
     // Ghost shape (behind current)
     g.append('polygon')
       .attr('class', 'spider-shape-ghost')
       .attr('data-role', 'ghost')
-      .attr('points', toPointsString(themes, {}, angleSlice, rScale))
+      .attr('points', ringPointsString(n, angleSlice, 0))
       .style('opacity', 0);
 
     // Current shape
     g.append('polygon')
       .attr('class', 'spider-shape-current')
       .attr('data-role', 'current')
-      .attr('points', toPointsString(themes, {}, angleSlice, rScale));
+      .attr('points', ringPointsString(n, angleSlice, 0));
 
     // Vertex dots
     for (let i = 0; i < n; i++) {
@@ -200,9 +210,10 @@ export function SpiderChart({
     }
 
     initializedRef.current = true;
-  }, [themes, width, height, maxDomain]);
+  }, [themes, width, height]);
 
-  // Animate data-driven elements when scores change
+  // Animate ALL scale-dependent elements: grid rings, grid labels, data shapes,
+  // and dots. This runs when scores OR maxDomain change — no SVG teardown.
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg || themes.length === 0 || !initializedRef.current) return;
@@ -214,16 +225,38 @@ export function SpiderChart({
     const angleSlice = (2 * Math.PI) / n;
     const rScale = d3.scaleLinear().domain([0, maxDomain]).range([0, radius]);
 
-    const currentPointsStr = toPointsString(themes, currentScores, angleSlice, rScale);
+    // --- Transition grid rings ---
+    for (let gi = 0; gi < GRID_FRACTIONS.length; gi++) {
+      const level = maxDomain * GRID_FRACTIONS[gi];
+      const r = rScale(level);
+      sel.select(`[data-role="grid-ring"][data-idx="${gi}"]`)
+        .transition()
+        .duration(MORPH_DURATION)
+        .ease(d3.easeCubicInOut)
+        .attr('points', ringPointsString(n, angleSlice, r));
+    }
 
-    // Transition current shape
+    // --- Transition grid labels ---
+    for (let gi = 0; gi < GRID_FRACTIONS.length; gi++) {
+      const level = maxDomain * GRID_FRACTIONS[gi];
+      const r = rScale(level);
+      sel.select(`[data-role="grid-label"][data-idx="${gi}"]`)
+        .transition()
+        .duration(MORPH_DURATION)
+        .ease(d3.easeCubicInOut)
+        .attr('y', -r - 2)
+        .text(level.toFixed(2));
+    }
+
+    // --- Transition current shape ---
+    const currentPointsStr = toPointsString(themes, currentScores, angleSlice, rScale);
     sel.select('[data-role="current"]')
       .transition()
       .duration(MORPH_DURATION)
       .ease(d3.easeCubicInOut)
       .attr('points', currentPointsStr);
 
-    // Transition ghost shape
+    // --- Transition ghost shape ---
     if (ghostScores) {
       const ghostPointsStr = toPointsString(themes, ghostScores, angleSlice, rScale);
       sel.select('[data-role="ghost"]')
@@ -239,7 +272,7 @@ export function SpiderChart({
         .style('opacity', 0);
     }
 
-    // Transition vertex dots
+    // --- Transition vertex dots ---
     for (let i = 0; i < n; i++) {
       const angle = angleSlice * i - Math.PI / 2;
       const val = Math.max(0, currentScores[themes[i].id] ?? 0);

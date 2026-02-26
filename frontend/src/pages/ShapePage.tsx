@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { Link } from 'react-router';
 import {
   loadSpeechMetadata,
@@ -66,6 +66,8 @@ function ShapePage() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [speed, setSpeed] = useState(1000);
   const [showGhost, setShowGhost] = useState(true);
+  const [windowSize, setWindowSize] = useState(1);
+  const [fixedScale, setFixedScale] = useState(true);
 
   // Refs for autoplay
   const playingRef = useRef(false);
@@ -162,11 +164,61 @@ function ShapePage() {
     setShowGhost((prev) => !prev);
   }, []);
 
+  // -- Fixed scale: 75th-percentile of per-speech max scores ------------------
+  // p75 ≈ 0.22 → rounds to 0.25. This means the dominant theme fills the grid
+  // for most speeches, secondary themes are visible, and outlier speeches
+  // poke past the edge (which is fine — shows they're exceptional).
+
+  const fixedMaxDomain = useMemo(() => {
+    const perSpeechMaxes: number[] = [];
+    for (const scores of Object.values(matrix)) {
+      const vals = Object.values(scores);
+      if (vals.length > 0) perSpeechMaxes.push(Math.max(...vals));
+    }
+    if (perSpeechMaxes.length === 0) return 0.05;
+    perSpeechMaxes.sort((a, b) => a - b);
+    const idx = Math.floor(perSpeechMaxes.length * 0.75);
+    const p75 = perSpeechMaxes[Math.min(idx, perSpeechMaxes.length - 1)];
+    return Math.ceil(Math.max(p75, 0.05) * 20) / 20;
+  }, [matrix]);
+
   // -- Compute scores ---------------------------------------------------------
 
   const currentSpeech = speeches[currentIndex];
-  const currentScores: Record<string, number> =
-    currentSpeech ? (matrix[currentSpeech.id] ?? {}) : {};
+
+  /** Average theme scores across all speeches in the year window. */
+  const currentScores: Record<string, number> = useMemo(() => {
+    if (!currentSpeech) return {};
+    if (windowSize === 1) return matrix[currentSpeech.id] ?? {};
+
+    const yearStart = currentSpeech.year;
+    const yearEnd = yearStart + windowSize - 1;
+
+    // Gather all speeches in the window
+    const windowSpeeches = speeches.filter(
+      (s) => s.year >= yearStart && s.year <= yearEnd,
+    );
+    if (windowSpeeches.length === 0) return {};
+
+    // Sum scores across speeches, then divide by count
+    const totals: Record<string, number> = {};
+    let count = 0;
+    for (const s of windowSpeeches) {
+      const scores = matrix[s.id];
+      if (!scores) continue;
+      count++;
+      for (const [theme, value] of Object.entries(scores)) {
+        totals[theme] = (totals[theme] || 0) + value;
+      }
+    }
+    if (count === 0) return {};
+
+    const averaged: Record<string, number> = {};
+    for (const [theme, total] of Object.entries(totals)) {
+      averaged[theme] = total / count;
+    }
+    return averaged;
+  }, [currentSpeech, speeches, matrix, windowSize]);
 
   let ghostScores: Record<string, number> | null = null;
   if (showGhost && speeches.length > 0) {
@@ -207,6 +259,7 @@ function ShapePage() {
             themes={themes}
             currentScores={currentScores}
             ghostScores={ghostScores}
+            fixedMaxDomain={fixedScale ? fixedMaxDomain : undefined}
             width={CHART_SIZE}
             height={CHART_SIZE}
           />
@@ -228,6 +281,7 @@ function ShapePage() {
                   themes={themes}
                   currentScores={{}}
                   ghostScores={null}
+      
                   width={CHART_SIZE}
                   height={CHART_SIZE}
                 />
@@ -259,6 +313,10 @@ function ShapePage() {
         onSpeedChange={handleSpeedChange}
         showGhost={showGhost}
         onToggleGhost={handleToggleGhost}
+        windowSize={windowSize}
+        onWindowSizeChange={setWindowSize}
+        fixedScale={fixedScale}
+        onToggleFixedScale={() => setFixedScale((prev) => !prev)}
       />
     </div>
   );
