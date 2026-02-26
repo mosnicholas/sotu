@@ -6,11 +6,9 @@ Screenshots are in `docs/tweet-screenshots/`.
 
 ## Tweet 1 — Hook
 
-I built an open-source app that uses AI to analyze every State of the Union address from 1790 to 2026.
+Trump gave his State of the Union last night. I built an app that uses AI to analyze every SOTU ever delivered — all 246 speeches from 1790 to last night.
 
-246 speeches. 236 years. 44 presidencies.
-
-Here's what the data reveals.
+Here's how 236 years of presidential priorities actually compare.
 
 https://sotu-frontend-8glq.vercel.app
 
@@ -18,7 +16,19 @@ https://sotu-frontend-8glq.vercel.app
 
 ---
 
-## Tweet 2 — Washington vs Biden (the bookends)
+## Tweet 2 — Trump vs Trump (the timely one)
+
+Trump 2018 (1st term) vs Trump 2026 (last night).
+
+2018: the radar clusters around Federal Finance, Economic Development, Social Policy. Domestic grievance.
+
+2026: National Defense and War spike hard — Iran strikes, Maduro captured, tariffs reframed as national security. The shape spread wider and more aggressive. Same president, very different posture.
+
+![compare-trump1-trump2-radar](https://raw.githubusercontent.com/mosnicholas/sotu/mosnicholas/tweet-screenshots/docs/tweet-screenshots/compare-trump1-trump2-radar.png)
+
+---
+
+## Tweet 3 — Washington vs Biden (the bookends)
 
 Washington's 1790 SOTU: 5 commitments, zero individuals named. National defense and democratic ideals dominate.
 
@@ -30,7 +40,7 @@ Biden's 2024: 33 commitments, 25+ named people, the word "predecessor" 15 times.
 
 ---
 
-## Tweet 3 — Three crisis presidents
+## Tweet 4 — Three crisis presidents
 
 Lincoln 1862: the spike is slave trade and social policy. He's arguing compensated emancipation using census projections.
 
@@ -44,7 +54,7 @@ Three crises, three completely different shapes.
 
 ---
 
-## Tweet 4 — Cleveland vs Harrison (the party flip)
+## Tweet 5 — Cleveland vs Harrison (the party flip)
 
 Democrat Cleveland 1887: one giant spike at Federal Finance. He literally abandoned the normal SOTU format to talk only about tariffs. Never mentioned race.
 
@@ -54,7 +64,7 @@ Republican Harrison 1889: broader shape. And one of the strongest civil rights p
 
 ---
 
-## Tweet 5 — Eisenhower vs Trump (same party, different century)
+## Tweet 6 — Eisenhower vs Trump (same party, different century)
 
 Eisenhower 1958: the spike shoots toward Cold War and National Defense. The threat is external.
 
@@ -66,7 +76,7 @@ Same party. Completely different shapes.
 
 ---
 
-## Tweet 6 — Clinton vs Bush (the 9/11 pivot)
+## Tweet 7 — Clinton vs Bush (the 9/11 pivot)
 
 Clinton 1997: spikes in Education, Law & Order, Environment. Peacetime priorities.
 
@@ -75,16 +85,6 @@ Bush 2002: the radar rotates — National Defense and War explode. Everything el
 One event reshaped presidential priorities more than any in the modern corpus.
 
 ![compare-clinton-bush-radar](https://raw.githubusercontent.com/mosnicholas/sotu/mosnicholas/tweet-screenshots/docs/tweet-screenshots/compare-clinton-bush-radar.png)
-
----
-
-## Tweet 7 — Trump vs Trump
-
-Trump 2018 (1st term) vs Trump 2026 (2nd term).
-
-The shape shifted — National Defense grew, Economic Development expanded, and the overall profile spread wider. Same president, different era.
-
-![compare-trump1-trump2-radar](https://raw.githubusercontent.com/mosnicholas/sotu/mosnicholas/tweet-screenshots/docs/tweet-screenshots/compare-trump1-trump2-radar.png)
 
 ---
 
@@ -131,7 +131,7 @@ The whole thing is open source — pipeline, all 246 extractions, frontend.
 https://github.com/mosnicholas/sotu
 https://sotu-frontend-8glq.vercel.app
 
-Go compare Lincoln's census math to Biden's democracy defense. Or watch "communism" appear and vanish from presidential vocabulary in real time.
+Go compare last night's speech to any in history. Or watch "communism" appear and vanish from presidential vocabulary in real time.
 
 ![compare-washington-biden-full](https://raw.githubusercontent.com/mosnicholas/sotu/mosnicholas/tweet-screenshots/docs/tweet-screenshots/compare-washington-biden-full.png)
 
